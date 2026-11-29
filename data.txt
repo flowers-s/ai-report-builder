@@ -1,123 +1,134 @@
-AI Builders 日报 · 2026-11-28
-
-今日精选 AI Builder 们在 X 上的最新动态，涵盖 AI 编程工具、智能 Agent、创业洞见与行业观察，双语呈现。
-Today's highlights from top AI builders on X — coding tools, agents, startup insights, and industry takes. Bilingual edition.
+AI Builders 日报 · 2026-11-29
 
 ---
 
-🎙️ PODCASTS
+Swyx (@swyx)
+https://x.com/swyx
 
-**Latent Space — The Revolution vs The Renaissance**
-Thariq Shihipar (OpenAI) 本期登上 Latent Space，探讨 AI 是在推动一场"革命"还是"文艺复兴"，深入剖析大模型如何重塑研究范式与行业生态。
-Thariq Shihipar from OpenAI joins Latent Space to debate whether AI represents a revolution or a renaissance — a deep dive into how large models are reshaping research paradigms and industry ecosystems.
-🔗 https://www.youtube.com/watch?v=Qe9d9dWyED0
+Swyx shared a link to what appears to be a worthwhile talk on what's happening with the "neolab reinventions" — referring to the wave of new AI lab startups emerging to challenge incumbents. He called it a "worthwhile talk," signaling it's worth your time if you're following the AI landscape shifts.
+Swyx 分享了一条关于"新实验室再造"趋势的值得一看的演讲链接，指的是新兴 AI 实验室涌现、挑战现有格局的浪潮。他称其"值得一听"，暗示这对关注 AI 格局变化的人来说很有参考价值。
 
----
-
-🐦 X / TWITTER
-
-**Sam Altman (@sama)**
-Sam Altman 在感恩节发文，分享了对家人的深情与感恩。他写道，"家庭是我人生中发生过的最好的事情"，并感慨育儿是少数"做第100次依然令人满足"的事。
-*"I am thankful for a lot of things in life, but my family is the best thing that has ever happened to me."* — Sam 分享了许多人在育儿前的两大预警：比你想象的更难、也比你想象的更美好，而两者都是真的。
-Sam also praised Ven, an early believer in using their then-current models to tackle Millennium Prize Problems — highlighting that brilliance combined with the courage to pursue seemingly impossible ideas is rare and invaluable.
-*"being brilliant and also having the courage to believe in something that most people think is impossible is very rare."*
-🔗 https://x.com/sama/status/2125983591389974980
-🔗 https://x.com/sama/status/2125984053119836399
-🔗 https://x.com/sama/status/2125990371897557278
+Source tweets:
+- https://x.com/swyx/status/2126528882262348003
+- https://x.com/swyx/status/2126528949073453544
+- https://x.com/swyx/status/2126522235334832346
 
 ---
 
-**Swyx (@swyx)**
-Swyx 分享了对"Agent 支付"赛道的前瞻判断：这是 2028 年最具争议却也最关键的主题之一——没有中间地带，要么早入局，要么认定它永远不会发生。
-*"agentic payments is one of the most divisive yet important themes to get right for 2028. no real in between."*
-他还谈到"公开重新创业"（refound in public）的价值：能收到未被利益驱动的真实批评，同时把创始人自身作为最重要的资产展示出来。另外他提到某新工具在第一天就已超越 Cursor 和 t3code，值得关注。
-Swyx is also watching a new AI coding tool that he says is "beating cursor and t3code on day 0" — a strong early signal worth tracking.
-🔗 https://x.com/swyx/status/2126106139582677088
-🔗 https://x.com/swyx/status/2126072968761721013
-🔗 https://x.com/swyx/status/2126201671026180469
+Peter Yang (@petergyang)
+https://x.com/petergyang
+
+Peter Yang is in a lighter holiday mode — sharing that his family had wagyu hotpot instead of turkey for Thanksgiving, and weighing in on GTA 6 character design. He's also promoting his newsletter's annual subscription, which includes Claude Max codes and $600+ in AI tool perks like Granola and Lovable.
+Peter Yang 以轻松的节日状态出现在时间线上——分享了感恩节用和牛火锅代替火鸡的趣事，还评点了 GTA 6 的角色设计。此外，他也在推广自己的 newsletter 年度订阅，附赠 Claude Max 兑换码和价值超 $600 的 AI 工具福利，包括 Granola、Lovable 等。
+
+Source tweets:
+- https://x.com/petergyang/status/2126494096793760032
+- https://x.com/petergyang/status/2126483723759882600
+- https://x.com/petergyang/status/2126355734720135215
 
 ---
 
-**Aaron Levie (@levie)**
-Aaron Levie 指出，当前是从零开始创建新型服务公司、或改造现有服务公司的绝佳时机——以 Agent 为核心。他强调，服务公司所掌握的专业知识本应极具价值，AI 正在让这种知识得到前所未有的规模化应用。
-*"Huge opportunity right now to build new services firms from the ground up, or transform existing ones, with agents at the center."*
-传统咨询、法律、财务等行业的专业壁垒，在 AI Agent 的加持下，可能迎来颠覆性重构。
-The expertise that professional services firms hold — consulting, legal, finance — could be radically scaled and restructured with AI agents at the core, Levie argues.
-🔗 https://x.com/levie/status/2125983542475894821
+Nan Yu (@thenanyu)
+https://x.com/thenanyu
+
+Nan Yu took a dry swipe at AI discourse with *"I wish the larping would stop"* — a pointed comment on the performative role-playing that often dominates AI Twitter. He also shared a link with a cultural undercurrent, quoting *"you met me at a very chinese time in my life"* — suggesting a moment of personal reflection about identity and timing.
+Nan Yu 用一句 *"I wish the larping would stop"*（希望这种角色扮演能停下来）讽刺了 AI 推特圈里盛行的表演性话语。他还分享了一条带有文化情感的内容，引用了"你在我生命中非常中国的时刻遇见了我"——流露出他对身份认同与时机的个人思考。
+
+Source tweets:
+- https://x.com/thenanyu/status/2126468550437261706
+- https://x.com/thenanyu/status/2126404412604334391
+- https://x.com/thenanyu/status/2126406463803592972
 
 ---
 
-**Guillermo Rauch (@rauchg)**
-Vercel CEO Guillermo Rauch 在感恩节发文，向所有乐观主义者致谢。他以移民身份感慨，美国人骨子里的乐观主义是他最欣赏的特质之一。
-*"I'm thankful for all the optimists. Americans are a profoundly optimistic bunch."*
-他认为，定义未来需要乐观精神，而这种精神在美国尤为浓厚。这是他作为移民者最深的感悟之一。
-Rauch reflects that optimism — especially the American brand of it — is essential to defining the future, and something he deeply admires as an immigrant.
-🔗 https://x.com/rauchg/status/2126037393241424065
+Thariq (@trq212)
+https://x.com/trq212
+
+Thariq dropped one of the most viral ideas of the day: *"Models should be scored more like an RPG stat sheet than a leaderboard."* He illustrated this by comparing Claude and Codex on image generation — Claude showed more creativity and endurance, while Codex stayed truer to the original intent. He called this a "call for evals" — arguing that multi-dimensional model evaluation beats single-score rankings.
+Thariq 提出了今日最具传播力的观点：*"模型应该像 RPG 属性面板一样评分，而不是排行榜。"* 他用 Claude 与 Codex 在图像生成上的对比来说明这一点——Claude 更有创意、更耐用，Codex 则更忠实于原始意图。他将此定位为"对评估体系的呼吁"，主张多维度模型评测优于单一得分排名。
+
+Source tweets:
+- https://x.com/trq212/status/2126386932989210714
+- https://x.com/trq212/status/2126386934918651919
+- https://x.com/trq212/status/2126386936579600522
 
 ---
 
-**Amjad Masad (@amasad)**
-Replit CEO Amjad Masad 对 Google 的 Gemini 4 给予高度评价，并邀请用户直接在 Replit 上体验这款新模型。
-*"Google really cooked with Gemini 4."*
-短短一句话透露出他对 Gemini 4 的认可，同时也是 Replit 生态对顶级模型快速集成能力的一次展示。
-Masad's brief but pointed praise for Gemini 4 signals strong model capabilities — and Replit's rapid integration keeps it as the go-to playground for trying new frontier models.
-🔗 https://x.com/amasad/status/2126018746884243652
+Guillermo Rauch (@rauchg)
+https://x.com/rauchg
+
+Guillermo Rauch captured the accelerating pace of AI with *"Everyday is breakthrough day"* — a simple but resonant line that reflects just how fast capabilities are moving. He also praised Flora AI, calling it "incredible," and mused on a distinctive creative prompt: asking agents to describe the simulated universe they're inhabiting — blurring the line between AI tool and AI subject.
+Guillermo Rauch 用 *"Everyday is breakthrough day"*（每天都是突破日）简洁有力地描绘了 AI 能力的加速节奏。他还高度赞扬了 Flora AI，称其"令人难以置信"。他还分享了一个颇具哲思的创意玩法：让 AI Agent 描述它们所身处的模拟宇宙——模糊了 AI 作为工具与作为主体之间的界限。
+
+Source tweets:
+- https://x.com/rauchg/status/2126503317786530105
+- https://x.com/rauchg/status/2126434620816384451
+- https://x.com/rauchg/status/2126416639344472142
 
 ---
 
-**Zara Zhang (@zarazhangrui)**
-Zara Zhang 分享了12条从 LinkedIn 转战 X 的实用建议，回顾自己一年内在 X 上积累 8 万粉丝的经验，帮助更多人完成平台迁移。
-她指出，X 和 LinkedIn 的内容生态截然不同：X 更即时、更直白、更鼓励个性表达，而 LinkedIn 则偏向职业叙事与专业背书。
-*Zara grew 80k followers on X in one year* — her 12 tips cover tone, cadence, engagement style, and the mindset shifts needed when moving from LinkedIn's professional polish to X's real-time, unfiltered energy.
-🔗 https://x.com/zarazhangrui/status/2126055939749118294
+Aaron Levie (@levie)
+https://x.com/levie
+
+Aaron Levie wrote a sharp analysis of the "diffusion challenge" in AI adoption. Most people, he argues, get stuck with the initial use cases that first impressed them, missing the deeper transformation that agents can enable. The real opportunity lies in being an early organization that works through the technical complexity — data pipelines, MCPs, security, workflow redesign — before competitors do. *"This is why there's so much opportunity to be an organization that figures this out early."*
+Aaron Levie 深刻分析了 AI 落地的"扩散困境"：大多数人会停留在最初让他们惊艳的用例上，错过 Agent 能够带来的更深层变革。真正的机会在于成为最早解决技术复杂度的组织——包括数据管道、MCP、安全架构和工作流再设计。*"这就是为什么率先弄清楚这一切的组织有如此大的机会。"*
+
+Source tweet:
+- https://x.com/levie/status/2126389098227376238
 
 ---
 
-**Peter Yang (@petergyang)**
-Peter Yang 在感恩节发布了几条围绕家庭与时事的推文，包括为孩子们开设 Trump 账户，以及一条以幽默方式讨论"假期教子内容"的帖子，引发不少互动。
-Peter also highlighted a SpaceX initiative by Elon Musk giving shares to American kids, noting that mainstream media coverage was notably absent.
-🔗 https://x.com/petergyang/status/2126046533904896077
-🔗 https://x.com/petergyang/status/2126042318793064914
-🔗 https://x.com/petergyang/status/2126021289102230008
+Ryo Lu (@ryolu_)
+https://x.com/ryolu_
+
+Ryo Lu penned one of the most reflective pieces of the week — a long meditation on AI acceleration, identity, and what we risk losing. Drawing on Zhuangzi, he contrasts the "great knowledge" that is *"wide and unhurried"* with the frantic pace of the AI race. He writes from Taipei, where he moved to slow down: *"I don't want to become so certain about where I'm going that nothing can reach me along the way."* His conclusion is both a warning and an invitation: the labs building these systems are facing the hardest problem ever, and masters slow down at hard knots. *"The tea house is open all night."*
+Ryo Lu 写下了本周最具反思深度的文章——一篇关于 AI 加速、身份认同与我们可能失去之物的长篇冥想。他引用庄子，将"大知闲闲"的从容与 AI 竞赛的焦灼对比。他从台北出发，那是他为了放慢脚步而定居的地方：*"我不想对前方的路如此确定，以至于途中什么都无法触碰我。"* 他的结语既是警示也是邀请：建造这些系统的实验室正面临史上最难的难题，而真正的高手会在难结处放慢速度。*"茶馆整夜都开着。"*
+
+Source tweet:
+- https://x.com/ryolu_/status/2126382660780167304
+- https://x.com/ryolu_/status/2126382726400123137
 
 ---
 
-**Nan Yu (@thenanyu)**
-Nan Yu 点出了一个被很多人忽视的事实：语音聊天、图片输入、指令生成网站——这些"新能力"本质上都是聊天，而 ChatGPT 现在已经全部支持。
-*"Guys... Voice chat is chat. Sending images into the chat is chat. Issuing instructions and getting a site back is chat."*
-这句话提醒我们，AI 交互范式的统一正在悄然发生——Chat 界面正成为通用操作系统。
-The insight: the "chat" paradigm is quietly becoming a universal interface — voice, vision, code generation all converging into one interaction model.
-🔗 https://x.com/thenanyu/status/2126036677642928363
+Matt Turck (@mattturck)
+https://x.com/mattturck
+
+Matt Turck made a vivid case for the economic impact of AI agents using a Thanksgiving analogy: without agents, it's food coma + Netflix; *with* agents, you accomplish a dozen extra tasks — emailing contractors, Black Friday shopping — while doing the same. *"Multiply by millions of others doing the same, the economic impact is gigantic."*
+Matt Turck 用感恩节类比生动说明了 AI Agent 的经济影响：没有 Agent，就是饱食昏睡刷 Netflix；有了 Agent，同样的假期里你还能多完成一打任务——联系承包商、黑色星期五购物……*"乘以数百万人同时这样做，经济影响是巨大的。"*
+
+Source tweet:
+- https://x.com/mattturck/status/2126477464947892367
 
 ---
 
-**Nikunj Kothari (@nikunj)**
-Nikunj 分享了一个去年感恩节的故事：他担心忘记给重要朋友发消息，于是让 Claude 发现 iMessage 和 WhatsApp 其实是本地数据库，并直接从中读取联系人信息来辅助他。
-*"Claude discovered that iMessage & Whatsapp are local databases on..."*
-这是一个 AI Agent 访问本地数据、辅助个人关系管理的真实案例，展示了 AI 在日常生活中的实际价值。
-A real-world example of an AI agent reading local app databases to help maintain personal relationships — the kind of quiet, practical AI use case that often gets overlooked.
-🔗 https://x.com/nikunj/status/2126133563292803100
+Nikunj Kothari (@nikunj)
+https://x.com/nikunj
+
+Nikunj Kothari called out what he sees as *"the greatest tragedy in Silicon Valley that NO one wants to talk about"*: some startups are quietly reselling compute and calling it revenue. The progression, he says, went from GMV-style revenue → inference at negative gross margins → now straight-up compute reselling, all bundled into tidy "ARR" numbers. Naive investors lap it up, seed investors celebrate markups — but *"zero shot this ends well."*
+Nikunj Kothari 揭露了他眼中硅谷最大却无人愿谈的悲剧：一些初创公司正悄悄地转售算力，并将其包装成营收。他描述了这一演变路径：GMV 式营收 → 负毛利率的推理服务 → 如今直接转售算力，全部被打包进整洁的"ARR"数字里。天真的投资者照单全收，早期投资人庆祝账面浮盈——但他判断 *"这绝对不会有好结局"*。
+
+Source tweets:
+- https://x.com/nikunj/status/2126326428522442812
+- https://x.com/nikunj/status/2126422715905311210
 
 ---
 
-**Matt Turck (@mattturck)**
-Matt Turck 在感恩节幽默地"感谢 VC 们的思想领导力、播客和市场地图"——讽刺意味十足，调侃了风险投资圈热衷于产出内容却鲜少被创始人真心感谢的现象。
-*"Thankful to VCs for their thought leadership, podcasts and market maps" -- no founder yet (but it's still early on Thanksgiving day)*
-A dry, knowing jab at VC content culture — the kind of inside joke that lands perfectly in the startup ecosystem.
-🔗 https://x.com/mattturck/status/2126068708527198482
+Dan Shipper (@danshipper)
+https://x.com/danshipper
+
+Dan Shipper wrote about the dual nature of AI capability graphs — those exponential curves that inspire awe, fear, and foreboding. His take: they're legitimate tools for measuring lab progress, but *"nonsense when used to predict the future of human work."* A measured, thoughtful pushback on AI doomer extrapolation.
+Dan Shipper 探讨了 AI 能力曲线的双重性——那些让人既敬畏又忧惧的指数增长图表。他的判断是：这些图表是衡量实验室进展的合理工具，但 *"用来预测人类工作的未来时则毫无意义"*。这是对 AI 末日外推论的一次理性而克制的反驳。
+
+Source tweet:
+- https://x.com/danshipper/status/2126397711033438535
 
 ---
 
-**Thibault Sottiaux (@thsottiaux)**
-Thibault Sottiaux 宣布"Banked reset"功能正式上线，该推文获得近 8000 点赞和近 200 次转发，显示这是一个备受期待的产品更新。
-*"Banked reset is online"* — the deceptively simple announcement racked up nearly 8,000 likes, suggesting this feature has been highly anticipated by the community.
-🔗 https://x.com/thsottiaux/status/2125853628250599730
+PODCAST: Latent Space
+Inside the AI Training Data Market — Gabe Greenberg, G2i
 
----
+This episode of the Latent Space podcast features Gabe Greenberg from G2i, diving into the AI training data market — a critical but often invisible layer of the AI stack. The conversation explores how training data is sourced, priced, and what the future of human-generated data looks like as models become more capable.
+本期 Latent Space 播客邀请了 G2i 的 Gabe Greenberg，深入探讨 AI 训练数据市场——这是 AI 技术栈中至关重要却往往不为人见的一层。对话涉及训练数据的来源、定价机制，以及随着模型能力的增强，人类生成数据的未来走向。
 
-**Aditya Agarwal (@adityaag)**
-Aditya Agarwal 转发了一条让他"真的无法编造"的内容，具体信息未详，但他的反应暗示这是一条令人瞠目的行业新闻或产品动态。
-Aditya's cryptic "You really cannot make this stuff up" suggests something surprising is happening in the AI or tech space — worth watching for follow-up context.
-🔗 https://x.com/adityaag/status/2126201584094748886
-
----
+Source: https://www.youtube.com/@LatentSpacePod
+Published: 2026-11-27
