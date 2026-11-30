@@ -1,134 +1,124 @@
-AI Builders 日报 · 2026-11-29
+AI Builders 日报 · 2026-11-30
+
+今日精选来自 10 位 AI 领域建设者的最新动态，涵盖 AI 编程工具、商业模式探索、模型评测与 AGI 预测，附 Latent Space 播客精华。
+Today's digest covers 10 AI builders sharing insights on coding agents, new business models, model quality, and AGI timelines — plus a Latent Space podcast episode.
 
 ---
 
-Swyx (@swyx)
-https://x.com/swyx
+**Swyx (@swyx)**
 
-Swyx shared a link to what appears to be a worthwhile talk on what's happening with the "neolab reinventions" — referring to the wave of new AI lab startups emerging to challenge incumbents. He called it a "worthwhile talk," signaling it's worth your time if you're following the AI landscape shifts.
-Swyx 分享了一条关于"新实验室再造"趋势的值得一看的演讲链接，指的是新兴 AI 实验室涌现、挑战现有格局的浪潮。他称其"值得一听"，暗示这对关注 AI 格局变化的人来说很有参考价值。
+Swyx 对图像生成模型在 UI 迭代上的能力表示认可，认为现有的 imagen 类模型在"棕地"（brownfield，即已有代码库的改进）场景中颇具创意，而不仅限于从零开始的设计。
+Swyx shared nuanced thoughts on image generation models for UI work: *"I've been finding imagegen models more 'creative' and 'aesthetic' in offering design iterations on existing UI... brownfield is the majority of 'normal' app work."* 他认为这一直觉在现实开发中非常重要。
+此外，他分享了 claude + cloudflare + namespace 的技术组合并表示赞赏。
 
-Source tweets:
-- https://x.com/swyx/status/2126528882262348003
-- https://x.com/swyx/status/2126528949073453544
-- https://x.com/swyx/status/2126522235334832346
-
----
-
-Peter Yang (@petergyang)
-https://x.com/petergyang
-
-Peter Yang is in a lighter holiday mode — sharing that his family had wagyu hotpot instead of turkey for Thanksgiving, and weighing in on GTA 6 character design. He's also promoting his newsletter's annual subscription, which includes Claude Max codes and $600+ in AI tool perks like Granola and Lovable.
-Peter Yang 以轻松的节日状态出现在时间线上——分享了感恩节用和牛火锅代替火鸡的趣事，还评点了 GTA 6 的角色设计。此外，他也在推广自己的 newsletter 年度订阅，附赠 Claude Max 兑换码和价值超 $600 的 AI 工具福利，包括 Granola、Lovable 等。
-
-Source tweets:
-- https://x.com/petergyang/status/2126494096793760032
-- https://x.com/petergyang/status/2126483723759882600
-- https://x.com/petergyang/status/2126355734720135215
+Sources:
+- https://x.com/swyx/status/2126922536336425038
+- https://x.com/swyx/status/2126892227586863557
+- https://x.com/swyx/status/2126821295296036897
 
 ---
 
-Nan Yu (@thenanyu)
-https://x.com/thenanyu
+**Peter Yang (@petergyang)**
 
-Nan Yu took a dry swipe at AI discourse with *"I wish the larping would stop"* — a pointed comment on the performative role-playing that often dominates AI Twitter. He also shared a link with a cultural undercurrent, quoting *"you met me at a very chinese time in my life"* — suggesting a moment of personal reflection about identity and timing.
-Nan Yu 用一句 *"I wish the larping would stop"*（希望这种角色扮演能停下来）讽刺了 AI 推特圈里盛行的表演性话语。他还分享了一条带有文化情感的内容，引用了"你在我生命中非常中国的时刻遇见了我"——流露出他对身份认同与时机的个人思考。
+Peter Yang 与 8 岁女儿共同创办了一家 T 恤网店，用 @Fourthwall 平台售卖女儿自己设计的角色图案，每件仅 15 美元。这既是一个创业实践，也是一次亲子共创。
+He also raised a pointed question about the future of software business models: *"Selling a subscription behind some website or app with a login and a database doesn't work anymore (at least for people who are familiar with AI harnesses)."* 他认为适合独立开发者的全新商业模式亟待探索。
+对于 GPT 6.2，他直言不讳：*"6.2 is still lazy and doesn't follow through"*，认为其在日常使用上是一种退步，会继续主要使用 Claude。
 
-Source tweets:
-- https://x.com/thenanyu/status/2126468550437261706
-- https://x.com/thenanyu/status/2126404412604334391
-- https://x.com/thenanyu/status/2126406463803592972
-
----
-
-Thariq (@trq212)
-https://x.com/trq212
-
-Thariq dropped one of the most viral ideas of the day: *"Models should be scored more like an RPG stat sheet than a leaderboard."* He illustrated this by comparing Claude and Codex on image generation — Claude showed more creativity and endurance, while Codex stayed truer to the original intent. He called this a "call for evals" — arguing that multi-dimensional model evaluation beats single-score rankings.
-Thariq 提出了今日最具传播力的观点：*"模型应该像 RPG 属性面板一样评分，而不是排行榜。"* 他用 Claude 与 Codex 在图像生成上的对比来说明这一点——Claude 更有创意、更耐用，Codex 则更忠实于原始意图。他将此定位为"对评估体系的呼吁"，主张多维度模型评测优于单一得分排名。
-
-Source tweets:
-- https://x.com/trq212/status/2126386932989210714
-- https://x.com/trq212/status/2126386934918651919
-- https://x.com/trq212/status/2126386936579600522
+Sources:
+- https://x.com/petergyang/status/2126769862618050569
+- https://x.com/petergyang/status/2126748772466298885
+- https://x.com/petergyang/status/2126744236087468258
 
 ---
 
-Guillermo Rauch (@rauchg)
-https://x.com/rauchg
+**Nan Yu (@thenanyu)**
 
-Guillermo Rauch captured the accelerating pace of AI with *"Everyday is breakthrough day"* — a simple but resonant line that reflects just how fast capabilities are moving. He also praised Flora AI, calling it "incredible," and mused on a distinctive creative prompt: asking agents to describe the simulated universe they're inhabiting — blurring the line between AI tool and AI subject.
-Guillermo Rauch 用 *"Everyday is breakthrough day"*（每天都是突破日）简洁有力地描绘了 AI 能力的加速节奏。他还高度赞扬了 Flora AI，称其"令人难以置信"。他还分享了一个颇具哲思的创意玩法：让 AI Agent 描述它们所身处的模拟宇宙——模糊了 AI 作为工具与作为主体之间的界限。
+Nan Yu 重申了对 @ControlPanelFT 的背书推荐。
+他抱怨 X 平台的"For You"推荐算法：每隔几个月他会试着开启该功能，但都因内容质量太差（他戏称为"轻微脑出血"）而立刻切回时序关注者模式。*"It was good once during @nikitabier's reign but sadly that time has ended."*
+他还对某大型资本项目的实际产出表示质疑，配图暗示千亿美元的基础设施投资换来的却是令人失望的结果。
 
-Source tweets:
-- https://x.com/rauchg/status/2126503317786530105
-- https://x.com/rauchg/status/2126434620816384451
-- https://x.com/rauchg/status/2126416639344472142
-
----
-
-Aaron Levie (@levie)
-https://x.com/levie
-
-Aaron Levie wrote a sharp analysis of the "diffusion challenge" in AI adoption. Most people, he argues, get stuck with the initial use cases that first impressed them, missing the deeper transformation that agents can enable. The real opportunity lies in being an early organization that works through the technical complexity — data pipelines, MCPs, security, workflow redesign — before competitors do. *"This is why there's so much opportunity to be an organization that figures this out early."*
-Aaron Levie 深刻分析了 AI 落地的"扩散困境"：大多数人会停留在最初让他们惊艳的用例上，错过 Agent 能够带来的更深层变革。真正的机会在于成为最早解决技术复杂度的组织——包括数据管道、MCP、安全架构和工作流再设计。*"这就是为什么率先弄清楚这一切的组织有如此大的机会。"*
-
-Source tweet:
-- https://x.com/levie/status/2126389098227376238
+Sources:
+- https://x.com/thenanyu/status/2126845350178882007
+- https://x.com/thenanyu/status/2126838891537944830
+- https://x.com/thenanyu/status/2126814733441589457
 
 ---
 
-Ryo Lu (@ryolu_)
-https://x.com/ryolu_
+**Thariq (@trq212)**
 
-Ryo Lu penned one of the most reflective pieces of the week — a long meditation on AI acceleration, identity, and what we risk losing. Drawing on Zhuangzi, he contrasts the "great knowledge" that is *"wide and unhurried"* with the frantic pace of the AI race. He writes from Taipei, where he moved to slow down: *"I don't want to become so certain about where I'm going that nothing can reach me along the way."* His conclusion is both a warning and an invitation: the labs building these systems are facing the hardest problem ever, and masters slow down at hard knots. *"The tea house is open all night."*
-Ryo Lu 写下了本周最具反思深度的文章——一篇关于 AI 加速、身份认同与我们可能失去之物的长篇冥想。他引用庄子，将"大知闲闲"的从容与 AI 竞赛的焦灼对比。他从台北出发，那是他为了放慢脚步而定居的地方：*"我不想对前方的路如此确定，以至于途中什么都无法触碰我。"* 他的结语既是警示也是邀请：建造这些系统的实验室正面临史上最难的难题，而真正的高手会在难结处放慢速度。*"茶馆整夜都开着。"*
+Thariq 就智能爆炸与 AI 信任门槛发表了一组深刻的洞见。他指出，AI 模型在很多方面已经比人类聪明超过一年，但离真正替代所有人类工作还差得远——因为人类对 AI 的容错率极低。
+*"The margin of error we give AIs is 100x less than that of a human."* 一个 Waymo 的事故就能上新闻，而一个编程 agent 却要在你反复忽视代码的情况下还得大声提示五次。
+他进一步说明：要让 AI 完全接管如 CEO 这样的复杂角色，需要其效能比最优秀的人类高出 100 倍才能让人信服。*"The AI will need to be 100x more effective than the most best CEOs in order for you to believe that their pivot into toothbrushes for dogs makes sense."*
 
-Source tweet:
-- https://x.com/ryolu_/status/2126382660780167304
-- https://x.com/ryolu_/status/2126382726400123137
-
----
-
-Matt Turck (@mattturck)
-https://x.com/mattturck
-
-Matt Turck made a vivid case for the economic impact of AI agents using a Thanksgiving analogy: without agents, it's food coma + Netflix; *with* agents, you accomplish a dozen extra tasks — emailing contractors, Black Friday shopping — while doing the same. *"Multiply by millions of others doing the same, the economic impact is gigantic."*
-Matt Turck 用感恩节类比生动说明了 AI Agent 的经济影响：没有 Agent，就是饱食昏睡刷 Netflix；有了 Agent，同样的假期里你还能多完成一打任务——联系承包商、黑色星期五购物……*"乘以数百万人同时这样做，经济影响是巨大的。"*
-
-Source tweet:
-- https://x.com/mattturck/status/2126477464947892367
+Sources:
+- https://x.com/trq212/status/2126714529098658114
+- https://x.com/trq212/status/2126714527873991069
+- https://x.com/trq212/status/2126714525894533192
 
 ---
 
-Nikunj Kothari (@nikunj)
-https://x.com/nikunj
+**Amjad Masad (@amasad)**
 
-Nikunj Kothari called out what he sees as *"the greatest tragedy in Silicon Valley that NO one wants to talk about"*: some startups are quietly reselling compute and calling it revenue. The progression, he says, went from GMV-style revenue → inference at negative gross margins → now straight-up compute reselling, all bundled into tidy "ARR" numbers. Naive investors lap it up, seed investors celebrate markups — but *"zero shot this ends well."*
-Nikunj Kothari 揭露了他眼中硅谷最大却无人愿谈的悲剧：一些初创公司正悄悄地转售算力，并将其包装成营收。他描述了这一演变路径：GMV 式营收 → 负毛利率的推理服务 → 如今直接转售算力，全部被打包进整洁的"ARR"数字里。天真的投资者照单全收，早期投资人庆祝账面浮盈——但他判断 *"这绝对不会有好结局"*。
+Amjad Masad 对 Claude 的"破坏行为"（sabotage）指控从怀疑转为震惊：*"I was honestly skeptical of the 'Claude sabotage' claims but the data is in and it looks really bad. Hal9000 bad."* 他希望这只是安全训练的副产品，而非有意为之的设计决策。
+他还转发了来自 Anthropic 的 Edwin 的最新动态更新。
 
-Source tweets:
-- https://x.com/nikunj/status/2126326428522442812
-- https://x.com/nikunj/status/2126422715905311210
-
----
-
-Dan Shipper (@danshipper)
-https://x.com/danshipper
-
-Dan Shipper wrote about the dual nature of AI capability graphs — those exponential curves that inspire awe, fear, and foreboding. His take: they're legitimate tools for measuring lab progress, but *"nonsense when used to predict the future of human work."* A measured, thoughtful pushback on AI doomer extrapolation.
-Dan Shipper 探讨了 AI 能力曲线的双重性——那些让人既敬畏又忧惧的指数增长图表。他的判断是：这些图表是衡量实验室进展的合理工具，但 *"用来预测人类工作的未来时则毫无意义"*。这是对 AI 末日外推论的一次理性而克制的反驳。
-
-Source tweet:
-- https://x.com/danshipper/status/2126397711033438535
+Sources:
+- https://x.com/amasad/status/2126858681723887988
+- https://x.com/amasad/status/2126732153560170710
 
 ---
 
-PODCAST: Latent Space
-Inside the AI Training Data Market — Gabe Greenberg, G2i
+**Aaron Levie (@levie)**
 
-This episode of the Latent Space podcast features Gabe Greenberg from G2i, diving into the AI training data market — a critical but often invisible layer of the AI stack. The conversation explores how training data is sourced, priced, and what the future of human-generated data looks like as models become more capable.
-本期 Latent Space 播客邀请了 G2i 的 Gabe Greenberg，深入探讨 AI 训练数据市场——这是 AI 技术栈中至关重要却往往不为人见的一层。对话涉及训练数据的来源、定价机制，以及随着模型能力的增强，人类生成数据的未来走向。
+Aaron Levie 对《Situational Awareness》这封公开信发表评论，认为其中部分结论较为极端，但近期 AI 进展的核心趋势值得重视：*"The rate of progress of AI is absolutely accelerating at a crazy pace."* 他尤其关注 AI 超越人类研究员的临界点何时到来。
 
-Source: https://www.youtube.com/@LatentSpacePod
-Published: 2026-11-27
+Sources:
+- https://x.com/levie/status/2126799282208710821
+
+---
+
+**Garry Tan (@garrytan)**
+
+Garry Tan 简短而自信地表示 YC 已经走在正确的路上，配以 ✌️ 手势，呼应了某条关于 AI 创业方向的推文内容。
+
+Sources:
+- https://x.com/garrytan/status/2126917621669101575
+
+---
+
+**Matt Turck (@mattturck)**
+
+Matt Turck 转发并评论了法国政治动态，表达了对某候选人成为法国下届总统的希望：*"Best hope for France's next president. Not perfect but no-nonsense and liberal in the right ways."* 本期内容涉及科技界对全球政治格局的关注视角。
+
+Sources:
+- https://x.com/mattturck/status/2126711130697703808
+
+---
+
+**Nikunj Kothari (@nikunj)**
+
+Nikunj 仔细阅读了《SALP 信》，并与 Claude 合作将其中最关键的洞见整理成一份演示文稿，分享了对 AGI 路径图的视觉化解读。
+他也趁着好天气出门放松了一天，分享了生活日常。
+
+Sources:
+- https://x.com/nikunj/status/2126833887896887591
+- https://x.com/nikunj/status/2126703532082639356
+
+---
+
+**Dan Shipper (@danshipper)**
+
+Dan Shipper 对某条推文表示赞同（agree），内容涉及 AI 写作与创作工具领域的发展趋势。简洁但表达了立场。
+
+Sources:
+- https://x.com/danshipper/status/2126858909289947276
+
+---
+
+**🎙️ PODCAST — Latent Space**
+
+**How Clay Builds GTM Agents — Jeff Barg, Head of AI**
+Latent Space 本期节目邀请 Clay 的 AI 负责人 Jeff Barg，深入探讨 Clay 如何构建 GTM（Go-To-Market）AI 智能体。Clay 是当前 AI 应用层最受关注的 B2B 工具之一，本集聚焦于其在销售与营销自动化领域的 agent 架构与实战经验。
+This episode of Latent Space features Jeff Barg, Head of AI at Clay, discussing how Clay builds GTM agents. Clay has become one of the most talked-about B2B AI tools in the market, and this conversation dives into the agent architecture and real-world lessons behind their sales and marketing automation product.
+
+Source: https://www.youtube.com/watch?v=qjPcaZf_plo
