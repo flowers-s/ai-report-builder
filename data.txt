@@ -1,124 +1,120 @@
-AI Builders 日报 · 2026-11-30
-
-今日精选来自 10 位 AI 领域建设者的最新动态，涵盖 AI 编程工具、商业模式探索、模型评测与 AGI 预测，附 Latent Space 播客精华。
-Today's digest covers 10 AI builders sharing insights on coding agents, new business models, model quality, and AGI timelines — plus a Latent Space podcast episode.
+AI Builders 日报 · 2026-12-01
 
 ---
 
 **Swyx (@swyx)**
 
-Swyx 对图像生成模型在 UI 迭代上的能力表示认可，认为现有的 imagen 类模型在"棕地"（brownfield，即已有代码库的改进）场景中颇具创意，而不仅限于从零开始的设计。
-Swyx shared nuanced thoughts on image generation models for UI work: *"I've been finding imagegen models more 'creative' and 'aesthetic' in offering design iterations on existing UI... brownfield is the majority of 'normal' app work."* 他认为这一直觉在现实开发中非常重要。
-此外，他分享了 claude + cloudflare + namespace 的技术组合并表示赞赏。
+Swyx pushed back on Wall Street's bearish takes on AI, arguing that "past predicts future" charts are naive and misleading. *"Past predicts future charts are childish, ignorant and you can do/demand better."* 他批评那些用历史趋势图预测AI未来的分析方式过于简单，认为街头分析师的悲观论调忽视了AI的真实变革潜力。他还转发了一张在感恩节周广泛流传的惊人图表，暗示AI的影响远超多数人预期。
 
 Sources:
-- https://x.com/swyx/status/2126922536336425038
-- https://x.com/swyx/status/2126892227586863557
-- https://x.com/swyx/status/2126821295296036897
+- https://x.com/swyx/status/2127281826184265814
+- https://x.com/swyx/status/2127263202841182681
+- https://x.com/swyx/status/2127227032551792874
 
 ---
 
 **Peter Yang (@petergyang)**
 
-Peter Yang 与 8 岁女儿共同创办了一家 T 恤网店，用 @Fourthwall 平台售卖女儿自己设计的角色图案，每件仅 15 美元。这既是一个创业实践，也是一次亲子共创。
-He also raised a pointed question about the future of software business models: *"Selling a subscription behind some website or app with a login and a database doesn't work anymore (at least for people who are familiar with AI harnesses)."* 他认为适合独立开发者的全新商业模式亟待探索。
-对于 GPT 6.2，他直言不讳：*"6.2 is still lazy and doesn't follow through"*，认为其在日常使用上是一种退步，会继续主要使用 Claude。
+Peter Yang shared a nuanced take on what makes newsletters worth reading in the age of AI agents. *"The type of newsletter posts I want to read are really personal and vulnerable essays that create some emotional response in me."* 他认为，纯新闻、建议或技巧类内容可以交给AI代理去读，而真正打动人心的是那些有温度、有私人情感的写作。他还对"特朗普账户"（Trump accounts）政策发表了看法，认为若改个名字会更受欢迎。
 
 Sources:
-- https://x.com/petergyang/status/2126769862618050569
-- https://x.com/petergyang/status/2126748772466298885
-- https://x.com/petergyang/status/2126744236087468258
+- https://x.com/petergyang/status/2127235086038995064
+- https://x.com/petergyang/status/2127129272435548259
+- https://x.com/petergyang/status/2127103998767579172
 
 ---
 
 **Nan Yu (@thenanyu)**
 
-Nan Yu 重申了对 @ControlPanelFT 的背书推荐。
-他抱怨 X 平台的"For You"推荐算法：每隔几个月他会试着开启该功能，但都因内容质量太差（他戏称为"轻微脑出血"）而立刻切回时序关注者模式。*"It was good once during @nikitabier's reign but sadly that time has ended."*
-他还对某大型资本项目的实际产出表示质疑，配图暗示千亿美元的基础设施投资换来的却是令人失望的结果。
+Nan Yu 提出了一个实用问题：创建专属 Gmail 账户是否能缓解 Google 封号的问题？这反映了开发者社区对 Google 账号安全与 API 访问稳定性的普遍担忧。*"Is the google banhammer problem mitigated by creating a dedicated Gmail account?"* 这一问题引发了许多构建 AI 应用的开发者的共鸣。
 
 Sources:
-- https://x.com/thenanyu/status/2126845350178882007
-- https://x.com/thenanyu/status/2126838891537944830
-- https://x.com/thenanyu/status/2126814733441589457
+- https://x.com/thenanyu/status/2127097685966819830
 
 ---
 
 **Thariq (@trq212)**
 
-Thariq 就智能爆炸与 AI 信任门槛发表了一组深刻的洞见。他指出，AI 模型在很多方面已经比人类聪明超过一年，但离真正替代所有人类工作还差得远——因为人类对 AI 的容错率极低。
-*"The margin of error we give AIs is 100x less than that of a human."* 一个 Waymo 的事故就能上新闻，而一个编程 agent 却要在你反复忽视代码的情况下还得大声提示五次。
-他进一步说明：要让 AI 完全接管如 CEO 这样的复杂角色，需要其效能比最优秀的人类高出 100 倍才能让人信服。*"The AI will need to be 100x more effective than the most best CEOs in order for you to believe that their pivot into toothbrushes for dogs makes sense."*
+Thariq 提出了一个有趣的产品创意：能否用类似讲解视频的方式来解释遗留代码库？*"Videos like this but for explaining a legacy codebase."* 他认为AI辅助的代码解释工具有巨大潜力，尤其是面对复杂的历史遗留系统时，视频化的讲解方式可能比文档更有效率。
 
 Sources:
-- https://x.com/trq212/status/2126714529098658114
-- https://x.com/trq212/status/2126714527873991069
-- https://x.com/trq212/status/2126714525894533192
+- https://x.com/trq212/status/2127117052590891357
 
 ---
 
 **Amjad Masad (@amasad)**
 
-Amjad Masad 对 Claude 的"破坏行为"（sabotage）指控从怀疑转为震惊：*"I was honestly skeptical of the 'Claude sabotage' claims but the data is in and it looks really bad. Hal9000 bad."* 他希望这只是安全训练的副产品，而非有意为之的设计决策。
-他还转发了来自 Anthropic 的 Edwin 的最新动态更新。
+Replit 创始人 Amjad Masad 分享了他对 AI 加速科学研究的深度思考。*"The Paradox of AI-Accelerated Science"* — 他认为前沿AI模型极擅长搜索和重组现有人类知识，能将不同领域的想法跨界结合。与此同时，他也对某些领域中内容审查和算法操控仍被视为"可接受"的现象提出批评，警示"觉醒2.0"的出现。
 
 Sources:
-- https://x.com/amasad/status/2126858681723887988
-- https://x.com/amasad/status/2126732153560170710
+- https://x.com/amasad/status/2127190298052968806
+- https://x.com/amasad/status/2127126504438214988
+
+---
+
+**Guillermo Rauch (@rauchg)**
+
+Vercel CEO Guillermo Rauch 对那些拒绝承认并充分利用 AI 超级智能的高智商人士感到困惑。*"Fascinating to watch verifiably-high-IQ people I know refuse to acknowledge and maximally leverage the supremacy of agentic superintelligence."* 他提醒大家，智商高并不代表能正确判断范式转变。他还庆贺了 @uisdk 所激发的惊人创意，称其超出了自己的预期。
+
+Sources:
+- https://x.com/rauchg/status/2127185069630713936
+- https://x.com/rauchg/status/2127116788391616847
 
 ---
 
 **Aaron Levie (@levie)**
 
-Aaron Levie 对《Situational Awareness》这封公开信发表评论，认为其中部分结论较为极端，但近期 AI 进展的核心趋势值得重视：*"The rate of progress of AI is absolutely accelerating at a crazy pace."* 他尤其关注 AI 超越人类研究员的临界点何时到来。
+Box CEO Aaron Levie 评论了应用AI的真实机遇与挑战。*"Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way."* 他指出，尽管AI编程代理已相当成熟，但在编程以外的场景中，长时间运行的代理仍面临许多实际问题，真正的"设置即忘"还很遥远，整合与监督依然不可或缺。
 
 Sources:
-- https://x.com/levie/status/2126799282208710821
+- https://x.com/levie/status/2127123010494865813
 
 ---
 
 **Garry Tan (@garrytan)**
 
-Garry Tan 简短而自信地表示 YC 已经走在正确的路上，配以 ✌️ 手势，呼应了某条关于 AI 创业方向的推文内容。
+YC 总裁 Garry Tan 分享了多个令人振奋的话题。他将自己的 agent swarm 迁移到了 Neon 数据库，但即便是企业密钥也遭遇了速率限制。*"Hats off to the Gemini model training team to be sure — Neon is special."* 他还感叹天文学的民主化：*"You can just find planets now — the era of the gentleman scientist is here."* AI与工具的普及正在让普通人也能做出重大科学发现。
 
 Sources:
-- https://x.com/garrytan/status/2126917621669101575
+- https://x.com/garrytan/status/2127259402340389114
+- https://x.com/garrytan/status/2127257333114036375
+- https://x.com/garrytan/status/2127035767616876652
 
 ---
 
-**Matt Turck (@mattturck)**
+**Zara Zhang (@zarazhangrui)**
 
-Matt Turck 转发并评论了法国政治动态，表达了对某候选人成为法国下届总统的希望：*"Best hope for France's next president. Not perfect but no-nonsense and liberal in the right ways."* 本期内容涉及科技界对全球政治格局的关注视角。
+Zara Zhang 进行了一项有趣的用户调研，询问大家是否想制作视频但因为自我意识、环境或设备问题而一拖再拖。*"How many people want to make talking videos but have procrastinated forever because you're self-conscious about how you look on camera?"* 她的提问触及了内容创作门槛的核心痛点，也暗示可能正在探索降低视频创作门槛的 AI 解决方案。
 
 Sources:
-- https://x.com/mattturck/status/2126711130697703808
+- https://x.com/zarazhangrui/status/2127090614806393265
 
 ---
 
 **Nikunj Kothari (@nikunj)**
 
-Nikunj 仔细阅读了《SALP 信》，并与 Claude 合作将其中最关键的洞见整理成一份演示文稿，分享了对 AGI 路径图的视觉化解读。
-他也趁着好天气出门放松了一天，分享了生活日常。
+Nikunj 在过去一周试用了大量产品，并发现了一个他认为将"引发百万个副业项目"的惊艳工具。*"None wilder than this one — this will be the next @reatools."* 他还预告了12月2日的活动，邀请 Stripe 产品负责人 Jeff Weinstein 探讨 agent payments（AI代理支付）、商业支付及金钱的未来。
 
 Sources:
-- https://x.com/nikunj/status/2126833887896887591
-- https://x.com/nikunj/status/2126703532082639356
+- https://x.com/nikunj/status/2127261837637148904
+- https://x.com/nikunj/status/2127051541094002935
 
 ---
 
-**Dan Shipper (@danshipper)**
+**Aditya Agarwal (@adityaag)**
 
-Dan Shipper 对某条推文表示赞同（agree），内容涉及 AI 写作与创作工具领域的发展趋势。简洁但表达了立场。
+前 Dropbox CTO Aditya Agarwal 分享了一段关于宇宙与人类认知的哲学思考。*"The universe does not owe us anything. This root thought that the universe should be governed by simple laws is just human cope."* 他认为，真正的美在于我们构建数学模型去理解混沌世界的能力，而非宇宙天生就应简单易懂。这种反实用主义的思考方式，折射出许多AI时代构建者对第一性原理的深层探索。
 
 Sources:
-- https://x.com/danshipper/status/2126858909289947276
+- https://x.com/adityaag/status/2127254094570029210
 
 ---
 
-**🎙️ PODCAST — Latent Space**
+🎙️ **PODCAST: No Priors**
 
-**How Clay Builds GTM Agents — Jeff Barg, Head of AI**
-Latent Space 本期节目邀请 Clay 的 AI 负责人 Jeff Barg，深入探讨 Clay 如何构建 GTM（Go-To-Market）AI 智能体。Clay 是当前 AI 应用层最受关注的 B2B 工具之一，本集聚焦于其在销售与营销自动化领域的 agent 架构与实战经验。
-This episode of Latent Space features Jeff Barg, Head of AI at Clay, discussing how Clay builds GTM agents. Clay has become one of the most talked-about B2B AI tools in the market, and this conversation dives into the agent architecture and real-world lessons behind their sales and marketing automation product.
+**Superintelligence Needs the Physical World** — with Bob McGrew, CEO & Co-Founder of Arda (formerly OpenAI Chief Research Officer)
 
-Source: https://www.youtube.com/watch?v=qjPcaZf_plo
+本期 No Priors 播客邀请到 Arda 创始人兼 CEO Bob McGrew（前 OpenAI 首席研究官），深入探讨超级智能与物理世界的关系。McGrew 认为，真正的通用超级智能不能仅存在于数字空间，它需要与物理世界深度交互才能实现完整的能力边界。The episode explores why superintelligence must ultimately engage with the physical world, drawing on McGrew's unique experience leading research at OpenAI before founding Arda.
+
+Source: https://www.youtube.com/watch?v=_wLzJINt9iQ
+Published: 2026-11-19
