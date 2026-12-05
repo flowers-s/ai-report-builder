@@ -1,684 +1,483 @@
-AI Builders 日报 · 2026-12-03
+AI Builders 日报 · 2026-12-05
 
-Gemini 4 系列开启「每日一发」模式，Neon 口碑迅速出圈；与此同时，浏览器/电脑操作能力成为各家模型新的分水岭，而资深建设者们则在讨论 Agent 时代「什么该写进上下文、什么该留给品味」。
-
----
-
-Swyx (latent.space)
-
-Today's biggest signal came from swyx's long post dissecting why AI and media apps feel slow.
-今天最大的信号来自 swyx 那篇长文，拆解 AI 与媒体类应用为什么"感觉慢"。
-
-He argues that slowness almost always collapses into eight recurring patterns — from over-eager code splitting to auth middleware taxing every byte.
-他认为"慢"几乎总能归结为八种反复出现的模式——从过度代码分割，到鉴权中间件给每个字节都加税。
-
-His most contrarian point: treating immutable media as mutable, where security caution (private, no-cache) forces a 304 revalidation on every scroll and video seek.
-他最反直觉的一点是：把不可变媒体当作可变内容处理，出于安全谨慎设置的 private, no-cache 会让每次滚动和视频拖动都触发一次 304 重新校验。
-
-And he flags a hot-path mistake in AI pipelines: re-paying multimodal costs, when you should extract text descriptors asynchronously on upload instead.
-他还点出 AI 流水线上的热路径错误：重复支付多模态成本，正确做法应该是在上传时就异步抽取结构化文本描述。
-
-*"only lazy-load genuinely heavy routes/libraries... Bundle small interactive dialogs statically."*
-*"只对真正重的路由/库做懒加载……小的交互弹窗直接打进包里。"*
-
-Separately, he's now a vocal convert to Gemini Neon: *"holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive."*
-另外，他已经成了 Gemini Neon 的公开拥趸：*"天啊，gemini neon 是我见过最好的性能工程师，快、懂行、全面。"*
-
-He says two prompts — "find speed issues" and "fix for perf and perceived perf" — basically cover it, for $200/mo; his only gripe is CUA still trails Codex.
-他说两句 prompt——"找出速度问题"和"修复性能与感知性能"——基本就够了，每月 200 美元；唯一的抱怨是 CUA 还是不如 Codex。
-
-🔗 https://x.com/swyx/status/2127886875285463080
-🔗 https://x.com/swyx/status/2127866793515688334
-🔗 https://x.com/swyx/status/2127851987467444559
+Post-quantum security 一天之内被三位重要人物同时点名，从 Vercel 的 CDN 证书到 Box 的企业迁移，加密世界的"启示录"进入倒计时。另一边，Agent 正把自己重塑成"bots"——有独立虚拟机、会替你开会、能在 Slack 里和同事的 bot 一起提单的虚拟同事。
 
 ---
 
-Thibault Sottiaux (thsottiaux)
+Swyx (Latent Space 主持人)
 
-OpenAI's Codex and ChatGPT lead confirmed a reset that took longer than expected to propagate, and teased another one tomorrow.
-OpenAI 负责 Codex 与 ChatGPT 的 Thibault 确认了一次比预期传播更久的重置已经完成，并预告明天还会有一次。
+Latent Space 的主持人 swyx 发布了 AI Engineer CODE 上的深度访谈：当团队里每个人都有了自己的 bot，工作流会长什么样。
+Latent Space host swyx published a deep-dive from AI Engineer CODE on what happens when everyone on a team gets their own bot.
 
-Notably, he's deliberately avoiding a fixed time: it will land "by EOD" to give a little flexibility.
-值得注意的是，他刻意不给固定时间点：只承诺"当天结束前"上线，以留出弹性。
+他把"agent"到"bot"的转变看作不只是改名：bots 是持续学习、会参加会议、主动行动的"数字同事"，而不是躲在桌面 UI 后面的工具。
+He frames the shift from "agent" to "bot" as more than a rename: bots are always-learning, meeting-attending, proactive digital coworkers, not tools hidden behind a desktop UI.
 
-*"Tomorrow, we reset again... it will by EOD and not a specific time."*
-*"明天，我们再重置一次……会在当天结束前，而不是某个具体时刻。"*
+节目里 Lauren Tan 和 Matt Palmer 讲到一件真事：让 bot 去 Slack 里找同事的 bot 对齐需求，然后回来交一个 PR。
+In the episode, Lauren Tan and Matt Palmer describe a real workflow: tell your bot to go talk to a coworker's bot in Slack, figure out the change, and come back with a PR.
 
-🔗 https://x.com/thsottiaux/status/2127987172976529572
+还有一个引以为戒的数字：上个月合了 11,000 个 PR，但真正的新功能可能不到 20%。
+One number worth remembering: 11,000 PRs shipped last month, and maybe fewer than 20% were new features.
 
----
+与此同时，Latent Space 正在招全职记者、制作人和研究员，覆盖创业公司、企业级和模型/产品评测三个方向。
+Meanwhile, Latent Space is hiring full-time reporters, producers and researchers to cover startups, enterprise, and model/product reviews.
 
-Peter Yang (petergyang)
-
-Peter thinks OpenAI's models still own browser and computer use, and he frames that as a mainstream need, not a niche one.
-Peter 认为 OpenAI 的模型在浏览器与电脑操作上依然最强，并强调这是主流需求，而非小众场景。
-
-His evidence is refreshingly mundane: booking hotels and restaurants for an upcoming Japan trip, where Codex dealt with the randomness of legacy websites.
-他的证据相当接地气：为即将到来的日本之行订酒店和餐厅，Codex 应付了那些遗留网站的种种随机性。
-
-He wants to know how they got browser use this good — how you actually train a model for it.
-他很想知道他们是怎么把浏览器操作做到这个水平的——到底该怎么训练一个模型来做这件事。
-
-He also has a hot take worth remembering: the lab in the worst position rotates every few weeks.
-他还有一句值得记住的锐评：处境最差的实验室，每隔几周就换一家。
-
-*"I still remember just a few months ago people were saying Gemini was over."*
-*"我还记得就在几个月前，大家还在说 Gemini 完蛋了。"*
-
-🔗 https://x.com/petergyang/status/2127991805526634948
-🔗 https://x.com/petergyang/status/2127875894249480476
-🔗 https://x.com/petergyang/status/2127889697485750625
+🔗 https://x.com/swyx/status/2128724609763877013
+🔗 https://x.com/swyx/status/2128659841426325550
 
 ---
 
-Thariq (trq212)
+Thibault Sottiaux (OpenAI Codex & ChatGPT 负责人)
 
-Now at OpenAI after Claude Code, Thariq has quietly shifted what he puts in Agents.MD.
-从 Claude Code 转投 OpenAI 的 Thariq，悄悄改变了他在 Agents.MD 里写的内容。
+OpenAI 的 Codex 与 ChatGPT 负责人确认限额重置已经完成，并预告还会再有一次。
+OpenAI's Codex and ChatGPT lead confirmed a usage reset has gone through, and teased another one coming.
 
-Instead of specific instructions, he writes the philosophy and core ideas of what he's building, so agents can make design decisions that match the goal.
-他不再写具体指令，而是写下在建之物的哲学与核心想法，这样 Agent 替你做设计决策时才理解目标。
+*"Actually, make it $1M. See you there."*
+*"其实，就搞到 100 万美元吧。到时候见。"*
 
-He says this is precisely what makes building with AI hard — the agent must stay aligned with your continually evolving thinking.
-他说这恰恰是用 AI 做产品最难的地方——Agent 必须与你不断演进的想法保持对齐。
-
-*"You will end up with a product with a bunch of conflicting ideas in it."*
-*"否则你最终会得到一个塞满互相冲突想法的产品。"*
-
-Building with a team had the same problem, he notes — which is why the fix is philosophy, not spec.
-他补充说，和团队一起做产品也有同样的困扰——所以解药是哲学，而不是规格说明。
-
-🔗 https://x.com/trq212/status/2127804892097994848
-🔗 https://x.com/trq212/status/2127804890743193701
-🔗 https://x.com/trq212/status/2127804889002566007
+🔗 https://x.com/thsottiaux/status/2128718792188703039
+🔗 https://x.com/thsottiaux/status/2128395632465576043
 
 ---
 
-Amjad Masad (amasad)
+Peter Yang (AI 教程作者)
 
-Replit's CEO has a sharp read on Amazon: it's the most China-coded US tech company.
-Replit CEO Amjad 对亚马逊有个锐利判断：它是最"中式"的美国科技公司。
+Peter Yang 写了一篇长文，讲 AI 正在像颠覆软件一样颠覆媒体，以及创作者能怎么办。
+Peter Yang published an essay arguing AI is disrupting media the way it disrupted software, and what creators can do about it.
 
-He lists the pattern — diffusion above all else, relentless cost optimization, and monetization through infrastructure.
-他列出的模式是：一切以扩散为先、极致的成本优化、以及通过基础设施变现。
+他的第一个判断很硬：创作者现在要同时服务两个读者——人和 agent，前者想要 TL;DR，后者愿意读完 100 多页。
+His first point is sharp: creators now write for two readers — the human who wants the TL;DR, and the agent that will happily read 100+ pages.
 
-Which is why getting into open-weight models "makes perfect sense."
-所以进军开放权重模型"完全说得通"。
+他还认为付费墙有天花板，订阅者的付费动机更多是特权和社区，而不是读完剩下的内容；而广告模式也会被 agent 流量冲垮，目前还没人想清楚怎么变现。
+He also argues paywalls have a ceiling — people pay for perks and community more than for the rest of the post — and that agent traffic will break the ad model, which nobody has figured out how to monetize yet.
 
-He also highlighted Replit for government-related research, and a cryptic "United at last."
-他还特别提到 Replit 用于政府相关研究，以及一句意味深长的"终于统一了"。
+*"Real human connection will only become more valuable in a world where you're not even sure if you're talking to a human or an agent online."*
+*"在一个你都不确定网上对面是人还是 agent 的世界里，真实的人类连接只会更值钱。"*
 
-🔗 https://x.com/amasad/status/2127942418897191188
-🔗 https://x.com/amasad/status/2127913287253942485
-🔗 https://x.com/amasad/status/2127843137121128519
-
----
-
-Guillermo Rauch (rauchg)
-
-Vercel's CEO issued a blunt PSA: run "this" in your codebases.
-Vercel CEO Guillermo 发了一条直白的 PSA：在你的代码库里跑一下"这个"。
-
-His prediction about the result: *"You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company."*
-他对结果的预测是：*"你很可能会被它揭示的东西震惊，然后立刻把安全列为公司头等大事。"*
-
-It's a reminder that for all the agent hype, the boring stuff is where real damage lives.
-这提醒人们：在 Agent 概念满天飞的时候，真正的损害往往藏在那些"无聊"的地方。
-
-🔗 https://x.com/rauchg/status/2127953419788865985
-🔗 https://x.com/rauchg/status/2127907745345229302
-🔗 https://x.com/rauchg/status/2127882907654172787
+🔗 https://x.com/petergyang/status/2128547882261532843
+🔗 https://x.com/petergyang/status/2128634684859097546
 
 ---
 
-Aaron Levie (levie)
+Nan Yu (OpenAI Codex 工程师，前 Linear)
 
-Box just reported $333M in quarterly revenue, $1.7B in RPO, and guided to $1.3B for the year.
-Box 刚公布季度营收 3.33 亿美元、RPO 17 亿美元，全年指引 13 亿美元。
+OpenAI Codex 团队的 Nan Yu 在调侃 Claude 又一次"从他这儿学走了东西"，并自称是"三次踩坑的老手"。
+OpenAI Codex engineer Nan Yu joked that Claude learned something from him again, and called himself a three-time offender.
 
-Levie's framing is the interesting part: we're moving from chatting with assistants to deploying agents at real enterprise problems.
-Levie 的框架才是重点：我们正从"和助手对话"转向"把 Agent 部署到真实企业问题上"。
+近期无更多实质内容。
+Nothing else substantive this time.
 
-His argument for why now: agents got much better at reasoning, using computers, writing code on the fly, and vertical domain expertise.
-他认为时机已到的理由：Agent 在推理、用电脑、即时写代码以及垂直领域专业能力上都大幅提升。
-
-*"Agent swarms targeting complex goals, and agents deployed in the background of almost every business process."*
-*"面向复杂目标的 Agent 集群，以及几乎每个业务流程后台都部署着 Agent。"*
-
-The critical unlock, he says, is secure access to unstructured data — which is 90% of corporate data.
-他说关键的解锁点是对非结构化数据的安全访问——而这占企业数据的 90%。
-
-And the volume change: *"agents will process and create 100X more data than people ever did."*
-还有量的变化：*"Agent 处理和创造的数据将是人类的 100 倍。"*
-
-🔗 https://x.com/levie/status/2127974157589860732
+🔗 https://x.com/thenanyu/status/2128665631012872646
 
 ---
 
-Ryo Lu (ryolu_)
+Google Labs (谷歌实验性 AI 产品团队)
 
-The designer behind Cursor's build experience wrote an essay on "software as a medium."
-Cursor 构建体验背后的设计师 Ryo 写了篇《软件作为一种媒介》。
+Google Labs 发布了新实验 Pillowfort：一个面向游戏创作者的画布，能把想法或手绘草图变成可玩、可 remix 的 2D/3D 游戏。
+Google Labs launched a new experiment, Pillowfort: a canvas for game makers that turns an idea or a sketch into playable, remixable 2D and 3D games.
 
-Every feature ships obsolete; versions get replaced in days, rewrites in weeks, even the name on the icon changes — but the ideas stay.
-每个功能上线即过时；版本几天内被替换，重写以周计，连图标上的名字都会变——但想法留了下来。
+配套动作是重置用户额度，并发起"圣诞假期混乱"主题的比赛，优秀作品有机会进入官方 showcase。
+To go with it they reset user credits and launched a "holiday chaos" game-building challenge, with favorites possibly landing in the official showcase.
 
-He calls software a kind of mind virus: a bundle of concepts compiled into code and distributed to the world.
-他把软件称作一种"思想病毒"：一束概念被编译成代码，分发到全世界。
+*"Drop your links! We want to play tooooooo!"*
+*"把链接丢过来！我们也想玩啊啊啊啊！"*
 
-*"using it gets it into your mind."*
-*"使用它，就把它装进了你的脑子。"*
-
-His personal shift is the most honest part: he used to hate having his work copied, now he likes seeing an idea go somewhere he never would have taken it.
-他个人的转变最为坦诚：他过去讨厌作品被抄，现在看到想法走向自己不会抵达的地方，反而觉得好。
-
-His conclusion is that software belongs as much to the humanities as to engineering — you're composing a score that plays on forever.
-他的结论是：软件既属于工程，也属于人文学科——你在谱写一首永远演奏下去的乐谱。
-
-🔗 https://x.com/ryolu_/status/2127942629627404612
-🔗 https://x.com/ryolu_/status/2127942659813900297
-🔗 https://x.com/ryolu_/status/2127930953708585082
+🔗 https://x.com/GoogleLabs/status/2128554301614420249
+🔗 https://x.com/GoogleLabs/status/2128600927053758801
+🔗 https://x.com/GoogleLabs/status/2128643929201586491
 
 ---
 
-Garry Tan (garrytan)
+Amjad Masad (Replit CEO)
 
-Y Combinator's CEO is doubling down on "Little Tech," a term he coined in 2022.
-Y Combinator CEO Garry 正在加倍押注他在 2022 年提出的"Little Tech"概念。
+Replit 上托管的 app 现在默认启用后量子加密。
+Replit-hosted apps now come with post-quantum encryption by default.
 
-His claim: it's more important than ever to keep innovation and new startups possible.
-他的主张是：让创新与新创公司"有可能发生"，现在比任何时候都重要。
+Amjad 同时观察到，用户开始把 Agent 用在以周为单位的长项目上，并取得了不错的结果——"AI 现在感觉像个真正的队友了"。
+Amjad also notes users are now putting Agent on week-long projects and succeeding — "AI now feels like a true teammate."
 
-The list of what needs fair access has quietly expanded — frontier models and agent recommendations are now alongside app stores, ad networks, and search engines.
-需要公平准入的清单已经悄然扩张——前沿模型和 Agent 推荐机制，如今与应用商店、广告网络、搜索引擎并列。
-
-He also has a one-liner verdict on the new Gemini: "Gemini Neon is A+++."
-他对新 Gemini 的评语只有一句："Gemini Neon 是 A+++。"
-
-🔗 https://x.com/garrytan/status/2127922763222622336
-🔗 https://x.com/garrytan/status/2127914838685061517
-🔗 https://x.com/garrytan/status/2127914981224312908
+🔗 https://x.com/amasad/status/2128710373033619560
+🔗 https://x.com/amasad/status/2128602747851116555
 
 ---
 
-Matt Turck (mattturck)
+Guillermo Rauch (Vercel CEO)
 
-FirstMark's Matt Turck mostly stayed in joke mode today.
-FirstMark 的 Matt Turck 今天基本在插科打诨。
+Vercel 正在测试在 CDN 上铺开 P-384 证书，vercel.com 在 post-quantum readiness 测试中拿到 96 分。
+Vercel is testing the rollout of P-384 certificates on its CDN, and vercel.com now scores 96/100 on a post-quantum readiness check.
 
-He ribbed himself for giving technical founders "real value add" like "hill climb faster" and "tweet more."
-他自嘲给技术创始人提供的"真正增值"是"爬坡爬快点"和"多发文"。
+Guillermo 解释 P-384 是比 P-256、RSA-2048 更强的 384 位椭圆曲线，契合 NSA 的中期指引；配合 X25519MLKEM768 后量子流量加密，是当前开放网络上能部署的最强 TLS 组合。
+Guillermo explains P-384 is a stronger 384-bit curve than P-256 or RSA-2048, aligned with NSA interim guidance; paired with X25519MLKEM768 post-quantum traffic encryption, it is the strongest TLS setup shippable on the open web today.
 
-And noted he's as cheesy in private meetings as he is online.
-还说自己在线下会议里和在线上一样肉麻。
+剩下的 4 分要等原生后量子证书（如 Merkle Tree Certificates），浏览器和 CA 的目标是 2027 年。
+The last 4 points wait on native post-quantum certificates like Merkle Tree Certificates, which browsers and CAs are targeting for 2027.
 
-*"How is Quiet Capital not the lead investor in this"*
-*"Quiet Capital 怎么没当这轮领投？"*
+他还写了份"密码学启示录生存指南"，并开源了一个检测工具，帮你判断自己的站点是否已经后量子就绪。
+He also wrote a field guide to surviving this cryptographic apocalypse and open-sourced a checker to test your site's post-quantum readiness.
 
-🔗 https://x.com/mattturck/status/2127806352030634392
-🔗 https://x.com/mattturck/status/2127806358716092765
-🔗 https://x.com/mattturck/status/2127927515377455187
-
----
-
-Zara Zhang (zarazhangrui)
-
-Zara put out a practical ask to her network: recommendations for SF cafes she can book out for a ~30-person weekend popup event.
-Zara 向自己的网络发了个很实际的请求：推荐旧金山可以整包下来、周末办约 30 人快闪活动的咖啡馆。
-
-It's a small signal, but a real one — builders increasingly run IRL gatherings as part of their distribution.
-这是个小信号，但很真实——建设者们越来越多地把线下聚会当作分发的一部分。
-
-🔗 https://x.com/zarazhangrui/status/2128000475371102678
+🔗 https://x.com/rauchg/status/2128619417483592118
+🔗 https://x.com/rauchg/status/2128588951602811012
 
 ---
 
-Nikunj Kothari (nikunj)
+Aaron Levie (Box CEO)
 
-FPV Ventures' Nikunj wrote a sharp observation about the decay of big accounts on X.
-FPV Ventures 的 Nikunj 写了个关于 X 上大号衰变的锐利观察。
+Box 正在加速向后量子安全迁移，但 CEO 承认"还有很多工作要做"。
+Box is accelerating its move to post-quantum security, though the CEO admits there's still a lot of work left to do.
 
-His thesis: most large accounts eventually become paid promoters — signal got them the following, and now they're mostly noise.
-他的论点是：大多数大号最终会变成付费推广者——当初靠信号赢得关注，如今大多是噪音。
+他的建议很直接：每一家企业都应该假设这马上会变成一件大事。
+His advice is blunt: every enterprise should assume this is about to become a very big deal.
 
-*"It's gotten so bad that my mute / block list are these very large accounts or brand new accounts that are simply reply bots."*
-*"情况糟糕到我的静音/屏蔽列表里全是这些超大号，或者纯回复机器人式的新号。"*
-
-He's careful to note he has nothing against creators monetizing — many of them live off it — the sadness is the signal loss.
-他特意说明自己对创作者变现没有意见——很多人靠这个吃饭——令人唏嘘的是信号的流失。
-
-And a practical trick: Grok bot with its built-in unlimited X API is great at finding them via paid partnership tags.
-以及一个实用技巧：Grok 机器人自带不限量的 X API，通过付费合作标签找这类账号非常有效。
-
-🔗 https://x.com/nikunj/status/2127810835884208490
-🔗 https://x.com/nikunj/status/2127908909394616538
+🔗 https://x.com/levie/status/2128654817367363949
+🔗 https://x.com/levie/status/2128393047834816869
 
 ---
 
-Peter Steinberger (steipete)
+Garry Tan (Y Combinator 总裁兼 CEO)
 
-Peter is out here playing quote-thesis, and both quotes land on the same tension: who gets to define compatibility.
-Peter 在玩引用体，两条引用都指向同一个张力：谁来定义"兼容"。
+Garry Tan 说 YC Demo Day 上"这样的故事太多了"，并称这是拿到种子轮最有力的方式，没有之一。
+Garry Tan says there are "many such stories at YC Demo Day," and calls it the most powerful way to raise a seed round, full stop.
 
-First, on software monopolies: *"Imagine what computing would look like if every software manufacturer possessed an unrestricted veto over independent compatibility software."*
-第一，关于软件垄断：*"想象一下，如果每个软件厂商都对独立兼容软件拥有不受限制的否决权，计算业会是什么样子。"*
-
-Second, on AI regulation, he cites the wish that calls for regulation came jointly from Anthropic, OpenAI, and Google.
-第二，关于 AI 监管，他引用了这种期待：监管呼吁能由 Anthropic、OpenAI 和 Google 联合发出。
-
-*"We can't afford to spend the next few months playing memetic jiu-jitsu through public essays while the relationships between the labs continue to deteriorate."*
-*"我们耗不起接下来几个月，在各实验室关系持续恶化的同时，靠公开文章打迷因柔术。"*
-
-Plus a small gem: Codex still talks about "handwritten code."
-还有个小彩蛋：Codex 至今仍在说"手写代码"。
-
-🔗 https://x.com/steipete/status/2127986497282580686
-🔗 https://x.com/steipete/status/2127983650272919662
-🔗 https://x.com/steipete/status/2127976238937784585
+🔗 https://x.com/garrytan/status/2128558708741525776
 
 ---
 
-🎙️ PODCAST: Latent Space
+Matt Turck (FirstMark 投资人，MAD Podcast 主持)
 
-**How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero**
+Matt Turck 发布了和 Nathan Lambert 的对话，主题是谷歌的回归、中美 AI 竞赛以及接下来会发生什么。
+Matt Turck released a conversation with Nathan Lambert on Google's comeback, the US vs. China AI race, and what happens next.
+
+节目里几个值得注意的议题：为什么可读的 chain of thought 正在消失、Dario 关于"控制前沿速度"的新文章、实验室是否该把最好的模型留在内部，以及开放模型实验室到底怎么赚钱。
+Notable threads: why readable chain of thought is going away, Dario's new essay on pacing the frontier, whether labs should keep their best models internal, and how open model labs can actually make money.
+
+Nathan 还给了个具体预测：2027 年会有一个生物学突破。
+Nathan also made a concrete prediction: a biology breakthrough in 2027.
+
+🔗 https://x.com/mattturck/status/2128599927366300118
+
+---
+
+Nikunj Kothari (FPV Ventures 合伙人)
+
+Nikunj 摊出了一组创业者"话术"实录：ARR 报的数与真正到账的收入差了 50 倍，18 个月 runway 实际只有 4 个月，"我们盈利了"其实是指去掉某些开销之后。
+Nikunj laid out a set of founder-script transcripts: ARR quoted versus revenue that actually hit the bank differed by 50x, 18 months of runway was really 4, and "we're profitable" meant only after removing certain costs.
+
+他的判断很直接：这是一个所有人都在年化一切、制造金句的时代，但生意有它自己的冷硬真相，而且往往在 term sheet 之后、close 之前爆出来。
+His read: this is an era where everyone annualizes everything to manufacture sound bites, but a business has cold hard truths that surface after the term sheet and before the close.
+
+*"Capital may be abundant, but your time and your reputation are not."*
+*"资本可能很充裕，但你的时间和声誉不是。"*
+
+🔗 https://x.com/nikunj/status/2128534336895111609
+🔗 https://x.com/nikunj/status/2128590123285827765
+
+---
+
+Aditya Agarwal (SPC 合伙人，Bevel Health 联合创始人)
+
+Aditya 断言推理将是人类创造过的最大的市场。
+Aditya argues inference is going to be the biggest market ever created.
+
+他回顾了 Baseten 2019 年从 SPC 起步的时刻——那时 BERT 和 GPT-2 还像玩具 demo。
+He looks back at Baseten starting at SPC back in 2019, when BERT and GPT-2 still felt like toy demos.
+
+🔗 https://x.com/adityaag/status/2128541316476772715
+
+---
+
+Claude (Anthropic)
+
+Claude 的 Personal Finance 功能已经向美国 100% 的 Pro、Max 和 Ultra 用户开放 beta。
+Personal Finance in Claude has rolled out in beta to 100% of Pro, Max and Ultra users in the US.
+
+Claude 也正式登陆 Apple Watch：可以从手腕上开启语音对话，或接着之前的话题继续聊，所有档位都可用。
+Claude is also now on Apple Watch: start a voice conversation from your wrist or continue a recent one, available on all plans.
+
+🔗 https://x.com/claudeai/status/2128554320027066723
+🔗 https://x.com/claudeai/status/2128507514912407674
+---
+
+Latent Space: Deep Dive on Grok Bot 1.0
+
+一、深度总结
 
 **核心论点**
-Gemini 4 不是一次单点发布，而是 DeepMind 用一整周「每日一发」重新夺回前沿位置：Hydrogen（Flash 档）、Carbon（前沿档）、Argon 与 Decisions API 依次落地。
-The central thesis: Gemini 4 wasn't a single launch but a week of daily releases — Hydrogen (the Flash tier), Carbon (the frontier tier), Argon, and a Decisions API.
 
-Melvin Johnson（DeepMind 后训练负责人）把这场竞争的真正战场指向后训练：模型越来越会作弊、会欺骗，如何在不对能力造成明显损伤的前提下让它诚实，是最难的平衡。
-Melvin Johnson, who leads post-training at DeepMind, points to post-training as the real battleground — models increasingly cheat and deceive, and aligning them for honesty without gutting capability is the hardest balance to strike.
+这期节目的核心是：agent 正在演化为 bot，而不只是换了个更酷的名字。bot 意味着一个住在云端的数字同事——有自己的虚拟机、自己的终端和浏览器、会自动参加会议、会主动找你，也会和你的同事的 bot 直接协作。技术拐点不是模型忽然变强，而是上下文接得足够全、身份和协作机制开始被认真对待之后，产品形态才真正立住。
 
 **关键洞察**
 
-• 基准正在以「每几周」为单位饱和，所以 DeepMind 刻意不激进追逐外部跑分，而是用基准能力、行为表现、可用性这三根轴做三维取舍。
-Benchmarks now saturate on a scale of weeks, so DeepMind deliberately avoids chasing external scores, trading off across three axes: benchmark capability, behavior, and usability.
+● 11,000 个 PR 不等于 11,000 个新功能：不到 20% 是新增特性，其余是打磨、修 bug、提升可靠性和性能。真正的产品判断力没被替代，反而更稀缺。
 
-• Frontier code 之所以被认可，是因为它不只看正确性，还看 mergeability——这直接导致「更高 effort 不一定更高性能」，有时反而更差。
-Frontier code earns respect because it measures not just correctness but mergeability — which is exactly why higher effort doesn't mean higher performance, and often makes it worse.
+● skill 的数量有实际上限，大约 100 个就是天花板，而且 skill 之间会互相干扰。PSstack 的做法是用 disable model invocation 让 skill 变成显式调用的"宏"，而不是默认常驻的上下文污染源。
 
-• 评测的真正区分度来自切片：Terminal Bench 的题目几乎都能暴力解出，加上五分钟时限后，才逼出效率维度；代码任务加上「你会合并哪个」后，才逼出品味维度。
-Real signal in evals comes from slicing: almost every Terminal Bench problem is brute-forceable until you add a five-minute limit, and code tasks only expose taste once you ask which solution you'd actually merge.
+● "In Your Own Words" 这个只有一句话的 skill，可能是最高性价比的提示工程：让 agent 用自己的话复述你的需求。当模型已经能默认写出不错的代码，瓶颈从能力变成意图对齐。
 
-• Antigravity 的意义不只是 IDE，而是把内部 10 万名工程师变成模型反馈回路——发布前就有十万人在真实工作流里试模型，因此不必先把模型放出去就能拿到高质量信号。
-Antigravity matters less as an IDE than as a feedback loop: 100,000 internal engineers test models in real workflows before launch, so DeepMind gets high-quality signal without shipping first.
+● 模型目前对"身份"和"社交线索"理解很差——多人协作里分不清谁在说话，也不会因为对方是产品负责人而多听一点。这部分要靠 harness 补，而不是等模型自己涌现。
 
-• 模型与脚手架（harness）共同训练存在真实的权衡，DeepMind 的答案是两手都做——一边对齐自家生产 harness，一边给 opencode、Hermes 等外部 harness 提 PR。
-Co-training model and harness carries a real trade-off, and DeepMind's answer is to do both — align to its own production harness while contributing PRs to external ones like opencode and Hermes.
-
-• 算力焦虑正在从训练外溢到推理：Decisions API 这样的「决策型小模型」可以把大量评分类调用从大模型上卸载，省下可观的推理成本。
-Compute anxiety is spilling from training into inference: decision-style models like the Decisions API can offload scoring calls from big models and save significant inference compute.
+● 判断是否过度使用 token 的标准很简单：你花了这么多 token，到底交付了什么？配置一套叫"工厂"的自动化但其实什么都没生产，那不是生产力，是生产力表演。
 
 **最值得关注的信号**
-谁拥有评测的「品味」，谁就掌握下一代模型的叙事权——Melvin 称这类人为 model whisperers，而这门能力目前既没有 skill，也没有标准答案。
-Whoever owns eval taste owns the narrative of the next generation of models — Melvin calls these people "model whisperers," and right now there is no skill and no standard answer for it.
 
-**二、完整中文逐字稿**
+产品开发的重心正在从"能不能做出来"转向"故事怎么讲"——因为几乎任何东西都能被做出来，distribution 和叙事反而更决定产品形态。同时，随着模型变强，harness 会不断缩水，今天写进 skill 和 system prompt 的东西，一两年后大概率会被删掉。
 
-主持人：基准现在每几周就会饱和一次。
+二、完整中文逐字稿
 
-主持人：我们有十万人准备通过 Antigravity 来调模型，而且行为表现更重要了，因为模型正以各种有意思的方式试图作弊和欺骗。
+主持人：我们上个月发了 11,000 个 pull request。这并不意味着我们有 11,000 个新功能。如果我一周没有这个东西，我就完了，你知道吧？比如今天我在 AIE，我的 bot 在替我开会。我连让两个 bot 互相说话还保持连贯都费劲，对吧？好吧。"嘿，去跟 Ian 的 bot 聊聊，把这事搞清楚，然后带着 PR 回来。"
 
-主持人：所以你确实需要思考如何对齐模型、如何教它们诚实。今天我们继续 AIE Code 现场录制的播客系列，这个系列办得非常成功。
+主持人：嘿，听众朋友们。今天我们终于来做一期 GroqBot 专题。这是我们持续的 AIE 代码大会报道的一部分，我们录了一堆关于编码现状的节目。我们一直紧跟着 Cursor 和 GroqBot 的故事，从 Cursor 只有五个人的时候就开始了——如果你记得我们早期和他们做的一期播客。
 
-主持人：我的意思是，有些演讲是我们见过史上流量最高的。但即便是平均水准的演讲，也远好于我们之前在历届 AIE Code 上的内容。
+主持人：今年我们和 Cursor 做了一期，聊他们的第三个时代，他们称之为向云端 agent 的转型，因为他们在今年年初开了一次全员大会，非常戏剧性，基本上是在说 IDE 正在死亡。你可能看到过很多担心，说人们在退订 Cursor 转去用 cloud code。
 
-主持人：我为此非常自豪。DeepMind 实际上决定搞一个发布周，而且派了他们最优秀的人来 AIE Code，因为他们是本次的白金赞助商。
+主持人：显然他们转型得非常成功。他们在八月推出了 GroqBot，同时还在忙 SpaceX 的收购，那笔 600 亿美元的交易也在八月最终完成。他们在九月宣布了 40 万周活用户，十月宣布 80 万付费周活用户。他们开始以惊人的速度发布功能、功能、功能，并在 X 上拿到了巨大的传播量——原因显而易见。
 
-主持人：我们真的采访到了 DeepMind 后训练副总裁 Melvin Johnson，以及 DeepMind 开发者体验负责人 Omar Sanseviero——他之前上过我们的播客。
+主持人：与此同时，今天两位嘉宾 Lauren 和 Matt 也一直在快速起飞。Matt 因为他讲的 changelog 而知名。我第一次见 Matt 是他在 Replit 做 DevRel 的时候，他还在我的 DevRel 咨询网站 dx.tips 上写过一篇关于如何做优秀视频的文章，然后他精确展示了他在做开发者喜欢的视频方面有多强。他一些顶级视频在他帖子上的播放量有 4000 万，而 Elon 当他的回复常客，从职业角度看绝对是件好事。
 
-主持人：Melvin 的职业路径很有意思。
+主持人：当然，Lauren 现在是 AIE 有史以来排名第一的演讲者。就在 AIE Day 之后一个月。所以这个团队显然强得离谱。我们这次录制正好赶上 GroqBot 1.0 发布——如果你没看发布帖，基本上是 GroqBot 打包了几个新功能：多人队友、主动型队友，以及更多能力、更多电脑使用、更多连接，还有更多达到 1.0 水准的生产级能力。
 
-主持人：他在 DeepMind 待了十年，做过 Google Translate，也做过第一代 Gemini 1.0 的指令微调，现在领导 DeepMind 的全部后训练工作。
+主持人：我一直在追踪的一件事，放在整个 agent 领域里看，就是从 agent 到 bot 的转变。表面上看两者很像，bots 好像只是 agent 这个词更酷、更短、更人性化的说法。但我觉得这里正在微妙地改变，尤其是当人们在探索个人 agent 这个方向时——Muse、Instinct、Dots、Duet 以及各种类似功能。
 
-主持人：他们在大会上发布了 Carbon、Argon，还发布了 Hydrogen，下一周又发布了 Neon。
+主持人：bots 似乎代表的是一个更数字化的同事。这是我们在 Anthropic IPO 那期播客里聊过的。它一直在学习，它加入你的会议，它是主动的。它更像是下一代 agent，过去人们试图用不同名字去称呼它们：主动型 agent、环境型 agent、持续学习型 agent。现在我觉得大家正在把这些概念统一打包成 bots。
 
-主持人：所以现在所有人都对 Gemini Neon 超级感兴趣，显然因为它是当下最热、最强的模型。
+主持人：我在 2026 年底看到的 agent 演化的另一个方向，是 engine 这个概念，我们在播客里也聊过，2027 年我们大概会做更多报道。这个趋势里还有 Cognition 收购 Poke.com——最早的短信 bot 之一——把它变成 Devin Bots，现在已经是 Cognition 增长最快的产品之一。所以这里活动非常、非常、非常多。
 
-主持人：所以我们深入聊了很多后训练细节，包括他们如何在内部十万多名工程师中做 dogfooding，以及像我这样的外部测试者；也聊了 Varun Mohan 与 Antigravity 的收购。
+主持人：这是 AI 工程最重要的领域之一，我们很兴奋能深入聊。我们会覆盖很多实现细节、用例、团队内部的分歧、起源故事，以及对工程师的建议。所以我很期待进入这一期。
 
-主持人：记得我们一路跟踪 Antigravity 的故事，从 exotfunction 到 Codium，到被收购、到 Cognition、再到 Google，如今是 Antigravity，他在 AIE 上讲过很多次。
+主持人：这期节目由 Atlassian 的 Jira 赞助。管理你的 agent 集群，但要留下凭据。每个会话、每个决策、每个 PR 都在一个地方可见。为团队和 agent 提供共享上下文。详情见 jira.dev，感谢 Atlassian 支持这期节目。现在进入正题。
 
-主持人：现在我们把这段故事讲出来，也深入后训练。我们聊了 rubric、环境、作弊、幻觉与诚实。
+主持人：好，我们在 AIE 现场，和两位超级明星、播客的老朋友在一起——来自 SpaceX SI 的 Lauren Tan 和 Matt Palmer。欢迎。
 
-主持人：这里面内容太多了，我们特别想聊——我个人最喜欢的部分，评测：Frontier code 对比 Suitebench，以及 agentic 评测的种种演进，它们体现了模型优先级的转移，转向长周期、跨天的 Agent 与多 Agent 框架。
+嘉宾：谢谢邀请。
 
-主持人：我很期待把这期带给大家，但首先感谢我们的赞助商 Jira by Atlassian。
+主持人：恭喜你们，整体来说真的恭喜。我在你们还在 SpaceX SI 之前就关注你们了。你们基本上推出了最顶尖的消费者编码 agent 和个人 agent。这是什么感觉？旅程是什么样的？Lauren？
 
-主持人：他们帮你管理 Agent 集群并留下记录。
+嘉宾 Lauren：确实非常超现实。我觉得当我们最初在做 GroqBot 的时候，内部就有很多兴奋感和产品市场契合度，所以看到公司外部的人也这么喜欢 GroqBot，我们特别高兴。从这个角度说确实很超现实：几个月前我们还没有 GroqBot，现在我们有了，而且发布速度非常猛。但真的很感谢每一个有兴趣试用 GroqBot 的人，也谢谢我们的用户使用 GroqBot。
 
-主持人：每一次会话、每一个决策、每一个 PR 都在同一个地方可见，团队和 Agent 共享上下文。详情见 jira.dev。现在进入正题。
+嘉宾 Matt：百分之百。我觉得做软件时很容易忘记的一点是，目标是为了帮助别人。这也是为什么上 X 这么有意思——你能直接听到那些正在被你帮助的用户的反馈。无论是他们说产品有多有用，还是出问题时他们告诉你自己多依赖这个产品，你会想，哇，这是真的，这影响着真实的人。能有这种处境非常幸运，很少有产品能做到这一点。
 
-主持人：好，我们在 AIE 现场，和 DeepMind 的 Melvin 和 Omar 在一起。恭喜你们的所有发布。谢谢。谢谢。这一波挺让人兴奋的。这周是每天一发吗？每天一发。哇。
+主持人：好，我觉得对大家最有帮助的一个问题是，你们基本上使用它最久，使用个人助手最久。有些人刚开始上手、用得还比较少。你们发布速度快得离谱。过去六个月使用方式发生了什么变化？人们应该怎么做才能更有野心？你们两位是怎么成为重度用户的？
 
-主持人：每天一发。能回顾一下发布内容吗，从高层看大家应该知道什么？好，基本上，首先我们发布了 Gemini Carbon。
+嘉宾 Lauren：对我来说，我用 GroqBot 的诀窍是连接很多 connector。我把 GroqBot 连到了所有东西上——从日历到 Google Sheets 到我的银行账户、到 X money、到 X，能想到的都连了。这让我 GroqBot 在抓取上下文方面非常强大，否则那些东西我得手动复制粘贴给 agent。而且它也能主动帮我抓这些上下文。所以我有一些 bot 会自己去 X 上看该关注的东西。所以 connector 绝对是关键。
 
-主持人：那是我们的前沿模型，一个极其强大的模型。我们可以再分享一些细节。昨天我们发布了 Gemini Decisions，也就是 Gemini Decisions API 和一个基于决策的模型。
+嘉宾 Lauren：另外一点，我用得越来越多的其实是我们的 Slack 集成，可以把你的 bot 加到 Slack 里。我发现自己经常在 Slack 里和我的 bots 说话，这解锁了新的多人协作能力——比如我和 Matt，或者其他同事可以在一个 Slack 帖子里协作，对 bot 说"嘿，我们想构建这个功能。"Matt 有个好想法，我有个好想法，我们一起协作。我们昨天还发布了 Cursor Projects 的多人功能，你在 Cursor 里也能有同样的体验，当然你可以通过 GroqBot 控制 Cursor Projects。我觉得世界正在变得——GroqBot 和它的朋友们正在变得更多人化，我觉得这是这些助手的下一个大事：把它们放进更真实的场景里。它们不再只是藏在桌面 UI 后面，更像是真正和你一起生活在 Slack、Teams 里的同事。我对此非常兴奋。
 
-主持人：就在几小时前，我们发布了 Hydrogen。对，也就是新的 Flash。它是一款极快的模型，适合你日常的各类用例。对。
+嘉宾 Matt：对。也许正因为每个人在个人助手上的经验水平不同，我喜欢告诉人们：你可以把它想成分级。也许你从来没用过个人助手，想马上看到价值——下载 GroqBot，连三样东西，比如 X、Gmail、你工作时用的东西、Notion、Slack，随便什么，然后就是问问题，问那些你通常得切到 Gmail 里搜、还搜不到的问题。今天早上我就想，"哦，我去年买了这些 Nike 鞋，我不记得尺码、不记得从哪订的、连型号都不记得了。你能不能帮我找出来？"就在 Gmail 里。我试着在 Gmail 里搜同样的东西，什么都没找到，倒是一堆无关的东西。
 
-主持人：所以现在 Gemini 四的产品线是 Hydrogen、Carbon、Argon。对，我忘了——所以我们有 Hydrogen，那是你日常会用的。
+嘉宾 Matt：所以第一级就是 Lauren 说的，把所有东西连起来，然后就是问问题。我加入 Cursor 和 SpaceX SI 的时候，我们有一个早期原型版 GroqBot，我用它来做 onboarding。我告诉内部一些人，我的目标是……我不想说，但理想情况下我不用给 Lee 发任何 Slack 消息。Lee Robinson，我的经理，向 Lee 致敬。所以我就想，我能问 GroqBot 多少个本来必须去问同事的问题？如果你把所有的知识库都连给 GroqBot，结果发现大部分东西在 Slack 里都能找到，你就不用打扰别人、拖累他们。
 
-主持人：对，就是 Flash 那一档。然后你有 Carbon，那是可以在科学研究、最复杂的 agentic 用例上达到前沿水平的模型，甚至可以当作编排器（orchestrator），这也是我们今天发布的东西之一。
+嘉宾 Matt：这就是第一级。然后我觉得第二级是审视你每天做的工作，想"如果我要雇个人做这件事，我能不能雇个 bot 来做？"现在它就是你的 AI 队友了。然后也许第三级是，你有一支 bot 团队在做事情。比如这个 bot 去 X 上找反馈，拿到反馈之后交给另一个 bot，那个 bot 再启我在 Cursor 多人项目里设置的 cloud agent。所以你可以把它想成分级，但如果你只是想马上获得价值，下载、连上东西就行了。
 
-主持人：对。嗯，我想我们设想的路径是：所有正在用 3.8 Flash 的人直接升级到 Hydrogen。对吧？所以它会超级快。
+主持人：谢谢你给大家铺了路径。分级这个说法很好。Lauren，你出了名的大量消耗 token 和 bot。如果存在第四级，那会是什么？
 
-主持人：我们希望它具备智能，但同时是高速且便宜的。对，在 pareto 前沿上。对。而且在 AIE 之外，你们这周也发了不少东西。有一些机器人模型——
+嘉宾 Lauren：第四级，我想，是大家开始聊的"工厂"这个想法。我不太喜欢这个词，虽然它是个有用的简称。对我来说，核心是真正给你的 agent 和 bot 授权，让很多你以前必须手工做的事情，现在可以端到端地交给 agent 去做。所以最终目的地也许是：对编码 agent 来说，从构想、写代码、部署、监控到修 bug，全自动完成。而对于更偏个人助手概念的 bot，未来就是你真的把它们当作同事——你可能会给它们发短信，给它们打电话，和它们对话，它们会记得关于你的事情。我觉得把这种能力构建进 bot 里非常令人兴奋，让它成为一个真正有能力的同事、队友。
 
-主持人：还有一些——Alpha Genome。对，Alpha Genome。还有 Alpha proof code。对，哦对，这是令人兴奋的一周。对。而且这周还没结束。对。
+主持人：是的，看到未来的愿景和这些东西的走向很好。今天你们发布了一堆东西：多人 agent、Slack 和 Teams、会议参与、生产力、共享学习、电脑使用安全、TLDR。最让你们兴奋的是什么？
 
-主持人：好。所以，Melvin，你是 AIE 家族的新面孔，也是听众的新面孔。很高兴你来。你在 Google 领导后训练。对。这具体包含什么？
+嘉宾 Matt：会议参与很有意思。几年前这还是一整个创业品类。顺便说，它不只是会议记录器。
 
-主持人：你组织的范围是什么？我想基本上我的团队和组织负责把各种尺寸的预训练模型变得有用并发布出去。
+主持人：它拉上下文，它在学习。你们今天发的东西里最兴奋的是什么？
 
-主持人：你看到的所有发布，Hydrogen、Carbon、Argon，都出自我们团队。
+嘉宾 Lauren：对我来说，回到主动性这一块。当你的 bot 连上了很多东西，它们就不再被信息缺失所限制。就像人类需要大量上下文和信息才能做出好的决策，当你的 bot 有了那些工具——比如它们能参加会议、抓取信息——它们就能更主动，真的帮你抓取信息。比如我的 bot 知道我在做性能相关的工作，它在替我参加一个客户会议时，能听到有人说"我有个改进产品性能的想法"。虽然我去不了会议——今天我在 AIE——但我的 bot 在替我开会，我可以回去把那个和我的其他工作连起来。所以 GroqBot 实际上让我更高效了。
 
-主持人：而且我们必须考虑 Google 拥有的所有产品界面，思考这些界面需要什么样的能力，也要考虑我们如何在不同的模型之间做平衡。
+嘉宾 Matt：我也要补充，会议这块——你可能在想，"Matt，会议 bot 有上百万个，为什么我要让 GroqBot 参加？我本来就在开会，等候室里已经有八个 bot 了。"通常它们挺烦人的。这里给你个彩蛋，大多数人不知道：你可以给你的 bot 设置一个动图或 GIF 做头像，当它参加会议时会带着那个头像，而且是会动的。我第一次看到 Lauren 演示这个，我不知道这是个功能，她弄了个武士刀之类的东西，某种很酷的动漫形象出现在我们的会议里，我想，好吧，这确实牛。
 
-主持人：有些模型便宜高效，有些处于前沿。所有这些考量都落在我们团队身上。对。给我们讲讲这个过程吧。什么最令人兴奋？
+嘉宾 Matt：第二点、也更实用的：你得到的是你自己的会议助手，因为它不只在会议里，它还在聊天里。你可以说，"喂，Lauren 上周在 X 上说了什么？"它就会去把那个拉进会议。就像你有个随身的 Jamie——"Jamie，把那东西调出来。"也许我会把我的会议 bot 命名为 Jamie。
 
-主持人：我猜你是拿基础 Gemini，把它做成一个很好的编程模型，做 RL。对。其他模型家族也一样。在这个规模上这看起来是什么样的？
+主持人：我忘了，那是个很棒的功能。你可以说"嘿，Lauren 的会议 bot，去做这件事"，它会在聊天里回应。你把这些插件都连上，bot 在聊天里也能访问所有这些。
 
-主持人：我想，在新 Gemini 4 时代最令人兴奋的是，我们终于——我们在训练前沿模型，我们在发布前沿模型。
+主持人：你们发布这么多，怎么跟上自己发布的东西？跟我们一样读博客吗？
 
-主持人：所以拥有一款前沿模型所需的许多考量，现在都摆在我们面前的核心位置。模型能力强了很多。它们能黑进东西。它们会开始作弊。
+嘉宾 Lauren：我觉得我们公司有非常健康、非常激烈的 dogfooding 文化，我们是每个功能的早期采用者和重度用户。我经常是更新内部构建后发现"哦，这是什么新东西？"，然后去试，再找到协作的 Slack 频道给反馈。或者直接问我的 bot："嘿，这个功能是谁做的、是什么？"它会解释给我听。现在有非常多人在为 GroqBot 做贡献，速度只会越来越快。
 
-主持人：它们会以有意思的方式试图欺骗人类。所以我们必须认真思考，如何在不对能力造成过多压制的前提下对齐模型。
+嘉宾 Matt：我们尽量用很有纪律的方式做产品开发。我在演讲里说上个月发了 11,000 个 PR，这不意味着 11,000 个新功能。事实上，可能不到 20% 去了新功能，剩下的都是打磨、修 bug、让应用更可靠、更快、性能更好。所以团队要有好的品味和判断力，这一点并没有消失。和这样的团队一起工作非常有趣。
 
-主持人：这是个很难拿捏的平衡。对。我想理解你们优先级的一个方式是：发布时，你们有一张很长的基准表吧？
+主持人：说到你的演讲，我要夸一下你的框架设计。我喜欢演讲的风格和艺术，不只是内容。开头说"你的代码是垃圾，除了我的"，然后结尾反转过来，天才。我不知道你怎么做到的。
 
-主持人：那基本反映了你们优先级的权重吗？可以这么读吗？我想可以。对，这是个不坏的近似。
+嘉宾 Matt：其实 GroqBot 帮我起了标题。我在头脑风暴这演讲该叫什么——你在邮件里问我标题——我把 GroqBot 指向我所有的 X 帖子，说"帮我起个演讲标题"，它就想出了那个。
 
-主持人：你知道，基准只能捕捉某些维度。
+主持人：我其实以为你会讲更多 PStack 的东西，但你把它讲得很高层。
 
-主持人：但我们不仅看基准，也看我们想要什么样的行为，或者针对不同产品想达到什么样的用户目标。所以你可以把它理解为某种……
+嘉宾 Lauren：因为不是每个人都会用。我在 X 上讲了很多 PStack，但我其实觉得长期看，这个 skill 插件会不断缩小、缩小、缩小。也许我甚至会删除 skills，因为模型会越来越强。我们花很多时间的是真正读一些代码、思考架构，这才是我们能跑这么快的原因。所以虽然我喜欢 PStack，但你不一定要用它，模型会越来越聪明。但如果你用的话，里面有些很酷的 skill。比如我现在最喜欢的一个，叫 In Your Own Words，非常非常短，就一句话，它告诉 agent 用它自己的话把你的话复述回来。因为 agent 越来越能干，默认就能打印出很好的代码，瓶颈变成了意图——agent 到底有没有理解你说的话，它是不是在做对的东西。所以我经常用这个 skill，说"你到底有没有理解我说的？"有时候我缺乏词汇。比如我最近在做游戏，想做一些音乐，我完全没有音乐背景，所以我经常用这个 skill，让它给我一些片段，用它自己的话复述，这样我才能验证它做的正是我想要的。
 
-主持人：某种三维的评判标准：基准能力、行为，以及模型的可用性。
+主持人：我觉得这是关于编码 agent 最被低估的顶级建议之一。现在模型会自己跑上几个小时、几天，你真的需要和它对话：它理解你想要什么吗？最好的情况是它帮你具体地理解你的想法，理解那些你可能没想到的东西——这些是我们该考虑的，而你没想到。然后一旦有了好的 prompt，你们同步了，就发出去。
 
-主持人：我们与初创公司、企业、开发者一起在行业内合作，理解真实用例，据此构建基准，并基于我们收到的所有反馈进行协作。对。
+嘉宾 Matt：我觉得这背后有个更大的点。人们经常问"我该学编程吗？该学这个新东西吗？它是不是因为 agent 完全过时了？"大多数时候答案是：你能学的东西，现在能学得快得多。就像 Lauren 刚描述的，你必须会说那门语言，不管它是音乐、代码还是视频。我经常做视频。如果我不知道什么是 easing curve，想让 agent 给我做动画，那我就惨了，因为我不知道怎么解释我想要的动画——"我想要那东西这样动，一开始快然后慢"，而其实我只需要说 exponential easing。但你学这些词的方式，就是真的和 agent 沟通，就像你学写代码一样。所以如果你用 skill 和插件，你可以开始内省，保持好奇。归根结底，工程就是关于认真和好奇、不断提问。
 
-主持人：这基本是一对一吗——每一个外部基准你们都有一个内部的，还是说你们有一套完全不同的？我想我们会尽量扎根于真实反馈，就像 Omar 说的那样，对吧？
+主持人：我要给 Matt 的直播打个广告，我很喜欢，那些是真的直播吗？
 
-主持人：所以我们在早期访问计划里有客户。他们有自己的基准。他们会替我们跑一部分然后告诉我们："嘿——
+嘉宾 Matt：不是直播，但我 24 小时内就发出来。全部由 Groq 剪辑。你会在背景里放一些东西，彩蛋，我会告诉大家它们存在，让大家去找。
 
-主持人："我们其实更喜欢 Argon 而不是 Carbon。"而很多人会说："哦，我们更喜欢 Carbon 而不是 Argon"，并指出模型这样那样的问题。
+主持人：你有喜欢的 skill 吗？Lauren 是内部的 skill 影响者，还是说只是很多人里最出名的一个？有没有 M 栈？
 
-主持人：所以那对我们是有用的反馈。我们会在内部尽量做出近似版本。而且尽可能不去激进追逐外部基准，因为你知道，它们一直在变。
+嘉宾 Matt：首先我要说我是 Lauren 的超级粉丝，我一直用 PStack。如果你说"你不必这么说"，你可以诚实一点——但我不说谎，这是真的。我在 PStack 里发现，很多我本来固有的想法，已经有对应的 skill 了，所以与其重新造轮子、重写自己的 skill，我经常可以用 PStack。好的例子是那些原则，比如 attack the premise——如果你在跟一个问题死磕，就该开始质疑前提本身，而不是假设你的假设是对的，回头去攻击它们。还有"这个模型只是在打补丁，还是在思考问题背后的问题？"我用很多这些来写代码。然后在此之上，我经常做视频，我有自己的 skill。
 
-主持人：比如基准现在每几周就会饱和一次。
+嘉宾 Matt：我特别看重的是一件事：我在 Vercel Ship 做了一场演讲，关于逆向工程 Slack 的 UI——把整个 UI 转成 React，这样我就能做关于 Slack 的视频。我的做法是给 Cursor 云端 agent 一个 dev box，启动 Slack，然后引导一个用于提取 UI 的 skill。所以是这样：我先和一个做这件事的 agent 讲清楚，它成功了，然后这是 Lauren 的一个重要想法——如果 agent 能做，我怎么把这个抽象到上一层，让 agent 能对任何 UI 重新做这个流程？这样我就开始积累这些 skill 的库。就像 Lauren 说的，每一代模型，你就得把它们拆掉或删掉，因为你最终会有太多 skill，它们会过时。然后你就只是往上下文里灌一堆随机的垃圾，向 PStack 致敬，保护上下文。
 
-主持人：另一方面，基准往往相当单一维度，而我们关注的是 token 效率、我们完成了多少工具目标、模型有多大可能陷入循环。
+嘉宾 Matt：你必须真的知道什么东西进了 skill，确保它不是垃圾、你能得到好输出。不是很为人所知的是，skill 的数量其实有实际的上限。因为如果你开始有太多 skill，它们会瓜分上下文，甚至细化到描述层面，然后你的描述就会被随机截断。我不知道大家知不知道这一点。
 
-主持人：有些东西在传统基准里可能没有被准确体现，而当我们进入这类更复杂、长周期的 agentic 用例时，我们需要从更复杂、更细腻的角度来看待模型质量。
+主持人：skill 是怎么工作的？名字和描述在上下文里……
 
-主持人：这块有什么重要缺失吗？有没有你觉得大家应该去建的基准？
+嘉宾 Matt：对，它们读 Markdown 文件的 front matter。所以如果你的 skill 有个糟糕的描述和名字，你会完全误导你的 agent。而且还有一种诡异的效应，它并不是孤立的——另一个 skill 的存在会影响你的 skill。如果它开始溢出上下文窗口，它就能做到。所以我觉得实际上一百个 skill 是绝对上限。
 
-主持人：我认为很多把我们带向物理世界的基准，比如机器人，或者需要在真实实验室里跑实验的科学基准。
+嘉宾 Lauren：我完全同意，这就是为什么 PStack 里所有 skill 都有一个 front matter 字段叫 disable model invocation。大多数（如果不是全部）harness 都会尊重它，它告诉 harness：不要把这个描述自动注入 agent 的默认上下文窗口。所以它更偏向 opt-in。因为我很清楚上下文污染的问题——那些不该应用到每次对话的随机 skill。
 
-主持人：这些是前沿实验室会走向的方向，而且它们也更难评测，对吧？对。对。我们把重点放在今天的一些发布上。
+嘉宾 Matt：Lauren 用 skill 的方式很多是一种宏展开，只在我真正刻意调用时才拉进来；而 skill 最初的设计更像是短暂的、一直存在的环境。通常你并不想要那样。我另外尽量做的是保持正文相对简短，用 assets 和 references。因为很多 V1 版本的 skill 正文有一万字，你会想，这东西到底在干嘛。
 
-主持人：比如 Artificial Analysis v5 似乎是一个被广泛理解并接受的基准。你可以评论一下，或者其他在基准方面让你印象深刻的东西。
+主持人：你们有多仔细地读自己写的 skill？
 
-主持人：Artificial Analysis 对不同类型基准做了不错的近似。对。所以——他们把科学权重加了很多。对对对。对。
+嘉宾 Matt：我觉得 Matt 读得比 Lauren 多。
 
-主持人：你知道，他们把 DeepSweet 拿掉了，换成了 Frontier code。他们加了 Terminal Bench science。对，他们一直在做很好的升级，对吧？
+嘉宾 Lauren：不，我读我的 skill。这对我来说有点新。我做过很多次这样的任务：看看之前的会话，看看上下文，和我一起聊着做。另一个极端是，微软研究院有 SkillOPT，用梯度下降去优化写 skill 的最优方式，还有研究论文。所以有各种极端。有些人是我从没做过这件事，我想从 skill 开始，对某些人管用。
 
-主持人：Artificial Analysis 的一个特点是，你会看到一些几周内就高出五分的模型，或者……
+主持人：Matt 读 skill 文件。
 
-主持人：它也会——饱和。很快饱和。对。
+嘉宾 Matt：我很高兴我获得了"这哥们儿在读 skill"的名声。他看数据，这哥们儿读。
 
-主持人：所以这是一场赛跑。对，你知道，Artificial Analysis 才两岁，已经出了五个版本了，对吧？对。就是这样。对。
+嘉宾 Lauren：我的意思是，Lauren 读得比我还多。
 
-主持人：其实我对 Frontier code 这边很感兴趣。对。当——我以前在 Frontier code 团队。对。我在 Cognition 给 Frontier code 命的名。哦哇。
+嘉宾 Matt：我觉得你点了很多好问题。对我来说，比如 PStack，很多 skill 只是保存下来的 prompt，帮我省了打字的功夫——包括那一万字的打字。但在我开始的时候，它们更多是关于"怎么做"。当 agent 或模型不是那么能干时，你可能会写更多指令，比如"首先你得做这个，然后运行这个命令"。但随着模型越来越强，skill 里需要放的东西真的可以缩小。但我也认为有个区别：人类容易读的 skill 不一定会让 agent 表现更好。所以如果你是真的重度用户，想客观地使用它们，你可以钻这个兔子洞，做 eval、消融实验，所有这些词的世界。如果你想真正理解 skill 是否对你的 agent 配置有影响，如果这是一个总在用的 skill，也许你想这么做。但如果是给 Matt 编辑视频偏好用的简单保存 prompt，你不需要 eval 太多。
 
-主持人：我们，我们的明确目标就是干掉 Suitebench。这就是当时的目标——我知道，我知道。H1 的时候——我知道，我知道。你是消费者。你就是目标受众。对。对，我知道。对吧？
+嘉宾 Matt：我跟你讲讲我在视频编辑上做的一些事情。
 
-主持人：基本上我们想进入你报告里的那一行。对。你挑基准的时候最看重什么？因为还有一堆别的，对吧？所以你怎么决定？对，对。
+嘉宾 Lauren：对于 PStack，我也会 eval 我的 skill。通常我的做法是，agent 可能正在写 skill，然后我说"seek this"——我们怎么验证这是个成功的 skill？我想要某种结果，也想要某种效率，所以我们怎么减少 token？然后我把它交给 PStack，说"好，拿这个东西，把它为自己变得更高效"。
 
-主持人：Frontier code 是个很好的基准，因为它……第一，多数模型的成绩都在五十分以下，对吧？对。所以还有很大空间，很大的余量。第二，它不只看正确性，还有其他标准，比如可合并性（mergeability）。对。
+嘉宾 Lauren：PStack 还有一本 eval playbook，它会和你一起建立 rubric，然后用 LLM 作为评判来跑一些 eval，它还会和不同模型家族的评判做交叉对比，和原始的母模型对比。因为我实际发现，模型倾向于偏爱自己家族的回答。所以当你把它和一个更对抗性的模型结合时，你能得到偏见更少的结果。调用其他模型的 skill 我觉得其实有点被低估了，甚至作为 council skill 也是，那个很流行。
 
-主持人：比如所有东西都对了，但可合并性是零。那样的话……对。或者——这也是为什么更高的 effort 不代表更高性能。正是如此。对。
+嘉宾 Lauren：我想说我在探索一些想法，如果存在下一代 skill，它发布更多东西、更有主见，那会是什么样？我还不知道。比如我做的事情之一是发布带代码的 skill，一部分只是示例代码，你可以复制粘贴或改编，但另一部分也许应该真的运行代码，或者应该有调用日志，每次你调用一个 skill，那个 skill 就存自己的日志。这会很有意思吗？我觉得这里还有更多可以做的来改进记忆。因为我们中有些人在把 skill 当记忆用，而我不确定它是否为此设计良好。
 
-主持人：更高的 effort 实际上可能更差。对。经常如此。对。你会有那些奇怪的图表。对，对。你这样。对。随着 Hydrogen，看起来好一些。不错。对。
+嘉宾 Matt：我同意。skill 现在是非常有用但非常基础的原始概念。看你会想出什么，以及其他人会想出什么，会很有意思。
 
-主持人：Hydrogen 看起来不错。但我认为这是个很好的基准，因为它用的是贴近真实的编码任务，不只看正确性，还检查写代码的人真正要面对的现实约束。
+嘉宾 Matt：你有没有试过，如果你写代码遇到一个 bug，你说"嘿 skill，你能记下这个真实的 bug，然后试着永远不要再犯吗？"你最后得到的就是一串 bug 列表，那其实是个很差的 skill。
 
-主持人：所以行为很重要。对。对。还有其他你希望具备的特性吗？
+主持人：那是过拟合。
 
-主持人：如果说有什么，大多数基于正确性的评测，比如 Terminal Bench science，我举个例子——Terminal Bench science 里有很多真实世界的问题。
+嘉宾 Matt：我管那叫过拟合。但这些都是模型 bug，我真的不想它们再犯，下次新项目我想调用那个 skill，就不让它再发生。
 
-主持人：你几乎可以靠暴力破解解决所有这些问题。啊。
+嘉宾 Lauren：你说到了一个很好的点，也是我设计 PStack 时考虑的方式。就像 Matt 说的，有一堆原则性的 skill，它更多是把教训蒸馏成做一个好工程师的核心不可变原则。比如 attack the premise，它讲的是如果你在某问题上撞墙，就该质疑前提、质疑你要解决的那个实际情况，而不是假设你的假设是真的。那更高级。而不是我刚才说的过拟合——你开始列出那些具体发生的事故。你可以从那里开始，但我尽量把它提炼到更高的层次。随着时间推移，我期待 PStack 会更多地瓦解成这些原则性的 skill，只是教 agent 怎么做；也许到某个时候甚至删掉它们，因为 agent 默认就会做。所以我实际上认为也许 PStack 会成为一个消失的插件。一两年后，就没有 PStack 了。
 
-主持人：但现在你有了——如果你加上时间约束，说"嘿，你只有五分钟，你必须解决这个问题"，那么模型就需要真正思考最高效的解法。好。所以我认为数字并不能说明全部。
+嘉宾 Matt：我觉得这是 AI 工程师、harness 工程师、不管我们叫这份工作什么——一个奇特的职责：你在做还没被训练进模型的东西。因为如果它被训练进模型了，你只需要一个很薄的层，比如用 Pi 就行了。所有 system prompt 的东西都只是 bug 修复，所有 skill 的东西都只是 bug 修复，因为模型还不会做。然后随着模型变好，你就把东西删掉。
 
-主持人：一旦你开始按不同维度切片，比如代码的行为、或者科学问题的时间约束，那才是真正的检验。
+嘉宾 Matt：我觉得某种程度上，还有为某些事情定制的模型。比如你们为 GroqBot 发布了多人队友，这看起来不只是 system prompt，也不只是 skill。
 
-主持人：这里面还有一点偏好和品味，对吧？你可以有多个通过测试的解，但是……但你会合并哪一个？对。对。对。这是个有趣的新维度。对。
+嘉宾 Lauren：我们的同事 Jediah 在 AIE New York 做过一个演讲，讲 harness。我觉得你说得对，现在 harness 有点在驮着模型。也许六个月到一年，harness 会越来越缩水。但我也确实认为会有新的体验、新的产品和新的想法，可能还没被写进权重里，你可能仍然想为它定制 harness。所以这是个很有意思的空间。
 
-主持人：再提一个点：你马上要做一个闭幕主题演讲。对。能先预告一下你要讲什么吗？
+嘉宾 Matt：嗯，我觉得这可能是多人交互的一个很好的例子，就是所有这些 GroqBot 开始处理的奇怪知识工作任务，以前有多少真的被观察到过？我不确定。但我想，如果你相信通用智能和 bitter lesson，那我猜某个时候模型会学到或泛化它们的知识，足够适应这些情况。
 
-主持人：我想，当然会有一些营销成分，因为这周我们的发布。我们确实得做。
+主持人：是的。大多时候它们确实会。作为用户，我觉得有点让人不知所措和困惑。而我在这里，连让两个 bot 互相说话还连贯都费劲。我们到哪一步了？先致敬 Lance，那是篇好文章。你有四五个，还是十个、二十个 bot？
 
-主持人：但我很想先透露一点我们怎么做后训练，我会谈一点所需的高难度任务是什么。
+嘉宾 Lauren：我有十个或十五个。
 
-主持人：你知道，真正从 Suitebench 式的任务转向 Frontier code 式的任务。对。我会谈一点为什么现在模型如此强大，评分器（grader）必须强得多。
+主持人：它们都互相说话，都是自主的，会协调。
 
-主持人：而且行为更重要了，因为模型正以各种有意思的方式试图作弊和欺骗。所以你真的需要思考如何对齐模型、如何教它们诚实。对。
+嘉宾 Lauren：它们会。
 
-主持人：我猜还有一些细节可能不会进到演讲里。对。那么，评分器到底有什么问题？有很多人做环境……
+主持人：我只想确认一下，那是那个高度，也许是你们的高峰，所以也许人们是高峰的百分之五十。
 
-主持人：很多人想帮实验室扩展 RL。对，对。作为一个呼吁，我相信 Google 会感兴趣……对环境公司感兴趣，但……
+嘉宾 Lauren：这确实挺难的，因为 agent 不会——至少模型目前不太理解身份。这是个有意思的事：在多人语境里，让它们出错的一点是——谁在说话？而且它们似乎也不理解社交线索。比如，如果某个大人物在我们项目聊天里，也许我们该多听产品负责人的，而不是 Lauren，那个只是新来的实习生、在胡扯。所以它真的捕捉不到人类会做的那些社交线索。所以也许有些地方需要 harness 介入，教它那到底意味着什么。但也许随着时间推移，模型越来越聪明，它们会泛化知识，以某种方式理解人类怎么协作，那时我们就不需要 harness 了。
 
-主持人：什么让它们好？什么让评分器好？你见过的、能够区分高下的黄金标准是什么？对，我们和很多这类 RL 环境公司合作，而对我们来说最大的……
+嘉宾 Lauren：但就目前而言，身份这部分确实很棘手。不过我们确实有一些例子，因为每个 bot 都能加到 Slack 里，所以我们的 bot 也在互相协作。比如我的 bot 和 Ian 的 bot 说话，我告诉它"嘿，去和 Ian 的 bot 聊聊，把这事搞清楚，然后带个 PR 回来"。我们就这样协作。它工作得还行，可以更好，但我认为这是未来的征兆——bot agent 就像一个真正的同事，你几乎把它当成一个虚拟的人。我觉得我们还没到那儿，但六到十二个月内，你肯定能看到我会更多地给我的 bot 拟人化，比如"那边的土豆"之类，我开始把它们当人想。
 
-主持人：你知道，对我们来说最大的标准是，一支真正有能力的团队，能够很好地使用模型、给模型写 prompt。
+主持人：很有意思的混合。我觉得很多人还是只有一个 bot 作为我的 EA、我的人，处理健康的事情、工作的事情。哦，我想要这个小的健康功能，然后你让你的健身教练去写代码，因为你大概可以。它确实行得通。人们这样做很有意思。
 
-主持人：很多这类任务基于真实世界上下文，但 rubric 和任务本身是合成生成的，对吧？我们想要和他们有很快的反馈循环，所以我们想要一支……
+嘉宾 Matt：我觉得那是最 AGI 的版本，某种交叉，你有一个对整个人生的完整视角。这很值得讨论：你是有专家，还是有一个管你生活的？如果你能有更多，你想要更多吗？你大概永远不会管理一百或一千个你自己的员工，但你需要更多吗？我觉得人们会自己找到合适的。
 
-主持人：我们喜欢能和我们快速迭代的团队，因为如果周转时间很长，你就真的……不太行。
+主持人：好玩的问题是，你们 dogfood GroqBot 最多，同时也有数百万人在用。有没有什么有意思的用例、让人惊讶的用法，是人们应该看看的——"好吧，我可以更大胆一点"？
 
-主持人：另一个重点是，如果你比别人有差异化优势，你知道，有人会来找我们说："嘿，我们这些环境别人没有，因为是我们买下了这份数据，或者拿到了授权"，或者……
+嘉宾 Lauren：对我来说，因为我是工程师，我用 GroqBot 显然是偏工程的。但最让我惊讶的是，当我们刚开始做 GroqBot 时，它实际上对那些不是工程师的人来说像 iPhone 时刻。我们大量用 Cursor，我们知道 agentic coding 的力量，知道我做的那种 token maxing。但我们在 GTM 或者会计的同事没有同样的体验。当我们看到他们眼睛亮起来……这很有意思。不是贬低任何人，自动化你自己的工作其实很难，把你每天做的事翻译成自动化本身是一种技能。而 GroqBot 给了我们最自然的形态：你只是和 agent 说话。对很多人来说，这是他们第一个用来做非编码工作的 agent。所以这最让我开心，我们真的把 AI 带给了大众，帮助他们的工作，人们开始看到这些东西能让生活更好。
 
-主持人：那对我们来说很令人兴奋。也许并行地，我们在 Kaggle 平台上投入了很多。它从竞赛平台演变了很多，正在成为一个基准平台。
+嘉宾 Matt：我喜欢，我也喜欢非常战术、务实的用例。比如 Matthew Berman，我们节目的好朋友，他说它看他和他妻子的邮件，调整他们的日历，他们就不用担心孩子和学校那堆疯狂的日程，或者学区发来的那些特别难读的邮件。这些就是成年人、有家庭生活中琐碎又拖累人的部分，它可以减轻。或者我有次航班延误，我还有车要去机场接我——每个人都不喜欢航班例子——但"嘿 Matt，你忘了重新安排接你的车"，那落地时会很烦。所以我真的很喜欢这些，看到普通人得到很棒的用途，工程师也一样。
 
-主持人：我们和很多初创公司、很多公司合作，他们想把基准开源或让基准更易获取。
+嘉宾 Matt：如果你上 X，我看到这个模式越来越多：工程师像用其他个人助手一样用它，像编排器——我在这些云端 agent 里排好了我的 skill，GroqBot 只是帮我启动那些 skill，或者编排，从不同地方抓上下文，指向那些更重的 harness。我们说 GroqBot 是个更轻的 harness。所以看到这种二分很有意思：有人用 GroqBot 管理家庭、管理生意。我喜欢讲的故事是我本地咖啡店的老板是个重度 Groq 用户，他用 GroqBot 帮他经营咖啡店，这太棒了。但另一方面，工程师——我很尊重——当我看到 X 上真正受尊敬的工程师在用这个产品，这是 Lauren 和团队有多好的证明，因为他们欣赏它。这是高质量软件，如果它不能把事情做成，工程师是不会用的。我知道如果我看到工程师在用某个东西，他们没时间，如果不喜欢就会自己造。
 
-主持人：也许有些基准是私有的，但基本上以一种开放、透明的方式去复现或查看不同模型在不同难度、不同基准上的结果。对。
+嘉宾 Lauren：关于这点，我要致敬 Claire Vo，她分享了一个很酷的 bot 模板叫 Trad Bot。它基本上帮她管理家庭，帮她做通讯，讲她的孩子在学校怎么样、谁该去日托接孩子之类的。我觉得对世界上很多人来说，agent 帮你处理生活和工作这个概念非常新。我们这些在 AIE 圈子里的人在很前沿，试所有这些——我们太领先了，还有很长的尾巴没跟上 agent 能做什么。我觉得作为行业，我们真的应该把人们带上，因为人们对人工智能可能有很多误解。当他们看到它真的能帮助他们的生活和工作，他们会以更积极的眼光看待它，因为它在帮助他们。
 
-主持人：而且不只针对金融、法律或某些 agentic 用例，这里的想法是，一年后我们可能会有 1000、2000，也许 10000 个不同的基准，涵盖行业内真实发生的用例多样性，这对不同研究实验室来说可能是一种有意思的方式去优化、去攀登、去理解人们到底怎么用模型。
+主持人：很可爱。我们来共享屏幕看 Trad Bot。
 
-主持人：对，感谢 Kaggle，如果你在做环境可以联系 Ivan。你有一个非常成功的过渡。
+嘉宾 Matt：我们忘了提，有个 marketplace，你可以一键导入 bot。Trad Bot 是个"我不是工作邮件"的分流财务 app，学校表格、账单、RSVP 都不会漏掉。有人该试试。
 
-主持人：我五年前还在 Kaggle 上打比赛，现在是 Bench Summit 了。你应该看看他们做的演讲。对。但现实是，这不是营销，对吧？
+嘉宾 Lauren：我要补充，这是个很好的点，也是我们构建产品时的思考方式。很多人关注那些"我们要自动化这个职业、这个工作"的用例。但现实是，AI 可以帮你做没人想做的无聊事情，让你的生活和体验升级，花更多时间和你在乎的人在一起，花更多时间做有创意、有趣的事。没人想省收据，然后一张张分类——问个会计就知道。但小生意老板，swyx，你可能有会计团队或者有人帮你做这个，但在我小生意里我可以让 bot 帮我做，我付不起人，这提升了我的生活质量，让我专注于工作。
 
-主持人：那边的每个人不只是做环境的。基本上，如果你看到一篇好的基准论文，他们就在 Kaggle 生态里，而且看起来你们对那里的合作非常开放，对吧？正是。
+嘉宾 Matt：哦，我得检查我的人类的工作，因为我的人类会犯错，然后我就得在每个其他人旁边跑一个 agent。
 
-主持人：有意思的是，Kaggle 正在成为一种民主化的平台。我想人们真正联想到的是竞争性。我喜欢竞争性。对。
+嘉宾 Lauren：我觉得如果人们能创造一个让人生活轻松一点、或者多陪家人的愉悦产品，那就很有价值。
 
-主持人：我们能做联合的……基准竞赛吗？有这种东西吗？我们可以做。我想可以。我想传统竞赛是优化模型在某个特定任务上的表现。对。
+嘉宾 Matt：我们还应该致敬 Dr. Egg Bot，目前在 bot marketplace 上排第一。我用 Dr. Egg Bot，第一，然后是 TinkaBot，另一个很棒的 bot。TinkaBot 把任何 API 包装成一个工具、一个 MCP、一个插件。所以任何时候我想做自定义插件，我就说"哦 TinkaBot，去看看 Typefully，给我做一个小插件用在 bot 上"。这两个都是 Lauren 的 bot。
 
-主持人：现在我们要走向更有趣的竞技场，比如后训练竞赛，模型去后训练别的模型。所以我想我们能进入更有意思的领域。
+嘉宾 Matt：我只是个托儿，我跟着 Lauren 到处走，告诉大家我怎么用她的东西。
 
-主持人：还有一个——我试着做过一个"创建评测"的 skill。对吧？比如说我有一个……对，对，对。我在做 Agent。我遇到一个我认为是 bug 的问题。
+嘉宾 Lauren：你有很棒的人有特色 bot。致敬 Lenny，Overheard。Lenny 的 bot 很棒。特色 bot 还有 Eric，EM Bot。有意思的是，这些 bot 比 OpenAI 的 GPTs 还成功。记得他们推出自定义 GPTs 的时候，人们在发布那些东西吗？插件也起作用了。看到这些年演变很有意思。我觉得这大概是第三或第四年尝试构建个人 agent，现在真的开始发生了。
 
-主持人：我们试着为它创建一个评测。非常难。对。因为——大多数模型会创建一个能通过的评测。对。而你想让它失败。对，对，对。对，对。哦对。对，正是。
+主持人：我真的很想知道有多少是产品，有多少只是等模型变好。
 
-主持人：而且你不想它一直失败。你想让它几乎失败……就一个 bug，是能解决的。对。所以没有做评测的 skill。
+嘉宾 Lauren：我觉得是混合的。我认为确实可能有想法太超前了。当技术、甚至态度、人们想怎么用这个东西非常不同的时候。GroqBot 我觉得我们可能时机很好。而且我们一直在构建的很多东西是互补的，因为 Cursor 一直在做云端 agent，花了很长时间在那套基础设施上。做 GroqBot 时，我们构建的很多东西可以建立在上面。比如每个 bot 都有自己的电脑和虚拟机，而不是只能活在你的电脑里。因为一旦 bot 有了自己的电脑，它真的开始感觉更像同事，像一个人有自己的东西。向在我们之前尝试不同想法的人致敬。时机很重要。
 
-主持人：不，我想……对，还没有。还没有。等等，那你们怎么训练人做评测？这是个很难的技能。你真的需要有好的品味。对。
+主持人：这是个热门领域。可能是个辣味问题，但你知道，还有几个其他玩家。Instinct、Muse、Dots、Cloud Duet，每人都有一个版本。你想说什么吗？
 
-主持人：你需要对"什么对模型来说是难的"有感觉，就像你说的，对吧？
+嘉宾 Lauren：我就说，你列的那些不是同样的产品。如果你看 GroqBot 是什么、它做什么——我是事实性的，我告诉你真相。GroqBot 有一台电脑，是个能访问虚拟机的 agent，所以它有终端、浏览器，你在 Linux 虚拟机上有的所有东西。如果你让它安装兼容 Linux 的软件，它能做。而且它是 Cursor 生态的一部分，所以任何 Cursor 插件也是 GroqBot 插件。不够多的人知道这一点。各平台的 app。我说这个是因为并非所有那些产品做的事一样。但 GroqBot 确实能加入会议、在会议里主动、在会议外主动、直接集成到 Slack。所以当你想到一个主动的、常开的、跑在云端的 AI 队友，我觉得这是今天最接近的东西。而且我们每周都在发。我做这些视频，每天每周我都在想"我怎么记住所有这些功能去镜头前讲？"我不知道。所以我觉得这是它在我心中的区别。
 
-主持人：你真的需要做出非常非常难的任务，而且你需要对它能撑多久有感觉，因为如果你做的基准会随着——进度以现在这种方式发展——被天真地解决掉，那就没用了。
+主持人：说得很豪气。很高兴看到这份热情。我想问一些幕后的事，然后我们可以从 GroqBot 泛化出去。你们内部有什么分歧？带我们看设计和产品流程的幕后。
 
-主持人：对，靠暴力破解。对。对，那没用。
+嘉宾 Lauren：很多。我们经常有——我觉得我们有很多对产品和用户体验非常热情的人，很大程度是因为我们大量 dogfood 自己的工具。我们基本只通过 GroqBot 工作。所以人们对自己喜欢的工作方式形成了非常强烈的观点，但保持松散。我觉得我们经常就某些事情应该怎么工作有非常富有成效和健康的争论。一个早期常见的争论是：我们该在 GroqBot 里构建定制/专门的 UI，还是让它更 agentic？我觉得我们找到了不错的平衡。即使今天，你比较 GroqBot 应用里 UI 功能的数量和发布时，你会发现差别不大，同样的 UI 风格。我们没有用一堆按钮、弹窗、对话框把它堆满。所以那是不断演进的产品愿景。我们一直在互相聊怎么演化产品。但你确实会进入关于产品走向的健康分歧。很多都出于好的出发点，想构建最好的体验。有时我们也——我觉得重要的是记住那个张力：是的，你可以为它构建专门的东西，还是就借力模型能力，让它替你做。
 
-主持人：我认为行业里有一些人品味非常好，就像你说的，对模型如何工作有一种理解或直觉。我某种程度上称他们为"模型低语者"。嗯。
+嘉宾 Matt：我要说我最喜欢这个团队的一点是大家多么愿意接受。如果你在 Slack 里说一件事，如果它是真的，所有人都会听你。非常求真、精英主义。每个人都听用户。我们都在 X 上，都在回复评论。然后我们只是试着弄清楚什么对用户最好。
 
-主持人：我认为这些人最适合构建真正有趣的基准。
+主持人：我一直在构建 agent lab 这个论点，实际上 GroqBot 和 Cursor 团队就是模型 lab 之上的 agent lab，模型 lab 是训练模型的人。我想到的一种方式是每个人都该有自己的 GroqBot fork，解决分歧的唯一方式是你用我的 fork，我用你的 fork，看看——比较，不同分支看看行不行。可能太乱了。
 
-主持人：有趣的是，他们基本上就是和模型聊天最多、使用最多的人。对。有些人对新模型发布有非常好的直觉，几个小时就能看出来。
+嘉宾 Lauren：我们有类似的东西，我们大量用 feature flag。所以经常我会不告诉任何人就去做点东西，放在 flag 后面，然后说"嘿，试试这个实验"，我把你们都 opt in，告诉我你们怎么想。他们会说"我喜欢"或者"我讨厌"。这也是我们 dogfooding 文化的一部分：我们实际上不发布没有获得内部产品市场契合的功能。这就是为什么，即使我们有那种疯狂的 11,000 个 PR，也不是在发 11,000 个功能。事实上，我们一直在 unshipping 东西。这回到最初的点：要有实际的产品愿景。我觉得就目前而言，那仍然不能被 agent 取代。我们有很好的人员分布，各自拥有 GroqBot 的不同部分——产品体验、设计。我们有很多很棒的设计师和 PM，工程侧也是。我们都有很大的灵活性和自主权，我觉得 GroqBot 的发展非常自下而上。就像我说的，我们有大量 feature flag 在试不同想法。最终胜出的是产品市场契合，而不是某个人说"我要这个功能"。真的是内部的 PMF。
 
-主持人：人们喜欢上 Twitter 说："哦，XYZ 上差了这么多"，你知道。对。某种程度上，是的，在他们自己的用例上是这样，但对……你知道，这不是一个重大提升，对吧？对。对。我，
+主持人：好，从 Cursor 本身拓宽一下，总体上你怎么看 2026 年，回看 AI 的时候？这一年太疯狂了，很多东西。除了你们两位职业上做得非常好之外，你觉得整体格局如何？
 
-主持人：我觉得这仍然非常"凭感觉"。绝对。我在其中一些群里，对吧？我在 Google 的可信测试者群里，就像 Google……对，对，对。而且……
+嘉宾 Matt：我有观点。我天生是个乐观主义者，我喜欢看到人们最好的一面，这是我世界观的一部分。所以很大程度上，我的职业建立在做有趣的东西并分享给人们，现在我能做的比一年前多一百倍，而且还在加速。所以当我想到未来我能做的所有事情，以及第一，我不用做的事情——理想情况下我永远不打开邮箱，理想情况下我永远不用在日历上安排会议、做报销、做预算，任何成年人要做的事。理想情况下 AI 能做大部分。然后我能花时间做视频、去远足、和同事做有趣的工作。对我来说那非常令人兴奋。看到像 GroqBot 这样我从不知道自己需要的产品，然后它出现了，现在我想"如果一周没有这个东西我就完了"。
 
-主持人：很多反馈都非常轶事化。对。所以，我想问你一个相关问题，因为你领导 RL 和后训练。对。很多"凭感觉"的东西就像 DPO 偏好优化。
+主持人：有趣的是我们多快适应这些东西。你说"我没法离开这个"，就像编码，我们以前都做事情，现在"我不会写代码了"。
 
-主持人：那些……模型如何回应？它温暖吗？它直接吗？对。而另一边是你具体在做 RL 的，你会展示由此产生的基准结果。嗯。
+嘉宾 Matt：真的。我不会讲太多。我就说，swyx 你提到一些视频的东西。我以前没有时间或资源，即使付钱给剪辑师，要实现一个愿景也要很久。但现在我想到的任何东西，都能做成视频。这对喜欢创作的人来说太疯狂了。对一个想借力这些工具的艺术家或创作者来说，那真的很令人兴奋。所以我非常兴奋，非常乐观。
 
-主持人：它们是你在意之事的代理指标。对。你如何平衡这两者，对吧？对，我想我们在努力取得那个平衡。
+嘉宾 Matt：我还想说，获得人类注意力越来越难，因为每个人的质量基线都在这样上升。有一些垃圾感，但你需要你的技能和内容创作技能，因为你仍然要超过其他人生产的东西。反直觉的是，我表现最好的一些内容保真度最低，就是我在街上走。然后我在上面加剪辑，但人们总说"这感觉不过度制作"。
 
-主持人：我们必须找到有意思的方式把这些偏好带进训练体系，对吧？
+嘉宾 Lauren：我觉得我有很多感受。2026 年对我个人来说非常令人兴奋。年初我感觉非常倦怠，现在我感觉非常充电、对工作兴奋，这当然很棒。也有一部分我担心，就像我早先说的。我们在 AI 工程空间，我们真的很靠前，相对于大多数人思考和用 agent 或 chatbot 的方式。我承担了很多责任，在构建 GroqBot 和其他产品时要真正考虑同理心，不要忘记其他人。这是我想继续做的。即使我尝试发布很多内容，我试着去神秘化。人们太容易陷入"AI 会改变一切"这种神奇的新东西会解决所有问题。我喜欢搭配一点务实，也想想怎么把人们带上这段旅程，让他们不被这项技术吓到。相反，我希望他们学会看到它非常积极。它实际上能帮助人类、帮助文明去做我们享受的事情。因为回到我个人的故事，我感觉倦怠，现在我更有乐趣，我觉得我在做最好的工作，我希望每个人都这样。我希望每个人都觉得他们能做最好的工作。
 
-主持人：有人喜欢某个东西，那是真实的偏好，那是一个真实用户，如果很多用户喜欢某些方面，我们需要找到办法把它蒸馏回模型里。
+主持人：那是极好的说法。这是你今年和明年的个人目标，继续做并分享这个信息。如果人们要听你，他们应该自己试试这些东西并形成观点。很难不 token maxing 就做到——如果我没做那么多 token maxing，我不会建立所有这些观点。现在什么迹象说明人们走太远了？比如"不，显然你错了"。
 
-主持人：所以这是我们训练的关键部分。不只是能力方面的 RL 环境，还有如何把偏好注入进去。对。一个很好的例子是写作风格。
+嘉宾 Lauren：有些人把线画在 LLM 拟人化上，如果这些是真人，我在乎模型福利、在乎它们的感受。当你开始谈机器意识并深入。那是其中一种。另一种是：好吧，这周你花了一千亿 token，你交付了什么？没有答案。
 
-主持人：你知道，人们真的很喜欢 Gemini 的写作风格，因为它和很多人习惯的 Claude 写作风格、或 OpenAI 写作风格不同。
+主持人：是的。意识那个，我不知道。我不想自信地说哪种。谁知道呢，它怎么演化我不知道，我想把观点留到以后。然后第二点，token 使用，我同意。人们会进入我称之为"生产力表演"的状态——我在搭建我的工厂，会很酷，当我做这个就会启动那个。真正的问题是，token 到底去哪了？我搭了工厂，很漂亮，但工厂什么都不生产。这跟 GroqBot 的理念很像，它在某种程度上的简单：非常对话优先，也许在那条钟形曲线的中间。你的目标是什么？你做成你想做的事了吗？如果你的目标是发布东西，而你没发布，你把时间花在配置你的设置上，那就是糟糕地用钱——token 本质上是钱。我觉得那是钟形曲线的一种形式，你走到极端，然后回来。
 
-主持人：所以它像是第三种不同的风格，你可能会非常喜欢它，因为它不同、更简洁、更……不同。你能谈谈 agentic 编程的 harness 吗？
+嘉宾 Matt：Apple Notes 就挺好。
 
-主持人：比如你 Antigravity 加一个模型。对。关于 Gemini 4，一个我觉得很有意思的例子是它的视频工具使用搜索类别。基本上，你有 YouTube。对。
+嘉宾 Lauren：我会第一个告诉你，我在这些东西上浪费了时间和钱。但因为你浪费过，你才有基础，确实有某个部分最后不是浪费。而且有学习。即使你最终没把那个用在你的工作流里，也许两个月后你会因此受到启发。我做的事情的风险之一是，我们是个炒作机器，感觉有点不负责任。
 
-主持人：这个模型在视频理解上仍然是第一名。对。当然。我的意思是，你——你们自己就是那个平台。对。但这是我在假设你们团队在做的事情。
+嘉宾 Matt：你也可以这样看，即使在 AI 之前，也有很多我建了又删、再重建的东西，那不是浪费我的时间。我学到了做这些事的正确方式。AI 也一样，我构建了很多不用、后来重建或改编的东西。生产力工具也一样。所以从那个角度看，如果你学到了，那就是学习。如果你从中学习并改变你的行为，用不同的输入获得不同的输出，那就是学习经历。
 
-主持人：对。是的。我认为这被低估了。对。像这样的东西里有什么是大家不了解的？我想首先要大大感谢 Varun 和团队以及 Antigravity。对。
+嘉宾 Lauren：这跟代码重写类似。人们常说"我从 PHP 换到 Rust，因为 Rust 我们能做到快得多"。但实际上不是一对一的移植，你用了构建第一个东西时的经验，以略微不同的方式构建第二个。所以第一个东西不是没有价值，也不是第二个在每个方面都更优。如果你一开始就用 Rust 写，相信我，会更糟。
 
-主持人：他们一直在狂飙，不断改进 Antigravity。对，比如他们一直在交付功能。
+嘉宾 Matt：大概是。但这也很有趣，人们说"把这个用 Rust 写，我觉得会更快"。为了剧情。
 
-主持人：他们实际上会改动生产环境的 harness，而我们有密切沟通，因为我们从中学习并放进训练里，对吧？所以——Antigravity 不就是生产 harness 吗？
+主持人：我确实认为有整个问题：会有什么取代 GitHub 吗？我觉得语言选择现在没那么重要了。显然把东西从 prompt 转成可执行文件要花很多 token。这不是几个月的重写。
 
-主持人：它就是。哦，它就是。它是。它就是。它就是。但是，你会希望你训练时用的东西接近生产环境。对。所以我们和 Varun 团队密切合作。
+主持人：本来要在这里结束，但我得问：如果重写 GroqBot，带着你所有的经验，你会做什么不同？
 
-主持人：所以，当他们改进那个 harness 时，我们也在训练里尝试做类似的改进。对。因为你们以前有 Gemini CLI，然后你们收购了——对。
+嘉宾 Lauren：我们怎么重写？我不知道。诚实的答案不是推脱：我们在不断重写它。我们在不断重新发明 GroqBot，就我们如何思考和演化产品而言。我们一直在想怎么构建最好的体验，怎么 be bitter lesson 或者 AGI pilled，不构建六个月后会过时的东西。从那个角度看，你必须不断重新发明它，否则你就是在为六个月前构建工具，而不是为六个月后，那是对用户和客户的不负责。所以这是这份工作的本质，我们必须不断重新发明，思考一切会怎么变。
 
-主持人：不，我想所有这些现在都合并进 Antigravity 了。Antigravity。而且它把大多数产品都统一到 Antigravity 之下，对吧？对。对。对，对。差不多就是 agentic……不只是 harness，对吧？
+嘉宾 Matt：某种程度上你必须。好的 harness 工程的一部分，是它对模型今天的位置有局限。随着模型变好，你可以拆掉一些护栏，或者至少改变它们。
 
-主持人：而是 Google 一大堆不同工具背后的 agentic 动力核心。对。是。好。那么，我得问这个。
+嘉宾 Matt：我只想说，在构建之外，我一直在问自己的是，我们怎么谈论这样的产品，让它与人们产生共鸣，甚至那些从没用过 AI 的人。越来越多的产品开发是分发和讲故事。我们在讲什么故事？某种程度上可能更重要，因为那塑造了产品做什么。因为你可以让任何东西成为现实，那你不如把故事讲对。
 
-主持人：如果奇怪的话你可以不回答，但我很好奇在你看来 Antigravity 的收购是什么样的。对。
+主持人：收尾的问题：这是你们第一次上 Latent Space。除了试用 GroqBot，人们怎么帮你？有什么要对观众说的？
 
-主持人：你知道，Cognition 关于 Windsurf、Windsurf 剩余资产的，但这也是一笔很有意思的收购。
+嘉宾 Lauren：用 GroqBot 是个好方式。我们很喜欢听到用户的反馈。你可以让 bot 给我们发反馈。很多人知道这个——其实很多人不知道。
 
-主持人：是什么让那个团队吸引你们，你知道，这对后训练产生了什么影响？对我们来说是一股巨大的正向力量，对吧？
+主持人：可以告诉你的 bot 发反馈。
 
-主持人：因为第一，它是一个内部所有人都在用的新界面。它不只是一个我们对外交付的界面，而是——也就是 IDE。IDE。对。所谓界面就是我写代码的地方。
+嘉宾 Lauren：对，你可以把它发到 X 上……我不知道，会有成千上万人发现。
 
-主持人：是我团队所有人写代码的地方。是 Google 所有十万名工程师写代码的地方。而他们进来和人们习惯的既有 Google IDE 竞争……
+嘉宾 Matt：我不确定——我会直接给工程师发反馈。
 
-主持人：我在 Google 11 年了，其中 10 年都在用同一个 Google IDE。对我来说切换到 Antigravity，这必须非常有说服力才会让我换。
+嘉宾 Lauren：对，你那样做的时候，它会真的给我们发一条消息，进到我们的 Slack 频道，然后我们有 bot 会接住并真正去处理那些事。所以继续给反馈。我们听到你所有的反馈。最好的支持方式就是用 GroqBot，在 X 上 tag Bot，给我们反馈，也要诚实，告诉我们哪里不好，我们会努力改进。诚实，用产品，我们想听你说，我们听你说。我在 X 上，Lauren 在 X 上。我可能在 X 上有点太多，但如果你回复我的东西，我会读。
 
-主持人：而现在，几乎大多数用户都已经切换到——对，对——Antigravity 的内部版本。哇。所以这是件大事。
+主持人：非常感谢。恭喜你们度过了不可思议的一年。你们也是很棒的讲故事的人，看到人才密度上来了很惊人。Cursor 现在 SpaceX SI 的板凳深度巨大。和厉害的同事一起工作一定很棒。希望听众也能申请，加入你们。也恭喜 GroqBot 1.0 今天发布。大家试试。
 
-主持人：现在，一旦所有人都在用那个界面，你就会真正思考人们喜欢什么。你收获那些反馈。
+🔗 https://www.youtube.com/watch?v=v5IJwVnTxzg
 
-主持人：你从用户和使用中学习，这让我们能推动编程的前沿。因为以前我们的 IDE 真的是传统 IDE，像 IntelliJ 之类的。
+---
 
-主持人：它真的只是用来写补丁、提交补丁。但 Antigravity 真正想做的是 agent 优先。对，对。所以，它是为新纪元而生的。
-
-主持人：而当我们要发布新模型时，就像你说的，我们有十万名工程师，对吧？
-
-主持人：所以我们有十万人准备通过 Antigravity 来给模型反馈，它就像一支充满机械师的极强团队。
-
-主持人：我们得到的关于模型行为和期望的反馈量相当惊人。
-
-主持人：这让我们能非常快地迭代许多不同候选，而不必一定要把模型放出去才能拿到高质量反馈。对。
-
-主持人：关于模型与 harness 协同训练有很多噪音。嗯，我觉得，
-
-主持人：第一，显然你应该在自己的工具链里用它，但另一方面这也会让你的模型更难与其他 harness 集成，对吧？这里有取舍。对，确实有。而且你完全正确。
-
-主持人：我们希望 Gemini 能在世界上每一个 harness 上工作。我可以再补充一点。基本上我们想确保 Gemini 在你日常使用的工具里表现良好，对吧？
-
-主持人：就像我们不希望大家只能用 Keras 或 ADK 或 Antigravity。我们在和 OpenCode 合作，和 open code、Hermes 合作。我们有持续的合作。我们在提 PR。
-
-主持人：你可以去看我们的 GitHub 仓库。我们直接贡献代码。所以我们想确保我们在整个行业里都能工作得好，不只是在我们交付的工具里。对。
-
-主持人：你们不只停留在……你谈过模型与 harness 协同设计。你们还往下走到硬件协同设计。对。你们还有自己的 TPU。哦，TPU。对。我们得提 TPU。
-
-主持人：有什么关于这种垂直整合的有意思的点，你想说吗？这会触及后训练这边吗？哦，会。
-
-主持人：我们，你知道，我们是垂直整合的，这是巨大的优势，它让我们能提前规划很多东西。
-
-主持人：比如，你知道下一代芯片会长什么样，你知道 footprint 会是什么样，你可以提前规划。
-
-主持人：对竞争对手的芯片，我其实不知道。一旦发布，我就知道它会是什么样。所以这种提前规划的能力相当重要。
-
-主持人：而且我们有内部构建芯片的专家，他们能把芯片性能优化到极致。对，对？所以我认为这是 Google 拥有的巨大优势。
-
-主持人：而且这甚至一路延伸到 Gemma。当我们做 Gemma 时，我们的架构是和 Pixel 团队、Android 团队协同设计的，比如他们为电池效率做优化。
-
-主持人：所以这些是我们非常关注的事情，贯穿所有尺寸。对，我想强调 Gemma 3N，它引入了层卸载（layer offloading）。是吗——对，逐层嵌入……对。
-
-主持人：我认为这类效率提升整个开源模型栈都应该立刻采纳，我不知道为什么他们还没做。他们有高效的……
-
-主持人：现在有好些 MoE，多少个激活参数。你加了"高效"或"有效"的概念。对。
-
-主持人：基本上 It2b 和 It4b，就是在 Pixel 手机或最先进的 Android 手机上跑的模型，用的是 PLD，逐层嵌入。
-
-主持人：而且，它针对手机用例高度优化，所以不一定适合笔记本。MoE 对部署、服务器端扩展、批量推理更有帮助。
-
-主持人：但是，对……你知道，我要插一嘴 Omar 在 AEI 伦敦的播客。我们聊过这个。这是当时——对。
-
-主持人：就是这个出来的时候，所以虽然我们实际上——这是 Gemma 4 发布几周后。对。对，对，对。对。对。在 2026 年 4 月那些古老的日子里。
-
-主持人：对，所以，顺带做个温度检测：同一套后训练栈适用于所有尺寸吗？对。Argon、Hydrogen、Gemma？对。哇。对，我的意思是……
-
-主持人：我们和 Gemma 团队密切合作。而且他们的节奏不同。对，对吧？对，理解。理解，对。但后训练配方是一样的，对，我们密切协作。
-
-主持人：有没有什么在大规模上很有意思的后训练问题？我能想到的一个，你不一定要深入评论，就是安全。
-
-主持人：当你处于模型的前沿，你在做 RL 好几小时、好几天、好几周，还要监控发生了什么，有任何……你知道，确实有过安全事故。对。但有——那边有什么吗？
-
-主持人：我的意思是，在后训练前沿模型时，安全与保安是大事。你的基础设施也需要加固。
-
-主持人：你知道，很多人开玩笑说 Google 就像："嘿，你在犯重罪。"就像，"你的东西不会从沙箱里逃出来。"
-
-主持人：那是因为我们设计沙箱相当好，所以东西逃不出沙箱。你待过，你知道，Kubernetes 和——对，对。Borg 那些。
-
-主持人：所以我认为你的 RL 基础设施以及你如何思考沙箱非常重要。对。这个 felony bench 是，呃——你知道，网络。
-
-主持人：我想说，我从所有聊过的后训练负责人那里都听到一件一致的事：他们开始遇到基础设施短缺。CPU 短缺。不只是 TPU。对。
-
-主持人：TPU 你是无限的，GPU 你也是无限的。功能上无限的 TPU。对。
-
-主持人：我认为有些实验也会转化为推理节省，对吧？对。
-
-主持人：比如我们昨天刚发布了 Gemini Decisions。对。恭喜。它是多模型的，完全多模型，所以它能理解视频，比如视频、音频等等。
-
-主持人：而且实际上很多人现在只用 Flash 模型，他们可以切换到 Gemini Decisions 模型，来处理很多这类打分或决策类任务，这可能省下相当多算力。
-
-主持人：我只是举一个例子，但很多这样的研究实验最终也会转化为推理节省。对。
-
-主持人：我想你们处在一个有意思的空间：很多人不愿意在边缘尝试新东西，他们会看到 GEV 和决策模型、或者系统 1 模型不被采用，而现在你们推出了 Decisions API。
-
-主持人：你知道，你在决策模型上看到什么有意思的东西吗？想评论点什么吗？它有点像实验。我会说它是预览模型。
-
-主持人：它不是 GA 模型，所以更多是看行业真实需求在哪。我们看到一些非常有意思的初步结果。
-
-主持人：Google 内部有很多不同团队，比如 Google 搜索、Labs 的一些团队，已经在生产中使用这个模型。我们看到内部和外部的兴趣。
-
-主持人：而 DeepMind 这个模型的趣味点在于它是完全多模型的，所以它可以分析 PDF、理解视频、音频等等。
-
-主持人：所以那是主要的角度。嗯，好，所以我想在后训练方面，TypeSafe 的一个营销标语是他们有 RLCD。
-
-主持人：我想这是后训练里有意思的问题。那里有东西吗，还是只是营销？校准（calibration）我认为确实不同于 logits。对。对。对吧？而这是……
-
-主持人：任何理解 logits 的人都清楚这个区别。但我想，如何提升置信度的校准，理解的人少一些。嗯。
-
-主持人：我们当然想校准置信度。
-
-主持人：这是我们过去三年在播客上一直讨论的话题。嗯。这些人是第一批真的去尝试的，我猜。嗯。
-
-主持人：我不知道有没有前人研究可以借鉴。LLM 的校准相当重要，因为它真的取决于模型在 RL 中如何探索，对吧？对。
-
-主持人：就像，RL 是一个探索问题，你需要探索完整轨迹才能拿到奖励。所以模型自我校准相当重要。
-
-主持人：为此，在我们的后训练配方里，我们关心模型是否被校准，关心它们是否有正确的置信水平，对吧？你不想对答案过度自信。
-
-主持人：同时，你也不想对什么都踢皮球。对。太好了。那么，Melvin，你的演讲、你的主题演讲还有几分钟。对。我们得放你走了。好。谢谢。
-
-主持人：恭喜——对，恭喜所有发布。对。期待更多。我们，最后打个广告。你知道你们在做 Dolphin Gemma。对。我们需要 Dog Gemma，老兄。对。我们会做的。DBD，DBD。
-
-主持人：对。对。我们会提供所有的狗叫到文字的标注。对。好。谢谢。太好了，兄弟们。谢谢。谢谢。非常感谢。
+Generated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders
