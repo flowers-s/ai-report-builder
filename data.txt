@@ -1,1185 +1,2061 @@
-AI Builders 日报 · 2026-12-06
+AI Builders 日报 · 2026-12-07
 
-Anthropic 押注 $15 亿做服务，把"交付"这件事本身变成了产品：Ode 用约 100 人、两三个人一个 pod 的打法，去撬动企业里的真实 ROI。同一天，Garry Tan 说一家三人公司靠 agent 7 个月做到 $8000 万 ARR，Aaron Levie 说 10 人公司现在能干 100 人的活——硅谷正在集体承认一件事：agent 不是工具升级，而是公司结构的重写。
-Anthropic just bet $1.5B that delivery itself is the product: Ode runs tiny pods of three or four people to move real ROI inside enterprises. The same day, Garry Tan pointed to a three-person company hitting $80M ARR in seven months and Aaron Levie argued a 10-person team can now do a 100-person job — Silicon Valley is collectively admitting that agents aren't a tool upgrade but a rewrite of company structure.
+今天头条来自 Basecamp CEO Jason Fried：他用 Claude 花一个周末做完了想了十年的写作工具，37signals 用几周重写了 Hey 的后端，答案里没有"失业"，只有"取舍"和"辨别力"。A weekend with Claude gave Basecamp CEO Jason Fried a writing tool he had wanted to build for a decade, and a few weeks of agents let 37signals rewrite Hey's entire backend — his answer contains no layoffs, only tradeoffs and discernment.
 
----
-
-Swyx (Latent Space 主持人)
-
-Latent Space 主持人与 smol.ai 创始人 swyx 抢先做了一期 Ode 访谈，并同步上线新的"Forward Deployed Engineer"栏目。
-Latent Space host and smol.ai founder swyx got the first Ode interview on record, and launched a new Forward Deployed Engineer track for the podcast in the same move.
-
-他给 FDE 这个岗位下了一个很硬的判断：这是增长最快的技术岗位类别，而 Ode 用约 100 人、$15 亿的融资，做出了"服务也能是资本游戏"的样本。
-He makes a hard call on the role: forward deployed engineering is the fastest-growing tech job category, and Ode — roughly 100 people, $1.5B raised — is the proof that services can be a capital game.
-
-*"This is the first podcast that Ode with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B."*
-*"这是 Ode 与 Anthropic 有史以来第一次做播客——把从创立到融资 $15 亿的完整故事全讲了。"*
-
-本期完整双语总结见下方播客区块。
-Full bilingual breakdown of the episode is in the podcast section below.
-
-🔗 https://x.com/swyx/status/2128964891298144590
+同一天，Vercel CEO Guillermo Rauch 给 agent 信任问题交了另一份答卷：20,000 个核心测试通过，agent 才敢往 main 上合。Vercel CEO Guillermo Rauch shipped the other half of the same answer: 20,000 core tests passing is what earns an agent the right to land a PR.
 
 ---
 
-Peter Yang (AI 教程作者)
+Josh Woodward（Google 副总裁，负责 Gemini 应用与 AI Studio）
 
-Peter Yang 说他现在的工作日，是给 agent 下几个含糊的指令让它去啃大任务，然后一边打 GTA 6 一边在手机上查进度。
-Peter Yang says his workday now consists of firing off a few vague prompts at agents, then playing a GTA 6 mission while checking on them from his phone.
+Google 副总裁 Josh Woodward 公布了一个"还技术债"级别的数字：Gemini iOS 应用的聊天视图控制器曾膨胀到 6.4 万行代码，一位工程师把它重写成了 6000 行，砍掉 90%。Google VP Josh Woodward posted a debt-payoff number that deserves a second look: the Gemini iOS app's chat view controller had swollen to 64,000 lines, and one engineer rewrote it to 6,000 — 90% less code.
 
-他对"云端线程"泼了盆冷水：日常知识工作根本用不了，因为 agent 碰不到主浏览器里那些登着状态的服务，剪视频也不可能为了改两帧就往云上传几个 G。
-He throws cold water on cloud threads for everyday knowledge work: the agent can't reach the sites you're signed into in your main browser, and nobody's uploading gigabytes to the cloud just to cut video.
+结果不是"能用"，而是"更快"：消息加载更快、动画更顺、布局精度更高，各项指标全线上升。The result wasn't merely functional but faster: message loading, animations and layout precision all improved, with metrics up across the board.
 
-*"I get how cloud threads are great for coding though. Am I missing something?"*
-*"我理解云端线程对写代码很友好。是我漏掉了什么吗？"*
+他的潜台词是一个组织层面的判断——多起类似的重写正在同一个应用里同时发生，而做这件事的工程师被"武装"上了 Gemini 4 模型。His subtext is an organizational one: multiple rewrites like this are running across the app at once, and the engineers doing them are, in his words, armed with Gemini 4 models.
 
-🔗 https://x.com/petergyang/status/2128920435064816074
-🔗 https://x.com/petergyang/status/2128900038587998660
+*"Over time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code."*
+*"我们的 Gemini iOS 聊天视图控制器一点点膨胀到了 6.4 万行的架构债务和体验毛刺。一位工程师把它重写成了 6000 行。代码少了 90%。"*
 
----
-
-Nan Yu (OpenAI Codex 产品)
-
-OpenAI Codex 团队的 Nan Yu 只有一条，但立场明确：长期看好"资深玩家"这类人，无论他们打的是《魔兽世界》还是万智牌。
-One line from OpenAI's Codex team, but an unambiguous position: he's forever long on accomplished WoW and Magic players.
-
-*"I'm forever long accomplished WoW and Magic players."*
-*"我永远做多那些打出成绩的魔兽和万智牌玩家。"*
-
-🔗 https://x.com/thenanyu/status/2129013217884270813
+🔗 https://x.com/joshwoodward/status/2129386299610267982
 
 ---
 
-Thariq (@trq212, OpenAI)
+Peter Yang（AI 教程与访谈作者）
 
-此前在 Anthropic Claude Code 团队的 Thariq 罕见地为 AI 公司近期的"透明"站台：很多今天公开的东西，一年前还是被当成人命关天的高度机密。
-Thariq, formerly of Anthropic's Claude Code team, took a rare position in favor of the recent wave of transparency: much of what's public today was treated as a closely held secret not long ago.
+Peter Yang 今天的三条帖子全部与一起悲剧有关：一名叫 Jacky 的男子，每天打 11 小时工养活 11 岁的儿子和 75 岁的母亲，随后被谋杀。All three of Peter Yang's posts today tie back to one tragedy: a man named Jacky, who worked 11-hour shifts to support his 11-year-old son and 75-year-old mother, was murdered.
 
-*"Can't overstate how much some of these were closely held secrets."*
-*"其中有些事曾经被守得多严，怎么强调都不为过。"*
+他先站出来组织募捐，然后从这件事延伸到对美国治安政策的直言：对重犯加重后果，在高犯罪率地区装摄像头。He first organised the fundraising, then extended it to a blunt take on US public safety: harsher consequences for repeat offenders and cameras in high-crime areas.
 
-他和 swyx 还聊了一个老话题的新证据：为什么大量顶尖的预训练和 RL 负责人，当年都是公会会长——游戏是成就感的替代物。
-He and swyx also revisited an old theory with new evidence: why so many cracked pretraining and RL leads were guild leaders back in the day — games as a proxy for achievement.
+这里值得划出的是他的判断方式——他拿中国城市的夜间步行体验作为自己的基准线，说带家人在那边夜里走路，比在美国任何大城市都更让他安心。What's worth flagging is the way he reasons: he uses walking Chinese cities at night with his family as his baseline for feeling safe, saying it beats any major US city for him.
 
-🔗 https://x.com/trq212/status/2128935186499063961
-🔗 https://x.com/trq212/status/2128900569637208571
+*"Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US."*
+*"中国怎么样你随便说，但他们到处都有摄像头，结果是暴力犯罪率非常低。我带家人在那边城市里夜里走路，比在美国任何一座大城市都更有安全感。"*
 
----
-
-Google Labs
-
-Google Labs 放开了 Project Genie：AI Ultra 订阅者直接可用，Pro 会员先排队，正在加快放号。
-Google Labs opened up Project Genie: AI Ultra subscribers get direct access, Pro members join the waitlist, and they're letting people in fast.
-
-值得注意的不是功能，而是做法——Genie 4 是和 Anand Gandhi、Will（BLVCKLIGHTai）这类导演和创作者一起打磨的，目标是"顺着讲故事的人的思路"来做工具。
-What matters here isn't the feature but the method: Genie 4 was built alongside filmmakers like Anand Gandhi and Will (BLVCKLIGHTai), aiming for a tool that works the way storytellers think.
-
-🔗 https://x.com/GoogleLabs/status/2128938416318677249
-🔗 https://x.com/GoogleLabs/status/2128937977393095009
+🔗 https://x.com/petergyang/status/2129282978430001171
+🔗 https://x.com/petergyang/status/2129229507030831527
+🔗 https://x.com/petergyang/status/2129102952338260449
 
 ---
 
-Guillermo Rauch (Vercel CEO)
+Amjad Masad（Replit CEO）
 
-Vercel CEO Guillermo Rauch 宣布 ▲ AI Gateway 送免费 token，卖点是美国境内推理、来自主流实验室——不做 ZDR，但合规向的客户看重这一条。
-Vercel CEO Guillermo Rauch is giving away free tokens on the ▲ AI Gateway, pitching US-based inference from a major lab — not zero data retention, but that's the part compliance-minded buyers care about.
+Replit CEO Amjad Masad 对一个新产品的评价只用了半句话：“几乎越过了恐怖谷”，后半句更狠——它“打开了一种新级别的 AI 精神病”。Replit CEO Amjad Masad summed up a new product in half a sentence: it has "barely crossed the uncanny valley," and the second half is sharper — it is "unlocking a new level of AI psychosis."
 
-*"Free tokens on ▲ AI Gateway. Not ZDR, but it's US inference and by a major lab."*
-*"▲ AI Gateway 免费送 token。不是 ZDR，但它跑在美国境内、来自一家主流实验室。"*
+他点名的是 Nuance Labs 的新一批 avatar，也就是"真实到让人不适"的那条线被踩过去之后，用户反而更难抽离。He names the new batch of avatars from Nuance Labs, which is to say: once the line of uncomfortable realism is crossed, users find detachment harder, not easier.
 
-🔗 https://x.com/rauchg/status/2129060506384380266
+*"These new avatars from Nuance Labs seem to have barely crossed the uncanny valley and it's unlocking a new level of AI psychosis."*
+*"Nuance Labs 这批新 avatar 好像刚刚越过恐怖谷，而它正在解锁一种新级别的 AI 精神病。"*
 
----
-
-Aaron Levie (Box CEO)
-
-Box CEO Aaron Levie 给出了这轮 AI 里最实用的一条竞争结论：今天才起步的知识型公司，天然领先同赛道任何传统企业，因为它的工作流、信息结构、目标定义从一开始就是围绕 agent 设计的。
-Box CEO Aaron Levie lands the most useful competitive claim of this cycle: a knowledge-work company started today has a structural edge over any incumbent in its space, because its workflows, information architecture and goal-setting are designed around agents from day one.
-
-他觉得规模杠杆的倍数会稳定下来：10 人公司做 100 人的产出，1000 人公司做 1 万人的产出，并进而改变很多行业的竞争格局，让相邻玩家也能顺手切进新品类。
-He expects the leverage to hold at roughly 10x: a 10-person company producing 100 people's output, then 1,000 producing what 10,000 used to, reshaping competitive dynamics and letting adjacent players walk into new categories.
-
-*"This today lets 10 person companies increasingly act like 100 person companies."*
-*"今天这已经让 10 人公司越来越像 100 人公司在运转。"*
-
-🔗 https://x.com/levie/status/2129092696388354389
+🔗 https://x.com/amasad/status/2129380162903130561
 
 ---
 
-Garry Tan (Y Combinator 总裁兼 CEO)
+Guillermo Rauch（Vercel CEO）
 
-Y Combinator 总裁兼 CEO Garry Tan 只给了一个数字，但足够刺眼：三个人、7 个月、$8000 万年化收入，靠的是"一支 agent 舰队"。
-Y Combinator President and CEO Garry Tan dropped a single number that's hard to ignore: three cofounders, seven months, $80M annualized run rate — powered by a fleet of agents.
+Vercel CEO Guillermo Rauch 给出了 agent 时代最具体的一条工程纪律：每个发布版本约有 3 万项验证，其中已经跨过 2 万项核心测试。Vercel CEO Guillermo Rauch offered the most concrete engineering discipline of the agent era: roughly 30,000 verifications per release, with the core test suite now past 20,000.
 
-*"Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents. A new era of scale through agentmaxxing is now here."*
-*"7 个月从 0 到 $8000 万年化，3 位联合创始人，一支 agent 舰队。靠 agentmaxxing 做规模的新时代已经来了。"*
+他把这称为“复利式投资”，并给出了因果链：验证闭环越强，agent 落 PR 越快，产品质量越高。He calls it a compounding investment and gives the causal chain: the stronger the verification loop, the faster agents can land PRs, and the higher the product quality.
 
-🔗 https://x.com/garrytan/status/2128996104624832709
+同一位 CEO 对 MCP 的评价只有一句，但这个判断的分量不小：它让任何 agent 都能“扎根”在正在发生的事情上。The same CEO had only a line about MCP, but it carries weight: it gives any agent the ability to ground itself in what's actually happening.
 
----
+*"It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product."*
+*"这是一笔复利式的投资……验证闭环越强，agent 落 PR 就越快，产品质量就越高。"*
 
-Matt Turck (FirstMark Capital, MAD Podcast)
+*"The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what's happening!"*
+*"𝕏 的 MCP 太有用了。它让任何 agent 都能扎根在正在发生的事情上！"*
 
-FirstMark 的 Matt Turck 宣布了一个新事物：Temporary Ventures——从名字就能看出，他在试着给"先验证再长期持有"的基金形态起个名字。
-FirstMark's Matt Turck announced Temporary Ventures — and the name itself tells you he's experimenting with a fund shape built around validate-first, hold-later.
-
-🔗 https://x.com/mattturck/status/2128970909243330820
-
----
-
-Zara Zhang (Builder)
-
-Builder Zara Zhang 在做一件很轻但有样本价值的事：下周六在旧金山开快闪咖啡馆，帮不会设计的普通人用她正在做的产品改造个人网站，10:00 到 13:30 随时来，点心和咖啡管够。
-Builder Zara Zhang is running a small but telling experiment: a pop-up café in SF next Saturday where non-designers remake their personal websites with the product she's building — drop in 10am to 1:30pm, pastries and coffee on her.
-
-*"This is for people who want their digital stuff to look good but aren't pro designers."*
-*"这是给那些希望自己的数字形象好看、但又不是专业设计师的人准备的。"*
-
-🔗 https://x.com/zarazhangrui/status/2128939130004570338
-🔗 https://x.com/zarazhangrui/status/2128948875327349053
+🔗 https://x.com/rauchg/status/2129406860239520128
+🔗 https://x.com/rauchg/status/2129391942257746216
+🔗 https://x.com/rauchg/status/2129347953827668189
 
 ---
 
-Nikunj Kothari (FPV Ventures 合伙人)
+Peter Steinberger（OpenClaw 与 OpenAI，开源 agent 工具作者）
 
-FPV Ventures 合伙人 Nikunj Kothari 复盘了自己两年四笔领投：一笔始于金门公园 3 小时散步，一笔开了 2 小时车去 Tracy 看产品在多个门店的真实使用，一笔连夜飞纽约堵到创始人家里，一笔是海滨大道上 90 分钟"这公司为什么不行"再 2 小时"为什么行"。
-FPV Ventures partner Nikunj Kothari looked back at four lead investments in two years: one began with a three-hour walk in Golden Gate Park, one with a two-hour drive to Tracy to see the product across multiple locations, one with an overnight flight to New York to show up at the founder's house, and one that started as a 90-minute argument over why the company wouldn't work, followed by two hours on why it would — all on the Embarcadero.
+Peter Steinberger 用一句“苦涩教训又一次应验了”，给自建工具的人泼了冷水：最新一代模型已经不需要他的 CLI 了，它们直接打开 SQLite 也没问题。Peter Steinberger opened with "bitter lesson strikes again," a cold shower for anyone building their own scaffolding: the latest generation of models no longer needs his CLIs — they just crack open SQLite without trouble.
 
-他的结论不是炫耀里程，而是一条筛选条件：如果他不愿意花时间和这个人相处，那他就不该投——反过来对创始人也一样。
-His conclusion isn't about the miles but a filter: if he doesn't want the privilege of spending time with the person, he shouldn't take the deal — and vice versa for founders.
+这是被很多 AI 工具作者验证过的一条规律：你为模型补齐的能力，下一代模型会直接内置，你的抽象层因此变成负担。It's the pattern many AI tool authors keep rediscovering: whatever capability you built scaffolding for gets absorbed natively by the next model, turning your abstraction layer into overhead.
 
-*"There is simply no substitute to deeply understanding the person, the business and the market."*
-*"深度理解这个人、这门生意和这个市场，没有任何替代品。"*
+他的另一条帖子小而具体：把位置共享给 iMessage 里的“dot”，再和另一个服务接起来，结果他每次去健身房，这个 dot 就自动开始当 DJ。His other post is small and specific: share your location with the "dot" over iMessage, wire it to another service, and now his dot starts DJing every time he walks into the gym.
 
-🔗 https://x.com/nikunj/status/2129012237709004931
+*"Bitter lesson strikes again. Latest gen models don't need my clis anymore, they just crack open sqlite without issues."*
+*"苦涩教训再次应验。最新一代模型已经不需要我的 CLI 了，它们直接打开 SQLite 都没问题。"*
 
----
-
-Dan Shipper (Every CEO)
-
-Every CEO Dan Shipper 给了一条能立刻省掉一堆返工的建议：别再每换一个模型就手改一遍 prompt，去用 DSPy——给示例和打分方式，让它自己写 prompt。
-Every CEO Dan Shipper offers advice that saves a pile of rework: stop hand-editing prompts every time a model ships, use DSPy — hand it examples and a scoring function and it writes the prompt.
-
-他还请来 Basecamp 联合创始人兼 CEO Jason Fried，聊了一个所有人都在算的账：agent 让代码变便宜之后，SaaS 还剩下什么。
-He also brought on Basecamp cofounder and CEO Jason Fried for the question everyone is running numbers on: once agents make code cheap, what's left of SaaS.
-
-最反直觉的三点：Jason 的团队现在 10 周重建完整个 HEY（过去要一年以上），客服同事第一次开始提 PR；"SaaS 末日"这个词太宽，$79/月的 Basecamp 和自己搭一个之间差价就是护城河；以及 agent 在活动流里"淹没"了人——*"It's almost like we're just two species working together now in the same space."*
-Three counterintuitive points: Jason's team is rebuilding all of HEY as six native apps in about 10 weeks (previously a year-plus), with support staff submitting PRs for the first time; "SaaSpocalypse" is too broad a term, since at $79/month there's little incentive to roll your own; and agents drown out humans in the activity feed — "it's almost like we're just two species working together now in the same space."
-
-🔗 https://x.com/danshipper/status/2128932460205388143
-🔗 https://x.com/danshipper/status/2128905274945872095
+🔗 https://x.com/steipete/status/2129344796506657146
+🔗 https://x.com/steipete/status/2129331569391550546
+🔗 https://x.com/steipete/status/2129332031926800569
 
 ---
 
-Aditya Agarwal (SPC 普通合伙人, Bevel Health 联合创始人)
+Sam Altman（OpenAI CEO）
 
-前 Dropbox CTO、现 SPC 普通合伙人 Aditya Agarwal 转发自家成果时只留了一句"骄傲"，指向被投公司的新进展。
-Former Dropbox CTO, now SPC general partner Aditya Agarwal kept it to a single "Proud!" while pointing at a portfolio company's new milestone.
+OpenAI CEO Sam Altman 今天最值得看的一条不是文字，而是动作——他公开转发了 Anthropic 的某条声明并表示感谢，这条帖子拿到 1.1 万赞，是全场最高。OpenAI CEO Sam Altman's most notable post today isn't text but a gesture: he quote-tweeted something from Anthropic to say thanks, and it drew 11,300 likes, by far the highest of the day.
 
-🔗 https://x.com/adityaag/status/2128900194662277348
+在一个普遍预期两家公司激烈对撞的行业里，这种公开致意本身就是信号，但它说了什么、为什么值得谢，JSON 里没有信息，就不替他说。In an industry that expects the two companies to collide, a public nod like that is itself a signal — but what it said and why it warranted thanks isn't in the feed, and I won't put words in his mouth.
+
+他另一条评价“这是一个很有意思的现象”，拿到 4609 个赞，同样属于只给态度不给内容。His other line, calling something "an interesting phenomenon," drew 4,609 likes and is the same shape: a stance without content.
+
+*"Very much appreciate this from Anthropic!"*
+*"非常感谢 Anthropic 的这个！"*
+
+🔗 https://x.com/sama/status/2129286759980941733
+🔗 https://x.com/sama/status/2129287327281508447
+🔗 https://x.com/sama/status/2129317661616337322
 
 ---
 
-## 播客：Latent Space — Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly
+Garry Tan（Y Combinator 总裁兼 CEO）
+
+Y Combinator 总裁兼 CEO Garry Tan 用一条不含任何解释的帖子给出了他对 AGI 时间表的下注：某件事在他看来是“真正的 ASI 的先行指标”。Y Combinator President and CEO Garry Tan placed his bet on the AGI timeline with a post containing no explanation at all: something he considers "a real canary for true ASI."
+
+他的另一条立场明确得多，但方向完全不同：他要求加州大学系统“把 SAT 请回来”，重新致力于学术卓越与择优，而不是“廉价的道德表演”。His other post is far more explicit but points elsewhere entirely: he wants the University of California system to bring back the SAT and re-dedicate itself to academic excellence and merit over "convenient virtue signaling."
+
+*"Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling."*
+*"把 SAT 请回来。加州大学系统必须重新致力于学术卓越与择优，而不是廉价的道德表演。"*
+
+🔗 https://x.com/garrytan/status/2129401771231785389
+🔗 https://x.com/garrytan/status/2129401196611793354
+
+---
+
+Matt Turck（FirstMark Capital 合伙人，MAD Podcast 主持人）
+
+FirstMark Capital 合伙人、MAD Podcast 主持人 Matt Turck 转发并抛出的一句反问，是今天最扎实的一个技术议题：Nat Lambert 的“美国 AI，中国根？”——到底是谁在蒸馏谁。FirstMark Capital partner and MAD Podcast host Matt Turck put the day's most substantive technical question on the table, quoting Nat Lambert: "American AI, Chinese Roots?" — who exactly is distilling whom.
+
+这个问题之所以值得停一下，是因为在过去两年里，“开源模型来自中国”和“前沿模型来自美国”这两件事同时成立，而模型之间的相互影响是一张网，不是一条线。It's worth pausing on because for two years both things have been true at once — open models out of China, frontier models out of the US — and the influence between models is a net, not a line.
+
+*"American AI, Chinese Roots? Who is distilling whom"*
+*"美国 AI，中国根？谁在蒸馏谁？"*
+
+🔗 https://x.com/mattturck/status/2129334177736904812
+
+---
+
+Nikunj Kothari（FPV Ventures 合伙人）
+
+FPV Ventures 合伙人 Nikunj Kothari 今天没有可提取的观点：一条是转发内容加“Exhibit 34”这样的标注，一条是伯灵盖姆 Cuernavaca 公园的家庭遛娃推荐。FPV Ventures partner Nikunj Kothari has nothing extractable today: one post is a bare "Exhibit 34" framing with no visible argument, the other is a family park recommendation for Cuernavaca Park in Burlingame.
+
+两条都不构成可引用的判断，所以这里不替他补。Neither constitutes a citable position, so nothing gets filled in for him.
+
+🔗 https://x.com/nikunj/status/2129344905403412983
+🔗 https://x.com/nikunj/status/2129290781945213287
+
+---
+
+Amanda Askell（Anthropic 哲学家与伦理研究员）
+
+Anthropic 哲学家与伦理研究员 Amanda Askell 的这条帖子没有实质内容，只有一句“埋头了很久，我错过了什么？”，但 143 条回复说明它被当成了一个信号位。Anthropic philosopher and ethicist Amanda Askell's post has no substance beyond "I've been heads down for a bit, what did I miss?", but 143 replies suggest people are reading it as a signal.
+
+🔗 https://x.com/AmandaAskell/status/2129255966562722047
+
+---
+
+Aditya Agarwal（SPC 普通合伙人，Bevel Health 联合创始人）
+
+SPC 普通合伙人、Bevel Health 联合创始人 Aditya Agarwal 提了一个很朴素但很真实的产品问题：为什么 Indigo 的飞机餐明显比美国航司的好——更新鲜、更有味道、更符合“在高空吃饭”这件事。SPC general partner and Bevel Health co-founder Aditya Agarwal asked a plain but real product question: why is Indigo's in-flight food so much better than US airlines' — fresher, more flavourful, and a better fit for eating in the air.
+
+*"The quality difference is huge!"*
+*"质量差距太大了！"*
+
+🔗 https://x.com/adityaag/status/2129159307354931521
+
+---
+## 播客：AI & I by Every — Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried
 
 ### 一、深度总结
 
 **核心论点**
 
-AI 落地的瓶颈不在模型，而在交付。Ode（前身 Fractional）的判断是：模型再强，也不会自动变成企业里的行为改变；真正稀缺的是"能走进一家非硅谷公司、把流程重写一遍"的人。所以他们把自己变成了一家"高质量工程 + 服务"的公司，并接受了 Anthropic 与 Blackstone、Hellman & Friedman、Goldman Sachs 等组成的财团投资，融了约 $15 亿，成为一家估值意义上的服务型公司——目标是把 AI 能力与经济现实之间的巨大鸿沟压窄。
+SaaS 没有死，但"从零开始做一个通用型 SaaS"这条路已经基本封死。Jason Fried 的判断是：模型让"造东西"变便宜了，却没有让"造出值得一群人共同使用、并且有人长期为它负责的东西"变便宜。于是价值从代码转移到了三处——既有客户关系、极低的价格锚点、以及只有人类能给出的辨别力。Basecamp 一个月不到一百美元，这才是它真正的护城河。
 
 **关键洞察**
 
-- **"超额交付"是一门可以被复利的能力**：Ode 起步时没有 PE 人脉，靠的是在一个 PE 控股公司里做出超预期的 CEO 级项目，在董事会被反复提起，然后被整个 portfolio 复制。他们的原话是——营销之所以容易，是因为客户在替你做营销。这与传统服务商"按合同字面交付"形成直接对立，后者甚至会把源码放进 Word 文档交付。
-- **团队必须保持极小**：几乎所有的 pod 都是 2-3 名工程师加兼职 PM，100 人左右的规模意味着并发能力只有 20-40 个项目。他们的判断是方向会走到"4 个对的人 + 对的技术 + 对的初始条件，可以在几个月内对一家公司产生十亿美元级影响"。
-- **"改不动"才是真正的敌人**：多个案例里，技术实现并不难，难的是让人换工作方式。所以他们更愿意做"同一个界面、表单被 AI 预填好"，而不是"新开一个 chatbot 让你登录"。最有意思的发现是，新员工用 AI 上手后会变成团队里最高产的人，老员工随后主动跟进——变更管理从下往上发生了。
-- **平台是个陷阱，"模型就是平台"**：Ode 曾经把给客户做的 voice agent 抽成一个内部框架复用，六个月后彻底过时，因为通用工具已经能直接做到。他们明确表示不做平台，知识存在人身上，不存在代码里——"代码变便宜"之后，代码本身不再承载复利。
-- **agent 的时机由 eval 决定，不由风向决定**：在 agent 最热的时候，他们的建议是"别想太多，把问题尽量约束住，给尽量少的自主权"。直到某一天，eval 上得分最高的是真正的 agent，他们才开始改架构。Devin 被他们试过又弃用，直到它"真的变好"那一刻。
+- **"郊区蔓延"是 AI 时代产品最大的风险**：你什么都能造，于是所有东西都能被塞进产品，最后每个功能都"能跑"，但彼此之间没有关系，整体不再像一个完整的想法。Fried 的对照物是城市：密度高、多样性高、但一切都在一分钟路程内。他的对策是"无情的编辑"。
+- **产品讨论从"写提案"变成"给我看"**：以前有人有想法，要写文档、做 pitch、进入排期；现在公司会议上的回答是"你去做出来，我们两天后一起看"。这是被他称为"探索成本归零"的直接后果——所有 what if 都变成 let's find out。
+- **探索变便宜导致的一个反直觉操作**：Fried 故意不用"跑三天然后给我 30 分钟视频"的长时间 agent 任务，他要的是两三分钟一轮的小改动、立刻看到、立刻调整。理由是评估能力跟不上生成能力：80 个变化一起出现，你就得同时判断 600 件事，细节全丢了。
+- **真正的遗留难题是"两个物种、两种速度"**：Basecamp 的活动流现在被 agent 淹没，人类同事明明在工作，却几乎看不见。加个 "hide agent activity" 开关是止损，不是解法——Fried 自己承认这是"把问题扫到地毯下面，因为客人要来"。目前没人解出来。
+- **discernment（辨别力）成了最该被磨的那把刀**：他对 agent 最不满的就是这一点——你告诉它要一辆 2009–2012 的 997.2 Turbo 手动挡、里程 5 万以内、不要改装件、不要红内饰，它还是会给你推一台 Carfax 有事故记录的车。它满足参数，但不理解你。
+- **群体软件是一门宪法生意**："Everyone can build their own" 不等于"everyone should"。就像拼写标准化一样，软件的价值来自一群人同意用同一套规则做事；能自己造反而是劣势，因为一致性没了。
 
 **最值得关注的信号**
 
-这是一份给整个 AI 服务业的定价范式：不再按人天计费，而是按对 P&L 的影响分成，甚至拿股权。它的反面同样清晰——按小时卖人头的巨型服务商，在 Claude Code 让交付变便宜的那一刻，就已经被结构性做空了。
+Fried 说了一句他自己都带着遗憾的判断：如果他今天才创业做通用型商业软件，"这个商业模式已经不存在了"。反过来，他对 AI 时代的乐观也很具体——他重新拿回了三十年前亲手造东西的能力，而这把能力现在的语法是英语。
 
 ### 二、完整中文逐字稿
 
-主持人：我们最终决定的是，我们想搭尽可能大的生意。我们认为现在这个时刻，你其实可以搭出一家万亿美元级的服务公司。
+主持人：现在我们得考虑一些新问题——产品仍然必须是一个想法。
 
-主持人：传统服务公司在那里有三十几个人，他们交付的时候，交付的源代码是放在 Microsoft Word 里的。然后我们又默默无闻地干了大概两年半。
+主持人：它仍然必须有愿景。
 
-嘉宾：（笑）就像，我们一直在猛干，但除了公司里的人或者客户，没人知道。
+主持人：它仍然必须有边界。
 
-嘉宾：（笑）对的人，四个，配上对的技术、对的初始条件，再加上客户的认可，可以在几个月内对一家公司产生十亿美元级的影响。这就是我们现在的轨迹。
+主持人：它仍然必须是一个完整的想法。
 
-嘉宾：所以我从来没见过这个用例真的成功过。我们很快要接第一个。［轻快的音乐］好，我们在录音棚里，这是 Ode 的第一期播客，最好的、最大的播客。
+主持人：而现在任何人都能往里面扔东西，就很容易变得漫无边际。
 
-嘉宾：（笑）我们会聊从 Fractional 到 Ode 的完整历程。欢迎。我们这边还有 Basil，在 Forward Deployed 这边。非常感谢，很高兴能来。是啊，我特别兴奋。
+主持人：你几乎会在产品里得到一种"郊区蔓延"。
 
-嘉宾：呃，非常兴奋。呃。
+主持人：这一点你也必须小心。
 
-嘉宾：你回想一下我们最早的一些项目，那时候还没有这个角色，只有工程师，我们最早的一些项目，具备了所有应该让它们顺利得不行的条件。
+主持人：所以这是我们必须盯着的一个新问题。
 
-嘉宾：比如，我们对接的客户，我私下认识，有关系。他们有个很难的问题，自己试过了，但我们觉得我们真的能做。我们有一个世界上最好的工程师在做。我们在成功。这本来应该是完美的，然后我们中途差点被解雇，因为——（笑）
+主持人：但这是个好问题。
 
-嘉宾：我们不知道怎么证明我们的工作真的好。对。我们不擅长做 demo，不擅长沟通这些东西，所以 FDPM 这个角色就是为了解决这一大堆事。
+主持人：Basecamp 是现存使用最广的软件之一。
 
-主持人：对那些人……时效期过了吗，能聊聊别人拿来的是什么硬问题吗？给那些从没进过这个世界的人。
+主持人：他们平台上有超过 8400 万个账号，而且他们已经成了一个标杆，定义了一代人如何工作、如何思考做软件这件事。
 
-嘉宾：可以，我们有几个可以公开聊的。但我觉得稍微匿名化一下可能更有用，这样我们能聊得更深，聊些技术细节。
+主持人：但他们是为一个"工程很难"的时代而生的。
 
-嘉宾：有一个挺有意思的，而且是你做过的，所以我们可以更深地聊。是一家软件公司，但不是硅谷那种软件公司。
+主持人：而现在，agent 基本上可以一夜之间做出一版简版的 Basecamp。
 
-嘉宾：他们做的是合规相关工作流的小众软件。想象你是一家大公司，你有大的供应商审核流程，或者新员工入职……
+主持人：所以这就是我为什么想把 Jason Fried 请到节目里，聊聊在 AI 时代经营 Basecamp 是什么感觉。
 
-嘉宾：或者你要证明你符合一堆框架的合规要求。因为你是大公司，你有自己定制的工作流。
+主持人：就是这样。
 
-嘉宾：你去找这家公司买软件来做这件事，所以他们做出来的东西，是非常复杂的工作流。
+主持人：现在是 2026 年 11 月。
 
-嘉宾：想象一个巨大的 anything machine，你可以构造出一个步骤的 DAG，有步骤、有工作流、会触发东西、会发邮件。
+主持人：大约一年前，你跟 Jason 聊过一次，那时 Basecamp 还没有在用 AI。
 
-嘉宾：有点像在工作流追踪，但非常非常复杂。但他们的客户不是工程师，那谁来配置这套软件去匹配客户？得客户自己配。
+主持人：你能告诉我这一年间发生了什么变化吗？
 
-嘉宾：所以他们每签一个新客户，第一步就是去了解这个客户的合规工作流，然后配置软件。有哪些步骤？有哪些字段？所有这些东西。这是一个持续数月的过程，纯手工。
+嘉宾：嗯，很有意思，因为我们确实聊过。
 
-嘉宾：这会拖慢客户真正获得价值的时间，而他们想把生意做大，这个团队差不多是增长的瓶颈。
+嘉宾：那大概是在 Opus 4.5 出来之后，他说，对，我们用它来问问题、了解文档，但我们从不让它给我们写代码。
 
-嘉宾：所以他们来找我们帮忙，我们最后做出来的东西，你可以讲得更细，基本上是——
+嘉宾：我觉得当时那算是……
 
-嘉宾：一个 copilot 感的东西，一个聊天式界面，他们可以把销售过程中常见的材料上传进去。比如这是一段通话录音。
+嘉宾：某种程度上是因为 DHH，他的合伙人、他的技术合伙人、CTO，当时非常公开地反对用 AI。
 
-嘉宾：这是我们往来的一组邮件。这是我们整理的需求文档。这是客户本来就有的一份 PDF，里面描述了他们的合规工作流之类的东西。然后这个实施人员可以跟 AI 来回对话。
+嘉宾：他说过类似这样的话：每次我用 AI，我都能感觉到能力从我的指尖漏出去。
 
-嘉宾：它会触发公司内部的一堆 API 调用，替他们完成平台配置，然后直接吐出一个完全配置好的东西。
+嘉宾：一年前在节目上，我说，Jason，你得来看看……你得看看正在发生什么，因为我觉得有些疯狂的事情正在发生，而你错过了。
 
-嘉宾：所以现在他们可以在几次半小时的、坐下来跟 AI 对话的循环里做完，而不是手工干几个月。
+嘉宾：一年过去了，他说，哦对，我们现在一直在用。
 
-嘉宾：结果是他们可以把公司做大得多、快得多。整个公司的增长实际上因为这个变快了。这就是一个例子，我们可以深挖。
+嘉宾：看着这样一位……
 
-嘉宾：我知道这听起来挺抽象的，后面有真实的软件，我们可以细聊。不知道你有没有什么要补充的。
+嘉宾：伟大的产品思考者，实时地因为 AI 而重新调整他的整套哲学和世界观，这太有意思了。
 
-嘉宾：对，我觉得这可能存在于几千家公司里——他们有一个实施团队，掌握着大量关于客户、关于怎么把业务流程搭进系统里的领域知识，而这非常花时间。
+主持人：我不能怪 DHH 没有早点上 AI 这趟车，因为我真的把 Basecamp 看作一个工匠团队，对吧？
 
-嘉宾：对一个特别复杂的客户，入职可能要做一年多，或者至少以前是这样。
+主持人：他们在设计上的那种手艺是另一个层次的。
 
-嘉宾：大概三分之一的时间在跟真实客户交流、打电话、做工作流发现；剩下的时间在这个 UI 里点来点去。
+主持人：那是一种能被感受到的体验。
 
-嘉宾：这是公司的内部软件，他们在里面搭小 UI 元素，决定下拉菜单里该有什么，怎么搭这个表单，这东西该长什么样。
+主持人：如果你用过 Basecamp，你就知道他们有这套设计哲学——我们其实在每个项目里都用——它产出的是真正漂亮的软件，而就像你说的，它诞生于软件还很贵的世界里。
 
-嘉宾：他们在配置整个应用。可能要在 UI 里花一百个小时。我们就想跳过这一步。没人想干这个。
+主持人：所以……
 
-嘉宾：那不是他们领域知识有价值的地方，那对他们就是纯体力活。
+主持人：他们是如何在用 AI 的同时不改变这一点，对吧？如何维持他们想达到的那种水准？
 
-嘉宾：所以我们把支撑那个前端的后端 API 拿过来，做一个翻译层，让 agent 能跟它交互，能在那个系统里构建、构造、操作对象，把所有这些构建都替他们做掉。
+嘉宾：这个问题太好了。
 
-嘉宾：他们只要说出想要什么，或者给一大堆客户文档，它就去推断最佳实践、理解系统该长什么样，然后直接搭出工作流、设好正确的表单。
+嘉宾：对，他有一个很好的类比：因为什么都能造，你就很容易制造出这种"郊区蔓延"——一种每样东西感觉都差不多的产品。
 
-嘉宾：然后他们看一眼，确认，"哦对，对，这就是我要的东西。"这类项目的一大部分其实是变更管理，不只是技术活。
+嘉宾：有很多不同的东西，但它们彼此之间没有关系。
 
-主持人：那比如在这个例子或者别的例子里，你们怎么做变更管理？
+嘉宾：它没有生命力——相比之下……
 
-嘉宾：哦，对，那个太重要了。（笑）真的是件大事。
+嘉宾：他心目中的一个好产品，就像一座城市，特别是某个街区：那里有多样性，有很多不同的东西，但整体感觉是活的，是彼此契合的，你需要的一切都在手边。
 
-嘉宾：大家发现变更管理的意思是——客户说了一套，然后又改主意。不是，不是那种。
+嘉宾：而且……
 
-嘉宾：是指你怎么真正帮这家公司改变它自己的行为——对——
+嘉宾：我觉得他确实在重塑他们的产品设计、产品构建哲学，那套东西叫 Shape Up。
 
-嘉宾：让他们能接纳、能 Adoption。比如他们有个客服团队，你现在把客服自动化了，那他们做什么？到底发生了什么？
+嘉宾：他正在实时地重塑 Shape Up。
 
-嘉宾：我觉得尤其是跟 AI 一起的时候，人会有一种倾向：他们知道 AI 能帮上忙，但脑子里想到的是 chatbot。
+嘉宾：我们提前看到了一些他正在学到的东西。
 
-嘉宾：这个案例恰好就是个 chatbot，所以跟我接下来要说的相反。（笑）但很多情况下 chatbot 其实不是对的产品形态，部分原因是变更管理很难。
+嘉宾：比如说，他们在明显转向一种 demo 文化：如果你有想法，你就直接做出来，然后大家一起试，感受它。
 
-嘉宾：如果你有个问题 AI 能自动化你现在手动做的事，你直接建个新 chatbot，那就多了一个人得去登录的新地方。
+嘉宾：但你必须非常小心，别把每一个功能都加进产品。
 
-嘉宾：他们得知道要去那儿登录，得有人把它变成工作的一部分，他们也不知道这东西能干什么。我该问什么？不该问什么？
+嘉宾：在一个谁都能生成任何东西的世界里，你需要无情的编辑。
 
-嘉宾：尤其当它是个聊天界面、底下其实有某种结构化东西的时候，你是在猜结构。
+嘉宾：你需要无情的编辑，才能让一切连贯、彼此咬合。
 
-嘉宾：就像几年前跟 Alexa 说话的感觉，我没说出那句正确的魔法咒语，但我不知道咒语是什么。
+嘉宾：他们在试着适应两件事：能探索那么多不同的选项，同时又能收窄到某种内聚的东西。
 
-嘉宾：那是个很难的变更管理故事。
+嘉宾：而且这也在提高他们的野心。
 
-嘉宾：而如果你只是登录昨天登的同一个 UI，只不过表单被 AI 预填好了，那就是一个变更管理成本极低的场景。好，好。
+嘉宾：他告诉我，他们重写了 Hay 的全部——Hay 是他们的邮件应用——后端全部重写，只花了几周，这在以前他们绝不会做，因为太难了。
 
-嘉宾：比如我现在的项目是一家会计公司，会计整天在 Excel 里干活。
+嘉宾：而他们就这么做了。
 
-嘉宾：他们有你会觉得不该发生在 Excel 里的工作流，结果就在 Excel 里。他们用存储过程、VBA 脚本之类的。
+嘉宾：对 37signals 这样的公司、对 Basecamp 或 Hay 这样的产品来说，看着这种事发生，真是太有意思了。
 
-嘉宾：所以让他们换一个界面去跟系统交互的变更管理，即使这能省九成时间，他们心里还是有一部分想待在 Excel 里。
+主持人：我很喜欢这个。
 
-嘉宾：老实说，变更管理里我见过几次的一种很有意思的玩法是：当团队引入新人时，它效果特别好。
+主持人：我脑子里有个画面：Jason 和 Basecamp 团队是我们这个时代的 Jane Jacobs，他们在阻止 Robert Moses，也就是 Opus 5.5，把互联网搞得邋遢。
 
-嘉宾：之前那家 GRC 公司，我们做了类似的事，有一个内部 API 要被调用，我们建了一个 agent 处理很多这类工作，并把之前那些专家掌握的领域知识整合进去，他们也继续在用，相当于一种加速的工作流。
+主持人：但用的却是他的工具。
 
-嘉宾：他们本身干得很好，非常快，完全清楚东西怎么运转。但那个团队在招人上也极度受限。
+嘉宾：正是如此。
 
-嘉宾：他们传授知识的方式是一个三个月的实习流程，有太多东西要学，而我们的工具其实没让他们快多少。可能有些事快了两倍，少数几件快了十倍。但后来他们开始招新人，而它知道系统怎么运作，所以它能自己带人上手。
+嘉宾：所以我们会有 AI 版的 Shape Up，这样我们就能住在互联网的西村。
 
-嘉宾：说实话我们也是发现的——"哦，这东西对带人真的很有用。"
+主持人：你先给自己挖坑了，各位。
 
-嘉宾：然后他们发现，用这套系统上手、从一开始就习惯用它的人，产出特别高，上手也快得多。然后团队里的老员工就说，"哦，行吧，这系统确实不错，我能看出它有用。"对。
+主持人：现在进入采访。
 
-嘉宾：呃，有个医疗的例子正好让我想到这类事——我们给一家医疗行业的公司做过，做的是所谓"二次审核"。
+主持人：Jason，欢迎来到节目。
 
-嘉宾：是个医疗编码的工作流：病人去医院看病，医院就得想清楚怎么找保险公司报销才能拿到钱。
+嘉宾：嘿，谢谢 Dan。
 
-嘉宾：而做这件事的规则、给这个病人病历分配什么编码，非常晦涩，有很多细微之处。医院不想干这个。
+嘉宾：很高兴来。
 
-嘉宾：他们想给病人看病，想在这上面少花时间。所以医院先自己过一遍，然后发给这家公司做二次审核。
+主持人：我特别期待你再来一次。
 
-嘉宾：所以二次审核是用来抓错误、修正东西的。哇。（笑）
+主持人：你几乎正好是一年前上的节目，我觉得情况变了。
 
-嘉宾：（笑）我猜这个流程的输出还得给另一个中间商，但我不确定。（笑）这并不是一个完全没自动化的流程，对吧？
+主持人：上次我们聊的时候，你在用 AI，但在 37signals、在 Basecamp，你们没有用它写代码。
 
-嘉宾：他们有很多遗留的 ML 模型在做各种分类，有很多自动化在进行。
+主持人：我记得你当时有一些疑问：这到底是我能靠它做出一个爆款产品的东西，还是只能给自己做点小玩意。
 
-嘉宾：但归根到底，最后病历会路由给一个人工专家。他们有这么一批人，必须有很深的医学知识。
+主持人：而现在看来，Basecamp 已经集成了 agent，很多很有意思的事情在发生。
 
-嘉宾：我觉得很多情况下——也许是所有情况下——他们是医生，我不确定，但总之有很深的医学知识。他们懂报销怎么走。
+主持人：我也看到你在大量玩 vibe coding。
 
-嘉宾：他们懂最后什么东西真的会被付钱。
+主持人：你在上面做了一个很酷的写作工具。
 
-嘉宾：他们把这些专家组织成一个个小组来做这件事，他们的看法是，要真的做得很好需要七年。真的很久才能成为专家。二次审核?
+主持人：我想理解的是，从去年到今天，什么变了？
 
-嘉宾：对。他们觉得最好的小组已经做了大概七年。所以他们有些小组比别人强，他们又想增长，想在这上面少花时间。
+主持人：你现在在哪儿？你在想什么？
 
-嘉宾：他们想审更多病历。按现在的人头，他们被迫得有选择地挑哪些审、哪些不审。
+嘉宾：当然。
 
-嘉宾：所以他们在试着猜哪些病历可能真的有错，好去修正。有些情况下他们有 ML 模型来预测。
+嘉宾：显然技术在变。
 
-嘉宾：但变更管理这块，就像你说的，这里的一些影响，我们进项目时确实更多把它想成：怎么确保人只把注意力放在真正需要他们的地方？
+嘉宾：东西变得好太多了。
 
-嘉宾：我们出项目时变成了：这东西让公司里经验较少的人，能表现得像最有经验的人一样。
+嘉宾：而且从这个点开始只会越来越好。
 
-嘉宾：因为我们在替他们预拟要改动的理由，在预标记哪些真的需要被复核。
+嘉宾：所以我觉得这是第一个真正让我改变的事。
 
-嘉宾：我们还发现了一堆额外的收入机会——我们本来在想那些问题，结果发现了这些。
+嘉宾：大概是去年 11 月左右，事情真正开始转向。
 
-嘉宾：所以这些医院最终会比之前多拿到几十亿美元。所以这些东西是多面的，最终对业务的影响方式很多。
+嘉宾：然后，Opus 5.5，我觉得它变得……
 
-主持人：你们做这些项目的时候，是否有固定的时间？因为很多客户，你要从他们那里抠出信息，挺难的。你们怎么做的？
+嘉宾：它做自己擅长的事做得太好了，好到那一刻变得特别明显：嘿……
 
-嘉宾：每个项目都有点独特，但标准情况是，是的，我们有固定时间。但我们在那上面做过大量尽职调查。嗯。
+嘉宾：工具箱里多了一个新工具，而且它可能会取代一堆别的工具。
 
-嘉宾：有意思的是，回想公司创业时，我的心态是：软件工期估算是出了名无解的问题，别去估。
+嘉宾：而且，这真的很好玩。
 
-嘉宾：然后我们的 CEO Chris 说，"客户需要知道接下来会发生什么。"我说，"不不不，你没法估搭东西要多久。"（笑）
+嘉宾：还有一点很有意思，就是从我职业轨迹来看，我 90 年代开始做，90 年代中后期，那时什么都手工做。
 
-嘉宾：现在，我觉得我们估得非常非常好。所以我现在把它当成更像是估算，但我们确实会非常细致地做范围界定。
+嘉宾：全部自己做。
 
-嘉宾：我们试着把风险前置：这可能要多久？不确定点在哪儿？我们需要访问哪些数据？
+嘉宾：所以我能自己做出产品——当时是网站。
 
-嘉宾：需要访问哪些系统？需要访问哪些人？需要建立什么样的节奏？
+嘉宾：所有 HTML、CSS 都手写，所有那些，特别好玩。
 
-嘉宾：Ode 之所以特别，很大程度是一千万个小细节累积成的一套 playbook，但它不只是一份写下来的 playbook。
+嘉宾：对。
 
-嘉宾：它是一套文化 playbook，这也是为什么我们成了 Ode、而不只是停在 Fractional——我们在私募股权的世界里做这些工作，建立起了"交付方式与众不同"的声誉。
+嘉宾：后来做 Basecamp 的时候，我做了很多手工活，诸如此类。
 
-嘉宾：我们就在交付那种非凡的结果。
+嘉宾：再后来公司成长，我把更多事情交出去。
 
-嘉宾：很大一部分是我们怎么界定范围、怎么做这些小事的"魔法"，它们不只是写好软件。
+嘉宾：所以我的肌肉萎缩了一些，我的写代码的肌肉萎缩了，我的 CSS 肌肉萎缩了。
 
-嘉宾：我觉得这是个很好的引子，引出我们这张图。（笑）几个月前，从五月份开始 Ode 成形。四家不同的公司开始搞这种 PE 合资公司。
+嘉宾：然后过去几年，我其实没怎么做太多，那种具体动手的活。
 
-嘉宾：（笑）或者说两家做了，两家搞了自己的 FDE 组织，投了大量资本。嗯。为什么两个月内全发生了？
+嘉宾：我做了很多工作，但不再是亲手做的工作。
 
-嘉宾：我猜这不是开始。可能还有更多。所以为什么这么快？为什么这么多钱涌进来？
+嘉宾：那些是别人做的。
 
-嘉宾：（笑）还有，从 Fractional 到 Ode 的转变是怎么发生的？我们刚做 Fractional 的时候，第一次有人提出"也许它该是个服务生意"这个想法。
+嘉宾：所以现在对我来说特别兴奋的是：我又可以亲手造东西了，就像我差不多三十年前那样，因为我现在又有技能了。
 
-嘉宾：我的反应是："呃。"（笑）"服务业？天啊。"（笑）然后 Chris 说，"你为什么这反应？"我得把这事儿拆开想。我觉得我只是想到了……
+嘉宾：而现在的技能是英语，是理解我想要什么、对一件事有愿景、能反复调，把它做对。
 
-嘉宾：有一种时代情绪说，你要做产品公司。它们会复利，增长快，能变巨大，有使命感。
+嘉宾：知道产品该是什么感觉、该怎么运作、知道边界在哪儿——所有我一直擅长的东西，我现在又能自己去实现了，不用再求别人。
 
-嘉宾：而服务公司，你就是个拿钱办事的枪，我想象的是个小东西，或者一个大而官僚的东西，你懂吧？
+嘉宾：顺便说个例子，就是我做的这个写作工具，这个我差不多想做十年了。
 
-嘉宾：我想象不到有人在乎手艺、有超强工程能力——服务公司可以很擅长提供建议。
+嘉宾：我不知道怎么做。
 
-嘉宾：我想象不到一个超凡的高强度工程环境。
+嘉宾：我非常清楚我想要什么，但我不知道怎么做。
 
-嘉宾：一旦过了这一关，我觉得我们比别人早就意识到：极好的工程和极好的人才，会是这项技术被经济吸收的瓶颈之一。
+嘉宾：而且我也不现实地从 37signals 内部的项目里抽人，因为对我来说它算个副业。
 
-嘉宾：你可以做出非常好的模型，但那不会在真实企业里造成改变。
+嘉宾：它本身也没有多少商业价值。
 
-嘉宾：AI 原生的公司和创业公司也许能吸收，但要让 Adoption 真正发生，你得走进这些企业去帮它们，而且需要非凡的交付才能成。
+嘉宾：它就永远不可能发生。
 
-嘉宾：然后我们默默无闻地干了两年半。（笑）我们一直在猛干，除了公司的人和客户，没人知道。
+嘉宾：就是，它永远不会发生。
 
-嘉宾：（笑）然后世界就醒了。我觉得世界开始意识到，部分是因为 Fractional 这类公司开始变得更垂直。
+嘉宾：它会变成我脑子里的一个想法，永远出不来。
 
-嘉宾：我们增长得非常快，在公司内部做出了很大改变。"你在 AI 上到底有没有回报"这个问题开始被提出来。
+嘉宾：然后我最后拿一个周末，自己做出来了。
 
-嘉宾：我们从纯粹的热情花钱阶段，进入了一点更克制的阶段：我从中得到了什么？
+嘉宾：对。
 
-嘉宾：而从 Fractional 买服务的那些公司，正是拿到 ROI 的那些。我不想把这个运动记在自己头上。我完全不知道——
+嘉宾：我用的是 Claude。
 
-嘉宾：我不知道那些人在做这事时脑子里在想什么，但对我们来说，感觉就是世界醒过来看见了一个我们早就看到的东西。
+嘉宾：那对我来说是另一个大突破。
 
-嘉宾：我们早就看到的另一件事是，私募股权的世界做这事很有意思。我们刚起步时，客户就是任何人，是我们人脉里的人。
+嘉宾：但那是我第二个 AI 项目。
 
-嘉宾：Airbyte 好像是我们的第二个客户（笑）。他们让你做什么？我们做了个 AI 驱动的连接器构建器，对。那是我离开 Airbyte 前的最后一个项目。不错。
+嘉宾：第一个其实是给 Omachi 做的世界时钟。
 
-嘉宾：（笑）不错。哦，我们后来大概是接了 V3，在你试过之后。（笑）说得通。你去 GitHub 看，我在里面。不错。（笑）是。
+嘉宾：那是我第一个独自用 AI 做的东西。
 
-嘉宾：所以差不多就是从那种事开始的。"Where can we help？"哪里有硬问题？
+嘉宾：那算是一个很大的顿悟，也超级好玩。
 
-主持人：那是在你开始跟 PE 合作前那两年的末尾吗？不，那是非常非常早期，2020 左右。
+嘉宾：所以有很多可以聊的。
 
-嘉宾：你开始跟 PE 合作——是 2024 年。好。
+主持人：感谢 Google Gemini 对本集的赞助。
 
-嘉宾：所以大概在我们成立六个月左右，我们开始跟 PE 合作，而我们完全不懂 PE。没有人脉，没有门路。
+主持人：一个月前，如果你问我每天会用哪些 AI 模型，说实话，Gemini 远远不在名单上。
 
-嘉宾：但后来发生的是，我们有一种很强的 ethos，我们称之为"超额交付"。我们非常执着于为客户交付远超预期的结果。
+主持人：而现在，随着 Gemini 4 系列，尤其是 Gemini 4 Neon，Google 又回到了竞争里。
 
-嘉宾：我们拿到了第一个 PE 控股的客户，做一个 CEO 级别的头号计划，我们干得非常好。
+主持人：因为这集是他们赞助的，我就直接说说真正让团队印象深刻的东西。
 
-嘉宾：我们超额交付了，他们在董事会上讲了这事，PE 投资人听到了，打给我们说，"你们那边在搞什么？"
+主持人：第一，Neon 文笔真的很好。
 
-嘉宾：比如，"我怎么把这个带到我 portfolio 的其他公司？"我们开始在 PE 世界里"病毒式传播"，我们越超额交付，越被注意到，越被铺到整个 portfolio。
+主持人：在我们 Every 的早期测试里，我们的特约作者 Katie Parrott 一直用 Neon 写到半夜。
 
-嘉宾：所以我们开始建立起"真的很强"的声誉。你能，能——对，哦对，我们想问同一个问题。
+主持人：我也有同感。
 
-主持人：能聊一下什么叫正常交付，什么叫超额交付吗？
+主持人：它的声音就是和其他模型不一样。
 
-嘉宾：我觉得有很多服务公司是按合同字面办事的。
+主持人：我发现它很擅长把长篇论证展开成不像垃圾的散文。
 
-嘉宾：他们出 SOW，跟客户约定："我们做这个，这个日期交付，我们需要你提供这些。"然后事情可能拖了。
+主持人：我们的评测负责人 Mike Taylor 给了它 195 份读者调查。
 
-嘉宾：客户没能按时给东西，他们就说："你没给我们想要的东西，所以我们要把合同延两周，因为得等你。"
+主持人：没有人要求，Neon 就抓到了此前所有模型都漏掉的洞见。
 
-嘉宾："你看，合同里这条我们交付了，很好。"然后收钱。
+主持人：它也是很棒的日常写代码工具，能找到并修复其他模型漏掉的 bug 和性能问题。
 
-嘉宾：我们曾经接过一家客户，是接手一家传统服务公司没做完的活。那家公司有三十几个人，走的时候交付的源代码是放在 Microsoft Word 里的。（笑）哦，我记得。（笑）我记得。
+主持人：话说回来，我不是所有事都用 Neon。
 
-主持人：什么，他们把每个文件粘贴进去？对对对，就是这样。为什么不打个包？可能真打包了。Word 文档可能打了个包。（笑）不。
+主持人：Neon 可能有点慢，而且它在 coding 上的上限还比不上一线的一些模型。
 
-嘉宾：我从来不知道真相。我的感觉是，SOW 里在某处画了条线，限定他们交付什么、不交付什么，作为"什么叫我不拿代码"的变通——"行吧，但合同说我们交付文档。那就给你文档。"
+主持人：它设计出来的东西常常杂乱到我用不了。
 
-嘉宾：（笑）我不知道是不是真这样，但这就是他刚说的按字面办事的那种事。
+主持人：但这是多年来第一次，我真正在做日常实际工作时，会在 Google 的模型之间来回切换。
 
-嘉宾：我们进去，两三个人干了几个月，交付的东西远远超出他们。所以——那——所以你们会给人他们没要的东西吗？哦，会。
+主持人：Google 为日常生产工作打造了 Gemini 4，带着 Frontier Intelligence。
 
-主持人：因为那有时候挺危险的。确实危险。
+主持人：你可以写邮件，或者跨多个文件重构代码而不弄坏任何东西。
 
-嘉宾：是的，所以我们——嗯，我们也会撞到同样的墙。有客户说能给我们某种 ground truth 数据，结果进去发现 CISO 现在不批，或者他们其实拿不到，或者标不好。
+主持人：我们在 Every 测试很多模型，对的模型取决于你要做的活。
 
-嘉宾：我们就继续往前推，想办法。好，我们先建能建的最好的合成数据集，能走多远走多远，等你把东西给我们。
+主持人：但如果你最近没试过 Gemini，Neon 值得加进你的组合。
 
-嘉宾：我们也非常在意要建他们需要的东西，而不是他们想要的东西。所以很多时候他们来说，"我们有个想法，这会是下一个大东西，我们就是雇你来建它。"
+主持人：它在 Google Antigravity、Gemini API 和 Gemini 应用里都已上线。
 
-嘉宾：我们看了，做了发现，发现这不是这个问题的正确解法。我们可以用更好的方式解决。有时要到项目或合同进行到一半才发现。
+主持人：现在回到节目。
 
-嘉宾：所以对我们来说，超额交付是说：如果我们找到办法让他们的 P&L 大幅改善，那我们就去做。我们不会只交付 SOW。
+主持人：我们可以去很多方向。
 
-嘉宾：前面那个医疗的例子挺有意思，因为我们那个项目如果某个指标超过他们认为可能的水平，我们能多收钱。所以我们收一笔费用。
+主持人：但我最感兴趣的一件事是：你有一个团队。
 
-嘉宾：我们约定一些成功标准。如果我们超过成功标准，就多收钱。我们确实超过了，也确实多收了，但我们也发现中途那个指标是错的。
+主持人：所以你可以让这些东西被造出来。
 
-嘉宾：我是说，它是个很有用的指标，但不是唯一能有影响的地方，所以我们开始跟他们做其他事，不是违背他们意愿的。
+主持人：你什么时候会召集团队来做这件事，而不是你自己做？
 
-嘉宾：我们每天都跟他们开会，告诉他们发现了什么、展示机会，说"嘿，这个我们可以追。"
+主持人：这又如何改变了你们一起工作、一起做什么的方式？
 
-嘉宾：很大一部分原因是——首先，这是个声誉生意。
+主持人：既然你在业余时间 vibe coding，我确信团队其他人也在做。
 
-嘉宾：如果你能出名到让人把最难的问题拿来找你，然后你又超出他们最大的期望，你就会有更多业务。这比打广告强。对。
+嘉宾：对，业余时间，个人项目。
 
-嘉宾：对，正是如此。我喜欢 Jake 今天说的一句话：当所有客户都在替你做营销，营销就很容易。
+嘉宾：一般来说，我绝不会让公司里的人跟我一起做那些，因为那不是我们付钱让他们做的事。
 
-嘉宾：另一件事是，Ode 的使命是确保 AI 的好处能被经济广泛获得。
+嘉宾：所以基本上，这意味着我有大量副业项目从来没做成。
 
-嘉宾：我们在试着让这项技术扩散，证明 AI 能力与经济现实之间的差距可以被缩小。
+嘉宾：它们在我脑子里，但就一直搁着，永远不会出来。
 
-嘉宾：现在，AI 能做什么，和你在真实非硅谷企业里看到的东西之间，有巨大的鸿沟。我们在试着缩小它。
+嘉宾：现在它们可以出来了。
 
-嘉宾：我们的做法是走进这些项目去帮忙。
+嘉宾：只要我想，我随时可以拿一个周六，想做什么就把它做出来。
 
-嘉宾：当然，客户对我们最终做什么有发言权（笑），但有时要到项目中期，你才发现真正能产生大影响的机会。
+嘉宾：所以这很让人兴奋。
 
-嘉宾：所以我们在追求大影响。
+嘉宾：但在工作上，真正变的是改进的速度和我们野心的大小。
 
-主持人：那现在是不是所有项目都是这种安排：给你一笔钱，如果你把我们的 EBITDA 提升了 X 美元，你就拿一些分成？
+嘉宾：以前是这样——这对任何公司都一样。
 
-嘉宾：不是所有合同都那样。但那是我们看机会的视角。我们在一个供给受限的市场里，对我们的服务的需求远超过我们能做的。
+嘉宾：每个人的想法都比能做的多。
 
-嘉宾：所以我们挑客户的一部分标准，是看我们觉得能产生多大影响，而且我们相当执着于尽可能贴近实际 P&L 去衡量那个影响。
+嘉宾：所以有很长很长时间，基本上一切都要权衡。
 
-嘉宾：影响如果是"达到这个可用性或这个准确率"，还是"我们能多赚这么多钱"这种——
+嘉宾：就是，好吧，我们可以选做这个。
 
-嘉宾：比如"我们会把流失降低这么多"——那我们能用很多方式定价。你可以收更多钱，可以做结果定价。
+嘉宾：如果选了这个，那大概就不能做那个。
 
-嘉宾：另一种是你拿公司股权，然后你让他们更成功，你也更成功。有很多种方式。这发生过吗？呃，是的。哦，哇。是的。
+嘉宾：或者得先做这个，也许以后再做那个。
 
-嘉宾：所以这引出一个问题。你可能看到了 Long Lake 和 Bending Spoons。Long Lake 几天前刚买了 MX-GPT。
+嘉宾：这种事很多。
 
-嘉宾：你既然这么擅长改造公司，为什么不干脆买公司来改造？哦，我们在来这儿的车上正好聊这个。（笑）
+嘉宾：所以要做很多排序。
 
-嘉宾：（笑）我觉得这对我们来说完全不是不可能。尤其是考虑到我们现在的合伙人和能拿到的资本。我不觉得这不可能。
+嘉宾：现在有更多事情可以并行，可以同时跑。
 
-嘉宾：我们确实在争论：要不要走到逻辑极致去买整家公司，还是只拿少数股权？
+嘉宾：比如说，David 在 Rails World 上说过，我们要重建 Hay——我们的邮件工具——不做网页应用了，而是做成六个平台上的六个原生应用，同时进行。
 
-嘉宾：我觉得一个复杂点是，把 AI 那部分拿掉，做一个好的投资人本身就是件难事。（轻笑）私募股权公司存在是有原因的。
+嘉宾：所以我们要同时发布 Linux、Mac、Windows、iOS、Android、iPad 版，还有 Duo。
 
-嘉宾：不是简单地说买家公司、制造改变、别毁掉它、真让它变好、在那赚的比市场更多。
+嘉宾：这本来是那种，而且我们是从头全部重写，全部同时进行。
 
-嘉宾：所以我们对那里有一整个产业这件事是睁着眼的。
+嘉宾：这根本不可能，从来都不可能发生。
 
-嘉宾：但我确实觉得有机会去投资这些公司、拿更多股权、找更多方式去冒险，把我们的钱放在我们嘴上。
+嘉宾：根本不可能。
 
-嘉宾：而且我确实预期我们未来会做更多这样的事。它也是一种稀释，对吧？
+嘉宾：我们顶多一个一个来，先做一个，再做另一个，再做另一个，再做另一个。
 
-嘉宾：如果我们突然收购一堆公司，管理这些公司的开销很大（轻笑）。你们怎么整合？谁在做？
+嘉宾：那要花一年多，而现在，从头在这些其他平台上原生重建，基本上十周就行。
 
-嘉宾：我觉得我们真的很想专注在我们知道我们很擅长的问题上。对。如果你去买整家公司，你没法创造广泛改变。
+嘉宾：这就是现在可能做到的事情，Basecamp 也在以前所未有的速度快速改进。
 
-嘉宾：你可以一次买几家公司，最终也许能做到，但最大的 PE 公司、最大的 portfolio 影响的是上千家公司。
+嘉宾：我们一次能做更多事。
 
-嘉宾：我们想影响整个经济。总体上，我觉得这方向是对的。
+嘉宾：而且不只是能做更多——这里最有趣的一件事之一，是支持团队的人第一次开始提交 PR 了。
 
-嘉宾：我觉得，真的在自己创造的东西里持股，这样你能做的就不只是……
+嘉宾：对。
 
-嘉宾：传统服务公司在这有个大问题：他们没法捕获自己能提供的成果。
+嘉宾：他们以前根本做不了这种工作。
 
-嘉宾：如果你是个有几十万人、按小时堆人头的大型服务公司，你现在麻烦大了。
+嘉宾：客户报了个 bug。
 
-嘉宾：你得部署庞大团队，还得为它们找理由。当你的活变简单、或者你能更快交付更大成果时，对你是坏消息。
+嘉宾：对。
 
-嘉宾：你的活因为 Claude Code 变得容易了一倍，你现在得找两倍的活，才能计同样的工时。那是我们不想待的地方。
+嘉宾：他们自己就修了，你知道，用 Claude 或者别的什么。
 
-嘉宾：我们想当的是极小的精英团队，被激励去用最短时间交付最大的成果，然后捕获那份价值。对。
+嘉宾：对。
 
-主持人：看起来很多以前由海外开发外包做的低层工作，那个行业在衰退。你们看到了吗？数字上？我没怎么看过。
+嘉宾：这种事以前根本不可能。
 
-嘉宾：但我感觉我见过一些图表——更小的、传统开发外包的东西。不确定，因为我们日常不太接触。
+嘉宾：所以每个人都变得有点像开发者了，这也有点问题，因为现在有新的东西要考虑：如果谁都能想出要做的新东西、想出修复，随便什么，那……
 
-嘉宾：他们就在自己的领域做自己的事。我想是这样。（笑）而且，我们大多数客户，大多数我们合作的客户，都有某种工程团队。
+嘉宾：这对产品的内聚性有什么影响？
 
-嘉宾：有时他们会去找第三方。感觉很多 PE 公司——至少更小的 PE 公司——会那么做。更小的活。是是是。看情况。
+嘉宾：产品仍然必须是一个想法。
 
-嘉宾：看情况。
+嘉宾：它仍然必须有愿景。
 
-嘉宾：呃，不是所有都有工程团队，有些确实会找外部开发公司，但他们结构上就是一直在买那个，我不确定他们在这上面会有多大改变。
+嘉宾：它仍然必须有边界。
 
-嘉宾：但希望那些开发公司正在变得……我觉得他们几乎肯定在感受到压力："什么叫这个花了你二十个人、六个月？"
+嘉宾：它仍然必须是一个完整的想法。
 
-嘉宾："我在 Claude Code 里随手就做了个原型，而且我不是技术出身。"对。
+嘉宾：而现在谁都能往里面扔东西，就很容易蔓延。
 
-嘉宾：我觉得那个压力一定在以非常真实的方式砸到他们身上。那我们能回去说……
+嘉宾：你几乎会在产品里得到郊区蔓延。
 
-主持人：好，你们作为 Fractional 开始跟 PE 合作，做了大概两年，然后 Ode 和 Anthropic 这件事发生了。
+嘉宾：这一点也要小心。
 
-主持人：首先——还有 Blackstone……为什么叫 Ode？还有 Blackstone。对，还有 Blackstone。你们可以聊交易结构，但这事是怎么发生的？为什么？
+嘉宾：所以这是我们要盯着的新问题。
 
-嘉宾：对。所以行业里正在发生这个时刻。我们感觉到这一切要来，就是你那张图里的那些。
+嘉宾：但这是个好问题。
 
-嘉宾：所以我们要为自己决定：我们是做这行最好的，那我们现在想做什么？（轻笑）我们想保持独立吗？
+主持人：我特别想聊这个，因为你们著名的产品构建哲学 Shape Up，就是从 37signals 和你们的工作里长出来的。
 
-嘉宾：我们想跟一家 lab 结盟吗？下一步什么才是对的？我们有一门很棒的生意。
+主持人：Shape Up 很大程度上是在讲：好吧，在我们真正动手之前，怎么挑一个赌注、把它塑形、理解各种力量，这样如果要花一个月或六周去做这件事，我们就知道这是对的事。
 
-嘉宾：独立的路径挺诱人，但最终我们决定的是，我们想建尽可能大的生意。
+主持人：嗯。
 
-嘉宾：我们觉得我们正处在一个真的可以建出万亿美元级服务公司的时刻。
+主持人：今天的 Shape Up 是什么？
 
-嘉宾：而如果我们想提高那件事的概率，跟一家 lab 结盟会大幅提高我们成为那个赢家的概率。
+主持人：它现在是完全不同的东西了吗？
 
-嘉宾：然后在这中间，Anthropic 和 Blackstone 找上了我们。Anthropic 决定他们要进来。
+嘉宾：这个问题很好。
 
-嘉宾：他们跟 Blackstone 和 Hellman & Friedman 谈了，后者在组建一个投资方财团来支持这件事。
+嘉宾：大概一年前，也许还更早一点，我们开始做 Shape Up 新版的书。
 
-嘉宾：他们说，"这行里最好的就是 Fractional，我们该去找那些人谈。"通过那轮探索，我们就觉得，"这说得通。"
+嘉宾：我们停了下来，因为我们正处在搞清楚我们怎么工作的过程中——又一次重新设计我们的工作方式，我们的新工作方式。
 
-嘉宾："这是我们结盟的好方式。"
+嘉宾：一些基本原则仍然成立。
 
-嘉宾：每一个 Anthropic 的客户，几乎所有非 AI 原生的 Anthropic 客户，组织里总有一部分需要帮助。
+嘉宾：有些小事我们直接做就行，但有些更大的东西和想法，我们要先探索。
 
-嘉宾：Anthropic 有很棒的底层能力，他们会带来很棒的改变。
+嘉宾：我们想先把它们写下来、想清楚，再开始动手。
 
-嘉宾：但如果你是前面提到的那些医疗公司之一，你不能只是买了 Claude 就完事、就被改造了。
+嘉宾：我们现在可以说六天就能做完，而不是六周。
 
-嘉宾：所以这里有一种很自然的、严丝合缝的匹配。所以我们决定结盟。于是我们成了 Ode。
+嘉宾：但我们仍然想把一些事情想清楚，确保它们能融进产品。
 
-嘉宾：我们成了他们和这个财团的合资公司。使命一样，但现在桌上有非常棒的人，还有一大笔战备金。
+嘉宾：所以 shaping 的过程还在，但我们的 appetite 小多了。
 
-嘉宾：哦，我觉得 Anthropic 认识到，这个金字塔底座非常宽。Jane Street 从 Anthropic 买了一大堆 token，我不知道多少。
+嘉宾：我们绝不会花……
 
-嘉宾：但他们从中获得的价值，ROI 惊人。同时 Anthropic 从这些卖的 token 里捕获的价值其实很小。
+嘉宾：我是说，如果我们要在某件事上花六周，那得是从头重写整个 Hay 那种级别的事情，六周做完，而这以前要一年或一年半。
 
-嘉宾：这里也一样，如果我们——按现在的人头，我们面前有一个世纪的工作量。
+嘉宾：所以一切都加速了，但纪律必须保留。
 
-嘉宾：有那么多公司，只要真的把所有流程都改善一遍，就能被实质性地改造。一切都在发生。
+嘉宾：否则，你又会得到郊区蔓延。
 
-嘉宾：而 Anthropic 说，"其实需要有一门生意，在做这件事，在超高速扩张。"
+嘉宾：郊区是能用的，你去郊区，它是能用的，但说实话我不愿意住那儿。
 
-嘉宾："增长得极快，这样我们才能真正开始满足我们将会看到的需求。"
+嘉宾：或者说，从一个点到另一个点要花很长时间。
 
-嘉宾：哪怕模型不进步，但随着模型继续进步、能在经济里做更多事，总得有人去做那个。
+嘉宾：或者说，哇，一切都那么分散。
 
-主持人：作为合资公司的意义是什么？还有为什么 PE 公司会参与？
+嘉宾：我想去哪儿都得开车。
 
-嘉宾：合资的意义其实就是它只是个结构，对吧？有很多种结构方式。
+嘉宾：它也有缺点。
 
-嘉宾：但我觉得它真正想表达的关键是：它是一家独立公司。嗯。它不是 Anthropic 的一部分，不在 Anthropic 内部。
+嘉宾：它也有优点，但我喜欢我们的产品更像紧凑的城市街区：一切都方便，就在那儿，你知道东西在哪儿，什么都是一两分钟的路。
 
-主持人：与 Anthropic 同在。与 Anthropic 一起。（笑）
+嘉宾：所以，这是个奇怪的比喻。
 
-嘉宾：（笑）正是，正是。想法是它是一家独立公司。PE 公司提供资本。他们也……
+嘉宾：也许我扯远了，但没错……
 
-嘉宾：当我们说到真实企业和真实经济时，参与 Ode 的 PE 公司，我记得数字大概是四万亿美元的管理资产。
+嘉宾：蔓延现在太容易了，所以我们还是要盯着。
 
-嘉宾：所以对真实经济的一大块来说，道路从它们那里流过，他们也需要帮助。他们需要在自己 portfolio 里做什么这个问题的可靠答案。
+嘉宾：但我们能在并行上做更多事。
 
-嘉宾：现在，他们的 portfolio 会做各种事，对吧？
+嘉宾：比如，我们现在在 Basecamp 里做的东西，非常野心勃勃，以前我们可能连试都不会试。
 
-嘉宾：他们不会只从 Ode 买，但我觉得他们需要一个比"哦，市场上有些公司，我相信他们会想办法服务我"更可靠的答案。
+嘉宾：它会不会成，我不知道。
 
-嘉宾：他们会说："我怎么才能非常深入地参与我需要的那种转型？"远不止四万亿。好。
+嘉宾：但探索的成本现在太低了，所有的"如果"都变成"去看看吧"，而不是"我不知道"。
 
-嘉宾：我能想到三家加起来就超过四万亿的公司。（笑）就当，"好，酷，很好。"（笑）那为什么叫 Ode？名字从哪来？
+嘉宾：比如，如果我心想，哦，我不知道。
 
-嘉宾：我们就想找个名字，能让人联想到 Anthropic、有精神联系，但又足够独立，有自己的身份。就像——Opes Oded，Haiku Ode。对，正是。
+嘉宾：我不知道值不值得为这个做研发，而现在就是，我们去看一眼。
 
-嘉宾：那里有点诗歌的主题。不想跟模型搞混，但又想让它显得——很搭。它很搭。
+嘉宾：我不知道。
 
-主持人：你们之前基本上就是家 Claude Code 店了吗？那重要吗？或者——
+嘉宾：我们花三天看看。
 
-嘉宾：我们差不多已经走到那儿了。我们当时有个趋势：在决定"跟谁结盟"时，同时也看到，我们从内部非常工具和模型中立，变成了工程师们自己偏好 Claude Code。
+嘉宾：我们是不是摸到了什么？
 
-嘉宾：而且打电话给我们的客户，看起来 Anthropic 在这些真实企业里获得了很多 traction，而且他们……
+嘉宾：这里面有东西吗？
 
-嘉宾：如果你给他们选择，他们对 Anthropic 非常感兴趣。所以那是我们看到的正在发生的因素之一。
+嘉宾：嗯，也许有，也许没有。
 
-嘉宾：但同时，我们的工作也是在可能性的前沿。任何新东西出来，我们都在测。我们试着分辨什么是真的、什么不是。
+嘉宾：再投两天进去，而不是"我们不知道"。
 
-嘉宾：我们的客户需要依赖我们去知道，什么时候某个东西真的企业可用，对吧？Twitter 上有很多东西，很多炒作，这些人会听到很多。
+嘉宾：就做吧。
 
-嘉宾：他们需要一个能信任的人告诉他们："这个技术是真的吗？这个模型是真的吗？这个工具是真的吗？我该不该在这个栈上建东西？"
+嘉宾：我们已经第四个月了，这是个很难的继续的选择。
 
-嘉宾：所以我们必须内部试用，去形成自己对什么行、什么不行的判断。
+嘉宾：所以我喜欢这样。
 
-嘉宾：所以公司内部也有点"让千花齐放"的意思。
+嘉宾："如果"就是"去看看吧"。
 
-嘉宾：对，作为独立公司我特别庆幸的一点是，我们没被 Anthropic 收购，所以我们仍有很多自由度去做那种试验。
+嘉宾：一切都是"去看看吧"。
 
-嘉宾：新东西出来，我们在玩、在试，嗯……
+嘉宾："试试看"。
 
-嘉宾：我们想知道各种模型之间怎么比较、性能差异是什么，还有不同工具。
+主持人：这很有意思。
 
-嘉宾：我觉得我们一直都被非常鼓励尽量多做试验，这是我喜欢这里的一点。但我不确定我们还能那样做。
+主持人：所以……
 
-嘉宾：如果我们被 Anthropic 买了，我们大概就只能："不，只用 Claude Code。别——别碰别的。"对，Claude Code 不是只能 Claude。对对。
+嘉宾：比如说，一个很具体的小例子：我们刚办了一次聚会，公司聚在一起。
 
-嘉宾：话虽如此，我认识的每个人都用 Claude Code。（笑）对，这大概是真的。大家试东试西，然后"好吧，回 Claude Code"。
+嘉宾：我们在芝加哥待一周。
 
-嘉宾：（笑）在往下走之前，你们谁能给 forward deployed engineer 下个定义？（笑）呃，不能。但我们——
+嘉宾：我们一年两次，我们会办一个全体问答。
 
-嘉宾：我们其实对术语完全不讲究。但我们倾向于用"AI engineer"这个词。
+嘉宾：有人问我，如果我对某件事有想法怎么办？
 
-嘉宾：原因是我们这么做是因为——（笑）把这印在T恤上。
+嘉宾：以前是，好吧，我会写下来，然后提案。
 
-嘉宾：呃，真正会发生的是，五年后我们所有人的简历上写的都是那时候文化已经普遍接受的那个词。
+嘉宾：对。
 
-嘉宾：（笑）定义在变，这些只是我们在当下尽力去定义。
+嘉宾：现在是，直接去做。
 
-嘉宾：我们稍微敏感的一点是，人们用 forward deployed engineer 这个词意思不同。
+嘉宾：然后我们一起看。
 
-嘉宾：有些人的意思跟我们一样：一个被放进客户环境里、用 AI 建东西的软件工程师。有些人的意思更像解决方案架构师，配置别人的软件，那完全不是我们。
+嘉宾：花两天，做点东西，我们来看东西，而不是看一个提案——提案太抽象了。
 
-嘉宾：我们想让人清楚，这是硬核工程。
+嘉宾：把东西做出来。
 
-嘉宾：我们招的人，之前简历上没有 AI engineer，他们之前简历上是 software engineer。
+嘉宾：然后我们看那个。
 
-嘉宾：我们一半的团队是前创始人，团队里大概 80% 有十年以上通才软件工程师经验。
+嘉宾：所以还是有提案流程，因为必须有一道筛选，决定什么能进来。
 
-嘉宾：所以公司的策略是，市场是供给受限的：有无限多的公司需要高质量的 AI 服务。
+嘉宾：但现在我们可以看真实得多的东西，这其实很有意思，因为它一路回到了我们的第一本书《Getting Real》，那本书讲的就是要摆脱"达成一致"的幻觉——那些是抽象，提案是抽象，草图是抽象。
 
-嘉宾：而世界上能说"我去过五家不同的公司、用 AI 改造过它们"的人非常有限。你没法去市场上招到这些人。
+嘉宾：我们怎么尽可能变得真实？
 
-嘉宾：所以我们招这些非常出色的通才，AI 经验各不相同。也许上一份工作做过一个 AI 项目，也许没有。
+嘉宾：而现在，我们从来没有像现在这样，能这么快地变得这么真实，这很关键。
 
-嘉宾：也许做过一些副业项目。几乎所有情况下——也许你是例外——没有服务背景。在大型咨询公司干过的人，大多不适合 Ode。
+嘉宾：我觉得每个人当然都在经历同样的惊叹时刻。
 
-嘉宾：然后我们把他们变成 AI engineer：放进客户环境，教他们怎么交付。但他们做的是他们一直在做的事。
+主持人：所以听起来，你暂停了 Shape Up，因为你在想：我们得搞清楚做产品的未来是什么样，也就是新的 Shape Up 书。
 
-嘉宾：他们把老派的软件工程原则应用在"我怎么建一个大而广的系统去解决业务问题"上，而 AI 是这个问题的"为什么是现在"。
+主持人：听起来有几件事开始发生。
 
-嘉宾：这些人大概很多都会在你说"你是家服务公司"时觉得恶心。是啊。
+主持人：一是探索变得太便宜了，以至于你从"如果"走到"去看看吧"。
 
-主持人：那你怎么说服他们，"嘿，没你想的那么恶心"？最难的是先能跟他们说上话（笑）——
+主持人：另一个是在提案流程里，你不再要提案，而是在转向 demo 文化。
 
-嘉宾：因为从远处看，你会想象一家大咨询公司之类的。现实是你是一个软件工程师，身边全是跟你一样有才华的软件工程师，在这些小小的创业团队里，进入客户环境，一个个系统地建，用 AI 给公司带来改变。
+主持人：就是，给我看。
 
-嘉宾：你能在多少别的公司，遇到一个问题接一个问题，积累这么多用 AI 建复杂系统的 reps？
+主持人：就把东西给我看。
 
-主持人：你就是这么想的吗？
+主持人：还有一件事，因为探索太便宜……
 
-嘉宾：对，我跟很多对这种选择不确定的候选人聊，他们有同样的疑问。
+主持人：也许更注重防止郊区蔓延，努力让一切感觉有凝聚力。
 
-嘉宾："Forward deployed engineer，是不是意味着我就是个拿钱办事的枪"之类的，而且确实有个筛选效应。
+主持人：还有哪些产品原则，即使你还没完全想清楚到能写成一本书，但你们内部已经开始遵循，你觉得如果一年或两年后真的写成 Shape Up，会有哪些还没聊到的东西开始浮现？
 
-嘉宾：如果他们对这太反感，我大概一开始就不会跟他们聊。我也会说，这不适合所有人，对吧？我们有很多客户接触。我们真的……
+嘉宾：好，我举几个例子。
 
-嘉宾：不幸的是，招聘的一个约束是我们需要招同时很擅长理解人的工程师。
+嘉宾：而且，有些东西不会变。
 
-嘉宾：我工作很大一部分是跟领域专家交谈、跟利益相关方建立联系、很快理解问题到底是什么、在那里安抚情绪，确保那是一段非常积极、成功的关系。
+嘉宾：就是，我一直觉得产品必须感觉好。
 
-嘉宾：那不是大多数人想做的事。对。
+嘉宾：比如，你拿起一个实物，它感觉很好。
 
-嘉宾：但那些能做好这点、本来会被服务公司排斥的人，只要告诉他们："我们运转起来更像一家传统创业公司。我们在自己的 pod 里工作，用自己的工具，我们非常强硬地保护自己按自己节奏推进的能力，不被那些企业环境拖住。"
+嘉宾：握在手里很舒服。
 
-嘉宾：我想……对你的观点，这不是给所有人的，你需要对模糊性有高容忍度。
+嘉宾：那我要怎么形容这种"手感好"？
 
-嘉宾：团队里一半是前创始人，不是因为必须当过创始人才能做这个。（笑）
+嘉宾：我不知道，但你知道的时候你就知道。
 
-嘉宾：是创始人往往在适合这些特质上过度表征：强通才工程师，能对过去做过的一大堆东西做模式匹配，对模糊性容忍度高，对狭窄的泳道和角色容忍度低。
+嘉宾：所以这一点仍然非常重要。
 
-嘉宾：他们就想跟一群像自己的人待在小团队里，在他们和要解决的问题之间几乎没有抽象层，让我上，我来解。
+嘉宾：而任何快速变化带来的担忧是，事情也很快会变得邋遢。
 
-嘉宾：这些人在团队里特别出色。
+嘉宾：就像……
+嘉宾：你可以做更多事。
 
-嘉宾：那些真的想要 PM 派单、去实现某个具体的碎片的那种软件工程师，不太合适。问题。
+嘉宾：但更难对更多的东西都盯着看，去判断所有这些新增，尤其是当它们在一段很快的时间里发生，或者不在顺序里发生。
 
-主持人：我去了你们的咖啡馆。大概一个月前？对。那里有些 Anthropic 的 FDE，我就问，"Anthropic 的 FDE 和 Ode 的 FDE 有什么不同？"你们怎么合作？
+嘉宾：它们基本上一下子全发生了。
 
-嘉宾：我们在一些事情上合作。我们聊过我们的使命：把这项技术、把 AI 的好处分布到整个经济中。那是个大使命，需要很多人。
+嘉宾：所以那些还是得做。
 
-嘉宾：那需要很多专注。所以你们大概看到 Decagon CEO Jesse Zhang 那篇叫 "To FDE or Not To FDE" 的帖子了。
+嘉宾：这一点不变。
 
-嘉宾：他在里面说，在 Palantir，他联合创始人曾在 Palantir，（笑）FDE 的工作是"吃下痛苦、排出产品"。
+嘉宾：我觉得新的一点是：当然要考虑怎么把 agent 集成进去，agent 会怎么使用一个产品。
 
-嘉宾：（笑）你不是真正的 FDE，除非你在一个平台上工作，把痛苦接下来，把学到的东西反哺进产品，让它越来越好。
+嘉宾：这显然现在很多公司在做，但 Basecamp 和 Hay 都有 CLI。
 
-嘉宾：对，如果你只给我看其中那句"FDE 吃苦、排产品"，问我这篇帖子里出现概率最高的另一个词是什么，我会说 Palantir。（笑）（笑）
+嘉宾：对 agent 来说，CLI 是比用界面更好地操作一个产品的方式。
 
-嘉宾：我觉得这是一种 Palantir 式的 FDE 观。
+嘉宾：它们其实也能用界面，但那是更人类的事。
 
-嘉宾：我确实觉得某种痛苦是有的：你和你试图解决的问题之间没有抽象层，对吧？
+嘉宾：我仍然非常看好人类。
 
-嘉宾：客户来找你，因为他们自己搞不定，或者他们不相信自己能搞定。
+嘉宾：我不认为每个人都想把一切都变成用英语查询。
 
-嘉宾：所以有原因，你得接触那些原因，然后照样撞穿这些砖墙。所以你确实得坚持。我不觉得它必须像这里暗示的那么痛苦。（笑）
+嘉宾：我觉得人们还是想看着东西。
 
-嘉宾：（笑）有些项目我们确实经历过那样，但我们经历时不会说，"对，因为嚼玻璃就是我们在这儿干的事。"
+嘉宾：我觉得人们想知道东西在哪儿。
 
-嘉宾：（笑）我们会复盘，"为什么那么难？下次怎么让它更容易？"（笑）好，现在我想走一遍，项目实际上怎么展开？
+嘉宾：他们不必一直查询、一直问。
 
-嘉宾：团队怎么组建、怎么组织？项目进来时，你们怎么决定谁做？我们从这个开始。
+嘉宾：所以我是人类的大粉丝，但 agent 也不该不得不那么做。
 
-嘉宾：团队怎么组织？通常，一个项目的想法是从我们的 principal 团队进来的。
+嘉宾：所以想想 CLI——当然，我们的产品一直有 API。
 
-嘉宾：我们的 principal，我说过我们其实没有传统销售团队，因为我们基本不出去找生意。
+嘉宾：这一直都有，但那还是人类用来和别的东西集成。
 
-嘉宾：但潜在客户进来时，总得有人是联系人。那就是 principal 团队。
+嘉宾：所以想想 CLI，想想 agent 会怎么用一个东西——我们遇到的部分问题是，现在 Basecamp 里有了 agent，它们制造了大量噪音，因为 agent 不只是通常很啰嗦——某种程度上你可以收一收它们——而是它们动得太快了。
 
-嘉宾：他们往往跟公司的 CEO、跟 PE 公司、或者跟 Anthropic 那边有某个领地的人，有高管层的关系。
+嘉宾：它们产出太多了。
 
-嘉宾：所以有东西进来了，范围很广，对吧？可能是"我需要把东西建出来"，那非常少见。
+嘉宾：正常情况，你问某人一件事，他明天回你。
 
-嘉宾：或者发生了，也不是我们最后建的东西。（笑）
+嘉宾：现在你问 agent 一件事，30 秒就回你一个长答案。
 
-嘉宾：更常见的是关于 AI 怎么重塑他们公司的战略愿景，其中一部分是长期、宏大、模糊的。
+嘉宾：你又接着问。
 
-嘉宾：一部分是短期的："天啊，我们昨天就该开始了。"一部分现实，一部分不现实。
+嘉宾：这实际上会让产品非常吵闹，因为它可能产生比你想要的多得多的通知。
 
-嘉宾：所以我们得接住所有这一切，帮他们开始寻找：这里面什么是真的？
+嘉宾：它可能产生比你想要的多的活动。
 
-嘉宾：所以我们开始跟他们开会，会开得越多、越合格，越像是个 Ode 形状的项目——我们能真正产生影响的。
+嘉宾：你知道，在产品开发上，这里面有很多含义要考虑：这个节奏、这个——这些 agent 产量高、速度快。
 
-主持人：顺便问一下，这里说的"我们"是谁？
+嘉宾：那这又如何影响一个人类后来在人类尺度上体验到的东西？
 
-嘉宾：一开始是 principal。哦，好。然后他们开始拉技术资源。好。
+嘉宾：嗯。
 
-嘉宾：我们团队有个角色叫 fractional CTO，经常在这阶段参与。还有个我们松散地叫做 tech lead 的角色，但跟行业里说的 tech lead 不一样，是个很难的活。
+嘉宾：我们一起工作时，几乎像是现在有两个物种在同一个空间里一起工作。
 
-嘉宾：得有人把项目带到完全成功，因为他们负责很多客户侧的东西，有时也会参与。
+嘉宾：其中一个就是比另一个跑得快。
 
-嘉宾：技术的人进来，帮忙审查、塑造这是什么，开始做研究，"让我见见那些现在在做要被自动化的那件事的人"。
+嘉宾：你得为此做打算。
 
-嘉宾：我想要 day-in-the-life 访谈。我想看人实际在做什么。有时我们办 workshop，开始走塑造项目的过程。
+嘉宾：所以这是个非常有意思的挑战。
 
-嘉宾：希望在于，参与这个过程的人，就是最后真正做这件事的人。所以你在塑造你自己之后要做的项目。
+嘉宾：我们还没解决。
 
-嘉宾：你就完整地活在最终要做的这事的端到端周期里。这一阶段的工作量差别很大。
+嘉宾：而且说实话，我觉得没人解决。
 
-嘉宾：有些项目两个电话就搞清楚了。有些项目要三个月。你们这时候已经签单了吗？
+嘉宾：我见过其他产品在类似的方式上挣扎，因为……
 
-嘉宾：要三个月的那些，签了。好。两个电话的那些，没签。所以当需要大量挖掘时，你卖给他们一个"我们需要大量挖掘"的项目。
+嘉宾：这不只是"我们给 agent 访问权"之类的问题。
 
-嘉宾：你得实际设计你要给他们建什么，有时候这是 forward deployed PM 的活，有时是 tech lead 的活，有时他们一起干。
+嘉宾：而是，对那些仍然存在的人类，有什么影响？
 
-嘉宾：所以我们像这样临时组建团队，去匹配项目需求。最终我们界定范围。
+嘉宾：我们现在正在想办法。
 
-嘉宾：我们设计 SOW，描述"我们希望在多长时间内达成什么"。这里面有大量的艺术，对吧？有很多——你要多具体？
+嘉宾：所以这像是一个新的产品原则，要思考两种速度，怎么确保产品不会感觉失控。
 
-嘉宾：我们在做高度投机的事。说"这就是它最后会是什么样"是虚假的精确。
+嘉宾：因为一个用户群跑得比另一个快得多。
 
-嘉宾：我们不会画个架构图说"这就是它会的样子"。我们会说"这是它可能的样子。我不知道。"
+嘉宾：所以这很有意思，也确实很难搞。
 
-嘉宾：然后项目真正开始。
+嘉宾：其实，我们还在弄明白。
 
-嘉宾：开发部分是通常由若干工程师、若干 forward deployed 产品经理组成的 pod，加上 principal 的协助和 fractional CTO 的监督。
+嘉宾：我想说的另一件事是，我们现在努力确保像产品文档——比如一个功能，当 Basecamp 上线一个功能时，过去我们会做的，甚至今天仍在做的是：我们上线一个功能。
 
-嘉宾：它们通常非常小。有一段时间，我们几乎所有 pod 都是两个工程师加一个兼职 PM。嗯。FDPM。我们有些现在更大了，因为我们接更大的。
+嘉宾：一个人类会写一份内部公告。
 
-嘉宾：但我们仍然觉得——如果 Claude Code 不存在，这根本不可能。
+嘉宾：他们会写一份外部公告。
 
-嘉宾：（笑）如果不能把这么多工作委派出去、生产力高这么多，我们做不到。这是我内部最执着的一点：pod 必须保持小。
+嘉宾：他们会在某个时候更新我们的帮助文档。
 
-嘉宾：即使影响变得很大，团队也要小。对的人组成的小团队。这是另一个论点。这是 AI engineer 的熟练形态吗？对。还有方向……
+嘉宾：大概不是同一天，但很快。
 
-嘉宾：今天有些项目是这样，有些不是，但最终所有项目都会是这样。
+嘉宾：所以我们试着建立一种更顺畅的流程：功能发布后，所有这些事都自动处理。
 
-嘉宾：方向是：四个对的人，配上对的技术、对的初始条件、客户的认可，可以在几个月内对一家公司产生十亿美元级的影响。
+嘉宾：帮助文档立刻更新。
 
-嘉宾：这就是我们的轨迹，所以我们这样配备团队。有时你需要多一个人，但大概就这么多。
+嘉宾：支持团队立刻知道发生了什么、有什么新东西。
 
-主持人：你之前提到一些奇特的交易结构。我猜那是在工程师实际思考项目需要什么的过程中形成的？
+嘉宾：客户被告知有什么新东西。
 
-嘉宾：嗯，客户经常要求。哦，预先？对。就是"这就是你要的成果"？还是"这是你怎么拿到钱"？
+嘉宾：少一点"这件事发生了，然后另一个人得接手收拾，再传棒"。
 
-嘉宾：嗯，客户经常——他们把它看成"你们愿不愿意冒风险"。哦，好。他们就是这么想的。
+嘉宾：一直更像是一种传棒文化。
 
-嘉宾：这是一种"把钱放在你嘴上"的练习。"这真的很贵。"
+嘉宾：现在我们试着让一根接力棒一直传下去，所有这些事同时发生。
 
-嘉宾："有没有办法降低风险？"我们这边就说，"好吧，如果我们能拿到一部分上行，那对我们好得多。"（笑）
+嘉宾：所以在看这类东西，我不知道。
 
-主持人：我想说的是，你在界定范围之前其实不知道，对吧？所以工程师参与其中。
+嘉宾：我可以一直唠下去，但……
 
-嘉宾：是的，但在那些最终适合价值定价的项目里，通常在最初北极星时就显而易见了。我明白了。
+嘉宾：很有意思。
 
-嘉宾：当你想清楚北极星，你就意识到风险共担是可能的。
+嘉宾：它真的很有意思，也确实很有挑战，但超级激动人心、让人着迷，所有好的方面都有，但也真的很有挑战。
 
-嘉宾：我试着想个好例子，但形状是这样的：我们每月处理 N 份这类文档，成本我们知道是 Y 美元，我们想扩到 10N 来增长业务。
+主持人：我想深入聊的一点是那个"不同速度"的问题。
 
-嘉宾：当他们这样呈现时，你就想，"好吧，我会算数。这看起来我们能拿一部分。"
+主持人：我也看到了。
 
-嘉宾：当形态是这样时，他们通常会提，因为我们贵。
+主持人：我们在内部也看到，比如……
 
-嘉宾：所以如果你不确定我们能不能交付，你会说，"如果你们真交付了，我愿意付这些价甚至更多，但我不想在你们没交付时付这些价。"我们说，"很好。"
+主持人：如果你只看 MCP 请求和 Every 的读者数量，MCP 请求很容易很快就远远超过人类读者。
 
-嘉宾："我们交付了就多收，我们一定会交付。"有时我们主动提，他们也会拒绝。
+主持人：你在 GitHub 上也看得到，他们的服务器都快熔了，因为 PR 的速度简直不可思议。
 
-嘉宾：我们有个例子：你每年处理这么多文档，平均每份一美元。
+主持人：我有点好奇……
 
-嘉宾：我们说，根据我们的技术分析，我们觉得能降到每份八美分，推理成本什么的。
+主持人：你们怎么想这件事：它如何改变你对产品 UI 的看法，以及你在 UI 上投入多少心血和时间？
 
-嘉宾：所以我们提，"这样吧，你付我们一笔固定费用，再加上低于 20 美分以下的盈余部分？"他们说，"哦，你们能降到 20 美分以下——不不不。"
+主持人：因为我在内部注意到一件事，在很多实验室里也常看到：模型进步太快，UI 和 CLI 里正确的 affordance 每三到六个月就变一次。
 
-嘉宾："我们就想付固定费用。"（笑）对，正是。（笑）"我们要去借点钱。我们想自己留着这块。"对。
+主持人：对。
 
-嘉宾：但问题是，这些在理论上都特别好，实践起来极其混乱。对，你不想永远待在他们的财务里，对吧？
+主持人：所以你仍然想做出感觉很好的产品，但你也活在一个这样的世界里：三个月后那个东西可能就不是对的东西了，我们可能得彻底改。
 
-嘉宾：现在你可以，因为你跟 Blackstone 之类的挂上了，但——那是开销。对对。（笑）而且真正衡量这些东西的能力从来不是完美的。
+主持人：所以这对你们怎么想、怎么处理有什么影响？
 
-嘉宾：哦——你其实没法——相信我。我经营一个加盟生意。（笑）我完全不知道他们在干嘛。（笑）
+主持人：它如何改变你们和"做出你希望能长期存在的优秀界面"之间的关系？
 
-嘉宾：而且，在最好的情况下，你也没法在完全做完之前衡量它。对。
+嘉宾：对，这是个很好的问题。
 
-嘉宾：所以时间上，我们很多项目是预付的。现在，如果我们要花六个月实现这个，我们就六个月拿不到钱，那就得收一笔溢价。如果 Adoption 出问题呢？
+嘉宾：我没有答案，但我可以说说我们怎么想的。
 
-嘉宾：如果发生我们控制之外的事呢？我们得能处理那些。
+嘉宾：我试着具体一点。
 
-嘉宾：如果我们中途发现那不是该聚焦的东西、我们的激励错位了呢？我们需要一个重新对齐的机制，好去创造更多影响。
+嘉宾：在 Basecamp 里，很好的一点是 Basecamp 有消息、待办、看板、聊天、日历，所有这些，还有文件共享之类的。
 
-主持人：顺便问一下，这种目标范围转移多久发生一次，因为你项目做到一半？
+嘉宾：所以好的一点是我们有一个活动视图，这个活动视图是整个账号所有活动的聚合，对吧。
 
-嘉宾：我觉得如果你让我说，它会 100% 发生。对。
+嘉宾：这很棒，因为我可以看——我以前一直看那个页面。
 
-主持人：那可能挺破坏性的。不知道。我觉得具体长什么样有细微差别。（笑）
+嘉宾：一眼就知道，跨越几十个项目。
 
-嘉宾：很少是"哇，我们完全看错了我们想要的"。更多是，你进去理解问题的混乱后，你发现更多创造价值的机会。这大多数时候会发生，而 SOW 就假设这个。
+嘉宾：我知道谁在做什​么、发生了什么、更新在哪儿、什么是热点，什么是冷点，所有东西——我能看到新文件在被共享，新的对话在来回，所有的事。
 
-嘉宾：它们描述的是一条模糊的轨迹和一条我们相信能交付的时间线，不是一条具体路径和"这条路径永远不变"的保证。
+嘉宾：现在，我看活动界面时，它被 agent 主导了，因为，你知道……
 
-嘉宾：我觉得更常见的形态是，项目做到六周、八周，我们碰到某件事，"哦，这我们能产生巨大影响。"
+嘉宾：它们的节奏就是它们的节奏。
 
-嘉宾：我们没把它写进去。这不是我们最初界定阶段发现的。然后他们极度兴奋，我们就再签一份新 SOW，处理那个问题。我觉得这更常发生。
+嘉宾：它们快，产量高。
 
-嘉宾：再开一个 pod 做第二件事，我觉得几乎每个客户在项目第几周时（笑）都会说，"我们能把这个三倍化、做三倍的事吗？"
+嘉宾：所以我几乎看不到人类，尽管人类也一样在工作。
 
-嘉宾：然后有时我们做，有时不做。对对。
+嘉宾：只是他们被淹没了，因为活动是从所有这些地方拉过来的。
 
-主持人：粗略估一下规模，因为你们有数字——你想要小团队，就说两到三个工程师，最多五个，对吧？那大概是最大的上限。你们有 100 个工程师？
+嘉宾：而且活动太多了。
 
-嘉宾：差不多那个量级。那意味着你最大并发是 20 个 pod，20 到 40 个？
+嘉宾：以至于活动这个 UI 不再真的管用了。
 
-嘉宾：差不多吧。那——你不想要更多子弹吗？（笑）哦，想。对对。
+嘉宾：就那个旧 UI，如果节奏是人类的速度，它非常好用。
 
-主持人：但那正是他们在说的：瓶颈是人。对。找到好的人。
+嘉宾：它在 agent 的速度下不行。
 
-嘉宾：对，我们同时在解决所有瓶颈。你想每个 pod 的工程师数少，你想要……
+嘉宾：所以我们第一个默认反应是：好吧，我们应该加一个复选框。
 
-嘉宾：你想让这些人杠杆最大，交付更大价值更快，你想要更多人，想要更好更大的客户，想定价更高。所有这些都在发生。嗯。
+嘉宾：就是，隐藏 agent 活动。
 
-嘉宾：但我们——我们增长得非常快。我真的觉得我们不可能增长得更快了。我觉得我们正在——
+嘉宾：也许这是个好的第一步，或者只给我看 agent 活动，因为我对 agent 在干什么好奇。
 
-嘉宾：在极限地压榨我们传播知识、培训人按我们需要的方式工作的能力。我们从来不会……不会开一个全是刚招的人的 pod（笑）。但如果每年增长 6 倍，其实很难不那样做。
+嘉宾：只给我看人类活动。
 
-嘉宾：我们没有足够的超有经验的人去填满一堆新 pod。吸收人的速度是挑战里更难的部分之一。
+嘉宾：但这件事还是让我觉得不太对，因为就像我们只是想把问题扫到地毯下面。
 
-嘉宾：把这份工作做好的方式是，沉浸在跟真正擅长它的人一起的工作里。
+嘉宾：但也许有时候你就是会把问题扫到地毯下面。
 
-嘉宾：所以如果所有人都是新人、没人见过这份工作，你其实就限制了自己做这件事的机会。我觉得我们差不多到了那件事能行的极限。
+嘉宾：有客人要来，你把东西塞进衣柜。
 
-嘉宾：有些地方可以磨：你可以培训人。你可以，比如，我们很多地方用 AI 帮这个。
+嘉宾：对。
 
-嘉宾：我们有一堆 AI 工具，在观察项目、观察内部发生的事，在事情走偏时抓到、登记风险，帮我们监测何时偏离 playbook，也帮我们带人上手。（笑）
+嘉宾：暂时的，因为你心想这房子简直一团糟，先清理一下吧，那一刻这其实是正确的决定，但你知道这不是长期正确的决定，长期正确的决定是房子本来就不该乱，我们得保持它整洁，也许我在过度反思自己的生活了。
 
-嘉宾：对，帮我们带人上手，正是。也让它们成为供人练手的测试项目，之类的。有没有可能把 FDE 的工作自动化？
+嘉宾：总之，我个人，总之，我的家庭生活，但有些时刻，好吧，这事变得太快了。
 
-主持人：我遇到过有人说，"嘿，我们该把这自动化。"为什么不是？
+嘉宾：我们先加个开关，把噪音压一压，好给自己一点时间来解决问题。
 
-嘉宾：我够 AI-pilled，以至于我认为我不会永远有工作，但我觉得只要别人还有工作，我就还有工作。（笑）
+嘉宾：对。
 
-主持人：不，我的说法是：AI engineer 会是最后一个职位。这是用来自动化其他职位的职位。
+嘉宾：这样我们不必一直忍受这个问题，然后一直感觉混乱。
 
-嘉宾：（笑）而且这里面很多是关于获取上下文，对吧？
+嘉宾：你会觉得自己失控了。
 
-嘉宾：我在很多项目里，每一个里我觉得最难的问题，都是快速获取足够关于这个问题的领域知识，才能真正上手解决它。
+嘉宾：而感觉失控的另一个问题是，你可能会做出草率的决定，或者做出也是错误的决定，但你是为了救自己。
 
-嘉宾：我们没法充分解决它，除非我们至少在浅层理解它，而这份工作很大一部分就是吸收那些不在任何地方的信息。很多是隐性的。
+嘉宾：就是一团乱。
 
-嘉宾：有时甚至是人们根本不认为是信息的信息。他们甚至不觉得自己知道某个东西。
+嘉宾：对。
 
-嘉宾：那是他们工作流和流程里直觉性的部分，能发现那一点、能做到那个，我觉得未来会有很多 AI 工具和潜在的东西帮上忙，我们可以写 AI 当 copilot，观察人的工作流并试图从中推断，把那些信息抽出来帮我们干活。
+嘉宾：我之所以分享这些，是因为我其实不知道正确答案是什么，但这是我们眼下就在处理的事。
 
-嘉宾：但归根到底，我们仍然在更高的抽象层上工作，仍然……还有那么多问题要解。对，我觉得它在很多部分都是高度可自动化的。只是——
+嘉宾：这通电话之后我就要和几个人开个会，看看我们一直在探索的一些原型。
 
-嘉宾：取决于你说自动化什么意思。自动化到消失，肯定不是。但意义是——意义是你不需要再招更多人——比如 Claude Code 自动化了我们做的一大堆。
+嘉宾：这里有几种不同的处理方式。
 
-嘉宾：（笑）我们招人的速度比以往任何时候都快。（笑）我们昨天刚跟 Ramp 的 Ara Karazian 聊。
+嘉宾：但我想避免那种"我们靠把问题扫到地毯下面来解决它"的感觉。
 
-嘉宾：他有个图，显示他们所有公司的人头数据，按"是否大量用 AI"分组。
+嘉宾：嗯，但我还不知道该怎么做。
 
-嘉宾：用 AI 更多的那些，其实人头增长比其他所有公司都快，这挺有意思。那——说得通。
+嘉宾：所以我们，我们内部有很多产品在流传，其实回到前面几个问题，这很好玩：现在没有草图了。
 
-嘉宾：对我来说确实说得通：AI 在增长机会上帮了很多，然后它帮你增长更快。（笑）所以你增长更快，人头就会增加。
+嘉宾：有一些草图，但大多数是，给，我做了这个。
 
-嘉宾：我觉得有很多地方我们本可以说"我们可以把这个工作自动化"。很多情况下我们已经在了。
+嘉宾：这是一个分支。
 
-嘉宾：但那是帮你把项目做得快一点、影响大一点，帮知识传播快一点。
+嘉宾：你看看这个。
 
-嘉宾：就像你把生意的每个小杠杆都拧到最大，让我们增长得尽可能快，而不是"这工作会不会存在"。
+嘉宾：在这个分支上。
 
-嘉宾：这种把人脑子里的隐性知识抽出来、在混乱环境里工作的活，我看不出它怎么可能消失。
+嘉宾：你看看这个。
 
-主持人：是不是有一些固定的应用大类？比如语音 agent 往往能产生很多价值，文档处理。有没有这样的类别？而且做一个项目是不是让下一个容易很多？
+嘉宾：我们上这个 beta 服务器，真的用它。
 
-嘉宾：是也不是。（笑）大家总是想要，"给我看看你在哪些垂直行业强。你的重复用例是什么？"还有——你们有平台吗？对，正是。（笑）
+嘉宾：这其实是做任何事最好的方式：看真实的东西，用真实的东西。
 
-嘉宾：你们有平台吗？这些里都有一点"是"，比如医疗。我们做过很多医疗，这让我们在更多医疗项目上更强。
+嘉宾：所以我们在用自己的账号、用生产数据来看真实的东西，感受这些东西用起来怎么样。
 
-嘉宾：我们现在正打进金融服务，我预期两三个月后我们对金融服务的说法会比两三个月前好很多。
+嘉宾：就像一贯的那样，这一点永远不变。
 
-嘉宾：即使两个公司的用例完全相同，实现也可能千差万别。这是我们遇到过很多次的。
+嘉宾：我只想走到真实。
 
-嘉宾：你也能找到两个看起来毫不相干的东西有相似的实现。比如你建一个语音 agent。
+嘉宾：我想用真东西。
 
-嘉宾：我们历史上有一段时间，我们有个从某个客户项目里抽象出来的完整语音 agent 框架，我们用它做了一堆重复的活，非常有用，部署在内部，我们用它面试工程师，大约六个月后它过时了。
+嘉宾：我想用它来知道它的手感。
 
-主持人：为什么？因为技术动得太快。哦，好。
+嘉宾：但我也想在心里记住：别把临时方案当成永久方案。
 
-嘉宾：市面上搭这些东西的工具现在好多了，你可以用通用可得的工具轻松搭一个现成的语音 agent 做这件事。
+嘉宾：做临时方案是可以的，就像你说的。
 
-嘉宾：当时它填了一个真实的空缺，我觉得我们会做更多……
+嘉宾：三个月后可能就变了。
 
-嘉宾：其实，能拿到六个月的领先时间、为一个服务生意拿到六个月的重复用例，很棒。
+嘉宾：我不想现在就试图做某种永远不会变的东西。
 
-嘉宾：服务生意的一个好处是，你把那个语音 agent 看成一个潜在的新产品创业公司，你会说，"我不做这个，这背后没有护城河。"
+嘉宾：这种"永恒界面"的想法，我不买账。
 
-嘉宾：作为服务生意看，"行，我可以在接下来六个月做这个重复用例，拿到大量效率。"那挺好。所以我们做了很多这种。
+嘉宾：如果三个月后事情变了，有新的 affordance、新东西、新方法，随便什么，那我们就改。
 
-嘉宾：但一切也都多少是独特的，而我们的工作是在前沿，对吧？
+嘉宾：而且现在改变的成本太低了。
 
-嘉宾：如果我们做这件事的方式是带来最不可思议的人才、做最有影响的用例，那你就得一直在实际可能性的前沿，而前沿在移动。
+嘉宾：所以我们能做到。
 
-嘉宾：所以我们不能建我们一年前在建的东西。我们得在建新的东西，当某种新技术变得可能时。
+嘉宾：所以我不想说服自己：我现在想出来的方案就是那个永久的方案。
 
-嘉宾：比如我想的一个事：随着 agent 这个词变得流行，每条推文都在说 agent，每个 PE portfolio 公司都在问"什么是 agent？我怎么理解这东西？"
+嘉宾：它是当下的方案，直到我们有新信息、有新想法，那时再去探索。
 
-嘉宾：我们当时的建议其实是："别太当回事。现在它还没准备好。"
+嘉宾：所以我觉得得保持流动，比以往任何时候都更流动。
 
-嘉宾：因为每次我们建这些系统，我们都会尽量约束问题、给尽量少的自主权。
+主持人：我从你说的话里听到一件事，我觉得我们内部也有这种感受，而且到处都能看到：我们生成东西的能力比以往任何时候都强了。
 
-嘉宾：我们在构造这些离散步骤的流水线，其中很多是确定性步骤。
+主持人：而用这些工具去编辑、让我们生成的东西变得连贯、把东西删掉，这些能力其实远远落后于生成能力。
 
-嘉宾：市场上最有 agent 味的是 Devin，它在把自己包装成高度 agentic 上做得很好，我们说，"不知道，我们自己其实不用 Devin。"嗯。
+主持人：嗯。
 
-嘉宾：我们用的是——我不知道我们当时用什么。我们试过，我们弃了。对，正是。Devin 现在其实挺好。对对。对，我听说过。
+主持人：我们开始想出一些做这件事的方法。
 
-嘉宾：（笑）然后我们等"它现在其实挺好"那个时刻（笑）。我们用 eval 来引导我们：每个项目我们都建一套 eval。
+主持人：其中一个，我觉得你会觉得很好玩，就是，我们有一个 Jason Fried skill，我很想知道结果怎么样，但你写过一套叫 sometimes always never 的框架。
 
-嘉宾：我们从最简单的东西开始，然后在它周围建。然后某一天，eval 上得分最高的东西是一个真正的 agent。
+主持人：嗯。
 
-嘉宾：就是，给 agent 一组工具、让 agent 自己决定做什么，胜过了所有单独的流水线。然后我们说，"现在我们准备好了。现在我们要改我们做的一切。"
+主持人：你思考的是简单、显然、不可能。
 
-嘉宾："现在是时候了。"所以你得保持灵活，不是把同一套实现一遍遍重复。
+主持人：也许那是同一件事？
 
-嘉宾：我确实常被问到这个问题，而且常来自候选人："那你们不是从每个项目里学到的东西都留给了客户的 IP 吗？"
+嘉宾：我觉得两者都有。
 
-嘉宾：答案其实是不会。那是没理解"代码变便宜"这个范式。我从所有项目里学到太多，我比三个项目前强太多了。
+嘉宾：就你如何考虑界面里有什么、什么是正对着你的：你总是要做的事应该就在那儿。
 
-嘉宾：但那只是我拥有的知识和经验，我有责任把它分享给公司，这样我们能成长、能传播。它不存在代码里。
+嘉宾：有时要做的事应该稍微远一点，从不做的事大概你不需要。
 
-嘉宾：它不是平台。也不是——你们不打算建平台？不。不是那种意义上的。模型就是平台。对。Claude Code。正是。
+嘉宾：我们基本上有几次是直接给 Fable：嘿，读这篇博客，读这篇 Jason Fried 的博客文章，做个小 skill，然后用那个视角——就是 sometimes always never 的视角，以一个用户的身份——去看这个界面，然后重新设计，把整个应用重新设计一遍。
 
-主持人：我很好奇，作为一个工程师，我想正式问一下：人们拿什么好主意、什么坏主意来找你们？
+嘉宾：然后它就转了大概三天，回来时给你一个 30 分钟的视频，讲它做的每一个改动以及为什么它认为这是好主意，而且……
 
-嘉宾：这随时间变化很大。让我想想一个更现代的好主意、坏主意。坏主意大概更有意思，对吧？因为它能识别一个误解，我觉得高管们有个魔法棒的误解。
+嘉宾：它其实相当不错。
 
-嘉宾：他们会说，"行，你们是这行最好的，把这个解决掉。"然后你说，"你想错了。为什么？"
+嘉宾：不算惊艳。
 
-嘉宾：一个是跟商业案例联系松散。有时他们不太懂自己需要什么。
+嘉宾：它没有那种……
 
-嘉宾：他们被告知"你必须采用 AI"，然后"我得把 AI 铺到全公司"。还有——
+嘉宾：我不觉得它会有那种如果你真的自己做、或者一步一步 your agent 一起做出来的感觉。
 
-嘉宾：他们说，"给我建个 MCP。"对，正是。"给我建个 MCP。我需要个 chatbot。"
+嘉宾：但这里面有点东西。
 
-嘉宾：他们试着把整个——天啊（笑）——整个表面积，他们花一百年建的产品做的每件事，现在试图通过重新发明一切塞进一个聊天 UI。这确实会发生。
+嘉宾：我很好奇，我们现在都在 vibe coding、做所有这些事，你有没有开始在那一边——就是帮助你更好地 vibe coding 的那一边——开始发展出什么东西？
 
-嘉宾：我觉得现在浮现的一个主题是，他们确实识别出一件想做的、是好主意的事，然后 CEO 去跟 CIO 之类的人说，CIO 说，"但我们的数据没准备好。我们的数据一团糟。所以我们需要启动一个大范围的数据统一项目。"
+嘉宾：嗯，我觉得这是个非常好、非常好的点，但我也很好奇那个结果。
 
-嘉宾："我们得把东西从这些记录系统里拿出来放到正确的地方，得建一个巨大的数据仓库，做大量规范化，搞一套数据治理项目。"
+嘉宾：我在和 agent 一起工作时形成的方式，是不做长时间运行的过程。
 
-嘉宾：有时他们没说错。我其实觉得——很难分辨对的和错的——
+嘉宾：我不喜欢三天冲刺然后给我看结果。
 
-嘉宾：因为错的那种情况是：我从没见过一家公司对自己数据的状态满意，对吧？
+嘉宾：我想快速、快速地迭代。
 
-嘉宾：而这只是个借口，一个催化时刻，"现在我可以做这个了。"
+嘉宾：我做 Write On 的时候，感觉每一轮不超过两三分钟，都是小的增量改动。
 
-嘉宾：一次又一次，我们看到的是，拿到正确数据的访问权限确实很难，但不是因为数据不存在。
+嘉宾：因为我想很快用上这个东西。
 
-嘉宾：agent 非常擅长读高度非结构化的东西，它们能理解系统，能去戳系统、拿到需要的数据。
+嘉宾：看看手感。
 
-嘉宾：但从业务流程角度，他们也许不想建一个只访问某一个系统、从这个烂格式里抽数据的单点 AI 方案，而那个记录系统他们其实想干掉。
+嘉宾：调整再走。
 
-嘉宾：也许把数据这件事理顺确实对他们有意义。不知道你在这一线上的经验如何。
+嘉宾：我一开始试过更长的运行，像……
 
-嘉宾：我能想到至少两个更朴素的例子。
+嘉宾：就是，造这个，这是整个东西，把它全造出来之类。
 
-嘉宾：一个还是因为我们在乎超额交付、在乎真正有影响，我们不想建一个六个月后就被替代的东西。
+嘉宾：我不喜欢那样工作。
 
-嘉宾：即使他们对我们六个月或一年后交付的东西非常满意，但如果我们觉得聪明一点的模型很快就能做到，那不是理想的问题。
+嘉宾：我不喜欢那样跟自己工作。
 
-嘉宾：所以如果我们一看，觉得"你们大概只要教员工用 Claude Desktop、在里面加几个 MCP 就行"，那就不是我们想为之建整个内部产品界面的事。
+嘉宾：我以前做网站设计时，真的是改一个词、刷新，改一个词、刷新，在这里加个边框，做成两像素边框，刷新。
 
-嘉宾：而且大概一年后，如果我们建了某个产品界面，Claude Code、Claude Desktop 会做得更好。
+嘉宾：我一直想看到变化。
 
-嘉宾：所以我们不做。
+嘉宾：我不想攒九件事去评估。
 
-嘉宾：还有一些是他们要的东西我们认为实际上不可能或太冒险——代码现代化就是一个这种情况常发生的类别。
+嘉宾：我想一次评估一件事。
 
-嘉宾：细节是魔鬼，我们在界定这些时，部分工作是看我们团队里有没有人能为一条胜利路径建立信念。嗯。
+嘉宾：所以我发现，做这件事最好的方式，听起来像是把它变慢了，但其实还是很快。
 
-嘉宾：如果没人能——那是个大事——我们就说，"我觉得我们做不了这个。"所以有时不同的人看法不同。但我们确实见过……
+嘉宾：对。
 
-嘉宾：有个潜客户来了——我想点名代码现代化，因为问题的确在于，我们见过几次有人来找我们，说"我们有个代码现代化问题"。
+嘉宾：但确实稍微慢下来，变成一个个单独的决定，这样我能带上自己的辨别力。
 
-嘉宾：我不知怎么的，这听起来很激动人心。有些真的很有效的策略、很有意思的东西在做代码现代化。Mechanical Orchard，很酷。对。
+嘉宾：否则我发现，80 件事一起变了，然后你有 600 件事要微调。
 
-嘉宾：我对他们做的事很兴奋。但我们深入客户的问题，发现其实不是代码现代化。
+嘉宾：而在这个过程中，你会漏掉很多重要的细节。
 
-嘉宾：他们其实想做的是两个不同系统之间的功能整合，那需要不同业务负责人做大量决策、理解问题怎么运作。
+嘉宾：但如果你一次只看一件事，或者大约一件事、两件事、三件事，调整、微调、做好，再往前走就容易得多，而不是拿着一长串想改的东西，最后发现，这里面太多了，这个编辑量对我来说感觉不对。
 
-嘉宾：这不是代码现代化。这完全另一件事。而且这不是我们能随手扔个 agent 上去就立刻解决的问题。
+嘉宾：所以，我就是这么做的：一次做一件小事。
 
-嘉宾：或者客户来跟我们说，"我们想改代码库的某个东西。我们想改它用什么语言写。"或者，"这东西是早就离职的人写的，我们甚至不知道它怎么运作、做什么。"
+嘉宾：真的非常快。
 
-嘉宾："然后作为周末项目，我让 Claude Code 重写这东西，它给我写了个文档说它做什么，还在新语言里起了个原型，现在我能看到代码，看起来能跑。"
+嘉宾：我是说，整个东西四个小时做完。
 
-嘉宾："但问题是它其实跑不起来，我试了，完全坏了。但也许你们能搞定，真正把它现代化、重写掉。"我们说，"我觉得不行。"
+嘉宾：我能一个小时做完吗？
 
-嘉宾：我从没见过这个用例真的成功过。我确实觉得这是 AI 会非常成功的领域。
+嘉宾：也许。
 
-嘉宾：但我们从没亲眼见过它用今天的技术发生，发生到我们敢看着客户的眼睛说，"我们会成功。"
+嘉宾：但谁在乎。
 
-嘉宾："我们在这个项目上会超额交付。"或者交付价值。这可以是——一个他们会说——
+嘉宾：四小时很棒。
 
-嘉宾：交付价值是我们会做的。"行，我们有个 Java 8 写的代码库，我们想用 TypeScript 重写。"问题是，"为什么？为什么那会更好？"
+嘉宾：而且我真的让它完全变成我想要的样子。
 
-嘉宾：这个我们肯定能干。我们甚至能——我不想要那个代码库——真的做得很稳——"我不理解 Java 8，我想要我不理解的代码库用 TypeScript 写。"（笑）
+嘉宾：这是我的方法。
 
-嘉宾：正是。正是。我是说，DHH 在这边说，"我不用 Rails 了。"真的吗？我其实不知道——对，他去了 Rails World。
+嘉宾：但我确实认为重要的是"辨别力"这个想法。
 
-嘉宾：那事让整个 Ruby 社区很不爽。（笑）我信——他在 Matt 面前说，"对，我不用 Ruby 了，我用 Rust。"厉害。
+嘉宾：这其实是我们最近聚会时聊了很多的东西。
 
-嘉宾：（笑）厉害。但你看，他说，"我不写 Rust。我不懂 Rust。"对。（笑）
+嘉宾：所有这些新能力会要求我们越来越有辨别力：什么进来、什么不进来，为什么进来，它是什么形态，所有重要的细节仍然重要，而且可能比以往更重要。
 
-嘉宾：（笑）我觉得你进入一个系统——很多这些客户是五十年里靠并购建起来的公司。对。
+嘉宾：所以辨别力是新的——我不知道算不算新技能。
 
-嘉宾：所以他有十个理论上做差不多事情的代码库。它们之间的差别没人真正理解。内部应该是一个记录系统、一个数据库、一个代码库。
+嘉宾：它不是新技能，但它就像你需要磨得更锋利的那把刀。
 
-嘉宾：但并没有。没人能说清为什么。你去看数据库，里面有一堆字段是手工编的。
+嘉宾：我觉得比其他任何技能都更需要，因为现在什么都有可能。
 
-嘉宾：你看 ID，会是 11111，然后你问人，他们说，"哦，那是我们塞进那个字段表示某个没人知道的东西。"
+嘉宾：对。
 
-嘉宾：很可怕，然后所有知道的人离开了公司，知识被锁住，于是你害怕碰你的系统。嗯。这是个真问题。
+嘉宾：一切都能被造出来。
 
-嘉宾：他们觉得自己害怕碰它，害怕做改动。
+嘉宾：你想做什么都行。
 
-嘉宾：但我们也想对我们真能解决问题有信念，而这到目前为止是出了名地难。所以这是你们不想碰的？到目前为止。嗯。
+嘉宾：人类通常不擅长这种力量。
 
-嘉宾：我们其实很快要接第一个，但那是因为我们跟客户对风险程度达成了一致。
+嘉宾：就像，你知道，全知全能，随便什么，在人类历史上你最后常常会搞砸，总有什么地方出问题。
 
-嘉宾：我们设了现实的中间里程碑，之后一起决定——基本上是"翻开下一张牌，我们是否相信该继续"。对。
+嘉宾：你需要某种约束、克制、边界等等。
 
-主持人：那这不是那种"模型一年后就能做，我们等等"的事？我不知道。不过这种情况下，我觉得等不是好主意。
+嘉宾：所以我觉得，我们现在某种程度上有了这些超人的力量。
 
-嘉宾：因为这个项目的另一件事是，他们说服了我们这值很多钱，大概一年三十亿美元。所以我不知道。等一年——对——会让你损失三十亿。（笑）
+嘉宾：我觉得我们需要发展辨别力，知道该在哪里真正用它。
 
-主持人：我得问，钱是用来干嘛的？你们是个服务生意，本来不该那么资本密集。而且你们在招什么？显然有很多工程师，这是最后的行动号召。但也展望一下公司。
+嘉宾：然后当我们决定在哪里真正用它时，我们能获得巨大的优势。
 
-嘉宾：它不是资本密集的生意。它是一门非常健康的生意，在超高速增长的同时非常健康。（笑）资本在那儿，是为了万一我们找到加速它的方法。
+嘉宾：但如果我们过度使用它们，我觉得最后会得到大量邋遢和混乱，得到某种不连贯的东西，某种正在分层剥落的东西。
 
-嘉宾：M&A 大概是首选方式。那种东西。嗯。但像我们之前聊的，是不是有种股权共同投资的模式？是不是有 PE rollup 的模式？这些我们都还没定，但那需要资本。
+嘉宾：你能看到所有这些本该是一体的独立层次，但它们不是，就是一团乱。
 
-嘉宾：你们最近买了 Casper Studios。对，正是。
+主持人：我很喜欢"辨别力"这个词。
 
-嘉宾：Casper 是个很好的例子。我们做得很好的东西旁边有相邻的服务线，跟我们的服务非常互补。
+主持人：我也在用，但更多是关于 agent 的。
 
-嘉宾：服务生意的一点是，M&A 其实相当有挑战。你不能直接买一家跟你做同样事的公司、整合进来、然后交付保持一致。
+主持人：所以当我想到……
 
-嘉宾：一个原因是，没人真的按我们的方式做我们在做的事。但你可以收购比你小的、你能在合适时间里整合的东西。
+主持人：关于 agent？
 
-嘉宾：（笑）而随着时间推移，我确实觉得 M&A 会是我们获得非常有才华的创始人的一个地方，否则我们不会通过招聘漏斗遇到他们。
+嘉宾：像，对，agent。
 
-嘉宾：然后是像 Casper 这样的，是额外的服务线——Ode 过去的看家本领是，去猎出这家公司里那一个非常非常难的头号用例，我们为它磨几个月，试着做出一个高性能系统，让一件事能真正撬动他们的 P&L。
+主持人：agent 有没有辨别力。
 
-嘉宾：那门生意里还有很多别的 AI 能帮忙的事，如果我们想做一个全面的 AI 转型伙伴，还有一条更长的尾部。
+主持人：当我想到一个我认为它们远远落后的性能维度时，我用的词就是辨别力。
 
-嘉宾：所以 Casper 特别擅长建那种最终交互表面积是通过 Claude skill 或者 cowork 的东西。
+主持人：这……
 
-嘉宾：他们建的服务坐在 MCP 后面，你通过 cowork 来交互……
+主持人：我会问它：嘿，我在写这篇文章。
 
-嘉宾：或者让他们的数据更易获取，这样员工能在 Claude Code 里有效使用。对。
+主持人：你能去我的笔记里找几件我可能写过的、和这篇文章相关的东西吗？
 
-嘉宾：或者是那些不是公司核心竞争优势的重复用例。比如那个医疗编码的例子，医疗编码是那家公司的核心工作流。
+主持人：它会去找，但它找到的东西我会想，呃，有点像，但不完全。
 
-嘉宾：他们还有个财务团队，每月结账，那是个相当手工的流程。像这样的流程正是 Casper 擅长的。
+主持人：你在硬凑。
 
-主持人：那接下来，比如十二个月，你们想招多少人？没有足够大的数字。尽可能多。全在旧金山？
+主持人：或者当它给你发一条主动通知：这是你应该知道的一件事。
 
-嘉宾：假设你有高标准——对，标准是极限。只要有卓越的、有创业背景的通才工程师。
+主持人：就像，管它呢。
 
-嘉宾：旧金山、纽约、北卡、迪拜。我觉得从文化和技能分享的角度，我们没法一个季度翻倍。
+主持人：我知道它在为我着想，它知道我的日历之类的东西，所以它给了我一些东西，但也是，呃，不太对。
 
-嘉宾：所以我会有保留——（笑）但这倒不是问题。我们找不到那么多有技能的候选人。（笑）对，正是。所以大概 6 倍是物理上的极限。我觉得这大概接近。对。
+主持人：如果你真的有辨别力，你就不会发那条。
 
-主持人：具体点说，挑一个你想突出的画像？
+主持人：我觉得这是它们真的需要改进的地方。
 
-嘉宾：你喜欢做大量不同的问题。你想快速、深入地研究某件事并解决它，然后愿意放手，进入下一个项目。
+嘉宾：这个点太好了。
 
-嘉宾：有些人想同一个东西做三年、深度投入。我们轮换挺频繁，甚至可能每三个月一次。这对我这种 ADHD 挺合适。
+嘉宾：而且，是的，这些 agent 就像热心的海狸。
 
-嘉宾：（笑）同时，你要是个喜欢跟人聊天、理解他们问题的人，因为你要跟客户谈。
+嘉宾：它们就想取悦你，就想取悦你。
 
-嘉宾：你要跟他们团队的 SME 谈，你想跟他们保持愉快的关系，否则合同不会顺利。
+嘉宾：它们有点像拍马屁的人，你知道，它们就是，然后你说，其实这挺有意思。
 
-嘉宾：听众知道 applied AI 是什么，对吧？Ode 是世界上卓越的人学 applied AI 最好的地方。那大概是第一位的。
+嘉宾：我正想买一辆特定的车。
 
-嘉宾：我希望来找我们的人的动机是：他们想成为 applied AI 最强的。他们认为我们是他们能最快、最好地培养这些技能的地方。好，希望——
+嘉宾：我想要一个非常非常非常具体的例子。
 
-嘉宾：那就这样。谢谢。你从这儿招个人吧。不错。（笑）非常感谢邀请我们。谢谢。［轻快的音乐］
+嘉宾：好。
 
-🔗 https://www.youtube.com/watch?v=KpqDOP3YoTo
+嘉宾：是一辆 2009 到 2012 年的 Porsche 997.2 Turbo，手动挡。
+
+嘉宾：我让 GrokBot 和 Muse 一起在找这些。
+
+嘉宾：对。
+
+嘉宾：我本可以去 cars.com 或 Car Guru 之类的，我可以去做搜索，但我想超越这些聚合站。
+
+嘉宾：我就想，扫遍全美国。
+
+嘉宾：必须在美国，每一家经销商，就，到处看，对吧。
+
+嘉宾：然后它每天把结果带给我。
+
+嘉宾：就像大海捞针，我说，对，我懂了，但这台有后市场排气，我说了不要任何改过件的。
+
+嘉宾：好，明白了。
+
+嘉宾：这台是红内饰。
+
+嘉宾：我不要红内饰。
+
+嘉宾：里程 5 万以内。
+
+嘉宾：我给了所有这些参数，它还是给我带回来 Carfax 上有事故记录的。
+
+嘉宾：就像，我能把所有参数都告诉你，对吧。
+
+嘉宾：但我还不如自己来——那样就不像一个 agent 了。
+
+嘉宾：感觉我有点像自己在干活。
+
+嘉宾：我希望你知道，因为你能看出我在找非常具体的东西，你会假设我大概不想要一辆有事故记录、或者泡过水、或者有九个车主​​的车。
+
+嘉宾：就是，你应该能从我说过的其他重要特质里推导出来。
+
+嘉宾：对。
+
+嘉宾：而它们还没有这个。
+
+嘉宾：顺便说一句，哦，它们能做那么多惊人的事。
+
+嘉宾：它们早晚会有这个。
+
+嘉宾：但我觉得，人类仍然必须深度参与其中，因为她们只会取悦你。
+
+嘉宾：它们像小狗狗。
+
+嘉宾：它们只想让你开心。
+
+嘉宾：这很棒，因为 90% 的时间它们做的很了不起，但就是那最后 10% 会让人很沮丧。
+
+嘉宾：而且，可能真的非常重要——尤其涉及软件、界面设计、手感、流畅度，所有那些，像辨别力、真正的关键点在哪儿？
+
+嘉宾：有时候就是很难让它们做对。
+
+嘉宾：但如果它们能处理其他所有事，然后你来做这些，那其实挺好玩，真的，就是，成为最后那个裁缝，你知道，就是把这里收进一毫米的布料，确保那条垂坠正好。
+
+嘉宾：那真的很有回报。
+
+嘉宾：我觉得这大概就是我们现在所处的状态：某种意义上我们是裁缝。
+
+嘉宾：我觉得这是笔好交易。
+
+嘉宾：我觉得这是笔好交易。
+
+主持人：哦，对，我也这么觉得。
+
+主持人：但它还是让我觉得好笑，在我心里，就剩这一件事：这其实还不算智能。
+
+主持人：有一种感觉是，它仍然是基于参数的某种东西。
+
+主持人：它并不是真的在想我要什么。
+
+主持人：比如，如果我让你去帮我找一辆车，如果我雇你当 agent——一个人类 agent——去帮我找车。
+
+主持人：我很确定，如果我说了这些，我们甚至可能会有一段对话。
+
+主持人：你会说，我完全知道你在找什么。
+
+主持人：你不会给我带九任车主或有事故史的车。
+
+主持人：我没告诉你我不要那些。
+
+主持人：你会知道那不是 Jason 想要的那种车，或者什么的，对吧。
+
+主持人：所以，再说一遍，哦，它们不完美，但它们相当不错。
+
+主持人：在大多数事情上几乎比任何人都强，所以。
+
+主持人：我同意你。
+
+主持人：这让我想到，它们擅长你能明确指定的东西，但有一个很有意思的……
+
+主持人：这带出一个很有意思的问题：其实有很多东西你无法指定。
+
+主持人：而实际上，和这些东西好好合作，一部分挑战就是：我怎么把目前没被指定的东西，以一种它们能理解、能验证的方式指定出来？
+
+主持人：而这本身是个大问题——在很多意义上，这就是现在的工作。
+
+嘉宾：是的，我用它们的一种方式是：不是试图让它们关注每一个细节，而是帮我扩展我的视角。
+
+嘉宾：所以我在用 Write On，我自己做的，而且我觉得它已经把我真正想做的事都做了。
+
+嘉宾：我会对 Claude 或者别的什么说：嘿，给我五个古怪的想法，那种我大概没想到的、可能值得想想的。
+
+嘉宾：它会给我五个想法。
+
+嘉宾：这些都是大局层面的想法。
+
+嘉宾：这些不是细节导向的东西，因为我不真的觉得它们在这方面很行。
+
+嘉宾：但它们在宏大图景上很棒：盲点，我没想到过的事，我知道可能但没做的事。
+
+嘉宾：给我那些东西。
+
+嘉宾：所以我认​​为，这件事和跟人类工作没有区别。
+
+嘉宾：就像有些人特别擅长某些事，不太擅长另一些事。
+
+嘉宾：如果一个人不是细节型的人，有点散漫，但很有创造力，我不会让 ta 去做细节导向的事。
+
+嘉宾：我会说，你是那个散漫的、天才般的创意人，给我一些想法。
+
+嘉宾：在这种能力上让他们发挥。
+
+嘉宾：所以我觉得，在 agent 变得极其注重细节之前，我并不真想从它们身上硬挤那个东西。
+
+嘉宾：到需要的时候，我会非常具体地告诉它们我要什么。
+
+嘉宾：就像，我不指望我 12 岁的孩子现在会微积分，对吧。
+
+嘉宾：为什么我会，你知道，我们不那么做。
+
+嘉宾：我们就是不做微积分。
+
+嘉宾：我也不做。
+
+嘉宾：但如果我们必须做，我会去做。
+
+嘉宾：如果我会做的话，随便，我就会是那个应该做这件事的人。
+
+嘉宾：所以我不知道这是不是一个特别好的例子，但你知道，这就是我的观点。
+
+嘉宾：就像，我们不需要——这些东西在很多方面都那么了不起。
+
+嘉宾：别因为它们在某些非常人类的事情上走不完最后一英里就失望。
+
+嘉宾：让它们做其他所有事。
+
+嘉宾：它们照样能把你带到那儿。
+
+嘉宾：就像，我还是会跟 agent 说，这个好像离近了两个像素。
+
+嘉宾：这个好像更往角落里塞了一点，或者这里内边距不够。
+
+嘉宾：有时候我会说，需要是八而不是四，你知道，随便是什么。
+
+嘉宾：但经常我就是说，呃，再多一点。
+
+嘉宾：然后它……
+
+嘉宾：它做到了，但我确实得告诉它做这些。
+
+嘉宾：所以我乐意当那个最后告诉它做这些的人。
+
+主持人：对我来说，这很像——如果我可以说，这很像……
+
+主持人：我没在厨房工作过，但我可以想象，行政主厨，他有一群很棒的厨师，但菜在送到顾客面前之前，也许某个位置上有人会说，再撒最后一点盐，尝一口，最后撒一点盐，或者拿块布把盘子边缘擦干净。
+
+主持人：菜出厨房之前，总得有人做某种把关，哪怕这道菜已经很出色。
+
+主持人：就是最后那一小步。
+
+主持人：我还是觉得那是人类的……
+
+主持人：那是一件很好的、我们擅长的事。
+
+主持人：为什么不好好继续擅长它？
+
+主持人：这很重要。
+
+主持人：同意。
+
+嘉宾：对。
+
+主持人：我觉得现在人们脑子里想的一件事是……
+
+主持人：过去一年，做软件的成本大幅下降了。
+
+主持人：对。
+
+主持人：对。
+
+主持人：而你们是这件事的受益者，但每个人也是。
+
+主持人：对。
+
+主持人：有个问题，你知道，有过一场 SaaS 末日，大概是几个月前。
+
+主持人：人们说，为什么还会有人买 SaaS？
+
+主持人：我想你也在想这个，因为——
+
+主持人：你知道，我们现在活在一个这样的世界里：你可以用 Fable 5.2，在一个几天的什么里、花 1 万美元的 token 左右，做出一个看起来相当接近、但并不等于 Basecamp 的东西。
+
+主持人：你怎么看？
+
+主持人：这如何改变你对生意的看法，以及对"专业人士做的软件"和"Fable 一次性 vibe code"两者角色的看法？
+
+嘉宾：对。
+
+嘉宾：而且，对，你觉得这往哪儿走？
+
+嘉宾：我有几个想法。
+
+嘉宾：我觉得推出新的付费产品会极其困难。
+
+嘉宾：所以我认为有一次时代切换。
+
+嘉宾：我们现在不在那个时代了——现在也许有些情况还行，但那种"你有个想法，你可以做这个产品，花八个月，然后放到市场上，期望背后有一个生意"的时代，已经不在了。
+
+嘉宾：我觉得可能有一些产品还存在，而且我觉得在非常细分的行业里有很多。
+
+嘉宾：但作为一个通用的 B2B 工具，比如 CRM 工具之类——以前你可以有 50 个竞争对手，有人明天就能搞出一个，大家都跑去试试。
+
+嘉宾：我觉得那会极其困难。
+
+嘉宾：好，所以我觉得这是真的。
+
+嘉宾：我觉得有几件事在发生。
+
+嘉宾：首先，价格点很重要。
+
+嘉宾：如果你每月付 Salesforce 8 万美元或 1.2 万美元，你有大得多的动力去问：我们为什么要每月付 1.2 万？
+
+嘉宾：我们能不能自己搭我们需要的东西，可能也就那么点。
+
+嘉宾：实际上，如果你每月为 Basecamp 付 79 美元，动力就小得多。
+
+嘉宾：不是说没有动力。
+
+嘉宾：Basecamp 可能不太适合你，你可能想自己搭一个。
+
+嘉宾：但动力小得多。
+
+嘉宾：我觉得定价非常非常合理的产品，某种意义上受保护得多，因为要得到你想要的东西，实际成本相当高，不只是 token，而是真的得到你想要的、真的加上新东西、还需要内部有人专门盯着它、托管它、处理它、处理所有那些事——谁想为此负责？
+
+嘉宾：我们本可以做别的事。
+
+嘉宾：我们本应该在建自己的生意。
+
+嘉宾：我为什么要替换这个每月不到一百美元的东西，对吧？
+
+嘉宾：我承认有些公司会。
+
+嘉宾：但我觉得价格点很重要。
+
+嘉宾：激励很重要。
+
+嘉宾：所以有那一层，我觉得。
+
+嘉宾：而我觉得我们在这上面位置很好。
+
+嘉宾：历史上一直如此，因为 Basecamp 一直很便宜。
+
+嘉宾：我们以前一直很便宜。
+
+嘉宾：我们现在不按人头收费。
+
+嘉宾：Basecamp 可以无限用户。
+
+嘉宾：所以我觉得我们在这方面位置真的很好。
+
+嘉宾：当然，每个人都是脆弱的，但我觉得总体来说，最难的事，往前看，真的是推出新东西。
+
+嘉宾：就像昨天，我们在看要不要给 Basecamp 加一个新功能。
+
+嘉宾：有那么一刻我想，这个应该是个独立产品。
+
+嘉宾：这会是个很棒的独立产品。
+
+嘉宾：然后一秒之后我想，根本不可能。
+
+嘉宾：根本不可能，这现在作为一个独立产品根本不会有 traction。
+
+嘉宾：作为一个有商业模式的独立产品，它可以是开源的东西，你知道，但作为有商业模式的东西，如果人们现在不为这个付费，三年前他们会付。
+
+嘉宾：现在他们不会。
+
+嘉宾：那我们怎么把这个做成一个有商业模式、有客户基础的东西？
+
+嘉宾：一个持续增长、持续受欢迎的东西？
+
+嘉宾：我们怎么让它在那儿起作用？
+
+嘉宾：所以我觉得某种程度上，这有点像是：你已经有一辆在高速上跑的车。
+
+嘉宾：现在上高速难多了。
+
+嘉宾：但如果你有一个已经在动的东西，你有客户基础，你有声誉，你把客户照顾得极好。
+
+嘉宾：客户服务，我们最近聊了很多：天啊，人类应该接更少的工单。
+
+嘉宾：但我们应该比以往任何时候都更让客户惊喜。
+
+嘉宾：我们应该比以往任何时候都更让客户感到意外。
+
+嘉宾：我们的客服团队应该从"服务"转向"绝对的惊喜"，更多人类该做的事。
+
+嘉宾：我们已经在给客户写感谢信。
+
+嘉宾：我们已经用礼物给客户惊喜。
+
+嘉宾：我们已经在做这些。
+
+嘉宾：我们应该把这件事做到 10 倍。
+
+嘉宾：那类事情。
+
+嘉宾：所以我觉得，归根结底，人们如果要为某样东西付费，他们想喜欢他们合作的人。
+
+嘉宾：他们想感觉有人在那儿为他们。
+
+嘉宾：他们想感觉可以依赖某样东西，可靠性很重要，信任很重要，可用性很重要，如果他们有问题，有人在那儿帮他们——这些很重要。
+
+嘉宾：所以我们也在大量投入生意的那一侧，比以往任何时候都多。
+
+主持人：对。
+
+嘉宾：因为我觉得那是另一件真的、真的重要的事。
+
+嘉宾：因为一旦你自己做东西，内部出了什么问题，那就是你的责任，而且你说服了公司所有人放弃那个每月只要 80 美元的东西，去做我们现在有的另一个东西，现在它又不好用了。
+
+嘉宾：那个实验很快就会结束。
+
+嘉宾：公司会发现这种情况经常发生，因为软件仍然很难做对。
+
+嘉宾：但再说一遍，如果你一年花几十万美元，你有大得多的动力去花时间搞明白，而不是当一个产品价格很低。
+
+嘉宾：所以这大致是我的看法。
+
+嘉宾：我想说，我昨天和一个朋友聊这个。
+
+嘉宾：有一点点伤感，我觉得……
+
+嘉宾：我的职业生涯在今天不可能发生。
+
+嘉宾：如果我今天才上线，我不可能成为那个做出这个东西、然后慢慢把它长成今天这个样子的人。
+
+嘉宾：因为我就是不觉得那个商业模式对全新的东西还存在，除非它们非常非常具体。
+
+嘉宾：比如我有个朋友在做……
+
+嘉宾：牙医和医疗专业人士的后台软件。
+
+嘉宾：那些生意，首先，你有大量 HIPAA 之类的要求，还有可靠性。
+
+嘉宾：而且他们办公室里大概没有一个人是那种乐意自己搭这类东西的人。
+
+嘉宾：那些行业现存的软件很多很老、很过时。
+
+嘉宾：所以我觉得那些非常细分的垂直领域里有大量机会。
+
+嘉宾：但我不确定那种通用型商业软件——我整个职业生涯都建立在这上面——如果从零开始，还是一个可行的生意。
+
+嘉宾：你觉得呢？
+
+主持人：我觉得这很有意思。
+
+主持人：我是说，我同意，从某种意义上说，因为底线被抬高了，因为底线被抬高了，如果你是 Salesforce 这样的人，一直在收租，比如说……
+
+主持人：因为这个东西贵得要命才建得出来，你会很难。对，我同意你说的所有东西——关于拥有一个组织、一个有系统让这个东西活着、运转良好、持续改进、回应你，所有那些，是一个非常不同的命题，而"我周末一次搞定它"，但……
+
+主持人：第二天当我有东西要修，或者我真的需要想清楚这个流程怎么走，我就想，行吧，我就付月费，让这件事被做好。但即使是 Write On——我还没开源，我跟自己说过我要开源这个东西——它还没准备好。它还没准备好给别人用，它准备好了给我用，我一直在用，但它还没准备好给别人用，因为一旦有别人……
+
+主持人：用这个东西，你就得解释它怎么工作。
+
+主持人：不能有那些只有你知道的小秘密快捷键，因为你是唯一知道它们、唯一需要知道它们的人。
+
+主持人：把一个产品准备好给一群人用。
+
+主持人：这其实是另一件事，我真正想聊的，刚才没提。
+
+主持人：我觉得群体软件和个人软件非常不同。
+
+主持人：我觉得 vibe coding 时代，或者随便我们怎么称呼它，如果你不想用这个词了，随便，给自己做东西比给你、和一个人、和另一个人、再一个人做东西容易一千倍。
+
+主持人：群体软件极其难做对，因为很多人必须以同样的方式使用它。
+
+主持人：他们必须理解它如何一起工作。
+
+嘉宾：对他们来说，必须有很大的……
+
+主持人：一致性，这是一个非常不同的挑战。
+
+主持人：而把它做起来，是完全另一个层级的复杂。
+
+主持人：就像你说的，你可以一次搞定，或者两次、五次、十次搞定。
+
+主持人：对。
+
+主持人：但对于你的组织，对于很多人，对于 60 个人依赖它作为运行生意、做事情的关​​键软件，而且要一直修它、一直处理它，还要指着那个做它的人——如果他休假去了，怎么办？
+
+主持人：我是说，对。
+
+主持人：为了什么？
+
+主持人：嗯，为了每年省 20 万美元也许是值得的。
+
+主持人：为了每年省 800 美元，做这件事花的钱比省下的多得多，而且可能还不如原来好。
+
+主持人：所以这里有不同层级。
+
+主持人：但再说一遍，也要承认，模型只会越来越好、越来越好、越来越好。
+
+主持人：一切都会越来越容易、越来越容易。
+
+主持人：不过我仍然认为，有很多公司不想承担……
+
+主持人：维护一个并非他们业务核心和关键的东西——在他们工作方式上是核心和关键，但对他们生意上不是核心和关键。
+
+主持人：牙医不在软件生意里。
+
+主持人：他们不在后台 CRM 生意里。
+
+主持人：这不是他们想做的事，就像我不想给人洗牙一样。
+
+主持人：就像，我今年早些时候写过一篇文章，关于这种定制软件，在 X 上、在我们的世界里。
+
+主持人：你无法想象有人不想做软件，但大多数人就是不想做软件。
+
+主持人：他们不想做工具。
+
+主持人：他们不想做。
+
+主持人：那不是他们的兴趣所在。
+
+主持人：而承担一项额外的责任，关于一个和卖房子毫无关系的软件，就像，我不知道，我们卖房子。
+
+主持人：我为什么要做这个试图替换我们会计软件的东西？
+
+主持人：为什么？
+
+主持人：为什么？
+
+主持人：总之，我不太确定。
+
+主持人：我们在一个奇怪的位置。
+
+主持人：时间——事情在翻腾，谁知道最后会落在哪里。
+
+主持人：但确实——SaaS 末日或者 SaaSpocalypse 或者随便什么，这个说法太宽泛了。
+
+主持人：我们这里没看到这种情况。
+
+主持人：我也不相信它会同时同等程度地适用于所有人。
+
+主持人：也许随时间推移会趋于一致。
+
+主持人：但我就是，再说一遍，不认为很多公司真的想做那些……
+
+主持人：不是他们所做事情核心的东西。
+
+主持人：他们宁愿把时间和人力花在他们卖的东西上，而不是他们用来做日常业务的工具上。
+
+主持人：这是我的看法。
+
+嘉宾：我完全同意。
+
+嘉宾：我特别同意的一点是"群体软件"这个想法，因为我一直在想，对，每个人都能用 LLM。
+
+嘉宾：他们想做什么都能做。
+
+嘉宾：群体软件，它像一部宪法。
+
+嘉宾：它像一份用代码写成的协议：我们就是这样做事的。
+
+嘉宾：而且有人是这份协议的仲裁者。
+
+嘉宾：这实际上极其有价值，即使在一个每个人都能做任何事的世界里。
+
+嘉宾：对。
+
+嘉宾：就像同样的原因，比如我们以前每个词都要拼。
+
+嘉宾：我们过去自己拼。
+
+嘉宾：每个人都有自己的私人拼法。
+
+嘉宾：然后我们统一了拼写，因为这样交流起来容易得多。
+
+嘉宾：对。
+
+嘉宾：而一个 Basecamp 的价值或复利价值，比如，所有人都知道它怎么运作、所有人都同意，我们决定你们来想它怎么运作，我们在它之上做我们的工作——这是极有价值的东西，即使在一个任何人都能做自己想要的那个东西的世界里。
+
+嘉宾：就像我可以随便按我想要的方式拼任何词，但除非我能说服很多其他人也这么干，否则这没什么价值。
+
+嘉宾：而这就是现在创办一家新公司的全部工作，这是我的看法。
+
+主持人：对，我觉得这是对的。
+
+主持人：我觉得这是对的。
+
+主持人：我喜欢这个想法：软件像一个社会，或者群体软件。
+
+主持人：这些是规则。
+
+主持人：我们就是这样工作的。
+
+主持人：如果每个群体的工作方式都完全不同，而我又得进到那个群体里，我不懂他们说的语言，不知道东西在哪儿，一切都完全不同，这对一家公司毫无好处。
+
+主持人：你希望有一些成文的标准，一些一致性，体现在东西在哪儿、怎么走。
+
+主持人：比如说，我可以进入任何一个 Basecamp 项目，我知道我能在哪里找到需要做的工作。
+
+主持人：我知道当我看到它时，我知道——不仅我知道在哪儿找，我还知道它会是什么样子。
+
+主持人：我知道它会怎么被描述。
+
+主持人：就像，即使，比如说，卡片表上的列不一样，我理解那是什么——而不是一切看起来完全不同、运作也完全不同。
+
+主持人：那会让人沮丧。
+
+主持人：它不，仅仅因为我们能自己做东西，就让我们领先了。
+
+主持人：它实际上让我们落后了。
+
+主持人：这个想法——你能做自己的东西——不总是优势。
+
+嘉宾：对。
+
+主持人：但反过来，也可能……
+
+主持人：我不知道。
+
+主持人：我们拭目以待。
+
+主持人：取决于你在做什么。
+
+主持人：但我觉得，对，总体上我不认同那种，就像这些年来，一直有人说，这是个杀手。
+
+主持人：就是，这是这个产品的杀手，这是那个产品的杀手。
+
+主持人：而很少真的有一个产品干掉另一个产品。
+
+主持人：我想在某些地方会，但大多数情况下，不是真的。
+
+主持人：它们划出自己的品类、自己的客户群，大多数时候似乎共存。
+
+主持人：Jira 还在。
+
+主持人：我是说，可能有过一百万件"这是 Jira 杀手"的东西。
+
+主持人：同样，"这是 Basecamp 杀手"。
+
+主持人："这是 Slack 杀手"。
+
+主持人："这是 Linear 杀手"，随便。
+
+主持人：它是另一个选择。
+
+主持人：这些不是杀手，你知道。
+
+主持人：所以我觉得，像"SaaS 已死"这种，我没看到证据，但我确实认为今天创办一家 SaaS 公司更难了。
+
+主持人：但势头是真实的东西。
+
+主持人：客户基础是真实的东西。
+
+主持人：声誉是真实的东西。
+
+主持人：我觉得这有助于让某些东西在空中飞得更久，直到大家都能调整。
+
+主持人：我们拭目以待。
+
+主持人：看看事情怎么发展。
+
+主持人：我觉得答案会在五年后出现。
+
+主持人：不是现在。
+
+主持人：我们不知道。
+
+嘉宾：对。
+
+主持人：所以我们一年前做了这次采访。
+
+主持人：希望我们再做一次。
+
+主持人：我们每年都做吗？
+
+主持人：这是……
+
+嘉宾：对。
+
+嘉宾：希望明年 11 月再做一次。
+
+主持人：对。
+
+主持人：你觉得那时候我们会在哪儿？
+
+主持人：37signals 会有什么不同，你在建什么，什么是有价值的？
+
+主持人：你觉得什么会不变？
+
+嘉宾：我觉得我们基本上进入了一个"后预测时代"。
+
+嘉宾：所以我拒绝回答，因为……
+
+嘉宾：我不知道，兄弟。
+
+嘉宾：我真的不知道。
+
+嘉宾：我也不想知道。
+
+嘉宾：我就关注现在，关注接下来，之后怎么样不重要。
+
+嘉宾：这其实一直是我的方式。
+
+嘉宾：但现在，对我来说，这是事实基准。
+
+嘉宾：东西变得太快了。
+
+嘉宾：谁知道啊。
+
+嘉宾：我希望根本上我们还享受我们做的事。
+
+嘉宾：对。
+
+嘉宾：我更担心这一点，而不是有什么可能。
+
+嘉宾：我一直盯着的是：我们喜欢我们工作的方式吗？
+
+嘉宾：这可持续吗？
+
+嘉宾：有些日子我觉得这个节奏不可持续、不健康，因为它太刺激了。
+
+嘉宾：你能做太多事。
+
+嘉宾：很容易就多待一两个小时、三个小时，或者周末花点时间，因为这很好玩，你早上起来看一眼你的 agent，就是……
+
+嘉宾：我不知道那会怎么发展。
+
+嘉宾：所以对我来说，重要的是：我们还喜欢我们在做的事吗？
+
+嘉宾：我们还在交付出色的产品吗？
+
+嘉宾：我们还在照顾我们的客户吗？
+
+嘉宾：我们喜欢来上班吗？
+
+嘉宾：这些才是重要的事，而不是我们一年后会用哪个模型、它们会有什么能力。
+
+嘉宾：答案是，我们会用最好的那个，它们能做到它们能做到的。
+
+嘉宾：一年后它们能做的会比今天多。
+
+嘉宾：你和我仍然是血肉之躯的水袋。
+
+嘉宾：就，怪怪的，抱歉。
+
+嘉宾：但我们仍然需要享受我们每天做的事。
+
+嘉宾：仅因为某个东西更强，不代表它就更好玩。
+
+嘉宾：我不知道。
+
+嘉宾：所以我想盯着这一点。
+
+嘉宾：这对我来说是最重要的。
+
+嘉宾：也许我们会有更多产品。
+
+嘉宾：也许我们会，也许不会。
+
+嘉宾：产品一定会更好。
+
+嘉宾：这一点我可以保证。
+
+嘉宾：但我们是否愿意继续以这种方式工作，对我来说是大事。
+
+嘉宾：所以我觉得这是我们一直在盯着的调整。
+
+嘉宾：那你呢？
+
+主持人：哦，这个问题好。
+
+主持人：我对一年后的预测。
+
+主持人：而且不能太显然，比如东西会更好。
+
+主持人：比如事情会跑得更快。
+
+主持人：就像，那才是，几乎无法想象一切会好多少。
+
+主持人：我是说，你也可以想象，比如，你可以说，好吧，我不该替你回答这个问题。
+
+主持人：抱歉，我回答了问题。
+
+主持人：你现在回答问题。
+
+主持人：我的感觉是，我们大部分工作会在 ChatGPT 或 Claude 里完成，而我们用的应用会在这个界面的应用内浏览器里，这样我们和我们的 agent 可以在那个空间里协作。
+
+主持人：有时候我们只是在用应用，有时候 agent 在用，但大家都在同一张桌子前、看到同样的东西，这有很多好处。
+
+主持人：我觉得 SaaSpocalypse 完全被夸大了。
+
+主持人：不是个事儿。
+
+主持人：所以我同意你这一点。
+
+主持人：我觉得我们会开始看到所有那些 token maxing 的东西。
+
+主持人：先是超级 token maxing。
+
+主持人：然后是不 token max，像 token 预算。
+
+主持人：我觉得现在我们处在 token 预算时代。
+
+主持人：而我的感觉是，实际上最有趣的、更有意思的是：某些公司和其中某些人，会搞清楚如何高质量、有生产力地分配大量 token。
+
+主持人：那种 token maxing 实际上会非常非常有意思，会是非常重要的东西。
+
+主持人：能做到这一点的会非常抢手。
+
+主持人：我还觉得，我们也会开始看到——我们一直经历这件事：我们不断说，它变好了，它变好了，它什么都能做了，它什么都能做了。
+
+主持人：但它没有。
+
+主持人：为什么？
+
+主持人：我上周做了个演讲，我觉得我开始真正感觉到的是：因为这些模型广泛分发，它们能做的一切在发布那一刻就立刻变便宜，因为人人都有访问权。
+
+主持人：所以你在 Claude 里打"把这个界面改好"或者"帮我看看这篇文章"，默认能拿到的东西，便宜。
+
+主持人：人人都有。
+
+主持人：而人们做的是什么：他们把这些东西推到大多数人、大多数其他人不会去的地方，推到默认 prompt 不会去的地方。
+
+主持人：那才会是最有价值的东西，也会继续是最有价值的东西。
+
+主持人：这就是为什么我们仍然会有个人、团队、大团队做出疯狂的、不可思议的新东西。
+
+主持人：不会变成"是啊，没人有工作了，就一个中央 agent 做一切"。
+
+主持人：我其实觉得，我们大概会越来越少谈"AI 做的"，而更多谈是谁——哪个人、哪群人的团队——用 AI 做的，就像我们不会说我笔记本做的。
+
+主持人：是我做的。
+
+主持人：我觉得这个转变相当重要，是思考这些工具如何运作的更好方式，而且随着技术变得更熟悉，大概会随时间发生。
+
+嘉宾：我喜欢这些预测，我觉得听起来完全正确。
+
+嘉宾：我也很喜欢这个想法：我们不会再用同样的方式谈 agent，就像你不太会谈 Photoshop 或 Figma。
+
+嘉宾：我是说，你可能会说，我用了那个，但你展示作品时，你不会说，哦，我用 Figma 做的。
+
+嘉宾：就像，它根本不在描述里。
+
+嘉宾：所以我同意，像这是个新东西。
+
+嘉宾：我们谈这个新东西谈得很多，但在每一个新东西里，我觉得其实很有意思。
+
+嘉宾：你想想，苹果这些年来，苹果不再谈兆赫兹了。
+
+嘉宾：对。
+
+嘉宾：在他们的电脑里，他们不谈速度。
+
+嘉宾：他们可能谈核心数，但这些东西根本没人真正在意，因为都足够快了。
+
+嘉宾：但有很长一段时间，用那些术语谈兆赫兹、谈芯片有多快，是件大事。
+
+嘉宾：然后就是，无所谓了。
+
+嘉宾：无所谓了。
+
+嘉宾：它就变成一种默认。
+
+嘉宾：事情就是这样。
+
+嘉宾：东西很快，还会更快，随便。
+
+嘉宾：所以这个想法——一切都是 agent，这个 agent、那个 agent，这个 AI、那个——它会变成那么平常的一件事，以至于你不再提它了。
+
+嘉宾：它会回到"看我们做了什么"，就像你说的。
+
+嘉宾：它会真的回到"看我们做了什么"。
+
+嘉宾：谁是"我们"？
+
+嘉宾：桌子周围那群人，不管是一到五十还是多少人。
+
+嘉宾：这就是我们做的东西。
+
+嘉宾：我们不谈我们用的工具。
+
+嘉宾：你就是，你不太谈你用的工具。
+
+嘉宾：你给人理发。
+
+嘉宾：你不会说，我用了某个牌子的剪刀，随便。
+
+嘉宾：我不知道。
+
+嘉宾：也许这个类比很蠢，但就像，你就是不会。
+
+嘉宾：它就不是重要的、有趣的那部分。
+
+嘉宾：所以，对，我也喜欢你提出的那一点：你不会说我的笔记本做的，而实际上，100% 是你的笔记本做的。
+
+嘉宾：真的，技术上，CPU、GPU、RAM 和内存，所有它在做的，还有键盘和输入设备，没有那些，你做不出你做的东西。
+
+嘉宾：对。
+
+嘉宾：所以那几乎是全部。
+
+嘉宾：但你不会那么讲，因为那不是你定义产出的方式。
+
+嘉宾：所以我觉得你说得对。
+
+嘉宾：当然，我觉得人们可能会用更多本地模型之类的。
+
+嘉宾：但这几乎有点显而易见。
+
+嘉宾：所以它对我来说不像一个预测。
+
+嘉宾：希望我们能看到更多像 Jev 那样的东西。
+
+嘉宾：Jev，是这么念吗？
+
+嘉宾：嗯嗯。
+
+嘉宾：我觉得那是个很有意思的时刻，当它发生的时候。
+
+嘉宾：就是，天啊，LLM 不是我们能用这种智能得到有趣输出的唯一方式。
+
+嘉宾：对我来说，那其实是过去六个月里发生的最有趣的事。
+
+主持人：你们内部有用它吗？
+
+嘉宾：我们玩过一点，但我们没有真的在用，但我们探索过。
+
+嘉宾：这里有个叫 Rob 的人具体琢磨了很久。
+
+嘉宾：就最简单的一点：它返回的只是一个 0 到 1 之间的数，这很迷人。
+
+嘉宾：这是一个完全不同的方法。
+
+嘉宾：你就会想，哦，广义上 AI 这个想法不该只是关于把 26 个字符按不同顺序排列、往外喷句子之类。
+
+嘉宾：你知道，就是，哦，也许有完全不同的方式输出智能，也许只是概率，也许别的什么。
+
+嘉宾：我很好奇还会有什么东西这样冒出来。
+
+嘉宾：对很多事来说，它实际上是比 LLM 好得多的应用。
+
+嘉宾：LLM 不是对所有事都好，但在那之前，就像，那是我们唯一有的东西。
+
+嘉宾：所以我很想看到更多那样的东西从左边冒出来，或者也许就在正中间。
+
+嘉宾：我不确定，但不管是什么，就是，哦，这是使用这种智能的另一种方式。
+
+嘉宾：这是不可思议的智能。
+
+嘉宾：对。
+
+嘉宾：所以看着会挺好玩。
+
+嘉宾：但再说一遍，归根结底，像，我们、我们得享受这份工作、享受与这些新工具合作。
+
+嘉宾：我猜我们会的，但这是个开放的问题。
+
+主持人：我喜欢。
+
+主持人：我同意。
+
+主持人：我觉得那是最好的结束地点。
+
+主持人：Jason，跟你聊总是很愉快。
+
+嘉宾：超级好玩，Dan。
+
+嘉宾：再次感谢你邀请我。
+
+嘉宾：跟你聊很好，希望我们一年后再来一次，但希望在那之前保持联系，路上分享些笔记。
+
+主持人：就这么办。
+
+主持人：对。
+
+主持人：祝你们一切顺利。
+
+🔗 https://www.youtube.com/watch?v=8EVMh017XPk
 
 ---
 
