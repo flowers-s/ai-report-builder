@@ -1,372 +1,465 @@
-AI Builders 日报 · 2026-12-09
+AI Builders 日报 · 2026-12-10
 
-今天最硬的一条判断来自 Box CEO Aaron Levie：agent 时代的胜负手不在模型，而在 context，知识管理从 IT 史上最吃力不讨好的品类，一夜之间变成最重要的品类之一。The sharpest call of the day comes from Box CEO Aaron Levie: in the agent era the deciding factor is not the model but context, and knowledge management has gone overnight from IT's most thankless category to one of its most important.
+今天最反直觉的一条来自 instruqt 前工程负责人 Nan Yu：agent 越聪明，软件就该越"笨"。The most counterintuitive line today comes from Nan Yu, former engineer at Linear and now working on Codex at OpenAI: the smarter agents get, the dumber software should become.
 
-同一天，Replit CEO Amjad Masad 用一个 70 年的时间跨度提醒大家慢变量有多慢：1956 年 AI 作为学科诞生时的第一个杀手级应用就是自动定理证明，而这件事才刚被真正做出来。Replit CEO Amjad Masad marked the same day with a 70-year span: the first killer app of AI as a field in 1956 was automated theorem proving, and it has only just now actually been delivered.
+同一时间里，Google 把 Nano Banana 3 接进了 Flow，Apify 的 Jan Čurn 则在播客里冷静地指出 agentic commerce 到现在还是原型状态——MPP 全球月流水只有 1500 美元。Meanwhile Google wired Nano Banana 3 into Flow, and Apify's Jan Čurn calmly noted on a podcast that agentic commerce is still a prototype: MPP's global monthly volume sits at $1,500.
 
 ---
 
 Swyx
 
-作为 AI Engineer 会议与 Latent Space 播客的主持人、同时也是 smol.ai 与 Cognition 的一员，Swyx 注意到的不是产品，而是叙事节奏：Codex 有一天突然停止公布日增长数据，而没有人抱怨、也没有人怀念它。What Swyx noticed isn't a product but a narrative tempo: Codex one day simply stopped reporting daily growth numbers, and nobody complained or missed it.
+作为 AI Engineer 会议与 Latent Space 播客的主持人、同时也是 smol.ai 与 Cognition 的一员，Swyx 今天的输出几乎没有产品信息，全是氛围描述。As host of the AI Engineer conference and the Latent Space podcast, and a member of smol.ai and Cognition, Swyx had almost no product news today—just atmosphere.
 
-他的对照物很直接：Mohan 现在宣布 antigravity 有 500 万用户，而这正是 Codex 在今年 5 月所处的位置。等到一个产品不再需要用增速证明自己，通常说明它的位置已经被别人接走了。His comparison is blunt: Mohan now reports 5 million antigravity users, which is exactly where Codex was in May. When a product stops needing growth numbers to justify itself, its position has usually been taken by someone else.
+他给当下贴的标签是"simulation 的第 5 阶段：从虚拟化现实到后现实"，顺带提到一个他不知道的 benchmark，以及一条转推里藏着的链接。His label for the moment is stage 5 of the simulation: from virtualized reality to post reality—plus a benchmark he hadn't been aware of, and a link buried inside a quote tweet.
 
-*"i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it"*
-*"我觉得有意思的是，Codex 有一天突然就不再公布日增长数据了，而没有人抱怨，也没有人怀念。"*
+*"welcome to stage 5 of the simulation: from virtualized reality to post reality"*
+*"欢迎来到模拟的第 5 阶段：从虚拟化现实到后现实。"*
 
-🔗 https://x.com/swyx/status/2130149628951793938
-🔗 https://x.com/swyx/status/2130162035245937082
+*"notable bench i wasnt aware of"*
+*"一个我不知道的重要 benchmark。"*
+
+🔗 https://x.com/swyx/status/2130510737986703470
+🔗 https://x.com/swyx/status/2130506787489186256
+🔗 https://x.com/swyx/status/2130346482004091366
 
 ---
 
 Josh Woodward
 
-Google 副总裁 Josh Woodward，负责 Google Labs、Gemini 应用与 AI Studio，他给 Google Labs 的新产品 Pillowfort 定了一个核心卖点：Remix。别人家的创意工具都逼你从零开始，而它允许你抓一个现成例子，按一下 Remix，把它转成新的东西。Google VP Josh Woodward framed Pillowfort's core selling point as Remix: creative tools usually force you to start from zero, while this one lets you grab a ready-made example, hit Remix, and spin it into something new.
+Google 副总裁 Josh Woodward，负责 Google Labs、Gemini 应用与 AI Studio，今天的主线是把 Nano Banana 3 塞进 Flow。Google VP Josh Woodward, who runs Google Labs, the Gemini app and AI Studio, spent the day pushing Nano Banana 3 into Flow.
 
-他的押注是 Remix 会从 memes、视频和游戏扩散到更多品类，等于把"学习他人的作品"变成了产品的一等公民。His bet is that Remix spreads from memes, videos and games into far more categories, which makes learning from someone else's work a first-class feature rather than a shortcut.
+他列出的升级清单非常产品化：透明图层（最高频需求）、物体分割（他自己的最爱）、字体颜色与样式控制、拖拽移动、标注即编辑、视觉理解。"Nano Banana 3 x Flow = raw power for creatives"，这是他给的定位。His upgrade list is very product-shaped: transparency layers (the top request), object segmentation (his favorite), font color and style control, drag-to-move, annotate-to-edit, and visual understanding. "Raw power for creatives," he calls it.
 
-同一个 Labs 里的 Pomelli 走的是另一条路：小商家手上已经有照片和手机视频，卡点在剪辑，于是它直接把这些素材变成竖版推广视频、高光集锦和循环短片，配色和字体都符合品牌调性。The same lab's Pomelli takes the other path: small businesses already have photos and phone clips, the bottleneck is editing, so it turns that raw material into vertical promo videos, highlight reels and looping clips in the brand's own colors and fonts.
+他还顺手给团队打了气，说这是"由真正做图像的人做出来的图像体验"，并感谢了合作方。He also gave the team a shout-out, calling it an image experience made by people who make images, and thanked the partners involved.
 
-*"Most creative tools force you to start from zero."*
-*"大多数创意工具都逼你从零开始。"*
+*"Nano Banana 3 x Flow = raw power for creatives"*
+*"Nano Banana 3 x Flow = 给创作者的原始力量。"*
 
-*"Most small businesses already have the photos and phone clips. Editing is the bottleneck."*
-*"大多数小商家手上已经有照片和手机视频了。剪辑才是瓶颈。"*
+*"An image experience made by people who make images"*
+*"一个由真正做图像的人做出来的图像体验。"*
 
-🔗 https://x.com/joshwoodward/status/2130138895178506438
-🔗 https://x.com/joshwoodward/status/2130022205451026576
+🔗 https://x.com/joshwoodward/status/2130430619574542407
+🔗 https://x.com/joshwoodward/status/2130413862252097937
+🔗 https://x.com/joshwoodward/status/2130413153288876277
+
+---
+
+Thibault Sottiaux
+
+OpenAI 的 Codex 与 ChatGPT 团队成员 Thibault Sottiaux 今天只有一句话，但配了 6391 个赞。Thibault Sottiaux, who works on Codex and ChatGPT at OpenAI, posted a single sentence today—and it pulled 6,391 likes.
+
+他在 Slack 上看到有人说了一句"big"，他表示同意。结合 OpenAI 近期的节奏，这大概率是在预告某个大版本或大能力，但官方口径为零，所以只能当成信号而非内容来读。Someone said "big" on Slack, and he agrees. Given OpenAI's recent cadence this likely points at a major release or capability, but with zero official detail it reads as a signal rather than content.
+
+*"Someone said \"big\" on slack, and I agree"*
+*"有人在 Slack 上说了一句'big'，我同意。"*
+
+🔗 https://x.com/thsottiaux/status/2130209164953841732
 
 ---
 
 Peter Yang
 
-做 AI 教程与访谈、专写产品工作流的 Peter Yang 今天可提取的只有一条，但它足够刺：他转述 Spawn 创始人 Jason（jsnnsa）的原话，一家公司"永远不会招一千个人"。Only one of Peter Yang's posts is extractable today, and it cuts deep: he relays Spawn founder Jason, who says the company "will never hire a thousand people."
+做 AI 教程与访谈、专写产品工作流的 Peter Yang，今天最有价值的一条是对 AI 时代组织形态的观察。Peter Yang, who writes practical AI tutorials and interviews for busy people, had his most valuable line today on org shape in the AI era.
 
-理由不是省钱，而是产能结构变了：agent 已经能干大约一千个人的工作量，于是他在 2024 年说的"一家公司可以不到 20 人做到 IPO"，今天只会更少。The reason isn't cost savings but a change in the shape of capacity: agents now do roughly a thousand people's worth of work, so his 2024 claim that a company could IPO with fewer than 20 people points even lower today.
+他说 AI 之前的问题是"会太多、文档太多、出货太少"；AI 之后的问题是 agent 和团队不停出货，而很多管理者根本不知道有什么东西被发出去了。Before AI the problem was too many meetings, too many docs, not enough shipping. After AI, agents and teams ship nonstop and many leaders have no idea what is going out the door.
 
-*"This is mostly because agents can now do about a thousand people's worth of work."*
-*"这主要是因为 agent 现在可以完成大约一千人份的工作。"*
+这其实是把 AI 带来的瓶颈从"产能"挪到了"可见性与治理"——一个更贵的问题。That moves the AI bottleneck from throughput to visibility and governance, which is the more expensive problem.
 
-🔗 https://x.com/petergyang/status/2130105107627102466
+*"Before AI: Too many meetings, too many docs, not enough shipping. After AI: Agents and teams shipping nonstop, and many leaders have no idea what's going out the door."*
+*"AI 之前：会议太多、文档太多、出货太少。AI 之后：agent 和团队不停出货，而很多管理者根本不知道发出了什么。"*
+
+🔗 https://x.com/petergyang/status/2130426069107019928
+
+---
+
+Nan Yu
+
+现在在 OpenAI 做 Codex、此前在 Linear 的 Nan Yu，今天给出了一条会让人不舒服的产品判断。Nan Yu, now on Codex at OpenAI and previously at Linear, offered an uncomfortable product thesis today.
+
+他的原话是：随着 agent 变聪明，软件应该变得更"笨"；而对在位者最大的考验，是他们是否愿意砍掉那些被老用户喜爱的功能。As agents get smarter, software should get dumber—and the biggest test for incumbents is whether they're willing to drop features that legacy users love.
+
+这跟"AI 让产品功能更多"的默认叙事正好相反：如果 agent 能自己编排能力，界面上的每一步反而成了摩擦。It runs counter to the default narrative that AI means more features: if an agent can orchestrate capabilities itself, every step in the UI becomes friction.
+
+*"as agents get smarter, software should get dumber. the biggest test of incumbents is whether they are willing to drop features that were loved by legacy users"*
+*"随着 agent 变聪明，软件应该变得更笨。对在位者最大的考验，是他们是否愿意砍掉那些被老用户喜爱的功能。"*
+
+🔗 https://x.com/thenanyu/status/2130479161462673828
 
 ---
 
 Amjad Masad
 
-Replit CEO Amjad Masad 给出了全篇最有耐心的一条时间线：1956 年 AI 成为一门学科，第一个重要应用就是自动定理证明，花十年写《数学原理》的 Bertrand Russell 很喜欢它，并预言"演绎逻辑里的一切都可以由机器完成"。Replit CEO Amjad Masad posted the most patient timeline in the batch: AI became a field in 1956, its first major application was an automated theorem prover, and Bertrand Russell, who spent a decade on Principia Mathematica, loved it and predicted that "everything in deductive logic can be done by a machine."
+Replit CEO Amjad Masad 今天最有信息量的一条，是一段关于 Donald Knuth 的轶事：Knuth 为书里每一个被指出的错误支付 2.56 美元支票，拿到支票曾是计算机系学生的一种荣誉。Replit CEO Amjad Masad's most substantive post was a Donald Knuth anecdote: Knuth paid out $2.56 checks for every error reported in his books, and receiving one was a badge of honor among CS students.
 
-他不加评论，只补了一句"这花了 70 年"，把所有关于速度的争论都放回了正确的尺度。He adds no commentary beyond "it only took 70 years," which puts every argument about speed back on the correct scale.
+今年 5 月起，邮件从涓涓细流变成了洪水——一封附 17 个错误，另一封 91 个，然后超过 200 个——他不得不暂停悬赏，否则只能一辈子修自己旧书里的错。Then from about May this year the trickle turned into a flood—one email with 17 errors, another with 91, then over 200—so he had to suspend the bounty to work on anything other than errors in his own past.
 
-另一条是纯粹的现场感：Replit 的《Enterprise Vibe Coding》成了日本一家大型书店的商业类畅销书第一。His other post is pure field report: Replit's Enterprise Vibe Coding is the number one business bestseller at one of Japan's largest bookstores.
+Masad 把这件事当作时代注脚发出来，本身就是态度：AI 让"找错"变成零成本，于是稀缺的东西变成了"写对"。Masad posting it as a period marker is itself the point: AI made finding errors free, so what's scarce now is getting it right the first time.
 
-*"It only took 70 years."*
-*"这花了 70 年。"*
+*"He's had to suspend his bounty, so he can actually work on anything but errors in his own past."*
+*"他不得不暂停悬赏，这样才能真的去做点别的，而不是一直修自己过去书里的错。"*
 
-🔗 https://x.com/amasad/status/2129955003079250084
-🔗 https://x.com/amasad/status/2130021644710396273
+他还转了一张"The Mechanical Turk"的图（2286 赞），并配了一句"来自奇点的档案"，指向 AI 与人类劳动之间那个老掉牙但从未过时的问题。He also quote-posted a "Mechanical Turk" image (2,286 likes) with the line "Archives from the singularity," pointing at the oldest-but-never-stale question about AI and human labor.
+
+*"Archives from the singularity"*
+*"来自奇点的档案。"*
+
+🔗 https://x.com/amasad/status/2130539216480391326
+🔗 https://x.com/amasad/status/2130353443886035236
+🔗 https://x.com/amasad/status/2130330124990222784
 
 ---
 
 Guillermo Rauch
 
-Vercel CEO Guillermo Rauch 的这条帖子本身就是一个信号：他本来打算写一份"请求创业公司"清单，呼吁有人去做能构建自主公司的 agent，结果发现"它们已经在了"。Vercel CEO Guillermo Rauch's post is itself the signal: he was going to write a request for startups asking someone to build agents that construct autonomous companies, then found "they're already here."
+Vercel CEO Guillermo Rauch 今天的三条都很短，但拼起来是一个立场。"The best is yet to come"—他承认这句话过去 100 多年被说过很多次，但这次不同：最好的东西到来的速度快得多。Vercel CEO Guillermo Rauch posted three short items that add up to a stance. "The best is yet to come"—he acknowledges that line has been said for a hundred-plus years, but argues what's different now is how much faster the best will arrive.
 
-他真正的表态在那句感叹里：未来发生得太快了。His real position is in the aside: the future is happening so fast.
+另外两条是纯粹的社区互动：一句"jolly release"，以及一句对 Kimi 的调侃——"Kimi mogged Kimi"。The other two are pure community banter: a "jolly release," and a jab at Kimi—"Kimi mogged Kimi."
 
-另两条是同一种"量级感"的记录，Vercel Sandbox 已经能以 120fps 串流 VTA6，而 Vercel 现在每 3 个月新增的部署量，超过它头 10 年的总和。两个数字放在一起，说明平台侧的增长曲线还没有转弯的迹象。Two other posts record the same sense of magnitude: Vercel Sandbox now streams VTA6 at 120fps, and every three months Vercel adds more deployments than in its first ten years combined. Together they suggest the platform growth curve isn't bending yet.
+*"What's different now is just how much faster the best will come."*
+*"现在的不同之处在于，最好的东西会来得快得多。"*
 
-*"But they're already here. The future is happening so fast"*
-*"但它们已经在了。未来发生得太快了。"*
+*"Kimi mogged Kimi"*
+*"Kimi 把 Kimi 比下去了。"*
 
-🔗 https://x.com/rauchg/status/2130009338416951585
-🔗 https://x.com/rauchg/status/2130002505111400901
-🔗 https://x.com/rauchg/status/2129983256737259716
-
----
-
-Aaron Levie
-
-Box CEO Aaron Levie 今天写的是全篇信息密度最高的一段论证：agent 时代的一切取决于 context，而 context 决定企业能不能真正从 AI 里拿到杠杆。Box CEO Aaron Levie delivered the densest argument of the day: everything in the agent era hinges on context, and context decides whether a company gets real leverage from AI at all.
-
-他给出的因果链很干净——人要高效就需要对的数据，agent 需要的是这个的一百倍；agent 第一次让信息可以按机器速度、几乎无限规模被读取和处理，于是"拿到对的信息"的收益被急剧放大，"用错信息"的代价也按照同样比例变糟。His causal chain is clean: people need access to the right data to be productive, and agents need that a hundred times more; agents are the first thing that can read and process information at machine speed and near-infinite scale, so the upside of the right information rises sharply and the disaster of the wrong information scales with it.
-
-这也是他给知识管理"平反"的地方：过去这类项目失败，是因为信息会过期，最多帮员工每天省一小时，维护成本高、天花板低；现在它可能变成企业里最重要的品类之一，而且"没有一样是自然发生的"，需要真正的纪律。It's also where he rehabilitates knowledge management: such projects used to fail because information goes stale, saving an employee maybe an hour a day, with heavy maintenance and a low ceiling; now it may become one of the most important categories in the enterprise, and none of it comes organically, it takes real discipline.
-
-*"Context is everything for agents, and will entirely determine whether companies can actually get real leverage from AI or not."*
-*"对 agent 来说，context 就是一切，它完全决定了企业能不能真正从 AI 里拿到杠杆。"*
-
-🔗 https://x.com/levie/status/2130181274728046692
+🔗 https://x.com/rauchg/status/2130417230668325326
+🔗 https://x.com/rauchg/status/2130386270778225064
+🔗 https://x.com/rauchg/status/2130362496536260747
 
 ---
 
 Garry Tan
 
-Y Combinator 总裁兼 CEO Garry Tan 给出了这轮浪潮最短的 slogan：AI 意味着只要你会说话，你就能造东西。Y Combinator President and CEO Garry Tan offered the shortest slogan of this wave: AI means if you can talk, you can build.
+Y Combinator 总裁兼 CEO Garry Tan 今天给出的是一条实操技巧，而不是判断。他说最近对 agent 最爱用的"魔法词"是 "skillify"——想让 agent 做得更好，它会把这件事记进自己的 skill 文件，从此都这么做。Y Combinator President and CEO Garry Tan offered a technique rather than a take today: his favorite magic word to give agents lately is "skillify"—if he wants an agent to do something better, it remembers it in its skill file and just does it that way from then on.
 
-他另一条则把这句话落到一个更冷的领域：AI 的真实收益已经在医疗里出现，而现在只是"摸到了表面"。His second post lands the same claim in a colder domain: AI's real-world benefits are already showing up in healthcare, and we are just scratching the surface.
+他的结论是：in-context learning 是任何普通 AI 用户最被低估、也最能放大 1000 倍的东西。His conclusion: in-context learning is the most underrated lever any ordinary AI user has, worth a thousand-fold amplification.
 
-*"AI means if you can talk, you can build"*
-*"AI 意味着，只要你会说话，你就能造东西。"*
+他还补了一句更猛的：agent swarm 现在做硬件也很强了，并感慨把这种能力带进政府是"一份真正的礼物"。He added a sharper aside: agent swarms are now amazing at building hardware, and called bringing these capabilities to government at the dawn of superintelligence a true gift.
 
-🔗 https://x.com/garrytan/status/2130125584378528197
-🔗 https://x.com/garrytan/status/2129937329930518559
+*"My favorite magic word to my agents these days is \"skillify\""*
+*"我现在对 agent 最常用的魔法词是 'skillify'。"*
 
----
+*"In-context learning is the most underrated thing any plain user of AI can use 1000x more"*
+*"in-context learning 是任何普通 AI 用户最被低估、也最能放大 1000 倍的东西。"*
 
-Nikunj Kothari
-
-FPV Ventures 合伙人 Nikunj Kothari 写下了今天最有分量的一段长文，主题是"AI 内部有两只狼"。FPV Ventures partner Nikunj Kothari wrote the heaviest long-form post of the day, on the two wolves inside AI.
-
-第一只狼是那些把一辈子押在一门手艺上的人：写了五到十年代码的人，一觉醒来发现可能再也不用亲手写代码，抽象的层次比手写本身更重要；同理，那些在一个数学问题上磨了五到十年的人，眼看着 Navier-Stokes、Riemann 假设被一次次实验推倒，而这次是 AI 做掉的。他的态度不是嘲讽，而是承认这种失落完全合理。The first wolf is people who bet a life on a craft: those who wrote code for five to ten years wake up to the possibility of never writing it by hand again, since the abstraction above it matters more; likewise those who ground away at one math problem for five to ten years watch Navier-Stokes or the Riemann hypothesis fall experiment after experiment, now done by AI. His stance isn't mockery, it's that the loss is entirely justified.
-
-第二只狼是突然被解开锁链的人：有分销和销售能力的人终于能造出梦想中的产品，被软件卡住的医生自己搭出了一整套跑通流程的工具，朋友的奶奶只是跟 Muse 聊天，就能开个店、做教学工具。Their greatest barrier, he says, is just time and agency. The second wolf is the suddenly unshackled: people with distribution or sales can finally build the product of their dreams, a surgeon who was blocked by software now builds the tools to run things end to end, and a friend's grandmother who discovered this just by chatting with Muse can now set up a shop and build teaching tools — their greatest barrier, he says, is just time and agency.
-
-他不认为这场分化里有谁"赢了"，只给出自己的立场：抽象层次会随着模型的递归自我改进继续上移，心态应该是继续更有野心，而且是我们和 AI，不是我们对抗 AI。He doesn't think anyone "wins" this bifurcation, only states his position: abstraction levels keep rising as recursive self-improvement compounds, and the mindset should be to stay more ambitious, with us AND AI rather than us against it.
-
-*"It's crazy that this is the bifurcated world we live in, where people are having either an existential crisis or bliss, with a huge valley in the middle."*
-*"这就是我们身处的一个分裂的世界：有人在经历存在危机，有人在天堂，而中间是一条巨大的深谷。"*
-
-🔗 https://x.com/nikunj/status/2130134221817802837
+🔗 https://x.com/garrytan/status/2130361115351928932
+🔗 https://x.com/garrytan/status/2130360804856004849
+🔗 https://x.com/garrytan/status/2130340826526220606
 
 ---
 
-Ryo Lu
+Zara Zhang
 
-Cursor 设计师 Ryo Lu 做了一件对"手机做不了重活"这个假设的直接反驳：ryOS 上架 App Store，支持 iPhone、iPad 和 iPhone Duo，主打的就是"在手机上做高密度 UI"。Cursor designer Ryo Lu made a direct rebuttal to the assumption that phones can't do heavy work: ryOS is now on the App Store for iPhone, iPad and iPhone Duo, and its pitch is high-density UI on a phone.
+Builder Zara Zhang 今天在做一个用户研究，方向很清楚：如何让用 AI 做出来的东西不像"AI slop"。Builder Zara Zhang is running user research with a clear question: how to make things made with AI not look like AI slop.
 
-他的另一条是一个更有意思的命题：我们现在面临的选择，是用软件替换人，还是打开一次新的文艺复兴。His other post poses the more interesting question: the choice we face now is whether to use software to replace humans, or to unlock a new renaissance.
+她的痛点是收藏夹的破产——Pinterest、Twitter bookmarks、截图文件夹、相册、随手存进 Apple Notes 的链接，灵感到处都是，真要做东西的时候一个都找不到、也对不上任务。Her pain point is the collapse of the collection habit: inspirations scattered across Pinterest, Twitter bookmarks, a screenshot folder, the camera roll, links dumped into random Apple Notes—and when it's time to actually make something, none of it can be found or matched to the task.
 
-🔗 https://x.com/ryolu_/status/2129983077518922230
-🔗 https://x.com/ryolu_/status/2129983303457579247
-🔗 https://x.com/ryolu_/status/2129929845006303729
+她正在找的是"重度 Pinterest 用户 + 非专业设计师 + 想提升 AI 产出审美"这三者的交集，并且愿意用自己"Pinterest + AI 工作流"的心得来换。She's looking for the intersection of heavy Pinterest users, non-professional designers, and people who want their AI output to look better—and she'll trade her own Pinterest-plus-AI workflow tips for it.
+
+*"If you create stuff with AI and struggle to make it look not AI slop and struggle to prompt beyond \"make it not AI slop\", this is for you"*
+*"如果你用 AI 做东西、为它看起来不像 AI slop 而挣扎，而且提示词写来写去只有一句 'make it not AI slop'，那这条就是给你的。"*
+
+🔗 https://x.com/zarazhangrui/status/2130522797474779252
+🔗 https://x.com/zarazhangrui/status/2130449822192992365
+🔗 https://x.com/zarazhangrui/status/2130206147068223843
+
+---
+
+Dan Shipper
+
+Every 的 CEO Dan Shipper，做的是"唯一值得订阅的 AI 前沿内容"，今天没写长文，只留了两个短句和一张图。Dan Shipper, CEO of Every—"the only subscription you need to stay at the edge of AI"—didn't write anything long today, just two short lines and an image.
+
+一条是"lfg"（对某个发布表示兴奋），另一条是"many such cases"，属于典型的圈内共鸣式转发，信息量在上下文里而不在文字里。One is "lfg" over some release; the other is "many such cases," the kind of in-group nod where the meaning lives in the context, not the words.
+
+*"many such cases"*
+*"这种情况太多了。"*
+
+🔗 https://x.com/danshipper/status/2130465841376604569
+🔗 https://x.com/danshipper/status/2130285814655660172
 
 ---
 
-Aditya Agarwal
+Claude
 
-SPC 普通合伙人、Bevel Health 联合创始人 Aditya Agarwal 只发了一句话，对象是一个解数学题的孩子：赶紧把 Fields 奖给他吧。SPC general partner and Bevel Health co-founder Aditya Agarwal posted one line about a kid solving math: give this kid a Fields Medal already.
+Anthropic 的官方账号 Claude 今天宣布了一件很具体的事：QuickBooks 接进 Claude 了。Anthropic's official Claude account announced something very concrete today: QuickBooks is now inside Claude.
 
-这句话本身不构成论证，但在 Nikunj 那篇"数学家的手艺被 AI 推倒"的长文旁边，它读起来像一个互补的信号——人类这边也还在出人。On its own it's not an argument, but sitting next to Nikunj's essay about mathematicians' craft falling to AI, it reads as a complementary signal: humans are still producing them too.
+用户可以把交易分类、对账、管理账单，而且所有变更都要人审过才会保存——这一句"you review and approve changes before they're saved"其实是在划边界。You can categorize transactions, reconcile accounts and manage bills, and every change needs human review before it's saved—that line is really the boundary being drawn.
 
-*"Give this kid a Fields Medal already."*
-*"赶紧给这孩子一个 Fields 奖吧。"*
+接入方式也很直白：连上银行和卡，再把 Shopify、PayPal、Stripe、Square 的销售数据导进来，美国所有 Claude 套餐可用。The setup is plain: connect banks and cards, then bring in sales from Shopify, PayPal, Stripe and Square. Available on all Claude plans in the US.
 
-🔗 https://x.com/adityaag/status/2130122426575204644
+*"You review and approve changes before they're saved."*
+*"所有变更都要你审过、批准之后才会被保存。"*
+
+🔗 https://x.com/claudeai/status/2130290330486337765
+🔗 https://x.com/claudeai/status/2130290328305565878
 
 ---
-## Latent Space — 🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs
 
-🔗 https://www.youtube.com/watch?v=Ra9R_egIXLQ
+## Latent Space — ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify
+
+🔗 https://www.youtube.com/watch?v=RgKcyG61-3Y
 
 ### 一、深度总结
 
 **核心论点**
 
-未来所有先进疗法都由机器人制造，这个判断不需要 AI 的信仰，只需要算一笔干净账：一旦药物被发现出来，剩下的就是把它造出来、无菌地造出来、按 FDA 的要求造出来，而这件事的失败模式极其单调——只要干净区里站着一个人，他呼吸的空气就是污染源。Multiply Labs 联合创始人兼 CEO Fred Parietti 的赌注是，机器人不仅更快更便宜，最关键的它是真的更干净。而机器人本身能不能学会这些任务，则取决于一个比模型本身更关键的数据问题：你从哪里拿示范。
+Agentic commerce 到今天仍然是个原型，而不是市场。Apify 创始人兼 CEO Jan Čurn 给出的是全篇最冷静的一组数字：x402 全球月流水约 150 万美元，来自 Stripe 与 Tempo 的开放协议 MPP 更只有 1500 美元。真正的现状是——人们给 agent 一串固定的 API key，让它用订阅额度干活，仅此而已。但他同时判断：agentic payments 是必然的，因为"这世界上没有钱就办不成的事太多了"，而 agent 要想完成越来越长、越来越复杂的任务，迟早必须拿到经济自主权。
 
 **关键洞察**
 
-- **遥操作是 2025 年的东西，视频示范才是前沿**：Parietti 给出的判据很锋利——"当有人告诉你我们要靠遥操作规模化，我会说：哦，当然，可以啦。" 理由不是成本一项，而是数据被污染：让科学家戴上手套去遥操作，手套一戴手感就变了，而且那种手套永远进不了干净区，于是你采到的是"一个人别扭地用摇杆操作"的示范，而不是"这件事本来应该怎么做"。
-- **数据量级在半年内塌了两个数量级**：以前学一个任务要 100 到 1000 个示范，现在是 1 到 10 个，比较现实的是 5 到 10 个。这件事的直接后果不是技术指标好看，而是商业场景突然成立——稀有的病人细胞太贵太脆，你不可能为了采一千个示范去折腾它，但"你本来就要做的事，做五遍"是可以接受的。
-- **通用与专用的正确比例是 75:25，而不是二选一**：机器人手臂在内环境是专用化的，瓶颈模块直接克隆数量（现在是 4 条，设计里已经有 6 到 7 条）；人形机器人放到外环境做上下料，牺牲一点效率换灵活性，因为每个客户的仓库布局都不一样。他的比喻很硬：做人形推着马车当然也是"可行的技术方案"，但在轮子里装四个电机显然更合理。
-- **真正的瓶颈已经不在机器人，而在供应链与制造生态**：美国的硬件能力外包了三十年，如今物理 AI 变热了人人都想做硬件，却发现没有制造生态，除非你像 Tesla、SpaceX 那样自建垂直整合工厂，而那要几十亿美元和好几年。Parietti 的做法是把制造放在欧洲，供应链团队 100% 来自 Formula 1——硅谷的 Formula 1 工程师数量是零。
-- **监管不是借口，"FDA 不让"几乎总是托辞**：在细胞与基因治疗这样保守的行业里，科学早就跑通了，数据也在那里，真正卡住的是行业的惯性与组织结构，而 Parietti 认为这层阻力"三年还是二十年，取决于我们"。
+- **Apify 的真实身份不是"抓数据"，而是"一个 API key 解锁 10 万个服务"**：10 万+ 工具、5000 个社区开发者、约 10 万客户、接近 8000 万到 1 亿美元 ARR、同比 3 倍增长，每月付给创作者 200 万美元（是去年 4 倍）。最关键的定位是：如果 agent 只有一堆 API key，那最有价值的那个 key 就是能打开其他所有 key 的那把。
+- **双边市场的约束早已从供给翻转到需求**：冷启动之后的今天，缺的不是工具而是用户；只要有需求，找人来建工具极其容易，尤其在 AI 让"建东西"变成一天的事之后。这意味着 Apify 的实际竞争对手不是别的工具市场，而是"没人知道要 plug 它"。
+- **为什么不做 LLM router？答案是创新者窘境，不是不想**：Čurn 承认他们跑着巨大的 compute 基础设施，本来也可以做 sandbox 生意，但很难在主业健康时另起一摊。而 OpenRouter 之所以能被 Stripe 高价收购，恰恰因为它拿到了 inference 市场的"飞轮"位置——这种位置不可能被生成出来。
+- **支撑 agentic payments 的真正难点是可变计费**：固定单价 API 接入 agentic payments 很容易，但 Apify 的工具按事件、按 compute 收费，是开放式的、事先不可知的，把这种模式映射进新标准是个非平凡的工程问题，他们到现在也"没有完全到位"。
+- **安全已经是不可防守的问题**：Čurn 直言系统在今天基本无法保护，大漏洞每天都公布；Apify 自己刚经历了一起安全事故，团队通宵处理、第一时间通知客户。他的结论是整个技术栈必须重新思考——而不是继续加固单点。
 
 **最值得关注的信号**
 
-他把整件事的经济学讲得非常干脆：制造几百万辆 6 万美元的 Model Y，比造两万辆 20 万美元的 Roadster 赚得多得多。机器人是"能造任何药物的更好的工厂"，因此与治疗本身的风险解耦——这是个体化疗法（哪怕一批只有一个人）也值一条自动化产线的根本原因。而现在全球只有五分之一的合格患者能拿到 CAR-T。
+他对触发点有一个很具体的判断：agentic commerce 真正的起爆点不是协议就绪，而是 Claude 或 ChatGPT 原生支持——当界面上出现一个"每次对话 5 美元"的勾选框、当模型自带钱包，一切才会发生。而有趣的是，ChatGPT 和 Grok 已经有了钱包，只是没人在用。
 
 ### 二、完整中文逐字稿
 
-嘉宾：也许去年，训练一个机器人、让它复制或从示范中学习一个任务的主流方法还是遥操作。
+主持人：我们现在的规模是，每月付给创作者大约 200 万美元，是去年的四倍。
 
-嘉宾：很多公司融了很多钱，去建所谓的遥操作农场，就是有人拿着摇杆或者手柄。
+嘉宾：你只要一个 API key，就能访问 10 万个服务。因为如果我们想让 agent 完成越来越长、越来越复杂的任务，某个时刻我们必须给它们钱，给它们某种程度的经济自主权。
 
-嘉宾：然后遥控他旁边的一台机器人去操作物体。
+主持人：大家好，我是 Swyx。我最近在 Twitter 上一直在争论 agentic payments 到底会不会成真。我觉得这是你进入 2027、2028 年时能下的最有争议的赌注之一。
 
-嘉宾：首先，它贵得离谱。你可能会说，用这么贵的方式去拿到互联网级规模的数据是很难的。
+主持人：Sequoia 的 Alfred Lin 最近提出一个观点：所有嘲笑 Black Friday agentic commerce 数据的人，都忘了我们当初有多不愿意把信用卡放到互联网上。显然他是最懂这件事的人，而当这种警告来自 Alfred Lin 时，你应该认真对待。
 
-嘉宾：这曾经是一个很大的技术约束。遥操作的信息非常丰富。你能拿到接触数据、力矩数据，还有摄像头。
+主持人：但我觉得我们可能看错了地方。如果你 agent 买的第一样东西不是一双鞋呢？如果它是一次 API 调用呢？
 
-嘉宾：而从视频数据里，你拿到的是尽可能少的信息。
+主持人：今天我们继续 AIE 的报道，嘉宾是 Apify 的联合创始人兼 CEO Jan Čurn，他在 AIE 讲过好几次。他的公司做得非常好，好得有点出人意料，本质上就是在为 agent 提供这类服务。他们用单个 API key 提供了大约 10 万个工具。
 
-嘉宾：但因为你不会打扰到人，而且收集视频比遥操作容易扩展得多，所以现在我要说，所有最先进的机器人方法都在专注从视频示范中学习。
+主持人：在今年 OpenRouter 被 Stripe 收购之后，大家都在找"工具界的 OpenRouter"，而 Apify 显然属于这一类。
 
-嘉宾：还有一次飞跃让视频变得如此有吸引力。以前你需要一百个、有时是一千个例子才能学会一个任务。
+主持人：所以这次我们聊了为 agent 构建工具的经济学、我们到底需不需要新的支付轨道，以及当你给 agent 一个自己的钱包时会发生什么。
 
-嘉宾：现在我们降到了，我应该说，一到十个。现在这件事变得可行了，因为你不需要再要求科学家"嘿，给我一千个例子"，或者"我给你这个摄像头，你就戴着它"。
+主持人：当然，一旦你给 agent 更多自主权，你也想给它们更多上下文。这就引出了今天的赞助商，Atlassian 的 Jira。他们帮你管理 agent 集群，同时保留所有凭据。每一个决策、每一次会话、每一个 PR 都在一个地方可见。为团队和 agent 提供共享上下文。详情见 jira.dev。
 
-嘉宾：你就做你本来要做的事，做五遍，然后你就有了一个能做同样事情的机器人。
+主持人：感谢 Jira 和 Atlassian 赞助本期节目，我们进入正题。[轻快音乐] 我们正在 AIE 现场，欢迎回来，Jan。嘿。很高兴能再来。是啊。
 
-（器乐）
+主持人：我记得你是我们 MCP track 第一个被录取的演讲者。你是用 MCP 提交的申请。对，没错。[笑] 我记得那个。挺有意思的。那更像是个噱头。
 
-主持人：那么 Fred，谢谢你邀请我们来看你这套很酷的设备。你能不能先跟我们讲讲……
+主持人：显然，人们可以正常通过网页或者 API CLI 来申请。我们先讲讲 Apify 是什么。你们也有一些有意思的、或者不错的里程碑要宣布，先给大家介绍一下。
 
-主持人：我们就从这里开始吧。我觉得很多生物领域的人，甚至包括他们，都不熟悉生物自动化和制造流程这一块，这对很多人来说是陌生的，哪怕他们在做药物发现。
+嘉宾：好的，绝对的。其实第一届 AIE 世界博览会、那个 MCP track，正好是 MCP 处在炒作期的时候。所以那个时候做一个关于它的 track 是说得通的。
 
-主持人：所以你能不能直接告诉我们，好吧，我们现在看的是什么？Multiply 的商业命题是什么？你为什么要造这台了不起的机器？
+嘉宾：Apify，简单说，我们在建一个面向 AI 的工具市场。我们的市场上大约有 10 万个工具，我们叫它们 actors，覆盖各种用例。
 
-嘉宾：太好了。谢谢。首先，非常感谢你们到这里来，欢迎你们。很高兴向你们展示我们新一代的机器人系统。
+嘉宾：主要围绕 web 数据，帮你从社交媒体、电商、酒店、旅游、搜索引擎等等获取数据。但我们也越来越多地引入各种自动化工具，或者 agent 等等。
 
-嘉宾：我是 Fred，Multiply Labs 的联合创始人兼 CEO。
+嘉宾：这些工具、这些 actor 的绝大多数都是社区构建的。大概有 5000 名来自世界各地的开发者，而且他们赚的钱越来越多。所以这是一个双边市场。
 
-嘉宾：在 Multiply Labs，我们做的是专门为先进生物疗法制造而开发的机器人系统。
+嘉宾：我们这边是创作者提供的工具供给，那边是需求。我们现在大概有 10 万个客户，遍布全球。生意一直做得相当不错。
 
-嘉宾：所以你看到的显然是一台机器人，希望它很明显也在做生命科学的事，但它不是药物发现，它不是在做实验室实验。
+嘉宾：对 web 数据和工具的需求在增长。越来越多的 agent 在下单。我们现在差不多接近 1 亿美元 ARR 了，我记得大概是 8000 万。但我们到得挺快，同比大约三倍增长。所以我们没什么好抱怨的。
 
-嘉宾：这是药物被发现之后发生的事：它需要被制造出来，它需要被给到病人，所以它必须无菌，它必须符合 FDA 的法规。
+主持人：我觉得有意思的一点是，我以前在一家集成业务公司 Airbyte 工作过，不知道你有没有……哦，当然，我知道他们。
 
-主持人：要做这一块，那个不幸的是……
+主持人：我觉得维护双边市场性质本身就很难，因为你依赖贡献者，但有时候他们的集成质量不行，然后你还得维护自己的一手集成。整个过程很磨人。对你来说最大的问题是什么？
 
-嘉宾：我们认为，这样的机器人基本上会制造未来所有下一代疗法，因为它们更快、成本低得多，而且无菌性要好得多。
+嘉宾：双边市场确实很有挑战。刚开始的时候没有供给，也没有需求。没有需求就没有供给。所以这就是市场典型的先有鸡还是先有蛋的问题，冷启动问题。
 
-主持人：所以我们说白的，就是一套能跑实验、拿到数据、再把数据喂给模型、然后由模型建议新药的机器人系统。问题在于，一旦你有了好的结果。
+嘉宾：但一旦跨过那个阶段，我们现在主要的约束是需求。这是我们需要增长更多的一侧。
 
-嘉宾：这就是为什么制造成本会爆炸，因为那时你需要把人送进干净区，而人才是最大的污染风险。
+嘉宾：因为如果有需求，找人来做工具、发布工具并从中赚钱是相对容易的。因为我们现在每月付给创作者大约 200 万美元，是去年的四倍。所以这个模式是成立的。
 
-主持人：好。所以，嗯……我有点想把这个问题反过来问，因为听起来你描述的其实是一个加分项，而不是减分项，就机器人自动化而言。
+嘉宾：对很多创作者来说，Apify 成了他们的主要收入来源。这让我们非常自豪，能够支持世界各地的人。
 
-嘉宾：而且你永远不知道那台仪器到底会不会产出新药，还是只是一次失败的测试。但自动化一台新仪器的成本永远非常高。
+嘉宾：这些创作者总是在找新的想法。他们对 Apify 和这个市场投入很深。
 
-嘉宾：而如果你是卖药物发现服务的，对吧，有人要求你自动化一万台仪器，那对你来说贵到离谱。
+嘉宾：所以如果我们能帮他们找到用户，他们就会乐意去做任何东西。而现在有了 AI，做新东西变得越来越简单。
 
-嘉宾：变成一个紧凑得多的、精简得多的系统，对吧？"所以我可以造一个魔方，把所有步骤都做得比你的手工流程更好。"
+嘉宾：我们有些创作者围绕自己的 actors 建了软件工厂。你只需要有一个想法，发出去，一天就做完了。
 
-主持人：这可能会、也可能不会改变实验的结果，因为你知道，它会影响试剂的用量，而如果那是一个限制因素。是的。
+主持人：你最受欢迎的连接器是哪些？先说最流行的，然后是重要的品类。
 
-嘉宾：我们基本上发现，留给手工做的部分，要么是产能瓶颈，要么是成本瓶颈，或者更糟，是污染的主要来源，对吧。
+嘉宾：我们公司是从 web 数据领域起家的。所以还是 web 抓取，web 抓取仍然是主导驱动力。
 
-嘉宾：失败模式永远是：干净区里还站着一个人，你消好毒的东西送进去，然后有个会呼吸的人。是的。
+嘉宾：如果你想世界上哪些网站最流行，那就是最流行的目标。因为他们的数据有价值。所以我们说的是社交媒体、主流平台、视频频道、视频网站、地图、搜索引擎，所有这些。
 
-嘉宾：有一些耗材承受不了消毒，所以你得让它们装在预先灭菌的袋子里送进去。
+嘉宾：但我们也有很长的长尾，很小很小的用例，一些你可能在亚洲都不会知道的冷门网站或数据源。
 
-嘉宾：你确实需要一个 z 轴、一个升降机构、一个可伸缩的关节，把你的手臂定位到正确的高度，但那是小事。为什么你需要五指的手？
+嘉宾：即便只有 20 个付费客户，每人付几百美元，对构建和维护这个连接器的人来说也是一笔有意义的收入。
 
-嘉宾：但有时候我们确实需要。对吧。
+嘉宾：所以我觉得这是我们的特点之一：我们真的有长尾。这里有超过 10 万个工具，我们自己根本做不完。不可能，我们怎么可能构建并维护这么多工具。现在有了 AI 我们或许能，但我们不知道该做哪个。
 
-嘉宾：然后你需要硬件，能够支撑哪怕是最复杂的灵巧手工任务。你们官网上写着 AstraZeneca 是你们的客户之一，或者说合作伙伴什么的。
+主持人：那都是些什么想法？
 
-嘉宾：基本上你在这里看到的一切，都已经在之前的部署中被测试和改进过。
+嘉宾：我们从 web 数据起家，所以大多数用例还是围绕 web 数据，作为你工作流的输入。
 
-嘉宾：所以，当人们看到它、而且它在跑的时候，对吧，你知道，它其实就在后台跑着，就像现在这样。大概我们在某个时刻都见过类似的东西。对。然后他们就信了。
+嘉宾：无论你在搭建营销外呼，还是销售线索生成管道，你都需要数据作为输入。
 
-嘉宾：它可以用于病毒载体，可以用于抗体，对吧。所以，比如说 CAR-T，基本上你从病人的一袋血开始，对吧。然后……
+嘉宾：但很多这些工作流还是跑在 Apify 之外，我们想做的就是抓住更多这样的场景，因为 Apify 其实是个跑工作流的好地方。
 
-主持人：抱歉。
+嘉宾：过去 10 年我们一直在建自己的基础设施，相当稳健。所以我们想把越来越多的自动化用例也带进来，从 web 数据扩展到自动化 agent。
 
-嘉宾：首先你要离心，所以里面有一台离心机，对吧。然后红细胞，你知道，你把它们靠重力分离出去。抱歉，是离心，不是重力。
+嘉宾：我们相信市场模式对 web 数据有效，那为什么不能对相邻领域也有效？
 
-嘉宾：靠密度，其实是。
+嘉宾：比如有个有意思的点：在 AI 代码生成的时代，AI 能相当容易地生成任何软件，我觉得价值越来越多地在于数据集。你构建一个数据集，然后卖访问权。市面上有很多 Data-as-a-Service 公司。
 
-嘉宾：然后你给它好的病毒，对吧。这个病毒不具感染性，也没什么别的。病毒的唯一目的就是告诉细胞去长出新的感受器。
+嘉宾：我们可以真正帮他们做分发：他们只要把 API 发布到 Apify 上，就为他们的数据拿到了一个新的分发渠道，覆盖各种用例。
 
-嘉宾：所以现在你有了这些细胞，然后你激活它们。
+嘉宾：我们看到行业正在往这个方向走。很多竞争对手现在都在提供这类数据集。几乎每周都有新东西。所以这是个令人兴奋的领域。
 
-嘉宾：它们会接管。所以这就是为什么，如果你在做制造，你必须认真对待无菌。全不锈钢的过滤，有机器人，非常稳健、顶级质量，对吧。
+主持人：确实。你提到 AI，AI 工程是如何影响这门生意的？我猜你现在大多数客户都是 agent 了？
 
-嘉宾：所以，一个人、一个人的疗法，需要干净区里整整一支队伍来完成所有这些任务。是的。而且……令人震惊的是这其中涉及多少步骤。
+嘉宾：还是有人在用，但他们是通过自己的 agent 来用 Apify。
 
-嘉宾：所以当有一个慢的模块、一个瓶颈模块，我们就克隆它。
+嘉宾：我们一直是 agentic payments 的忠实支持者。去年在 AIE 上我是唯一一个讲 agentic payments 的人。我其实希望它发展得更快一些。但成交量还没到。
 
-嘉宾：然后它就产生了，我不知道，随便，二氧化碳之类的，然后细胞瓶就裂了，对吧。这不会影响另外 99 个，因为它们都在各自密封的容器里。
+嘉宾：我觉得人们还是在用 agent 帮他们做事，但还是用固定的 API key。他们给 agent 一份固定服务的清单，而不是给它一张信用卡让它自己去买。但我觉得这会变。
 
-嘉宾：你把所有培养箱都关上，其他就都……
+嘉宾：我觉得会有两三个关键解锁，之后 agent 经济会真正开始，agent 会自己完成大部分交易。
 
-主持人：但那个……那甚至都不是无菌的，对吧，所以我……我会做的是……
+主持人：是都在 x402 上，还是……？
 
-主持人：嗯，不不，我是说，但你能不能直接让一个人远程控制机器人去做清洁？
+嘉宾：x402 现在的全球月流水大概是 150 万美元，放在全球范围内基本等于没有。MPP 是 Stripe 和 Tempo 推出的开放协议，我记得只有 1500 美元。所以基本上不存在。我会说现在真的只是原型状态。
 
-嘉宾：嗯，我猜。
+主持人：所以人们就是刷信用卡，插上一些……
 
-嘉宾：你跑得特别猛，像是在一个……你把最糟糕的细菌放进去，对吧，或者真菌、孢子，随便什么，对吧。然后你放气体，然后你说，哦，我在同一个位置检查，无菌。
+嘉宾：不会有每笔 30 美分的手续费那么夸张。他们只是订阅，我们按月聚合计费。所以他们输入信用卡，订阅我们比如每月 20 美元的套餐。
 
-嘉宾：但如果你每天都污染，那你基本就是有别的更严重的问题了，对吧，因为污染和偏差会被监管机构高度反感。你必须上报，对吧。
+嘉宾：我们经常听到的情况是：他们只来我们 UI 一次，拿到 API key，复制粘贴进代码，然后再也不见人影。[笑]
 
-嘉宾：那是另一种个性化的情况，基本上就是发现。
+嘉宾：我们听到的越来越多。但 MCP 对我们来说成了很好的分发渠道。作为一家公司，我们的目标就是让 Apify 成为最容易接入的 MCP 连接器，插进你的 Claude、ChatGPT，从 web 上获取远比现在更多的价值。
 
-嘉宾：对那些小批量来说，这些机器人依然是完全合理的。
+主持人：在继续之前，关于 agentic commerce 还有什么要补充的吗？
 
-主持人：我想这里有很多真的很……
+嘉宾：我们是拥趸。我们已经准备好了。就在前天，我们宣布支持 MPP，跟 Stripe 合作。所以我们准备好了，无论什么时候它起飞——我相信它会的。
 
-嘉宾：而且我认为很多人融了很多钱，前提是遥操作是规模化的唯一途径。嗯，我要说，遥操作非常 2025。所以……
+主持人：我确认一下我的理解：现在的常态是，有人输入信用卡，有一个订阅，有一个 API key，按量付费或者月底出一张账单，就这样。
 
-主持人：回到从前那些日子。
+嘉宾：正是。
 
-嘉宾：对。
+主持人：你设想的转变是：agent 有一个钱包，钱包里有预充的额度，agent 自己决定怎么花，用这些协议里的某一个自己协商支付，哪个最后赢就用哪个。
 
-嘉宾：因为如果你有视频示范，实际上你就没有打扰那个人。你没有干扰那个人，对吧。
+嘉宾：绝对是。因为如果我们想让 agent 完成越来越长、越来越复杂的任务，某个时刻我们必须给它们钱，以及某种程度的经济自主权。这世界上没有钱就办不成的事太多了。
 
-嘉宾：所以我要说，那是一个很好的试金石。当有人告诉我"我们要靠遥操作实现规模化"，我就想，哦，行吧，当然可以。
+主持人：但如果我有足够多的 API key，也许就够了？[笑] 如果你能拿到几千个……
 
-嘉宾：但现在，这是一个非常有说服力的卖点。"哦，我给你这个摄像头，你就戴着它"，对吧，"你就做你本来要做的事，做五遍，然后你就有了一个能做同样事情的机器人。"
+嘉宾：其实我想说，对你生意有利的做法，是成为那把解锁其他所有 API key 的 API key。
 
-嘉宾：大概 75% 是为了效率而定制的，25% 是通用型为了灵活性。所以对于端到端的流程，定制的给我们基本无法被击败的产能和效率。
+主持人：那确实也是另一个优势。你拿到一个 API key，就能用 10 万个服务。那你为什么这么在意 agentic commerce 呢？我不太理解。
 
-嘉宾：特别是美国，实际上过去三十年硬件都外包了，因为软件的投资回报率更高，而现在物理 AI 这么酷，人人都想做硬件。
+嘉宾：因为当它起飞的时候——我相信它会——我们希望已经准备好了。如果你卖的只是简单的 API，固定每次调用费用，那接入 agentic payments 相对容易。
 
-嘉宾：所以你需要找到一个或者一组没有把硬件外包出去的国家，同时又跟……大体上算是盟友的国家。现在这年头，你永远说不准，对吧。
+嘉宾：但对我们来说，我们的工具是可变计费的，是开放式的，事先你不知道。有时候按事件收费，有时候按 compute 收费。
 
-主持人：那这个平台叫什么？
+嘉宾：把我们的商业模式、我们给工具付费的方式，映射进这些 agentic 支付标准，是个非平凡的工程任务。我会说我们还没完全到位。
 
-嘉宾：Almond Robotics。
+嘉宾：所以对我们来说，早点支持这是个战略选择：等它真正起飞时我们已经准备好了，不用再花半年重建计费系统。当然，做新东西也很有趣。
 
-嘉宾：所以如果短期内我需要几百台人形机器人，我去哪儿买？现在除了 Unitary 以外，我没法从任何其他公司买到。
+主持人：说到计费系统，我总爱问这个。你们有自己的吗？你用 Metronome 吗？Amberflow 吗？
 
-嘉宾：我会是，一边说会记录在案，一边说一些应该不被记录的话。所以……
+嘉宾：我们存在 10 年了，所以这些公司出现之前我们就有了。一开始我们用 PayPal 的 Braintree 做计费。但他们没有在这上面投入太多，所以后来我们换成了 Stripe 做支付。
 
-嘉宾：硅谷有一个问题，对吧。
+嘉宾：但当时 Stripe Billing 大概还在内测，很基础，不支持我们需要的所有用例。
 
-嘉宾：我们在欧洲做这个。我们在欧洲有一个制造团队。我们整个供应链团队 100% 来自 Formula 1。对。你猜硅谷有多少 Formula 1 的人？零。对吧。
+嘉宾：而我们不太想为了适配计费系统去改我们的商业模式。所以也许有点天真，我自己写了计费系统。那段时间我现在还会做噩梦。[笑] 但它能跑。
 
-嘉宾：我认为从手工制造的角度看，美国的制造业这条船已经丢了。我确实相信制造业会回到美国，但它会由机器人来完成。
+嘉宾：我们能支持我们想要的用例。所以现在我们会问"要不要迁移？"，然后说"它跑得挺好的"。[笑] 那就别动它。
 
-嘉宾：它需要继续指数级增长，那是一个非常艰难的制造供应链问题。幸运的是，我们的制造商已经有工厂在跑，可以做这些事。
+主持人：这是最难动的系统，因为一旦出问题你就亏钱。或客户不满。
 
-嘉宾：就像新的 LLM 工程师，现在最抢手的工程师是物理 AI 机器人工程师。我见过一些 offer，天哪。幸运的是我九年前毕业的时候没看到这些，对吧。
+嘉宾：而且有意思的是，没有工程师愿意碰它。它很关键，但确实无聊。
 
-嘉宾：那次事件向所有人展示了制药制造有多重要。疫情之前，人们经常问我，为什么制药制造重要？我为什么要关心？
+主持人：一旦出事就是你的错。
 
-主持人：你是怎么走到这一步的？
+嘉宾：对，很好笑。比如今年早些时候我们有这么一个 bug：突然计费没法出账单了，因为我们只给了可变计费部分的编号分配了三个数字。
 
-嘉宾：基本上，我很茫然，因为我是一个做可穿戴机器人的机械工程师，对吧，在 MIT 读博士的时候做研究。但我遇到了我们的联合创始人。
+嘉宾：所以我们每天只能支持 1000 张发票，而当时我们想"不可能，我们永远到不了这个数"。那是好几年前。
 
-嘉宾：从技术的角度，尽管我们很清楚，对吧，2020、2021 年，那时还是前 AI、前物理 AI 时代。
+嘉宾：现在我们撞上了。这是个挺不错的 bug。当然我们修了，现在每天能做 1 万张发票。
 
-嘉宾：这会为建造最好的技术提供理由，对吧，而不用操心"我该不该买得起这个传感器"。我不想要那样。
+主持人：回到 API key 这门生意。今年的一个大主题是 router，OpenRouter 之类。你相当于除了 LLM 之外一切东西的 router。
 
-嘉宾：我也会说，从治愈里赚钱，我感觉很好。
+嘉宾：对，可以理解为工具界的 OpenRouter。这是个很好的想象方式。
 
-嘉宾：所以，确实，我们到现在还是，不幸的是，因为不是一家制药公司，我们不能是制药公司，因为我们是工程师，我们实际上并不是为生物风险或监管风险而设计的。
+主持人：那你为什么没做 LLM router？
 
-嘉宾：但这里的想法是，我们相信造几百万辆 6 万美元的 Model Y，比造两万辆 20 万美元的 Roadster 能赚得多得多，对吧。是初代 Roadster，不是画饼那个。
+嘉宾：好问题。一旦你把一家公司做了这么久，上面跑着不小规模的生意，这就是典型的创新者窘境。很难突然开始一件全新的事。你得真的拆出一个新团队去做。
 
-嘉宾：制药行业的惯性太大了，甚至政府和各方都是这样，他们总说，哦，对，那会发生，但是在未来 10 到 20 年。
+嘉宾：同理，我们有 compute 基础设施，也许我们应该做 sandbox 生意。我们跑的工作负载比一些知名的 sandbox 还多。但我们就是……我不知道，可能对我们来说让它更有难度了一点。
 
-主持人：内部反对的理由是什么？为什么会有阻力？
+主持人：标准答案就是专注。
 
-嘉宾：制药行业是一个极其传统的行业。我觉得这是我能解释得最好的方式。
+嘉宾：对。而且某种程度上，你确实是除 LLM 之外一切的 router。看起来加 LLM 很容易。[笑] 从这个意义上，OpenRouter 是例外的，因为他们做到了……
 
-嘉宾：现在，我们现在习惯这么做了。监管申报需要稍微多一点数据，但那是小事。所以每当有人说"因为 FDA 我们做不了"，那其实是个借口。
+嘉宾：在这类市场里，关键是要成为第一个主导玩家，能吃掉整个市场，就像 Airbnb 之于短租。
 
-主持人：我真的不在乎你的机器人。我有 15 个病人或者随便多少，要把他们推过一期。
+嘉宾：OpenRouter 在 inference 上做到了。现在无论你买了数据中心还是 200 台 Mac Mini 想卖掉算力，你去哪儿？可以在 OpenRouter 上卖 inference。而如果你是个开发者，你接 OpenRouter，因为它是默认，所有模型都在那儿。
 
-嘉宾：不，我从我博士期间的研究就知道他。是的。哦，超酷。顺便说，那研究非常酷。对，对。所以法拉利一年造 13,000 辆。
+嘉宾：所以供给越多，需求越多。他们转起了这个飞轮，这就是为什么 Stripe 付了那么高的溢价。因为这东西你没法生成、没法凭空造出来。
 
-嘉宾：但商业化，你知道，现在只有五分之一的合格患者能拿到 CAR-T，这是不可接受的。
+嘉宾：这就是我们的赌注：我们想成为最大的 AI 工具市场，这是你无法简单替换或生成的东西。
 
-嘉宾：所以我们遇到的反对几乎从来不是对科学的反对，因为科学已经跑通了，他们已经批了，而且因为他们看得到数据，我们能非常快、非常快地证明生物等效性。
+嘉宾：在这个写软件成本趋零的时代，护城河是什么？我认为网络是其中之一。分发，或者物理世界的 compute。对我们来说就是网络。
 
-嘉宾：你只要在一个新设施里把这些机器人开起来，对吧，理想情况下是已有的设施，这样你不需要新建，对吧。
+主持人：聊聊更广的趋势。你去过很多次 AIE。现在 AI 领域、AI 工程领域，你脑子里最重要的是什么主题？
 
-嘉宾：所以，如此保守，同时又真的想为把疗法带给需要的人做出真正的改变，这里是有矛盾的。是有矛盾。
+嘉宾：我会说，安全。对所有人都是。这已经在 Twitter 上了，其实两天前我们出了点事故，还在处理中。
 
-嘉宾：这类疗法。嗯，这比那还要疯狂，因为经济账其实我们已经证明了。对。
+嘉宾：现实是，我相信系统在今天总体来说是无法保护的。大漏洞每天都在公布，我觉得真的没法保护每一个系统。
 
-嘉宾：对。对吧？机器只是一个更好的工厂，能造你的任何药物，所以它实际上与治疗风险是解耦的。所以……
+嘉宾：所以我们必须重新思考整个技术栈。你到底能不能保护一个计算系统？你想让一台服务器上线，到底有没有办法保护它？
 
-嘉宾：所以我觉得我们有这个机会，我觉得我们应该执行它。而且我觉得如果需要二十年而不是三年，那是我们的责任。是我们的责任去让它发生。
+主持人：你们做过安全审计吗？第三方，还是丢一堆 AI 上去？
 
-嘉宾：比如，用这些机器人去杀人，那会极其低效。
+嘉宾：当然我们做渗透测试，有 SOC 2 认证等等。
 
-主持人：对。对。太棒了。太棒了。哇。对。那么非常感谢你。我是说，看到这个设施真的很有趣。
+嘉宾：但归根结底，大型平台的攻击面很大。比如他们只要能拿到一个员工的一台电脑，而我们有几百台，suddenly 他们就能渗透到另一个系统。
+
+嘉宾：调查还在进行，团队在通宵工作。我们相信已经堵住了所有入口，显然也在重构很大一部分基础设施以确保不再发生。但显然这很不幸，很糟糕。
+
+主持人：处理事故的时候有什么最佳实践吗？
+
+嘉宾：我们尽量透明，第一时间联系客户。一旦我们知道下一步，就告诉他们可能泄露了哪类数据。影响似乎是有限的，但调查仍在进行。
+
+主持人：现在 Fireworks 也有一起。他们基本上是通过 Notion 被攻破的。
+
+嘉宾：我们也收到了 Notion 的邮件。Notion 发了好多邮件。我觉得信息有点混乱，Notion 说只影响 1.5% 的客户，但我收到了四封邮件。[笑]
+
+嘉宾：这就是新的现实。渗透进系统现在太便宜了。
+
+主持人：回到 Apify，下一步是什么？2027 年你赌什么？继续集成，继续打磨 agent 体验？
+
+嘉宾：绝对是，这是很大一部分。我们在 agent 体验上已经做了大概两年，而且生效了。
+
+嘉宾：基本上就是把你需要做的所有事都做好：确保一切都能通过 MCP 以纯文本访问，不带冗余；有 agent 技能、集成，出现在所有可能的连接器里。
+
+嘉宾：所以我们建了很多集成合作，和不同平台。最近我们上线了和 Lovable 的集成。我们尽量无处不在，让这些外部平台的用户能轻松把 Apify 接进他们的工作流。
+
+嘉宾：因为这对整个生态都有价值。只要你在 Apify 上发布一个工具，它立马就随处可用。这就是我们帮创作者做软件分发的原因。
+
+嘉宾：而现在有这么多软件在被创造出来，分发实际上成了真正的瓶颈。你做了一个 app，然后呢？想获得受众，你要做什么？
+
+嘉宾：所以我们帮他们做这个。另一边，我们必须扩大需求，做很多营销活动，努力跟人解释："嘿，把 Apify 插进你的 Claude 试试。"
+
+嘉宾：它开箱即用，你能做到以前做不到的事。所以就是扩大供给和需求。还是市场那套问题。
+
+主持人：关于这次 AIE 还有什么想法？
+
+嘉宾：希望这次体验不错。我觉得很好。我其实是这种小规模形式的粉丝。大会议 5000 人，你几乎见不到任何人，场次之间要走一小时。
+
+嘉宾：世界博览会我还会来，但我喜欢小规模形式，可以真正跟人聊天。我在试着改世界博览会。我有一些想法，保持大会规模但让它亲密。这是需要围绕体验去设计的，我们可以做得更好。
+
+嘉宾：去年、今年是第一次在 Moscone，现在我们熟悉了这个空间，会用它用得更好。第一年总是要交学费。
+
+主持人：我的开发周期是一年。[笑]
+
+嘉宾：这是标准的活动周期。不，我真的很感谢你支持我们，参加所有这些活动，希望体验不错。非常感谢。
+
+嘉宾：我们已经在看伦敦的活动了。欧洲你得在伦敦。我们会乐意再次赞助。
+
+主持人：欧洲会很令人兴奋。我们就在 Pokémon 世界大会旁边。
+
+嘉宾：很好，我们会有很多合作，比如交换 Pokémon 卡牌，我觉得有很多有趣的周边机会。
+
+主持人：听起来很棒。谢谢你，很高兴跟你聊。恭喜你的成功。我觉得这个世界、agent 确实需要这样一个集成层。我不觉得 ChatGPT 插件商店真的做到了，这需要很多调优和谨慎的商业化。
+
+主持人：我还在等 agent 电商那件事。作为一个做金融的人，我喜欢看到那种事情发生。我只是不知道触发器是什么。
+
+嘉宾：跟你一样。我觉得是当 Claude 或 ChatGPT 原生支持它的时候。当你有一个勾选框——每对话 5 美元。ChatGPT 有钱包，Grok 有钱包，只是没被用起来。他们基本上就发点创作者奖励，在 Grok 里也就那样。我们看看吧。
+
+主持人：好的，非常感谢。非常棒。
