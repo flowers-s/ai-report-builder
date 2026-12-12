@@ -1,616 +1,517 @@
-AI Builders 日报 · 2026-12-11
+AI Builders 日报 · 2026-12-12
 
-Boris Cherny turned a two-year-old ham sandwich doodle into a New York Times essay, and that doodle was the first time he believed a model could actually see.
-Boris Cherny 把两年前的一张火腿三明治涂鸦写进了《纽约时报》，那是他第一次相信模型真的"看见"了世界。
-On the same day Vercel wired Google AI Ultra subscriptions straight into its own toolchain, while Apple drew a March 15, 2027 deadline for every site still running P-256 certificates.
-同一天，Vercel 把 Google AI Ultra 订阅直接接进了自己的工具链，而 Apple 给所有还在用 P-256 证书的站点划了一条 2027 年 3 月 15 日的死线。
-The most worthwhile read is Every's debate on the AI bubble: the manager of an $18 billion hedge fund says the build-out will absorb 3.5% of GDP over the next five years, more than highways and electricity combined.
-最值得读的是 Every 那期关于 AI 泡沫的辩论：一位管理 180 亿美元对冲基金的人说，未来五年要在这件事上花掉 GDP 的 3.5%，比高速公路加电力还多。
+Google's smart glasses finally shipped, and the spec sheet reads like a phone from five years from now.
+Google 的智能眼镜终于开卖了，参数表看起来像五年后的手机。
+Claude Duet came out of research preview on the same day, and Anthropic's own Claude Code lead says he now talks his to-do list at it on walks and comes back to a working PR.
+同一天 Claude Duet 走出了研究预览，Anthropic 自家的 Claude Code 负责人说他现在散步时对着它念待办清单，回来就有一个能跑的 PR。
+The thread running through the rest of the day: the model is no longer the bottleneck, the harness is — which is why Vercel says its job became eval engineering and Box's CEO says the money is in bridging the frontier and the enterprise.
+当天贯穿全场的一条线是：瓶颈不再是模型，而是 harness——所以 Vercel 说自己的工作变成了 eval engineering，而 Box 的 CEO 说钱在"前沿"和"企业实际"之间的那座桥上。
 
 ---
 
 Swyx
 
-As host of the AI Engineer conference and a member of smol.ai and Cognition, Swyx had no product news today: three posts pointing at perception, rankings, and the podcast economy.
-作为 AI Engineer 大会的主持人、同时也是 smol.ai 与 Cognition 的一员，Swyx 今天没有产品新闻，三条推文分别指向感知、榜单和播客生态。
-He starts from the idea that visual perception has no single right answer: in the vision banana examples, you could honestly argue either direction.
-他先说视觉感知这件事本身就没有标准答案，所谓 vision banana 的例子里，你完全可以为任何一个方向辩护。
-His words: "you think you know what visual perception is and then you see the vision banana examples here."
-他的原话是："你以为你懂视觉感知是什么，直到你看到这些例子。"
-The second is a self-deprecating note on a ranking, saying they should have done better given how much they focus on engineers.
-第二条是对某个排行榜的自我吐槽，说考虑到团队对工程师的关注度，他们的排名本该更好。
-The third carries the most signal: Apple Podcasts recently re-ranked shows by listening patterns and completion rates, and took down the gameable "new follows" page.
-第三条信息量最大：Apple Podcasts 最近改了算法，按收听行为和完播率重排，并且下掉了那个可以刷的"new follows"页面。
-The effect was to clear out obvious junk, including Tomorrow, Today, which used to sit at number one in US technology; even his own show slipped a few spots, but the overall chart is more trustworthy now.
-效果是清掉了一堆明显的垃圾节目，比如那个长期霸占美国科技榜第一的 Tomorrow, Today；连他自己的节目也掉了几名，但整体榜单更靠谱了。
-He also credited peers by name: NLW's daily consistency beat Lex Fridman, TBPN landed ahead of Dwarkesh and Lenny, and Latent Space now leads Last Week in AI, Syntax, and YC.
-他还点名感谢了几个同行：NLW 靠稳定的日更压过了 Lex Fridman，TBPN 排到了 Dwarkesh 和 Lenny 前面，而 Latent Space 现在领先 Last Week in AI、Syntax 和 YC。
-https://x.com/swyx/status/2130672517320949942
-https://x.com/swyx/status/2130668728190894114
-https://x.com/swyx/status/2130639720166404205
+Host of the AI Engineer conference and a member of smol.ai, Cognition and Latent Space, Swyx spent the day asking who will host a NeurIPS 2027 satellite event in San Francisco.
+AI Engineer 大会的主持人、smol.ai、Cognition 与 Latent Space 的一员 Swyx 这一天在问：谁来在旧金山办一场 NeurIPS 2027 的卫星活动？
+He volunteered himself and named the people he would ask, which is how conference infrastructure actually gets built.
+他毛遂自荐，还点名了要去问的几个人——会议基础设施其实就是这样长出来的。
+The rest of his output was a single link with no commentary, so there is nothing more to summarize.
+其余几条都是不带评论的转载链接，没有更多可总结的内容。
+His words: "ok who do i gotta ask to host NeurIPS 2027 satellite in SF? we host good conferences."
+他的原话是："ok who do i gotta ask to host NeurIPS 2027 satellite in SF? we host good conferences."
+https://x.com/swyx/status/2131084461878235156
+https://x.com/swyx/status/2131082118365319305
+https://x.com/swyx/status/2131065225428529346
+
+---
+
+Josh Woodward
+
+Google Labs and Gemini App VP Josh Woodward announced that Google's smart glasses are on sale starting today.
+Google Labs 与 Gemini App 的副总裁 Josh Woodward 宣布，Google 的智能眼镜从今天开始销售。
+The numbers are specific: 41 grams, up to 9 hours on a charge, live translation across more than 70 languages.
+参数很具体：41 克，单次充电最长 9 小时，支持 70 多种语言的实时翻译。
+The detail that matters most for anyone worried about always-on cameras is the physical off switch, which he lists alongside the audio quality.
+对担心"常开摄像头"的人来说最重要的一个细节是物理断电开关，他把它和音质好一起列了出来。
+His words: "They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch."
+他的原话是："They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch."
+https://x.com/joshwoodward/status/2131074439009947711
+https://x.com/joshwoodward/status/2131074440427688400
+https://x.com/joshwoodward/status/2131063669878616302
 
 ---
 
 Boris Cherny
 
-Boris Cherny, who works on Claude at Anthropic, did one thing today: announced he has an essay in the New York Times.
-在 Anthropic 负责 Claude 的 Boris Cherny 今天只做了一件事：宣布他在《纽约时报》发了篇文章。
-The story starts in 2024, when he asked Sonnet 3.5 to draw a ham sandwich and a coffee, and "I couldn't believe it worked."
-故事的起点是 2024 年，他让 Sonnet 3.5 画一个火腿三明治和一杯咖啡，结果"我简直不敢相信它真的画出来了"。
-The piece runs from that sandwich to his grandfather's punch cards and on to where he thinks AI is headed.
-文章从那张三明治写到他祖父的打孔卡，再写到他对 AI 走向的判断。
-His conclusion is neither hype nor doom, but a restrained line: "I'm not sure where this all goes, but I'm hopeful."
-他的结论不是乐观也不是悲观，而是一句很克制的话："我不确定这一切会走向哪里，但我抱有希望。"
-https://x.com/bcherny/status/2130776914809979363
-
----
-
-Peter Yang
-
-Peter Yang, who writes AI tutorials and interviews, had the sharpest line of the day: the bottleneck for product development is no longer code, it is human attention.
-写 AI 教程与访谈的 Peter Yang 今天最有价值的一条判断是：产品开发的瓶颈已经不是代码，而是人的注意力。
-He thinks the industry has over-indexed on shipping a thousand PRs a day and on software factories.
-他认为行业对"一天合并 1000 个 PR"和软件工厂的关注过头了。
-He borrows Linear's Orbit keynote to list the four questions he cares about: why was this made, whose problem does it solve, does it make the product better, and how do we know.
-他借 Linear 的 Orbit 发布会说明自己关心的四个问题：这个东西为什么存在、它解决谁的问题、它让产品变好了吗、我们怎么知道。
-Separately, he built five Claude artifacts over the weekend: dynamic slides that look better than PowerPoint, a 3D greeting card, a year-in-review generated from chat history, 3D space pinball, and a kart racer.
-另外他周末用 Claude 做了五个 artifact，包括比 PowerPoint 更好看的动态幻灯片、一张 3D 贺卡、一个基于聊天记录的年度回顾、一个 3D 弹球和一个卡丁车游戏。
-He also reminded Ultra subscribers to claim a username and put their work on a public profile.
-他还提醒 Ultra 订阅用户可以抢注自己的用户名，把作品挂到公开主页上。
-https://x.com/petergyang/status/2130828048664871185
-https://x.com/petergyang/status/2130769744773132656
-https://x.com/petergyang/status/2130746135551914223
-
----
-
-Amanda Askell
-
-Amanda Askell, philosopher and ethicist at Anthropic, posted a single line today, and it pulled more than 1,300 likes.
-Anthropic 的哲学家与伦理学家 Amanda Askell 今天只有一句话，但这条拿到了一千三百多个赞。
-Her line: "I think we should jointly agree to a moratorium on all personal and interpersonal problems until this whole AI thing is sorted."
-她说："我觉得我们应该共同约定，在 AI 这件事理清楚之前，暂停所有个人问题和人际关系问题。"
-It is a joke, and a rare piece of self-mockery from inside the industry: everyone is too busy to deal with their own lives.
-这是一个玩笑，也是这个行业里少见的自嘲：大家忙到没空处理自己的生活。
-https://x.com/AmandaAskell/status/2130754218630041755
-
----
-
-Guillermo Rauch
-
-Vercel CEO Guillermo Rauch posted three things today: an infrastructure warning, a partnership, and a philanthropic push.
-Vercel CEO Guillermo Rauch 今天的三条推文，一条是基础设施警报，一条是合作，一条是公益。
-The warning is specific: Apple has followed Chrome in deprecating ECDSA P-256 keys for certificate authorities, and after March 15, 2027, Apple devices hitting affected sites will show a security error and refuse to connect.
-警报很具体：Apple 已经跟随 Chrome，把 CA 使用的 ECDSA P-256 密钥列入废弃名单，2027 年 3 月 15 日之后，访问受影响站点的 Apple 设备会直接报安全错误并拒绝连接。
-He says Vercel is already rolling out P-384 certificates automatically, so users are covered well before that date.
-他说 Vercel 已经在自动滚动升级到 P-384 证书，用户不用等到那天才手忙脚乱。
-The partnership is the more interesting one: Vercel and Google AI are bringing Google AI Ultra subscriptions into its CLI, so two commands get you running.
-合作那条更值得注意：Vercel 和 Google AI 联手，把 Google AI Ultra 订阅接进了自己的命令行工具，用户跑两行命令就能用上。
-His framing: bringing quite literally the best AI available today.
-他给这件事的定位是"把当下最强的 AI 直接带进来"。
-The third is personal: as a self-taught kid in Argentina, he credits his position to shipping cool things on the web.
-第三条是他个人的故事：作为一个在阿根廷自学成才的孩子，他把今天的位置归功于"在网上做点酷东西"。
-So Vercel is donating $300,000 in AI Gateway and v0 credits to Clara Shih's Dear CC, helping Gen Z jobseekers use free AI to land better jobs, and handing free Token Pass subscriptions to Hack Club teenagers.
-所以 Vercel 拿出 30 万美元的 AI Gateway 和 v0 额度给 Clara Shih 的 Dear CC，帮 Z 世代求职者用免费 AI 加速求职；同时给 Hack Club 的青少年免费发 Token Pass。
-https://x.com/rauchg/status/2130844732251324793
-https://x.com/rauchg/status/2130797506183467454
-https://x.com/rauchg/status/2130788550509830350
-
----
-
-Ryo Lu
-
-Ryo Lu, who designed Cursor and previously worked at Notion and Stripe, is celebrating something he prototyped two years ago: custom views have finally shipped in Notion.
-设计了 Cursor、此前在 Notion 与 Stripe 的 Ryo Lu，今天在庆祝一件他两年前就动手做的事：Notion 的自定义视图终于上线了。
-Back in 2024 he built the prototype with Cursor and Claude 3.5.
-2024 年他和 Cursor 加 Claude 3.5 一起做了原型。
-His phrasing is precise: "defining your own views with code was one of the last missing lego blocks in the Notion universe."
-他的说法很准确："用代码定义自己的视图，是 Notion 宇宙里最后缺的几块乐高之一。"
-It is worth noting because it shows what AI did for one designer: he shipped in prototype form, two years early, what the product team eventually built.
-这条值得记的原因是它说明了一件事：AI 让一个设计师能在两年前就做出产品团队后来才做出来的东西。
-https://x.com/ryolu_/status/2130575864945602692
-
----
-
-Garry Tan
-
-YC president Garry Tan offered an organizational thesis today: every startup may need a skunk works AI team to disrupt its own codebase every 18 months.
-YC 总裁 Garry Tan 今天给出了一个组织层面的判断：每家创业公司可能都需要养一个"臭鼬工厂"式的 AI 团队，每隔 18 个月来颠覆自己的代码库。
-He also spelled out how to run it: a quantified eval bench measuring outcomes, cost, and latency at the same time.
-他还顺手把这件事的考核方式说清楚了：用一套量化的 eval bench，同时看结果、成本和延迟。
-The most interesting part is the incentive: "losing team loses headcount and token budget."
-最有意思的是激励机制："输的那一队失去人头和 token 预算。"
-It may be the most concrete piece of org design advice today, because it does not talk about culture, it talks about budget.
-这可能是今天关于 AI 时代组织设计最具体的一条建议，因为它不谈文化，只谈预算。
-https://x.com/garrytan/status/2130828544985149816
-https://x.com/garrytan/status/2130828309609255196
-
----
-
-Matt Turck
-
-FirstMark's Matt Turck, host of the MAD podcast, did a public service today: untangling the names in AI infrastructure.
-FirstMark 的 Matt Turck，也是 MAD 播客的主持人，今天干了一件公共服务：帮大家理清 AI 基础设施圈的名字。
-His clarification: Nscale, an AI infra company, is not buying Anyscale; the one that got acquired was Scale, and Scaleway is European like Nscale.
-他的澄清是：做 AI 基础设施的 Nscale 并没有收购 Anyscale，被收购的是 Scale，而 Scaleway 和 Nscale 一样是欧洲公司。
-His words: "Hope this clears things up!"
-"希望这能帮大家理清楚！"
-https://x.com/mattturck/status/2130824300663800100
-
----
-
-Nikunj Kothari
-
-At FPV Ventures, Nikunj Kothari shared his favorite prompt for nailing the end of an essay.
-FPV Ventures 的 Nikunj Kothari 分享了一个他写文章结尾时最爱用的 prompt。
-The full instruction: "read it out aloud, make sure every sentence sings. tell me where it doesn't."
-完整指令是："大声读一遍，确保每个句子都在唱歌，告诉我哪里没唱起来。"
-In his limited evals, it works far better than anything else at getting the right message across.
-他说在自己的有限评测里，这个 prompt 比其他任何办法都更能让模型说对想说的话。
-He admits the absurdity: asking a computer to read something aloud and to understand what singing means.
-他也承认这件事有点荒诞：让一台电脑"大声"读，还要它理解什么叫"唱歌"。
-https://x.com/nikunj/status/2130565589131477298
-
----
-
-Peter Steinberger
-
-Peter Steinberger, back from retirement to build OpenClaw, posted three short lines today, all pointing at one reality: agents are already making purchasing decisions for people.
-做完 OpenClaw 又从退休状态回来的 Peter Steinberger，今天三条都是短句，但都指向 agent 的一个现实：agent 已经开始替人做采购决策了。
-The sharpest: "My agent usually finds and recommends a different vendor and just gets it done. Their loss."
-最锋利的一条是："我的 agent 通常会去找并推荐另一个供应商，然后直接把事办了。是他们的损失。"
-He also joked that every AI must be registered with the Turing Registry, which pulled over a thousand likes.
-他还开玩笑说每个 AI 都必须去"图灵登记处"注册，这条拿到了一千多个赞。
-Separately, he publicly thanked the Google AI team for opening up their subscription.
-另外他公开给 Google AI 团队道谢，因为对方开放了订阅。
-https://x.com/steipete/status/2130804769379995941
-https://x.com/steipete/status/2130803316179484681
-https://x.com/steipete/status/2130723997281403093
-
----
-
-Dan Shipper
-
-Dan Shipper, CEO of Every, ran two frontier experiments today, both about real flaws in AI writing.
-Every 的 CEO Dan Shipper 今天发了两个"前沿实验"，都在研究 AI 写作的两个真实缺陷。
-The first, Can AI cover its tracks, asks whether AI writing leaks its own process, or hides behind irrelevant caveats instead of letting the result stand.
-第一个叫 Can AI cover its tracks：AI 写作时常常泄漏自己的推理过程，或者用无关的免责声明代替一个干净的结论。
-Their question was whether an AI can reliably detect this, and the answer is yes: their own Jev hits 84% accuracy, tied with Sonnet 5.5.
-他们的问题是 AI 能不能可靠地识别这种情况，答案是能：他们家的 Jev 做到了 84% 的准确率，和 Sonnet 5.5 打平。
-The second is slop chop: every sentence reads crisp and polished on its own, but the sentences do not follow from one another.
-第二个叫 Slop chop：每一句单独看都很漂亮，但句子之间接不上。
-This is arguably the most useful item today, because it is measurable rather than a matter of taste.
-这大概是今天最实用的一条内容，因为它是可测量的，而不是主观感受。
-https://x.com/danshipper/status/2130750427490578507
-https://x.com/danshipper/status/2130712074187657332
-
----
-
-Aditya Agarwal
-
-Aditya Agarwal, former Dropbox CTO and now a GP at SPC, was promoting a portfolio company today: Noble Machines.
-Dropbox 前 CTO、现在在 SPC 做 GP 的 Aditya Agarwal 今天在推自己投的一家公司：Noble Machines。
-His description is concrete: Moby is a robot built for job sites, and "it even wears work boots."
-他的描述很具体：Moby 是为工地造的机器人，"它甚至穿着工靴"。
-He credits founder Wei and the team, saying nobody in robotics turns dollars into shipped machines like they do.
-他把功劳给了创始人 Wei 和团队，说在机器人行业里，没有谁比他们更擅长把美元变成真正出货的机器。
-https://x.com/adityaag/status/2130778387258159545
-https://x.com/adityaag/status/2130778831598325805
-https://x.com/adityaag/status/2130787575648710656
+Boris Cherny, who works on Claude at Anthropic, described how he actually uses Duet: he talks through his to-do list on a walk.
+在 Anthropic 做 Claude 的 Boris Cherny 讲了他到底怎么用 Duet：散步的时候把待办清单念一遍。
+By the time he is back, Claude either has a working PR or the code is already landed and ready to use.
+等他走回来，Claude 要么给出了一个能跑的 PR，要么代码已经合进去、可以直接用了。
+From the same thread he can start a Project or a Claude Code session, or check on one already running on his computer.
+在同一个对话里，他还能起一个 Project 或 Claude Code 会话，或者去看看已经跑在自己电脑上的那个。
+His words: "No waitlist on Pro, Max, Ultra and Team plans where it's available."
+他的原话是："No waitlist on Pro, Max, Ultra and Team plans where it's available."
+https://x.com/bcherny/status/2131105499487887415
 
 ---
 
 Claude
 
-Anthropic's Claude account launched a new page today: Explore, a place to find artifacts people share and make your own version of them.
-Anthropic 的 Claude 官方账号今天发布了一个新页面：Explore，用来发现别人分享的 artifact，并一键做出你自己的版本。
-Companies on Team and Enterprise plans get their own Explore page, and anyone can browse the public one.
-Team 和 Enterprise 套餐的公司会有自己的 Explore 页面，同时任何人都能浏览公开的那个。
-The examples are vivid: a card your whole team can sign, or a garden that grows every time a teammate gets a shout-out in Slack.
-官方举的例子很有画面感：一张全团队都能签名的贺卡，或者一个每当同事在 Slack 里被表扬就会长一点的虚拟花园。
-On details: the public page needs no login but is not available in the EU or UK, Enterprise admins must turn it on, and Ultra users can claim a username.
-细节上，公开页面不用登录就能看，但目前不对欧盟和英国开放；企业版要管理员手动打开；Ultra 用户可以去抢注用户名。
-https://x.com/claudeai/status/2130738241930481735
-https://x.com/claudeai/status/2130738238063354047
-https://x.com/claudeai/status/2130738235211129256
+Claude Duet is now on iOS, Android, Mac and web, and Anthropic is positioning it as a separate app built for coordinating work across Claude.
+Claude Duet 现在上了 iOS、Android、Mac 和网页端，Anthropic 把它定位成一个专门用来协调跨 Claude 工作的独立应用。
+You can start a project or a Claude Code session from it and choose exactly what it can read and act on.
+你可以从里面起一个项目或 Claude Code 会话，并明确指定它能读什么、能操作什么。
+The friction it removed is approval fatigue: it asks about a third less often before email, calendar and document work, and you can tell it once which steps need no asking.
+它消除的是"审批疲劳"：在邮件、日历和文档类工作前询问的次数少了约三分之一，而且你可以一次性告诉它哪些步骤不用问。
+Higher-risk actions like payments and deletions still require approval, and Enterprise can request private beta while EEA, UK and Switzerland wait for a rollout.
+付款、删除这类高风险操作仍然要审批；企业版可以申请私有 beta，而欧洲经济区、英国和瑞士还在等上线。
+https://x.com/claudeai/status/2131090980371575010
+https://x.com/claudeai/status/2131090978971033981
+https://x.com/claudeai/status/2131090975585914994
 
 ---
 
-AI & I by Every: Is AI a Bubble? A VC and a Hedge Fund CEO Weigh In
-https://www.youtube.com/watch?v=qnMXWDf4_lQ
+Guillermo Rauch
+
+Vercel CEO Guillermo Rauch built much harder, stealth evals for Next.js using Harbor, the framework behind terminal-bench.
+Vercel CEO Guillermo Rauch 用 Harbor（terminal-bench 背后的框架）给 Next.js 做了一套难得多、此前未公开的评测。
+The eval cases come from the hardest internal problems Vercel has actually solved, including subtle edge cases that caused real product defects.
+评测题来自 Vercel 内部真正解决过的最难的问题，包括那些曾导致线上缺陷的细微边界情况。
+His conclusion: one model is the smartest in the world by IQ, another is the best price-performance, and both still have a long way to go.
+他的结论是：一个模型在智商上全球最强，另一个在性价比上最强，但两者都还有很长的路要走。
+His words: "Our job has shifted from 'DX engineering' to 'eval engineering,' to get the agents to perform the best they can."
+他的原话是："Our job has shifted from 'DX engineering' to 'eval engineering,' to get the agents to perform the best they can."
+https://x.com/rauchg/status/2131082259918938388
+https://x.com/rauchg/status/2131026567585521758
+
+---
+
+Aaron Levie
+
+Box CEO Aaron Levie argued that the real opportunity in AI is not building the frontier but bridging it into companies.
+Box CEO Aaron Levie 认为，AI 真正的机会不在造前沿，而在把前沿接进公司里。
+The pace is the problem: almost weekly there is a new harness best practice, a new model, a new capability category, a new security paradigm or a new way to orchestrate agents.
+问题出在速度：几乎每周都有新的 harness 最佳实践、新模型、新能力类别、新的安全范式，或者新的 agent 编排方式。
+Sometimes new systems build on the old ideas, sometimes they obliterate them, and just keeping track is insanely hard.
+有时新系统建立在旧思路上，有时它们直接把旧的抹掉，光是跟住就已经难到离谱。
+That gap is where he sees arbitrage across four shapes: AI and forward-deployed engineering roles inside companies, deployment companies, applied AI firms selling end-to-end outcomes, and agent-native services firms.
+他认为这个落差里有四种套利形态：企业内部的 AI 与前置部署工程岗、帮企业落地最佳实践的部署公司、卖端到端方案的应用 AI 公司，以及直接交付完整结果的 agent 原生服务公司。
+His words: "Every enterprise on the planet is going to struggle with keeping up, not just with the tech, but also evolving their processes."
+他的原话是："Every enterprise on the planet is going to struggle with keeping up, not just with the tech, but also evolving their processes."
+https://x.com/levie/status/2130921538115469704
+
+---
+
+Amjad Masad
+
+Replit CEO Amjad Masad argued that AI trained on public data should be a public good.
+Replit CEO Amjad Masad 主张，用公共数据训练出来的 AI 应该是一种公共品。
+He points to Replit's own history: it was one of the first companies to train coding models in 2022-23, and to him it was ethically obvious that a model trained on open source had to be open source.
+他拿 Replit 自己的历史作证：2022 到 2023 年它是最早训练代码模型的公司之一，而在他看来，用开源训练的模型就该开源，这是伦理上显而易见的事。
+His minimum position is that pretrained base models should be public, while companies keep private models post-trained on private data and environments.
+他的最低立场是：预训练基座模型应该公开，企业可以保留在私有数据与环境上后训练出来的私有模型。
+He also made a T-shirt containing the full weights of a language model downloaded from Hugging Face, in the spirit of the 1990s RSA shirts that protested encryption export rules.
+他还做了一件 T 恤，把从 Hugging Face 下载的一个语言模型的全部权重印在上面，致敬 90 年代抗议加密出口管制的 RSA T 恤。
+His words: "COME AND TRACE IT."
+他的原话是："COME AND TRACE IT."
+https://x.com/amasad/status/2131273343470915880
+https://x.com/amasad/status/2131109776130252818
+
+---
+
+Garry Tan
+
+Y Combinator President and CEO Garry Tan made three short political and technical points.
+Y Combinator 总裁兼 CEO Garry Tan 发了三条简短的立场与技术判断。
+The first is a call to keep open-weight models legal.
+第一条是呼吁让开放权重模型保持合法。
+The second is a jab at local opposition to building.
+第二条是在讽刺反对建设的本地阻力。
+The third is the one with product weight: speech-to-speech is a huge deal for multimodal models doing real work.
+第三条最有产品含量：语音到语音对真正干活的多模态模型来说是件大事。
+https://x.com/garrytan/status/2131265227027312837
+https://x.com/garrytan/status/2131197890781679832
+https://x.com/garrytan/status/2131100120309694571
+
+---
+
+Thibault Sottiaux
+
+Thibault Sottiaux, who works on Codex and ChatGPT at OpenAI, posted two lines with no detail attached.
+在 OpenAI 负责 Codex 与 ChatGPT 的 Thibault Sottiaux 只发了两句话，没有更多细节。
+The first declares an era of leaps and breakthroughs; the second asks what else should be improved.
+第一句宣布进入"跃迁与突破"的时代，第二句问大家还该改进什么。
+Read together they are a teaser rather than news: a claim without a shipped artifact behind it yet.
+两句放在一起更像预告而不是新闻：有主张，但背后还没有已交付的东西。
+https://x.com/thsottiaux/status/2131157105940038072
+https://x.com/thsottiaux/status/2131156698006159392
+
+---
+
+Nan Yu
+
+Nan Yu, who works on Codex at OpenAI and came from Linear, said the team heard feedback that the app had become too complex and did a big round of simplification.
+在 OpenAI 做 Codex、此前在 Linear 的 Nan Yu 说，团队听到了"应用变得太复杂"的反馈，设计团队做了一轮大幅简化。
+His assessment is that things now feel much nicer in Codex, and the quality and usability bar will keep moving.
+他的评价是 Codex 现在手感好了很多，质量和易用性的标准还会继续往上推。
+It is a rare public admission of bloat from a product team, followed by the fix rather than the roadmap.
+产品团队公开承认臃肿、然后直接给出修复而不是路线图，这并不常见。
+His words: "We've heard your feedback about the app becoming too complex."
+他的原话是："We've heard your feedback about the app becoming too complex."
+https://x.com/thenanyu/status/2131080812401737931
+https://x.com/thenanyu/status/2131187733632803158
+
+---
+
+Peter Yang
+
+Peter Yang, who writes practical AI tutorials and interviews for busy people, spent the day complaining about AI slop on social platforms.
+写实用 AI 教程和访谈的 Peter Yang 这一天主要在吐槽社交平台上的 AI 垃圾内容。
+His argument is that LinkedIn is unusable now, that X is survivable only because a bot blocks the reply spam, and that social media dies if this is not brought under control.
+他的论点是 LinkedIn 已经没法看了，X 还能用只是因为有个机器人帮他屏蔽回复区的垃圾，而这件事要是控制不住，社交媒体会死。
+He also had dinner with a member of the Antigravity team and reported that they are cooking something with the harness comparable to the jump from Gemini 3.5 to Neon.
+他还和 Antigravity 团队的人吃了顿饭，说他们正在 harness 上憋一个堪比从 Gemini 3.5 跳到 Neon 的东西。
+His words: "I swear we're going to see the death of social media if this doesn't come under control soon."
+他的原话是："I swear we're going to see the death of social media if this doesn't come under control soon."
+https://x.com/petergyang/status/2131199082932977989
+https://x.com/petergyang/status/2131183066236465495
+https://x.com/petergyang/status/2131165678736740736
+
+---
+
+Madhu Guru
+
+Madhu Guru, Senior Director of AI at Meta who previously led Gemini, Veo and Nano Banana at Google, wrote the most quotable post of the day about the gap between model progress and human understanding.
+Meta 的 AI 高级总监、此前在 Google 主导 Gemini、Veo 和 Nano Banana 的 Madhu Guru 写了当天最值得引用的一条：模型进步和人类理解之间的落差。
+His point is that model intelligence is growing exponentially while our ability to fake comprehension has not scaled to match.
+他的观点是：模型智能在指数级增长，而我们假装"懂了"的能力并没有同步扩张。
+He recalls a year of pretending to be mind-blown by Navier-Stokes and the Riemann hypothesis, arguing about what true math is and confidently posting about P = BQP.
+他回顾这一年：我们假装被 Navier-Stokes 和黎曼猜想震撼到，争论什么才是真正的数学，还自信满满地发关于 P = BQP 的帖子。
+The warning is that the next breakthroughs land in biology, medicine and materials science, and we will need strong opinions on all of them within hours.
+他的警告是：下一批突破会出现在生物学、医学和材料科学，而我们得在几个小时之内对所有这些形成"强烈观点"。
+His words: "our larping needs to generalize across domains."
+他的原话是："our larping needs to generalize across domains."
+https://x.com/realmadhuguru/status/2131193127457403283
+
+---
+
+Matt Turck
+
+FirstMark VC and MAD Podcast host Matt Turck drew the data infrastructure overlap map in one sentence.
+FirstMark 的投资人、MAD Podcast 主持人 Matt Turck 用一句话画出了数据基础设施的重叠地图。
+Datadog built a database on ClickHouse's turf, ClickHouse had been building into Datadog's turf, everyone overlaps with Databricks, which overlaps with Snowflake and ClickHouse, and Microsoft both competes and partners with all of them.
+Datadog 在 ClickHouse 的地盘上做了数据库，ClickHouse 又一直在往 Datadog 的地盘里建，所有人都和 Databricks 重叠，Databricks 又和 Snowflake、ClickHouse 重叠，而 Microsoft 和它们全都既竞争又合作。
+He also released a new episode with Factory CEO MatanSF under the thesis that every piece of software will need to be continuously rewritten.
+他还放出了和 Factory CEO MatanSF 的新一期节目，核心论点是"每一份软件都需要被持续重写"。
+His words: "Every piece of software will need to be continuously rewritten."
+他的原话是："Every piece of software will need to be continuously rewritten."
+https://x.com/mattturck/status/2131170165882773775
+https://x.com/mattturck/status/2131126602989760644
+https://x.com/mattturck/status/2131126601186189373
+
+---
+
+Peter Steinberger
+
+Peter Steinberger, who came out of retirement to work on AI and now works on OpenClaw and with OpenAI, made one pointed observation about release discipline.
+退休后复出做 AI、现在做 OpenClaw 并与 OpenAI 合作的 Peter Steinberger 就发布纪律说了一句很扎的话。
+His target is projects that keep shipping releases while ignoring security reports, at a scale where that stops being a style choice.
+他针对的是那些一边不停发版本、一边无视安全报告的项目，而在那个量级上，这已经不再是个风格问题。
+The number he attaches is 238 million downloads per month.
+他给出的数字是每月 2.38 亿次下载。
+His words: "Pushing releases while ignoring security reports is pretty wild."
+他的原话是："Pushing releases while ignoring security reports is pretty wild."
+https://x.com/steipete/status/2131220746634695036
+
+---
+
+Latent Space: Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special
+https://www.youtube.com/watch?v=BSh9_j5MtOA
 一、深度总结
 核心论点
-这场对话的真正分歧不是"有没有泡沫"，而是"用什么方式定价未来"。Sequoia 的 Lauren Reeder 押注人和非线性增长，Walleye Capital 的 Will England 押注概率分布和可验证现金流。两人都承认泡沫存在，但都认为泡沫不是均匀分布的：真正的问题是哪一部分在创造价值，哪一部分只是在消耗资本。Will 给出的宏观数字是这场辩论的锚：未来五年美国要在这轮建设上花掉 GDP 的 3.5%，比互联网、高速公路、电力和运河加起来还多，这意味着回报必须大得离谱才说得过去。
+Lovable 讲的故事不是"vibe coding 很好玩"，而是"软件之后的所有摩擦都要被产品吃掉"。CTO Fabian Hadin 的框架很干净：代码只是第一层摩擦，后面还有托管、数据库、支付、分析、A/B 测试，最后是注册公司、开银行账户、给 agent 发一张信用卡。当模型能力成为公共品，护城河就落在你有没有把用户从"写代码"一路送到"赚到第一块钱"。
 关键洞察
-• 3.5% of GDP 这个数字本身就是最强的看空理由。Will 说这是"a massive fucking number"，而目前能明确看到回报的地方主要集中在上游：卖 GPU 的、有液冷机房的、真正握着电力合同的。中游那层"转租算力"的生意在他看来接近 WeWork 模型，赚的是信息差和杠杆，不是生产率。
-• 私有市场和公开市场之间存在结构性错配。VC 做的是"分配风险"，瞄准十年后很远的目标；公开市场每天都要给价格，所以即使你对世界的判断完全正确，时点错了照样亏钱。Will 的原话是你不能抱着长期论点闭着眼睛，"you'll absolutely get your face ripped off"。
-• 数学和代码被"批量解决"这件事，被过度外推了。Will 反复强调这是封闭系统（有标准答案），而现实世界是开放博弈，你的参与本身会改变结果。他用放射科医生举例：这个职业被预言消失已经三十年，没消失的原因不是技术，而是一套不想让它发生的免疫系统。
-• Lauren 的反驳很关键：代码能力会溢出到非软件领域。她举的机器人例子是同一套控制系统的搭建，两年前要六个月，现在两周，因为模型能补上剩下的部分。也就是说，"会写代码"本身是一种通用控制能力。
-• 泡沫的买单方可能不是大厂而是创业公司。有观众问，算力需求里有多少来自不可持续的 VC 支持的创业公司。Will 的回答是：那一层确实脆弱，但被清掉之后，接盘的可能是真正开始自建算力的传统企业，所以结局未必是崩塌，也可能是换手。
-• 两人在"什么算好生意"上意外收敛：资本密集不是问题，别人做不到才是护城河。Will 说 SpaceX 和数据中心都是重资产，但前者值得尊敬，后者搬完预制板就没什么价值，真正值钱的是电力合同和许可。
+• "为未来的模型而建"是个陷阱。Lovable 早期就是因为押注下一代模型能干什么，过度投资在系统里，最后发现白干；Fabian 现在的建议反过来——build for what works today，先把当下模型的智能榨干，再谈前瞻。这是这期最反直觉、也最贵的一条教训。
+• 多 agent 能不能扩，取决于能不能验证。他的判断条件不是 agent 数量而是 reward 信号强弱：编译错误、类型错误好验证，所以可以并行几百个；但"这个改动对我的生意有没有用"极难验证，而那才是 Lovable 用户真正要的东西——80% 的用户是来赚钱的。
+• 他们把自己从 harness 里解绑了（de-harnessing）。为一个模型调优的 harness，下一代模型一出来就全扔。所以他们的策略是保持"快速适配任意模型"的能力，而不是把某个模型榨到极致。模型一换，工程投入不能跟着归零。
+• 定价被模型的话痨程度打穿过。早期一条消息一个 credit，新模型一上线输出变长，毛利立刻崩。后来改成按实际输出 token 计费，才解决"换模型就破产"的问题。这是个很少被公开讲的真实约束。
+• 路由是性价比的核心机制。改个按钮颜色不需要大模型，他们微调开源小模型接住这类请求，又便宜又快；不确定小模型能不能行的时候才升级到最强模型。
+• Rust 重写 Vite 这件事的启示不在 Rust，而在"可验证性"。构建工具是编译器：输入输出一致就算对，所以一个工程师一周能扔出一个叫 Orange Juice 的版本，把一个百万级日活场景里几百 MB 的内存乘数直接砍掉。
+• slop 不是天生的，是被看出来的。Fabian 的说法是生成式 UI 一开始并不"垃圾"，但所有人做得都一样之后，人们就识别出里面没有投入。所以 Lovable 的设计团队跑大规模 eval，在用户没有偏好时替用户做有品味的选择。
 最值得关注的信号
-Will 给的判断是算力紧张至少持续到 2027 年、大概率到 2028 年，然后要看新产能上线的节奏。真正需要盯的不是 GPU 出货量，而是传统企业是否开始为自己的算力付钱：那才是这轮投入从"金融工程"变成"生产率"的分界线。
+他说下一片战场不在软件而在现实世界：注册公司、银行、支付这类必须跟人打交道、不能只靠写代码解决的事。他甚至点名爱沙尼亚的公司注册 API。如果 Lovable 真把这条链路打通，"last piece of software"就从口号变成了商业模式。
 二、完整中文逐字稿
-主持人：大家好，欢迎来到 Every 播客。我是 Natalia Quintero，这周的问题是我们是不是处在 AI 泡沫里。
-主持人：管理 180 亿美元对冲基金 Walleye Capital 的 Will England 说，我们预计未来五年要在这件事上花掉 GDP 的 3.5%。
-主持人：这比我们在高速公路和电力上花的还多。
-主持人：在 Thesis 活动上，我问他，还有 Sequoia 的 Lauren Reeder：这些投入的回报到底从哪里来？
-主持人：Will 说 AI 快要解决数学和代码了，这听起来是真的，但这不代表它接下来就能解决市场。
-主持人：相比之下，Lauren 认为，这恰恰可能就是 AI 进入真实世界的方式。
-主持人：我们进入对话。
-主持人：非常高兴请到 Lauren Reeder，她是 Sequoia Capital 的合伙人。
-主持人：她在那里投早期和种子轮公司。
-主持人：在 Sequoia 之前，她在 Segment 和 Twilio 做过多年产品负责人。
-主持人：她也陪一些公司从第一张支票走到后面的轮次，包括 Anthropic，今天我们这儿有不少 Anthropic 的朋友。
-主持人：我们还有 Will England，他是 Walleye Capital 的 CEO，也是首席投资官。
-主持人：这是一家 180 亿美元的对冲基金，跑大约 100 个策略。
-主持人：他也是我们合作过的人里最"AI 满格"的一位。
-主持人：当有公司问我，管理层该怎么真正把 AI 用起来，我第一个想到的就是 Will。
-主持人：我觉得他在把 AI 变成公司里的实用工具这件事上做得格外好。
-主持人：所以如果你们在现场碰到他，又正好在管一家大公司，我建议直接去问他这件事。
-主持人：所以我们这里有公开市场和私有市场两个视角。
-主持人：我想这场对话想挖的一个问题是：AI 整体的价格要成立，需要哪些前提为真？
-主持人：Lauren？
-Lauren：过去五年有一件事非常惊人，就是从私有市场看，公司扩张的速度前所未有。
-Lauren：比如 Anthropic 今年早些时候以 8000 亿美元的估值融资。
-Lauren：有些公司达到规模的速度比任何人预期的都快得多。
-Lauren：正因为市场里有这么几个例子，很多人开始大胆设想自己能做什么。
-Lauren：有更多人去追随这些脚印，机会确实很多。
-Lauren：我认为机会很多，其中一部分正在变成现实，也有一部分没有；上千人涌进这个赛道，有些会成，有些不会。
-Lauren：而分辨不出来，这才是真正的挑战。
-主持人：我们发现，私有市场给一个东西的定价，和它真正进入公开市场之后发生的事，常常有相当大的脱节。
-主持人：所以你怎么看 AI 和 AI 公司的定价与估值？
-Will：我很高兴自己不是风投。
-Will：情况就是这样。
-Will：先说背景，我可能是这里唯一一个在"环境"里工作的人。
-Will：我们做的事情，首先，我们不是一家普通的对冲基金，市面上有几家像我们这样的商业模式，跑一个非常分散的组合。
-Will：很不幸，我的背景是数学。
-Will：所以我做的事情，很大一部分是用结果的分布来思考，而不是一个点估计。
-Will：我真的不会喜欢做风投，原因就是那个生意很大一部分是在和那些会给出相当离谱、几乎是二元判断的人打交道。
-Will：比如这件事一定会发生，那件事一定不会发生。
-Will：而当你在所谓真实世界里工作，价格每天都在动，你就必须思考结果的分布，而不只是一个点估计。
-Will：我发现人们也常常把我们搞混。
-Will：所以我理解你说的，我是非常相信 AI 的。
-Will：我相信程度比我高的人还有很多，但我的好处是我是一个不算小的生意的"独裁者"，所以我们可以直接动手做事。
-Will：这一点挺好玩，因为资源很多。
-Will：但总的来说，我既非常看多、非常乐观，同时也对市面上很多东西相当怀疑，因为不是所有东西都会成。
-Will：事情会非常参差。
-Will：最近有个在更大基金里做种子投资的人，因为说"我们几乎可以肯定处在泡沫里"而得到很多关注。
-Will：我非常同意，但泡沫不是均匀分布的。
-Will：所以真正要做的工作是搞清什么是真的、什么不是，而不是那种"一切都会没事、独角兽会从天上掉下来"的离谱论断。
-Will：我希望更多人这样思考，因为这才是真实金融世界的运作方式，尤其当你有每天被市场定价的东西时。
-主持人：那这怎么体现在你们做的投资上，或者说你怎么看你支持的策略？
-Will：我们做的事情里有一部分高度由计算机驱动。
-Will：所以我们不太在意，那部分非常短期。
-Will：我们不会去想特别大的主题，一路想到很远。
-Will：我们支持很多以投资人方式思考的人。
-Will：我几乎会说，私有市场的人是在分配风险，我甚至不会把它叫做投资，虽然那也非常非常难做。
-Will：但本质上，你瞄准的是一个非常远的目标。
-Will：所以你其实是在分配风险，而你必须判断对。
-Will：这就是全部。
-Will：公开市场的投资人可以随时挪动脚步。
-Will：所以当你在那种环境里投资，就有一种感觉：要把基本面搞对，价值到底在哪里累积。
-Will：这个我们可以聊。
-Will：有意思的是，现在 NASDAQ 跌了 5%。
-Will：所以要记住，它不会永远朝一个方向走。
-Will：但还有一个战术层面的问题：什么已经被定价进去了。所以我觉得你这个问题很有意思，因为你可以对真实世界将要发生什么判断正确，但如果时点错了，在金融资产上仍然会亏很多钱。
-Will：所以我真正要问的是：如果某件事看起来显而易见、别人也知道，那它可能并不是一个好主意。
-Will：那我们到底做什么？那些团队在做什么？
-Will：我们跑相对价值的组合。
-Will：有人做多某个栈，有人做空某个栈。
-Will：我会说这在为整个市场带来理性，当然人们对这个有不同看法。
-Will：但整体思路是把资本配置给那些长期能实现复利盈利、能增长的企业。
-Will：会有顺风，也会有一些企业不是这样。
-Will：如果你认为它做不到，那你就不该持有，某些情况下就不该暴露在上面。
-Will：但日常究竟怎么做，这其中有大量的博弈论，大量的博弈论。
-Will：所以你不能只有一个长期论点然后闭上眼睛，那你一定会被打爆。
-Will：所以一方面是关于投资过程的思考，另一方面是我在做的事：我们有大约 500 人，很多是高能量、高薪、非常书呆子气的人。
-Will：所以我们想让他们尽可能高效。
-Will：所以有很大一块工作，从怎么让每个人都更高效，跟很多公司一样，到整体上变成 AI 原生；一直到我们那些由人做的基本面流程，怎么用机器人替代其中一部分甚至全部。
-Will：这件事越来越真实，因为人类做基本面决策所用的企业信息，现在已经是机器可读的了。
-Will：所以是以上所有：你怎么看整体的投资环境，其中也包括别人也在做同样的事；以及怎么把自己的矛磨得更锋利，让自己的流程尽可能有效。
-主持人：我觉得这正是 Sequoia 特别擅长的一件事：追问"所以呢"。
-主持人：我很好奇，引导你做出、并支持今天这些投资的"所以呢"是什么？
-主持人：以及你现在在找的下一个"所以呢"是什么？
-Lauren：我投资的时候通常非常早期。
-Lauren：所以我找的是那些真正在某个问题里生活过、理解它、对某个市场有深度的创始人。
-Lauren：举个例子，我和一家叫 Sail Research 的公司合作，它在推理市场。
-Lauren：创始人 Neil 的母亲在 Intel 工作，他从小在芯片堆里长大。
-Lauren：大学期间他每个夏天都在 NVIDIA 学习、工作，不断深入芯片栈的不同部分。
-Lauren：然后他是 Together 的早期员工之一，那是湾区最早的推理与算力平台创业公司之一。
-Lauren：他看到随着推理市场变大，它其实不是一个整体。
-Lauren：有很多不同的机会、不同的负载类型、不同的基础设施需要被建起来，因为用 AI 构建的用例和产品非常多样。
-Lauren：所以他去年秋天决定创办这家公司，专门为 agent 构建基础设施，我们认为 agent 会成为主要的负载。
-Lauren：现在不只是聊天了。
-Lauren：所以我非常喜欢他的深度，他从孩童时期就在思考这个问题，对世界如何演变、当下市场哪里有空白都有非常独特的洞察。
-Lauren：所以当我问"所以呢"：这家公司为什么重要，这个创始人为什么重要？
-Lauren：我看的是不同的观点，是对世界走向的独特洞察。
-Lauren：我看的是那种扎根于经验的差异，或者说一个人形成了和市场里其他东西非常不同的看法。
-主持人：我很好奇，Lauren，考虑到世界变化这么快、agent 的需求、人的需求都在变，你怎么知道那就是该下的注，而不是别的？
-Lauren：当你投资一个创始人，你其实必须相信他做出一千个正确决定。
-Lauren：我们投资是十年期的旅程。
-Lauren：我们不能像公开市场那样随时进出。
-Lauren：所以你要找到一个人，你愿意花很多时间和他在一起，确认他是你相信的人。
-Lauren：我觉得到某个点，你永远不会有完美答案。
-Lauren：给每一笔投资找一个说不的理由太容易了，所以你必须去找那些核心的"说是"的理由，确认它们足够强，然后双脚跳进去，尽你所能帮这个创始人。
-主持人：我们准备这场对话时，有一个话题反复出现：大家预期 AI 会以不同方式冲击不同行业。
-主持人：比如编程是一个闭环系统，有对错。
-主持人：而经济里的其他部分，我们没有同等的数据或同等强度。
-主持人：你预期 AI 接下来往哪走？
-主持人：它基本解决了软件和大量工程问题，你接下来期待看到什么？
-主持人：我相信我们已经看到一些片段了。
-Will：我对这件事想法很多。
-Will：很不幸我的背景是数学书呆子。
-Will：所以我觉得我们基本上"批量解决"了数学，这很酷。
-Will：那是封闭系统，和开放系统、和真实世界的开放博弈完全不同。
-Will：所以我现在很烦的一件事，是人们把编程和数学最近这些进展，再说一遍，这些真的很酷，然后把它外推到一切。
-Will：但一切不是那样运作的。
-Will：有很多东西可能确实适合那个范式。
-Will：也有很多不适合。
-Will：真实世界是 messy 的，物理世界是 messy 的。
-Will：比如我做的事情，你在市场里交易，这是一个开放博弈，你在游戏里的参与本身会改变游戏的输出。
-Will：所以说我们突然就能……这个话人们说了很久了。
-Will：现在交易的某些方面，在更短的时间尺度上确实更接近被解决。
-Will：但它依然是一个非常迭代、高度随机的问题。
-Will：所以我觉得如果你用那种视角工作过，你就不会只是……那是一种智力上的懒惰：哦我们做成了这个，所以我们就能做那个。
-Will：你真的要钻到下面去想，这件事成立吗？
-Will：所以那些更接近确定性、底层分布稳定的领域，机器大概能做得很好，尤其是那些不与真实世界、物理世界交互的东西。
-Will：但一旦你走上那些路，比如所有那些"我们要做这个"的说法，特别是碰到生物学，生物学真的很难。
-Will：我们就现实一点。
-Will：它真的很难。
-Will：别假设我们接下来几年就能治愈所有疾病。
-Will：我觉得这样说才是负责任的。
-Will：我就这么说。
-Will：我认为有很多理由乐观，整体上我对这类事情的默认判断是方向是对的。
-Will：时间线可能比人们想的更长，而且很难预测，某些情况下也会更短，但总体上大概比市面上的夸张说法更长。
-Will：物理世界也一样。
-Will：不管好坏，我花了很多时间在直升机上。
-Will：我们都应该开上飞行汽车，那很棒，我们绝对应该做。
-Will：为什么我们没有飞行汽车？
-Will：原因很多。
-Will：物理上是可能的，但为什么没有？
-Will：我不知道。
-Will：我妻子是放射科医生，我母亲也是放射科医生，这挺尴尬的。
-Will：公平地说，我在她成为放射科医生之前就娶了她。
-Will：但人们讨论放射科医生要消失这件事，我不开玩笑，已经三十年了。
-Will：他们没有消失，短期内也不会消失。
-Will：这不是技术问题，而是因为存在一套不希望它发生的免疫系统。
-Will：所以我觉得人们需要多想一点，而不是把一个领域里很酷的解法自动套到另一个领域。
-主持人：我其实会稍微换一个角度。
-主持人：好。
-Lauren：我同意你说的，如果有可验证的任务，模型在那里的进步快得多。
-Lauren：但我觉得非常有意思的一点是，因为模型编程能力很强，写代码和控制软件的能力其实能应用到很多传统意义上不算软件的领域。
-Lauren：比如看机器人和机器人里的控制系统。
-Lauren：模型能非常好地写出并控制机器，从而自动化新任务，或者做以前做不到的工作。
-Lauren：我和一家做机器人的创业公司合作，他们很早就在 DeepMind 做机器人研究，是这个领域的早期参与者。
-Lauren：当他们第一次搭起机械臂的控制栈时，他们说两年前要把一切调对大概要六个月。
-Lauren：而在他们新创办的这家公司，只用了两周，因为他们知道怎么写、怎么设置控制系统的参数，剩下的模型补上了。
-Lauren：所以在实验室里，很多机器都有控制系统和软件。
-Lauren：所以你能看到 AI 被应用到更广泛的一批用例上。
-Lauren：你能在很多并非传统软件的领域看到进展。
-Lauren：我觉得我们会在那里看到很多收益。
-Will：是的，往下剥一层，整体上我同意。
-Will：我也认为这是可能的。
-Will：然后你会碰到别的问题：好，现在我们要谈怎么规模化、怎么制造。
-Will：你会进入一些真实的物理约束，那些不是靠数字化就能解决的。
-Will：这就是我的意思。
-Will：仍然会有瓶颈，而人们不一定把整条链想清楚：这件事发生了，所以那件事会发生，所以再下一件事。
-Will：然后就变成一条平滑的指数曲线，永远指数下去。
-Will：但真实生活一般不是这样运作的。
-Will：所以，我同意那是一个真实的用例，但我昨晚和一个人聊到给树摘果子的机器人这个难题。
-Will：听起来很简单，但真去做就很难。
-Will：那是一件很精细的事，容错空间相对很小。
-Will：这被认为是个难题。
-Will：好，那我们解决了它，很好。
-Will：但这不代表到处都会有机器人摘苹果的人。
-Will：对。
-Will：所以我们就……而且这在经济上成立吗？
-Will：我们真的想制造那个东西吗？
-Will：所以我觉得这比市面上一些非常简化的叙事要复杂一点。
-主持人：我们把时间开放给观众提问。
-主持人：这边有一个问题。
-观众：我试着在你们两位之间取个中间。
-观众：你们现在都非常看多。
-观众：你们花多少时间思考终局价值？
-主持人：我把问题重复一遍，给直播和后面听不清的人。
-主持人：问题是：对你们做的这两类投资，你们怎么思考终局价值？
-Will：好，我会先从我为我公司做的事这个角度回答，但我个人也投各种东西。
-Will：总的来说，因为我的背景，这不会让人意外。
-Will：我喜欢能赚钱的生意，有更实在的东西，有资产支撑的。
-Will：那对我来说天然更有吸引力。
-Will：这就是行得通的方式，也是 Walleye 的方式。
-Will：当我真的去投那些看起来像她做的那种基金的、或者直接投公司时，那就更偏向另一种。
-Will：我在押注人，押注团队，而这很难评估。
-Will：但我们会在专业层面大量建模，判断这是不是一个真实的生意。
-Will：因为一般来说，那上面的数据多得多，更可能判断，而不是"我要押一个梦想"。
-Lauren：我们对终局价值想得比较少，更多是想市场机会、TAM 的规模、一个东西能长多大。
-Lauren：因为刚开始的时候，你只是两个人，可能在一个传说中的地下室。
-Lauren：所以更重要的是执行力和在一個有成果、在增长的领域里有对的洞察，而不是精确算出十年二十年后我们认为的终局规模。
-Lauren：想想 Nvidia，我们大约 25 年前投了种子轮。
-Lauren：当时没有人能预测今天的终局价值。
-Lauren：他们进入了新市场，这是魔法的一部分。
-Lauren：所以我们想找的是能移动、能为自己创造新市场的创始人。
-主持人：两种都合理。
-主持人：这就是其中的一部分，对吧？
-主持人：那你到底什么时候知道该用哪条线？
-Will：就因为它碰巧发生在别的事情上，这就是问题。
-Will：人们会外推：它在这里发生了，那它也能在那里发生。
-Will：如果你只看大数定律：伟大公司的数量大概涨了很多，但涨了 100 倍吗，还是数学上应该更多？大概没有。
-Will：所以真的要去分辨：一种情况下，她采取那个方法是高度合乎逻辑的；而我更多地看数据、看公司，就会说，我不太确定，这更像是一种金融工程，而不是魔法。
-主持人：顺着这条线，Lauren 你提到过，有些创始人是被市场拉着走，有些是往市场里建。
-主持人：能就这个问题多讲讲吗？
-Lauren：有很多新市场正在被创造，尤其现在技术这么强，创造了新的机会。
-Lauren：有些创始人把这技术变成一个新市场。
-Lauren：过去五年这是非常有效的建公司方式。
-Lauren：但我觉得你也会看到一些市场，尤其是消费领域，如果你找到对的产品形态，比如我们投了一家叫 Instinct 的公司，我几乎每天都用，他们终于找到了对的形态。
-Lauren：技术终于来到我手上，agent 可以真正替你做事。
-Lauren：它可以替我订任何餐厅，做任何事，一旦形态对了，用户会主动来抢。
-Lauren：所以最好的公司大多既有推力也有拉力，而我们现在两种动态都能看到。
-主持人：好，这边还有一个问题。
-观众：这个问题主要是给 Lauren 的，但 Will 你如果愿意也请说。
-观众：考虑到实验室的收入高度集中在少数几家公司，你们怎么看：要让更大范围的 AI 扩散交易成立，还缺什么？什么东西会被解锁，从而长出一个更成熟的 AI 收入长尾生态？
-Lauren：我们在组合里看到很多公司在模型之上建设，无论是前沿实验室的模型还是开源的。
-Lauren：比如 Harvey、Pace、Serval、Profound，它们都是从客户往回推，去理解某个市场、某个客户到底要解决什么问题。
-Lauren：然后它们拿模型，把模型对接到每家公司恰好需要的用例上。
-Lauren：有点像为每个客户、每个市场、每套工作流做一只合手的手套。
-Lauren：所以我认为正是它们在填这个扩散的缺口：技术在哪里，和人们手上实际能用什么之间。
-Lauren：所以我们看到一个巨大的生态，从客户往回推来解决问题。
-Will：我对这个有想法，我觉得你问题的一部分是：回报到底从哪里来？
-Will：我猜有人会问回报的问题，那我们干脆聊聊，因为这挺有意思。
-Will：因为这是一个巨大的未知。
-Will：这就是为什么公开市场现在有点精神分裂。
-Will：作为一个国家，按预测数字，未来五年我们要在这轮建设上花掉 GDP 的 3.5%。
-Will：就想这个大宏观图景。
-Will：那些回报要从哪里来？
-Will：那比互联网还大。
-Will：比高速公路、电力、运河都大。
-Will：实际上比它们加起来都大。
-Will：所以就是一些基本算术。
-Will：好，那你必须相信很多事，而那是有可能发生的，对吧？
-Will：但这就是大图景，为什么人们开始质疑它。
-Will：比如 Paul 是个很好的例子，他一直在给很多这类东西融资。
-Will：他旗下的人出来说，除了科技公司，没人在真正受益。
-Will：在我看来这有点极端。
-Will：但总的来说，这是一个非常健康、自然的辩论。
-主持人：所以你觉得在大图景上，我们还是处在"所有钱、所有回报"的世界里。
-主持人：总的来说，钱去了硬件制造商、去了能拿到算力的人。
-主持人：为什么算力交易能成立？
-Will：我对算力交易知道不少。
-Will：基本上就是你出去买机器。
-Will：你真有那个场地，然后按某个价格买机器，再转租给下一个人，再转租给下一个人，最后你拿到大概五到六倍的回报。
-Will：你可以靠这个赚很多钱，但整体上，它是否增加了社会全要素生产率？
-Will：这是一个巨大的未知。
-Will：所以回到你问的：我们要么有这种集中，要么整体上人们怎么受益？
-Will：这就是我们都要搞清的事。
-Will：而它不会魔法般地自然发生。
-Will：GDP 的 3% 到 4% 是个巨大的数字。
-主持人：我这边还有一个问题，给两位，尤其 Lauren。
-观众：说到终局价值，你们怎么看那些做人形机器人和机器人的公司？
-观众：很多人用汽车类比：汽车改变了世界，但汽车不是好生意，资本密集且没有差异化。
-Will：你的问题是关于人形机器人吗？
-观众：机器人、硬件、机器人制造商，一般是资本密集但不一定有差异化的生意。
-Will：人形机器人挺好玩。
-Will：我很喜欢聊人形机器人。
-Will：我也很喜欢 Neon，我以前为他最好的朋友工作。
-Will：所以我真的喜欢 Neon。
-Will：但我也在想，是啊。
-Will：我们真的会有机器人在街上走吗，大家会接受吗？
-Will：即使从法律责任的角度，这也要花很多时间。
-Will：人们真的要实际地想：我会有个机器人来叠衣服，这就是机器人的用例。
-Will：抱歉我要发句牢骚，但这真的有点蠢。
-Will：我个人会买一个替我叠衣服的机器人。
-Will：好，直到它摔倒压到你的脚，你得去医院。
-Will：真有这种原因。
-Will：但总的来说，资本密集的生意，取决于情况。
-Will：最终，一个企业的价值来自哪里？
-Will：如果你能做一件真的很难的事。
-Will：SpaceX。
-Will：它是资本密集的生意。
-Will：如果你去 Starbase，作为人类真的会被激励到：天啊，我们居然还能做这个。
-Will：真的很酷。
-Will：有很多实体的东西和机械，它值很多钱，因为它真的他妈很难。
-Will：还有很多别的事，比如为什么现在大家讨厌建数据中心？
-Will：你知道拿到许可之后数据中心实际怎么建吗？
-Will：那些板、墙，都在别处预制。
-Will：它们用卡车运来，然后拼起来。
-Will：这就是一般的施工融资。
-Will：它本身基本不值钱。
-Will：值钱的是电力合同，以及你被允许做这件事。
-Will：所以这真的取决于人们在谈什么。
-Will：所以如果你真有差异化的制造工艺，你在做一件难的事，你通常能在相当长的时间里保留价值。
-Will：如果你没有，那就不会。
-Will：但并不是简单地"资本密集或不密集"。
-Will：如果一件事真的很难、又资本密集、而且没有别人能做，那可能是世界上最好的生意之一。
-Lauren：这里面也有要素。
-Lauren：是的，我同意。
-Lauren：你只需要去找护城河在哪里，以及你能捕获多少价值，即使前期成本很高。
-主持人：我很好奇想问 Anthropic 的 S1，你们看到了别人没看到的东西吗？
-主持人：我先把这个问题挡一下。
-主持人：她因为实际原因不能谈这个。
-主持人：抱歉。
-Will：好，我假装 Lauren 不在这儿一分钟。
-Will：我知道这个圈子的规矩，因为我们有一个非常活跃的资本市场台。
-Will：所以，听着，它要上市了。
-Will：总的来说，Anthropic 被机构低配了。
-Will：这就是事实。
-Will：看看 SpaceX。
-Will：SpaceX 私有太久了，很多机构长时间持有它，但这种说法总体不成立。
-Will：所以 IPO 会不会成？
-Will：也许，我不知道，这和你怎么看这个生意是稍有不同的问题。
-Will：里面有很多有意思的东西，但我们再看吧。
-Will：其实会很好玩。
-Will：当事情真的上线，那是另一种动物。
-主持人：这边请。
-观众：这其实是我们的第一个问题。
-观众：我本人非常相信 AI，但我担心需求端的驱动因素。
-观众：现在所有人都缺算力，我们建不出足够的数据中心。
-观众：但我担心很多需求来自 VC 支持的创业公司，它们可能不是可持续的生意，然后我们可能会算力过剩。
-观众：你们怎么看？
-Lauren：有成千上万家 VC 支持的创业公司。
-Lauren：有些会成，有些不会。
-Lauren：我觉得创业的美妙之处，以及建公司的美妙之处在于，成的那些会吸引更多资本，真正达到逃逸速度，自己带来很多回报、很多使用、很多价值。
-Lauren：但如果你没有在创造价值，它们就融不到更多钱，到某个点就行不通了。
-Lauren：所以这是一个会自然修正的生态。
-Lauren：我觉得现在修正机制可能比市场某些时候更慢。
-Lauren：我确实认为，当我们和 Harvey、Pace 这类公司的用户聊，他们今天从 token 里拿到了很多价值。
-Lauren：而且我们还在这些公司、这些帮助人工作的工具的采用早期，注意是帮助人工作，不是替代工作。
-Lauren：所以我看现在可用的 token 就能做的事。
-Lauren：我们已经在撞限额了。
-Lauren：而我在组合里广泛的公司中看到需求。
-Lauren：我觉得我们还有很长的路。
-Lauren：它不会均匀。
-Lauren：不是所有东西都会成，但我们看到迹象。
-Lauren：很多东西运作得非常好。
-Will：所以你还得看多个层级，对吧？
-Will：总的来说，有很多迹象显示至少在明年，大概率到 2028 年，我们都会缺算力。
-Will：然后要看一些新产能上线的结果。
-Will：这只是我自己的看法，但总的来说，很多这类项目已经要建了，会变的是那些真正投机性的部分。
-主持人：那这些需求从哪来？
-Will：我其实同意你。
-Will：真实的运作方式是，把大实验室放到一边，我知道这个，我拥有花哨的液冷数据中心空间，天花板上有直径一英尺的管道。
-Will：如果你没看过这种地方，那很野，你真的应该去看看。
-Will：人们来找我说，我想要你的空间。
-Will：但顺便，你能替我买 GPU 吗，然后我替你租出去。
-Will：这基本上就是 Elon 现在做的交易。
-Will：如果你真有那种高端液冷空间，这就是印钞许可证。
-Will：然后真正发生的是，有人从你这里买走，再简化、再简化，实际上变成一个 WeWork 模型：如果你是个开发者，比如一家 VC 支持的创业公司，你既没有预算也没有 IT 基础设施自己搞，那就付钱买现成的。
-Will：因为你从别人那里融了钱要做一件事，所以你必须让它跑起来。
-Will：这才是驱动大量消耗的原因。
-Will：反过来看，真正的美国企业界，今天在这里的几乎所有人，因为来参加这个会，大概都比普通人更靠前。
-Will：但那不是真实世界。
-Will：而且与此一致的是，大多数人只是稍微用过 ChatGPT 或 Claude，然后说，我也不太确定。
-Will：把那个放进企业环境，人们非常担心网络安全，非常担心 IP。
-Will：那种"我不想把我所有的 IP 都送给别人"的担心，非常真实。
-Will：所以很可能是这样：一些近期买家会消失，我确实认为这会发生。
-Will：我喜欢 Elon 那个"靠补贴活着的水平"的说法，这是个好词。
-Will：我觉得那更适用于那些子群体。
-Will：那部分很可能被另一些人替代，他们会说：我其实需要更多算力，某些情况下是为自己需要。
-Will：大多数企业现在不租自己的数据中心空间，不买自己的 GPU，但他们肯定在考虑这件事。
-Will：所以对我来说，并不像"哦，很多需求是 VC 驱动的，所以他们必然死掉之后我们就完了"那么清楚，因为真实世界那一块还非常早期。
-主持人：我们建了很多光纤。
-Will：所有光纤最终都被用掉了，但很多公司在盈利之前就死了。
-Will：那里面也有类似的东西。
-Will：当然不是完全类比，因为光纤是相对窄的用例。
-Will：但是的。
-Will：有很多理由相信，至少近期是供给不足。
-Will：但如果往外看三四年，那是离我们现在很长的一段时间。
-Will：那里变数很多。
-主持人：我们聊最后一个快问快答。
-主持人：我们聊了 AI 里价值可能在哪里被创造、在哪里被捕获。
-主持人：你认为在 AI 里稳亏钱的赌注是什么？
-Will：我不知道，我不思考那种现实。
-Will：什么方式会亏？
-Will：我们通常把时间花在怎么找到并支持下一批创造价值的创始人。
-Will：所以我们不太想我们会怎么亏钱。
-Will：而且如果我们亏了，也没关系。
-Will：大多数时候值得去试。
-Lauren：我不知道。
-Lauren：有点像：你能伤害自己的所有方式有哪些？
-Lauren：答案是很多。
-Lauren：我才刚开始想它们。
-Lauren：所以我不确定我能回答这个问题。
-主持人：很好。
-主持人：好，这就是我们所有的时间。
-主持人：请大家给 Will 和 Lauren 一轮掌声。
-主持人：非常感谢你们今天来。
+主持人：我们今天在悉尼 NeurIPS 现场，刚办完 AI Engineer Sydney，这场大会很漂亮，直播大家可以去看看。
+主持人：今天放的是我们在 AI Engineer Code 上录的一期，嘉宾是 Lovable 的联合创始人兼 CTO Fabian Hadin。
+主持人：Lovable 是史上增长最快的 coding agent 与软件工厂之一，估值 130 亿美元，年化收入 6 亿，用户在上面建了超过 7000 万个项目，每月访问量超过 10 亿。
+主持人：它们的客户里既有大型传统企业，也有科技公司，而它们在 AI 工程上做的事被严重低估了。
+主持人：我们会聊他在 AI Engineer Code 的演讲，聊他们在底层做了哪些很创新的技术，让"给你的业务、你的云、你的前端做 vibe coding"变得容易得多。
+主持人：他们后端做的工作量之大是很多人看不到的，因为工程师并不是他们的目标用户——但他们确实需要工程师，这也是他们做这些的原因。
+主持人：他们最惊人的故事之一，基本上是用 vibe coding 把 Vite 完整重写成了 Rust 版本，叫 Orange Juice，这既是个有趣的轶事，也牵扯到他们为了承接 agent 负载不得不做的 fork 机制。
+主持人：某种意义上，这是 Stripe、Wix、Squarespace、WordPress 再加上你自己的应用的一次非常激进的组合，而这一点我很晚才真正理解 Lovable。
+主持人：所谓"SaaS 末日""杀掉我的 SaaS"，不管是内部工具还是对外网站，其实是同一类东西，而 Lovable 把云和商业基础设施都建好了。
+主持人：节目最后我们还聊到，Lovable 打算进入帮你在网上注册公司、赚到第一块钱这门生意。
+主持人：这个野心很大，我很高兴能和 Fabian 坐下来聊清楚。
+主持人：另外补一句，这是我们和 Syntax.fm 的 Scott Tolinski 第一次联合做节目。
+主持人：两个原因：一是 Scott 是很棒的开发者、教育者和老师，我当年就是听着 Syntax.fm 学写代码的，那大概是十年前，想起来很离谱。
+主持人：二是他们也是顶级的工程播客，我强烈推荐大家去听。
+主持人：还有一件可能让你感兴趣的事：Scott 在 AI Engineer Code 上有一场很好的演讲，讲他为什么觉得自己更高效了，但同时也更疲惫，讲 AI 时代的心理健康。
+主持人：心理健康不是我们的核心话题，但它对管理你的整体状态、生产力和你对这个行业的感受很重要。
+主持人：本期由 Deepgram 赞助。
+主持人：如果你在做语音 agent，你需要跟上人真实的说话方式：理解语境中的词，并把延迟压到对话能顺畅流动的程度。
+主持人：这正是 Deepgram 的语音模型和实时基础设施擅长的事。
+主持人：超过 5000 家机构在生产环境里用他们的语音转文字、文字转语音和语音 agent API，重点是准确、低延迟和成本效率。
+主持人：你可以用云 API，也可以自部署，包括本地部署。Flux 文字转语音现在有活动：花一美元送一美元额度，最高 500 美元。
+主持人：免费注册或了解更多请访问 deepgram.com/contextiseverything，Deepgram，context is everything。
+主持人：好，进入正题。
+主持人：今天是 AI Engineer Code 的第二天，我们做一期特别的串台，和 Syntax 的 Scott Tolinski 一起。欢迎。
+Scott：怎么样？
+主持人：还有我们的特别嘉宾，Lovable 的 Fabian。谢谢你来。
+Fabian：谢谢邀请。
+主持人：Fabian，你刚做完 keynote，非常精彩。
+主持人：说实话我邀请 Lovable 来讲的时候，并不知道该期待什么。我只知道这是 AI Engineer Code，是 2026 年，你们现在是 200 多亿美元的公司，我必须请你们来。
+Fabian：那是有点夸张了，不过我们就接受吧。
+主持人：我觉得你应该也秀一下 Lovable，讲讲"最后一件软件"到底是什么状态。
+Fabian：好。我们用一句口号概括了这个愿景：最后一件软件。
+Fabian：它的意思，对我个人来说，是我这辈子要写的最后一件软件。
+Fabian：我想，好，我来造这个东西，然后它去造其他所有东西，我们就完事了。
+Fabian：同时也是你所需要的最后一件软件，因为你可以按需生成生成式 UI 软件。
+Fabian：从这两个角度看，它都是最后一件软件。
+Fabian：我们刚开始做的时候，它其实并不太行。你可以做出简单的前端原型，但不是我们想要的样子。
+Fabian：但我们相信技术会继续演进，而它确实演进了。
+Fabian：今天它已经到了一种近乎魔法的程度：你看着这个聊天窗口和这个预览，打着字就把东西建出来了。
+Fabian：两三年前迭代这些东西真的很痛苦，我是被那个阶段伤过的人。
+Fabian：现在它就是一直往前走，你提要求，它就把事做了，而且常常没有错误。
+Fabian：看到任何人、哪怕没有编程基础也能上手用起来，真的很惊人，这也是让我们团队坚持下去的动力。
+主持人：我注意到 Lovable 抓住了"普通人"这个群体。我邻居就在说要用 Lovable 做个东西，他完全不懂技术。
+主持人：他们就这样开了个生意，说"我刚用 Lovable 做了这个"。这是你们刻意培养的体验吗？
+Fabian：我们出发时的信念就是，有了这项技术，你其实不需要事先会写代码。
+Fabian：所以我们选择了一个比较亲和、容易接近的品牌调性。
+Fabian：但"既要又要"是很难的，我们也相信我们做的这个产品仍然非常通用。
+Fabian：我一般会说任何人都能用，包括开发者。
+Fabian：当然，从"完全不会写代码"到"能写出东西"，这批人得到的震撼是最大的。
+Fabian：他们会跑去跟邻居讲自己在做什么。
+主持人：给可能没关注 Lovable 近况的人介绍一下，你幻灯片上有一句很好的话：agent、云、生意。
+主持人：你们都发布了什么，会让这里的人意外？很多人还以为 Lovable 就是做营销页、落地页的。
+Fabian：那确实是我们起步的地方。
+Fabian：很早我们就判断，模型已经到了可以开始做全栈开发的程度。
+Fabian：于是我们进入全栈，先加后端计算，然后是数据库，就是 Postgres。
+Fabian：从那之后，你就开始围绕它加越来越多的服务，让构建体验变得无缝。
+Fabian：从在平台上跑 LLM 推理，到发邮件，到处理支付。
+Fabian：我们的方法论就是：用户在哪里卡住了，我们就把那一格勾掉。
+Fabian：你如果要建任何东西，本来得去各种服务注册、填信用卡。
+Fabian：做一个稍微复杂点的产品，你最后手上会有 10 个、20 个、30 个不同的服务。我们就是想去掉这层开销。
+Fabian：以前的开销是写代码，现在这层开销越来越多地变成了复制 API key、接各种服务。
+Fabian：所以我们一路在做的，就是把它变得完全无缝。
+Fabian：从写代码，到托管代码——既有云开发环境，也有完整的生产环境——再到提供围绕它的全部商业能力。
+Fabian：我提到支付，其实还有分析和自动 A/B 测试。
+主持人：给没看演讲的人一点背景，那场演讲像一个很好的回顾。
+主持人：你说你们现在以"普通人"著称，但一开始其实是最窄的极客群体：GPT engineer、第一个 agent、第一个框架，然后才演变成今天这样。
+主持人：这里面有很多技术教训。你们已经连续几年大规模地让 agent 跑上好几个小时，有什么被低估的技术心得可以分享？
+Fabian：我讲了两个主要的技术部分。一是 agent 的实际运行时。
+Fabian：刚开始我们的系统非常简单：你发一个 LLM prompt，拿到一个响应。
+Fabian：然后我们把它渲染到预览里，再用正则把代码从响应里抠出来。最早期的 GPT engineer 就是这样。
+Fabian：Anton 私信我的时候我还想，这不就是把 GPT engineer 托管起来嘛，我觉得没什么大不了的。我错得很离谱。
+Fabian：从那之后就开始优化，开始爬山。
+Fabian：我们很早就做了基于知识的 RAG，从我们所有应用的机群上学习。
+Fabian：如果有人在某个库上撞到错误，可能是因为模型训练数据里那个库的版本是旧的。
+Fabian：于是你每次都会拿到同样的错误——那就把最新文档 RAG 进去。
+Fabian：你把这些错误捕获下来，确保在相关的时候把那部分知识注入进去。
+Fabian：这只是我们做的众多优化中的一个例子。
+Fabian：现在我们有了比 2023 年好得多的模型，可以围绕你正在构建的东西搭一个非常复杂的系统：多个 agent 互相通信。
+Fabian：agent 可以用电脑，我们可以 fork agent，可以 fork 电脑，可以并行跑。
+Fabian：所以你可以让 100 个 agent 同时解同一个问题，探索不同方案，最后合并成一个给用户的解法。
+Fabian：我们在这方面挖得很深，就是为了让产品更可靠、能处理更复杂的事。
+主持人：我想顺着问一个偏题的问题。我们总听到"1000 个 agent 在解 Navier-Stokes"，我想问：这里有 scaling law 吗？
+主持人：从 100 到 200 有某种关系吗？还是说这只是 fan-out 式的研究任务比较适合多 agent？
+Fabian：只要你能验证你在做什么，你就可以开始扩展。
+Fabian：如果你对 agent 在做什么没有好的信号，那并行也好、长周期也好，都很难做。
+Fabian：做软件的时候，构建错误、类型错误这些很好验证。
+Fabian：但如果你想做更长周期的事，特别是想到 Lovable 的用户——他们往往是想做一个生意。
+Fabian：我们 80% 的用户是来为别人创造价值、并且想用某种方式变现的。
+Fabian：这时候就不只是捕获代码里的构建错误了，那不是生意。
+Fabian：生意是：你到底有没有为你的用户提供价值。而验证这一点，我认为是个相当难的问题。
+Fabian：你可以看产品指标，可以看用户在这个版本下有没有付钱。
+Fabian：有了这个，你其实可以 fan out 出很多 agent，去探索"我还能为我的用户做什么让产品更好"的空间。
+Fabian：可能是很小的事，比如改落地页的文案；也可能是更大的事，比如改 onboarding 流程，或者改产品的整块功能。
+主持人：我注意到一个奇怪的重叠：它像是在取代传统 CMS 的位置，而 CMS 永远被系统本身限制住。
+主持人：现在有 agent 去探索不同的建法，你觉得这是 CMS 的进化吗？不只是做带数据的网站，而是可以扩展和实验。
+Fabian：我很喜欢这个问题。
+Fabian：用一小套原语能做多少事，这件事很有趣。回想 no-code，它过去非常依赖 schema，限制很大。
+Fabian：你有拖拽界面，一旦你想做稍微偏离"黄金路径"的事，就得回去写代码。
+Fabian：但现在我们可以只提供这些基础原语：前端托管、后端托管。
+Fabian：再加一个 React 模板项目作为起点，从那里你就能建出所有这些。
+Fabian：其实一开始我们争论过：是只做落地页，还是让大家建更完整的应用？
+Fabian：当时那些东西还不够可靠，所以我们想，也许只做网站。
+Fabian：但我们又想，不，我们其实有让你建任何东西的能力。
+主持人：你提到 CMS 很有意思。我记得两年前我写过一份内部备忘录，叫 Kill CMS。
+主持人：它的论点就是：你其实不需要 CMS。
+主持人：你可以用数据库处理更动态的内容，或者直接写进文件；你不需要传统 CMS 那种编辑体验，因为你在自然语言加预览里已经有了更好的编辑体验。
+Fabian：是的，这很说得通。
+主持人：你还写过哪些内部备忘录，是你心目中的爆款？
+Fabian：爆款？我猜还有别的备忘录。
+Fabian：是有一些。不过 Kill CMS 那份我不觉得算爆款，我不知道有多少人读过。
+主持人：我觉得它是爆款，如果你两年后还在想它的话。
+Fabian：那倒是。
+主持人：不过说回来，你们现在有 CMS 吗？
+Fabian：没有。我们提供的是能给你同样功能的能力，所以可以说是有的。
+主持人：我好奇其他备忘录。
+Fabian：我觉得一份好的备忘录真的能塑造一家公司。
+Fabian：我之前提到的"横向扩展、把这些能力建出来"，就是我们从那份备忘录里带下来的东西。
+Fabian：这件事让我们建出了一个足够通用的工具，人们用它的方式我们根本没预料到。
+Fabian：比如你今天用它做了幻灯片。
+Fabian：幻灯片是个很好玩的用例。我们建这个平台的时候没想到，但结果你可以用动画和幻灯片玩得很有意思，做出来的东西感觉是活的。
+Fabian：你回头看 PowerPoint 或 Google Slides，它们其实也是某种 no-code 工具。
+主持人：看完你的演示我信了，我不会再用 Google Slides 了，跟你能做的相比它又丑又死板。
+主持人：顺便好奇一下幻灯片这件事：你们怎么保证品牌一致性？这是个 Lovable 品牌感很强的东西，有渐变、有字体。
+主持人：品牌系统是什么？设计系统？我们以前管这个叫设计系统。
+Fabian：对，设计系统这个词还在。它在 Lovable 里其实是一个功能。
+Fabian：一般来说你只要告诉你的 workspace："嘿，用这些素材"，它就会存下来。
+Fabian：这样你建新项目的时候，它就会复用这些。
+Fabian：我们团队里应该是有设计师做过这么一套设计系统，然后我就直接要"Lovable 风格的幻灯片"，它就成了。
+Fabian：我在台上讲过 drafts，本质上就是你在预览上开一个分支，在自己环境里干活。
+Fabian：你可以让 agent"试试这种不同的风格"，做成一个草稿。
+Fabian：因为模型现在也很快，以前试不同方向会有点烦，要等；现在反馈循环够快了。
+Fabian：在这之上我们还有 visual editing，你可以直接进去改文字、改颜色。
+主持人：以前那是 Firebug 干的事。
+Fabian：Firebug，很老的 Chrome 扩展了。
+主持人：我发现这种真正在视觉上做实验的流程很有用：给我五个选项，让我挑对的那个。
+主持人：你们的用户也在 Lovable 里用这种工作流吗？
+Fabian：我们正在探索让它更直觉的方式，比如把所有版本放到一张画布上。
+Fabian：现在你可以在里面建不同草稿，然后在它们之间来回切，我们把这个切换优化得很快。
+Fabian：所以你可以想象开 10 个标签页，同时探索不同方向。
+主持人：你有没有感觉到一种说法：生成出来的网站都长一个样？
+主持人：如果你从零开始、要建新生意、又没有设计规范，大家抱怨的就是这些东西看起来都像模板。
+主持人：模型很喜欢按某种方式来。你怎么回应？这算正常吗？能解决吗？
+Fabian：这就是 slop 有意思的地方。
+Fabian：它一开始并不是 slop。
+Fabian：但当太多人做同一件事之后，你开始认出来，你开始意识到里面没有投入，于是它就成了 slop。
+Fabian：我们在 Lovable 的生成上投入了很多，让它更有主见：设计团队跑大规模的 eval 集，在用户没有偏好时，替用户在初始方向上做出判断。
+Fabian：如果用户有想法，我们当然跟着用户走。
+Fabian：但如果你没有想法，我们不会给你生成那种紫色的 slop。
+Fabian：我们会做出看起来像专业设计师设计过的东西，这对我们的生意也很重要。
+Fabian：因为那正是你在 Lovable 里创建东西时的第一反应。
+Fabian：所以我们在"不要看起来像 slop"这件事上投入很多。
+主持人：昨天我们在大厅做了个"猜这是哪个模型"的游戏。
+主持人：两张截图放那儿，大家判断哪个模型做了什么，准确率大概 90%，连 Muse Wonder 对 Opus 4.5 这种都能猜中。
+主持人：你们需要针对特定模型的怪癖做处理吗？比如我印象里一些老的 Anthropic 模型特别喜欢到处乱撒 emoji。你们是给不同模型加专门的护栏，还是统一的护栏？
+Fabian：早期什么都要加护栏，非常多。
+Fabian：比如你换了个模型，突然就生成不了图标库里的名字了。
+Fabian：然后你就想，我是不是该给这个模型换个库？该怎么办？
+Fabian：现在模型足够聪明，你只要在 prompt 上玩一玩，就能得到想要的东西。
+Fabian：所以我们有大量 eval，也做很多 A/B 测试。
+Fabian：每次有新模型发布，我们都能彻底评估它。
+Fabian：我们和所有闭源实验室、开源实验室都合作紧密，弄清这个模型在我们的 harness、我们的平台上表现如何。
+Fabian：关系好也意味着可以来回沟通，给他们输入，他们也会告诉我们怎么和他们的最新模型配合。
+主持人：能不能讲讲内部基准和 eval 的洞察？一是模型有什么有趣的怪癖，二是你们在意什么、怎么建好这套系统。
+Fabian：你这个问题让我想到我们 Lovable 的定价策略。
+Fabian：我们以前是一条消息一个 credit，然后新模型出来了，那个模型话更多。
+Fabian：我们一看，完了，毛利要崩。
+Fabian：但我们一直希望给用户用最好的模型，所以有时候亏了不少钱。
+Fabian：后来我们把定价模型改成按实际输出 token 计费，这样在模型之间切换时，至少"话多话少"这种怪癖不会把账算崩。
+Fabian：当然，围绕生成还有很多别的事。
+Fabian：我觉得尤其是 harness 这块是最大的问题，我们最后做了很多"去 harness 化"（de-harnessing）。
+Fabian：因为我们要在这些不同模型之间切换，可能已经为一个模型把 harness 优化得很深，但下一代模型或另一个模型家族一来，那些工作就全被扔出窗外。
+Fabian：所以我们花了很多功夫，让系统能非常快地适配任何模型，反过来围着模型去贴合，而不是过度去"驾"它。
+主持人：说到定价，大家很想知道你们怎么扛得住 Codex 和 Claude Code 对订阅的补贴。
+主持人：这是公开的秘密，他们补贴很多，而你们享受不到。但你们还是能跑通。
+主持人：你的用户肯定也知道他们可以用那些，但他们还是选 Lovable。为什么？
+Fabian：我觉得如果你算一下你付了多少钱、拿到了多少价值，那便宜得离谱。
+Fabian：如果雇我来给你建网站，你可能要付我几千美元。
+Fabian：或者找一个真正的专业开发者帮你建，很多人就是这么做的，无论是简单网站还是更复杂的东西。
+Fabian：当你从"请人建"变成"自己建"，首先快很多。
+Fabian：我可能要几天，而且你可能要排队，因为我客户多、我很忙，而且作为人类我并不可靠。
+Fabian：你去用 Lovable，马上就能得到，而且经常我觉得 Lovable 做得比我好。
+Fabian：所以你得到的东西更快，有时质量还更高，而且便宜好几个数量级。
+Fabian：所以大家通常是这么对比的。
+Fabian：那如果你去用 ChatGPT 这些也能写代码的工具，那也很不一样：它们确实写代码，但然后呢？
+Fabian：然后你得找地方托管，得在别处弄个数据库，还得在别处弄个分析平台。
+Fabian：在 Lovable 里我们把这一切都变简单了，我觉得人们很吃这一点。
+主持人：我觉得他们在追你。Claude 上了 Artifacts，ChatGPT 有 Sites，都是迷你版的 Lovable 竞品。
+主持人：虽然离生产级质量还差得远。但如果有人想待在自己家里的工具里，那就留在那儿。
+Fabian：我觉得这类替代品永远会有。
+Fabian：说到底，对我们来说就是听用户的话。
+Fabian：我们一直不太看别人在做什么，因为我们觉得从用户和他们在做的事里学得最好。
+Fabian：我们在这个"让人简单地写、运行、运营软件"的前沿上。
+Fabian：而下一个前沿，就是这些商业能力。
+Fabian：我们要确保你能高效地做营销、做销售外呼、让 agent 回答客服请求，这些围绕经营一家公司的事。
+Fabian：甚至内部的工具，我们会帮你注册公司、帮你开银行账户，给你一张信用卡，再给你的 agent 一张信用卡。
+Fabian：这就是我们现在在做的事。
+主持人：为了把低成本模型的产出最大化，你们投入了多少？我猜你希望用户从你的服务里拿到最大价值。
+主持人：你们有很严格的评测集，那么"选最便宜的模型拿最好的产出"这件事具体怎么做？
+Fabian：我们对用户的承诺是交付尽可能高的质量，当然要在合理范围内。
+Fabian：我们不可能对什么都用最贵的模型、开最大 effort。
+Fabian：但在合理范围内，我们给你最高质量。
+Fabian：在这之上我们有自己的一套路由模型，会看你的请求：如果只是改个按钮颜色，没必要让谁去跑一个大模型。
+Fabian：那种情况我们会走小模型，比如为此微调过的开源模型。这对用户更好，因为更快。
+Fabian：对用户也更好，因为更便宜。对我们更好，因为也更便宜。
+Fabian：而且质量一样，因为你提的就是个简单要求。
+Fabian：所以我们可以很聪明地决定把你路由到哪个模型；一旦我们不确定小模型能不能搞定，就路由到最强的模型。
+主持人：顺着问：你们怎么做到为六个月后的模型而建？
+主持人：推理模型会有很大的阶跃式变化，你需要预判能力走向，同时让 harness 不过时，不至于新模型一出、基准一变，你一夜之间要重写。
+Fabian：我在演讲开场就讲了，我和 agent 的关系很复杂。
+主持人：你们还读代码吗？
+Fabian：因为 Lovable 早期我们做的正是你说的这件事：我们想为未来而建，建一个能利用下一代模型的系统。
+Fabian：结果我们在系统上过度投资了。
+Fabian：从那以后我到处给的建议是：build for what works today。
+Fabian：因为把这些模型的智能用起来、落到具体事情上的价值太大了。
+Fabian：在我们这里是写代码，给任何人一个简单的界面。
+Fabian：也可以是任何事：你可以把这智能和任何东西结合，跳过今天这个巨大机会去为未来优化，其实是很危险的。
+Fabian：当然你得聪明一点，这里没有标准答案。
+Fabian：我们现在到了可以多押一些未来赌注的阶段。
+Fabian：所以当我们建 agent 编排和 sandbox 的系统时，我们会考虑规模。
+Fabian：目前我们的瓶颈已经变成世界上有多少 DRAM，而不是架构。
+Fabian：另一件可能不太面向用户、但技术上很漂亮的事，是你们把 Vite 重写成了 Rust。
+主持人：就是"什么都用 Rust 重写"那个梗，能出什么问题呢。不过你们的数字很惊人。
+Fabian：我们有个同事叫 Rafa，很有才华，是他做的。
+Fabian：但那里面仍然有很复杂的东西，只是和以前相比，现在确实可行了。
+Fabian：团队里一个工程师看了一眼就说，这里可以优化很多，我们只需要重写 Vite。
+Fabian：我说你在说什么，重写 Vite？
+Fabian：我也去翻了那份源码，我说等等，先别。
+Fabian：但他一周就把它扔出来了，当然之后还有很多持续的优化。
+Fabian：好处在于，它是个构建工具、是个编译器：只要输入输出对得上，就是对的。
+Fabian：而且如果你用的工具有好的测试用例，那就容易得多。
+Fabian：我觉得这里发生的事是：我们拿通用的开源软件，针对我们的用例去优化。
+Fabian：如果你只在本地开发环境跑，你根本不在乎多几百 MB 内存。
+Fabian：但如果你每天乘以一百万次，我们就开始在乎了。
+Fabian：所以对我们来说做这些优化很合理，我们大概是最早真的需要这么做的公司之一。
+Fabian：现在它开源了，任何人都可以用。
+Fabian：我觉得越来越多公司会为自己 fork 和优化，不一定要给别人，只是能拿下某个东西、fork 它，然后继续 rebase 到最新上游，让 AI 替你做这份工作。
+Fabian：我觉得我们会看到越来越多公司内部的专用开源项目。
+主持人：给大家留个印象：你的演讲里有很多真正的大规模系统优化，是实打实的系统工程。
+主持人：用你们的梗说，你在 Lovable 里可以在任何一步 fork 任务，包括"把读文件重写成 Rust"。
+Fabian：经典的例子。
+主持人：这就是那种"你在优化某样东西"的例子。也许你该先试试用原来的语言优化。
+主持人：比如 Vercel 那帮人现在在 Cloudflare，在 TypeScript 工具链上用 TypeScript 本身做优化，从 TypeScript 里榨出很多性能，而不是重写成 Rust。
+主持人：所以有很多条路可以让某个东西变快，能 fan out agent 去试这些不同的路，本身就是 fork 电脑和 agent 的一个很好的用例。
+主持人：下一个基础设施或底层技术的"白鲸"是什么？有哪件事你特别想解决、而且正在卡你？
+Fabian：是商业上的事。
+主持人：软件已经解决了？
+Fabian：解决了。
+主持人：那是什么？
+Fabian：如果你想注册公司，爱沙尼亚有一个很好的 API 可以注册企业，所以我们可能会在那边做点事。
+Fabian：但这些和真实世界有关的事，才是下一个前沿的能力，我们得投入去解决，而这些不是写代码就能解决的，你得和人打交道。
+主持人：你们怎么权衡美国和欧洲？你们显然是很强的欧洲名字，但美国也很重要。
+Fabian：我们来自欧洲，总部在斯德哥尔摩，所以当然有一点"从那里做起来"的骄傲。
+Fabian：但我们对美国作为创业地、作为市场都非常尊重，美国对我们也是巨大的市场。
+Fabian：我们其实不是在为某个市场做产品。
+Fabian：Lovable 的托管是分布在边缘的，所以会离你所在的城市很近。
+Fabian：数据库托管这些也一样。
+Fabian：所以产品本身是全球的，除了少数我们不能提供服务的国家，其他任何人都能用，我们是为全球舞台而建。
+主持人：还有别的吗？招聘？
+Fabian：我们在招人，尤其是那种极度关注用户、又很擅长用 AI 的产品工程师。
+Fabian：就是真正的系统性思考者。我们的工程团队在伦敦和斯德哥尔摩。
+Fabian：可以看 lovable.dev/careers。
+主持人：我们聊了不少备忘录。有什么预测，或者你想发出来的备忘录？
+Fabian：那份备忘录就是：build for the current reality。
+主持人：这是份好备忘录，是个很好的提醒。
+主持人：我们太常听到"为未来的模型而建，这样你才不会被干掉"这种建议。但你说的是反过来。
+Fabian：对我来说，下一步真正是这些商业能力，是去解决它们。
+Fabian：我觉得大家正在意识到，我们要走向世界模型、走向机器人，这些帮你和真实世界对接的东西。
+Fabian：有些会是物理的，有些仍然是数字的，但都会有监管。
+Fabian：所以我们会本着"去掉用户摩擦、让产品更无缝"的精神，帮人穿行这些事，而不必自己去穿行。
+Fabian：让 Lovable 或我们的 agent 替你做。
+主持人：非常感谢你抽时间，也谢谢你的演讲。
+Fabian：谢谢你们邀请我。
 
 Generated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders
