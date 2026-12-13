@@ -1,517 +1,637 @@
-AI Builders 日报 · 2026-12-12
+AI Builders 日报 · 2026-12-13
 
-Google's smart glasses finally shipped, and the spec sheet reads like a phone from five years from now.
-Google 的智能眼镜终于开卖了，参数表看起来像五年后的手机。
-Claude Duet came out of research preview on the same day, and Anthropic's own Claude Code lead says he now talks his to-do list at it on walks and comes back to a working PR.
-同一天 Claude Duet 走出了研究预览，Anthropic 自家的 Claude Code 负责人说他现在散步时对着它念待办清单，回来就有一个能跑的 PR。
-The thread running through the rest of the day: the model is no longer the bottleneck, the harness is — which is why Vercel says its job became eval engineering and Box's CEO says the money is in bridging the frontier and the enterprise.
-当天贯穿全场的一条线是：瓶颈不再是模型，而是 harness——所以 Vercel 说自己的工作变成了 eval engineering，而 Box 的 CEO 说钱在"前沿"和"企业实际"之间的那座桥上。
-
----
-
-Swyx
-
-Host of the AI Engineer conference and a member of smol.ai, Cognition and Latent Space, Swyx spent the day asking who will host a NeurIPS 2027 satellite event in San Francisco.
-AI Engineer 大会的主持人、smol.ai、Cognition 与 Latent Space 的一员 Swyx 这一天在问：谁来在旧金山办一场 NeurIPS 2027 的卫星活动？
-He volunteered himself and named the people he would ask, which is how conference infrastructure actually gets built.
-他毛遂自荐，还点名了要去问的几个人——会议基础设施其实就是这样长出来的。
-The rest of his output was a single link with no commentary, so there is nothing more to summarize.
-其余几条都是不带评论的转载链接，没有更多可总结的内容。
-His words: "ok who do i gotta ask to host NeurIPS 2027 satellite in SF? we host good conferences."
-他的原话是："ok who do i gotta ask to host NeurIPS 2027 satellite in SF? we host good conferences."
-https://x.com/swyx/status/2131084461878235156
-https://x.com/swyx/status/2131082118365319305
-https://x.com/swyx/status/2131065225428529346
+GPT-6.3 Astra owned the day. This is the OpenAI model release that landed with a usage reset, and almost every builder in this digest spent it either stress testing Astra or arguing about what it means.
+今天被 GPT-6.3 Astra 完全占据。这是 OpenAI 伴随用量重置一起上线的新模型，本期里几乎每位 builder 这一天都在压测它，或者在争论它意味着什么。
+The most interesting split is not "is it good" but "what do you build around it." Box CEO Aaron Levie says agent product management has flipped from wrapping the model in guardrails to safely widening what it can touch, while Vercel CEO Guillermo Rauch points out that the shipping speedup happens when you stop debating whether AI coding was worth it.
+最有意思的分歧不是"它好不好"，而是"你围绕它建什么"。Box CEO Aaron Levie 说 agent 的产品管理已经从"给模型裹上护栏"翻转成"安全地扩大它能碰的范围"，而 Vercel CEO Guillermo Rauch 指出，真正的出货提速发生在你不再争论"AI 写代码到底值不值"之后。
+The counterweight came from people using it hard: Peter Yang recreating a game trailer and finding the output merely decent, and Nikunj Kothari saying that after three hours a day on models he can no longer tell the model picker apart.
+反面的声音来自那些真的在用的人：Peter Yang 用它重做游戏预告片，结果只是"还行"；Nikunj Kothari 说他每天花三小时以上在模型上，现在也分不清模型选择器里那些选项了。
+The one thing everyone converged on is that coding is no longer just about code. It is bleeding into design, security, manufacturing and life sciences, and that is where the next twelve months get decided.
+所有人收敛到的共识是：写代码已经不只是写代码，它正在渗进设计、安全、制造和生命科学，而未来十二个月就在那里被决定。
 
 ---
 
-Josh Woodward
+OpenAI 的 Thibault Sottiaux
 
-Google Labs and Gemini App VP Josh Woodward announced that Google's smart glasses are on sale starting today.
-Google Labs 与 Gemini App 的副总裁 Josh Woodward 宣布，Google 的智能眼镜从今天开始销售。
-The numbers are specific: 41 grams, up to 9 hours on a charge, live translation across more than 70 languages.
-参数很具体：41 克，单次充电最长 9 小时，支持 70 多种语言的实时翻译。
-The detail that matters most for anyone worried about always-on cameras is the physical off switch, which he lists alongside the audio quality.
-对担心"常开摄像头"的人来说最重要的一个细节是物理断电开关，他把它和音质好一起列了出来。
-His words: "They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch."
-他的原话是："They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch."
-https://x.com/joshwoodward/status/2131074439009947711
-https://x.com/joshwoodward/status/2131074440427688400
-https://x.com/joshwoodward/status/2131063669878616302
-
----
-
-Boris Cherny
-
-Boris Cherny, who works on Claude at Anthropic, described how he actually uses Duet: he talks through his to-do list on a walk.
-在 Anthropic 做 Claude 的 Boris Cherny 讲了他到底怎么用 Duet：散步的时候把待办清单念一遍。
-By the time he is back, Claude either has a working PR or the code is already landed and ready to use.
-等他走回来，Claude 要么给出了一个能跑的 PR，要么代码已经合进去、可以直接用了。
-From the same thread he can start a Project or a Claude Code session, or check on one already running on his computer.
-在同一个对话里，他还能起一个 Project 或 Claude Code 会话，或者去看看已经跑在自己电脑上的那个。
-His words: "No waitlist on Pro, Max, Ultra and Team plans where it's available."
-他的原话是："No waitlist on Pro, Max, Ultra and Team plans where it's available."
-https://x.com/bcherny/status/2131105499487887415
+Thibault Sottiaux, who works on model products at OpenAI, spent release day on the practical end: how to actually talk to GPT-6.3 Astra.
+在 OpenAI 做模型产品的 Thibault Sottiaux 在发布日站在最实用的一端：到底该怎么跟 GPT-6.3 Astra 讲话。
+His tip is that the model responds well to time based constraints, so telling it "quick, I need this in 2 mins" or "you can take 20 mins on this, it's not urgent and I prefer it very polished" becomes a real steering wheel rather than politeness.
+他的技巧是这个模型对时间类约束反应很好，所以对它说"快点，我两分钟内要"或者"这个可以花 20 分钟，不急，我更希望它打磨得很精致"，就真的变成了方向盘，而不是客气话。
+He also confirmed the usage reset landed on the same day and joked that the 3X usage on Astra means the resets hit 3X harder, which he framed as a second reason to celebrate alongside OpenAI's 11th birthday.
+他也确认用量重置在同一天到位，并开玩笑说 Astra 的 3 倍用量意味着重置也砸得重 3 倍，他把这当成除了 OpenAI 11 岁生日之外的第二个庆祝理由。
+His words: "GPT-6.3 Astra answers well to time-based constraints."
+他的原话是："GPT-6.3 Astra answers well to time-based constraints."
+https://x.com/thsottiaux/status/2131634402371518654
+https://x.com/thsottiaux/status/2131602423676641488
+https://x.com/thsottiaux/status/2131494304573215049
 
 ---
 
-Claude
+产品人 Peter Yang
 
-Claude Duet is now on iOS, Android, Mac and web, and Anthropic is positioning it as a separate app built for coordinating work across Claude.
-Claude Duet 现在上了 iOS、Android、Mac 和网页端，Anthropic 把它定位成一个专门用来协调跨 Claude 工作的独立应用。
-You can start a project or a Claude Code session from it and choose exactly what it can read and act on.
-你可以从里面起一个项目或 Claude Code 会话，并明确指定它能读什么、能操作什么。
-The friction it removed is approval fatigue: it asks about a third less often before email, calendar and document work, and you can tell it once which steps need no asking.
-它消除的是"审批疲劳"：在邮件、日历和文档类工作前询问的次数少了约三分之一，而且你可以一次性告诉它哪些步骤不用问。
-Higher-risk actions like payments and deletions still require approval, and Enterprise can request private beta while EEA, UK and Switzerland wait for a rollout.
-付款、删除这类高风险操作仍然要审批；企业版可以申请私有 beta，而欧洲经济区、英国和瑞士还在等上线。
-https://x.com/claudeai/status/2131090980371575010
-https://x.com/claudeai/status/2131090978971033981
-https://x.com/claudeai/status/2131090975585914994
-
----
-
-Guillermo Rauch
-
-Vercel CEO Guillermo Rauch built much harder, stealth evals for Next.js using Harbor, the framework behind terminal-bench.
-Vercel CEO Guillermo Rauch 用 Harbor（terminal-bench 背后的框架）给 Next.js 做了一套难得多、此前未公开的评测。
-The eval cases come from the hardest internal problems Vercel has actually solved, including subtle edge cases that caused real product defects.
-评测题来自 Vercel 内部真正解决过的最难的问题，包括那些曾导致线上缺陷的细微边界情况。
-His conclusion: one model is the smartest in the world by IQ, another is the best price-performance, and both still have a long way to go.
-他的结论是：一个模型在智商上全球最强，另一个在性价比上最强，但两者都还有很长的路要走。
-His words: "Our job has shifted from 'DX engineering' to 'eval engineering,' to get the agents to perform the best they can."
-他的原话是："Our job has shifted from 'DX engineering' to 'eval engineering,' to get the agents to perform the best they can."
-https://x.com/rauchg/status/2131082259918938388
-https://x.com/rauchg/status/2131026567585521758
+Peter Yang, the product writer behind the Creator Economy newsletter, ran the test that everyone was making jokes about: he asked Astra to recreate four scenes from the GTA 6 trailer using threeJS and Blender.
+Creator Economy 通讯的作者、产品人 Peter Yang 做了所有人都在开玩笑的那件事：他让 Astra 用 threeJS 和 Blender 重做 GTA 6 预告片里的四个场景。
+He pointed it at the trailer video itself, set it to extra high, and gave it five revision attempts, then posted the side by side collage with the verdict that it is decent but he was expecting better.
+他直接把预告片视频喂给它，开到最高档，给了五次修改机会，然后贴出对比拼图，结论是"还行，但我本来期待更好"。
+His sharper point is that 99% of these generations never turn into anything playable, and if "I made GTA 7" were real, people would push it to the App Store or Steam and make it fun instead of stopping at a 20 second tech demo.
+他更锋利的一点是：这类生成物 99% 都不会变成能真正玩的东西；如果"我做出了 GTA 7"是真的，人们会把它发到 App Store 或 Steam 上把它做得好玩，而不是停在 20 秒的技术演示。
+He also pushed back on the AGI framing directly, saying no matter how good AI gets it will not match 5,000 people spending 10 plus years on every corner of a masterpiece.
+他还直接反驳了 AGI 的说法，认为无论 AI 多强，都比不过五千个人花十年以上打磨一部杰作的每一个角落。
+His words: "I don't care how good AI is it's not going to be as good as 5,000+ people spending 10+ years working on every corner of this masterpiece."
+他的原话是："I don't care how good AI is it's not going to be as good as 5,000+ people spending 10+ years working on every corner of this masterpiece."
+https://x.com/petergyang/status/2131582821026369825
+https://x.com/petergyang/status/2131576138317336586
+https://x.com/petergyang/status/2131563954426290339
 
 ---
 
-Aaron Levie
+Linear 的 Nan Yu
 
-Box CEO Aaron Levie argued that the real opportunity in AI is not building the frontier but bridging it into companies.
-Box CEO Aaron Levie 认为，AI 真正的机会不在造前沿，而在把前沿接进公司里。
-The pace is the problem: almost weekly there is a new harness best practice, a new model, a new capability category, a new security paradigm or a new way to orchestrate agents.
-问题出在速度：几乎每周都有新的 harness 最佳实践、新模型、新能力类别、新的安全范式，或者新的 agent 编排方式。
-Sometimes new systems build on the old ideas, sometimes they obliterate them, and just keeping track is insanely hard.
-有时新系统建立在旧思路上，有时它们直接把旧的抹掉，光是跟住就已经难到离谱。
-That gap is where he sees arbitrage across four shapes: AI and forward-deployed engineering roles inside companies, deployment companies, applied AI firms selling end-to-end outcomes, and agent-native services firms.
-他认为这个落差里有四种套利形态：企业内部的 AI 与前置部署工程岗、帮企业落地最佳实践的部署公司、卖端到端方案的应用 AI 公司，以及直接交付完整结果的 agent 原生服务公司。
-His words: "Every enterprise on the planet is going to struggle with keeping up, not just with the tech, but also evolving their processes."
-他的原话是："Every enterprise on the planet is going to struggle with keeping up, not just with the tech, but also evolving their processes."
-https://x.com/levie/status/2130921538115469704
-
----
-
-Amjad Masad
-
-Replit CEO Amjad Masad argued that AI trained on public data should be a public good.
-Replit CEO Amjad Masad 主张，用公共数据训练出来的 AI 应该是一种公共品。
-He points to Replit's own history: it was one of the first companies to train coding models in 2022-23, and to him it was ethically obvious that a model trained on open source had to be open source.
-他拿 Replit 自己的历史作证：2022 到 2023 年它是最早训练代码模型的公司之一，而在他看来，用开源训练的模型就该开源，这是伦理上显而易见的事。
-His minimum position is that pretrained base models should be public, while companies keep private models post-trained on private data and environments.
-他的最低立场是：预训练基座模型应该公开，企业可以保留在私有数据与环境上后训练出来的私有模型。
-He also made a T-shirt containing the full weights of a language model downloaded from Hugging Face, in the spirit of the 1990s RSA shirts that protested encryption export rules.
-他还做了一件 T 恤，把从 Hugging Face 下载的一个语言模型的全部权重印在上面，致敬 90 年代抗议加密出口管制的 RSA T 恤。
-His words: "COME AND TRACE IT."
-他的原话是："COME AND TRACE IT."
-https://x.com/amasad/status/2131273343470915880
-https://x.com/amasad/status/2131109776130252818
-
----
-
-Garry Tan
-
-Y Combinator President and CEO Garry Tan made three short political and technical points.
-Y Combinator 总裁兼 CEO Garry Tan 发了三条简短的立场与技术判断。
-The first is a call to keep open-weight models legal.
-第一条是呼吁让开放权重模型保持合法。
-The second is a jab at local opposition to building.
-第二条是在讽刺反对建设的本地阻力。
-The third is the one with product weight: speech-to-speech is a huge deal for multimodal models doing real work.
-第三条最有产品含量：语音到语音对真正干活的多模态模型来说是件大事。
-https://x.com/garrytan/status/2131265227027312837
-https://x.com/garrytan/status/2131197890781679832
-https://x.com/garrytan/status/2131100120309694571
-
----
-
-Thibault Sottiaux
-
-Thibault Sottiaux, who works on Codex and ChatGPT at OpenAI, posted two lines with no detail attached.
-在 OpenAI 负责 Codex 与 ChatGPT 的 Thibault Sottiaux 只发了两句话，没有更多细节。
-The first declares an era of leaps and breakthroughs; the second asks what else should be improved.
-第一句宣布进入"跃迁与突破"的时代，第二句问大家还该改进什么。
-Read together they are a teaser rather than news: a claim without a shipped artifact behind it yet.
-两句放在一起更像预告而不是新闻：有主张，但背后还没有已交付的东西。
-https://x.com/thsottiaux/status/2131157105940038072
-https://x.com/thsottiaux/status/2131156698006159392
-
----
-
-Nan Yu
-
-Nan Yu, who works on Codex at OpenAI and came from Linear, said the team heard feedback that the app had become too complex and did a big round of simplification.
-在 OpenAI 做 Codex、此前在 Linear 的 Nan Yu 说，团队听到了"应用变得太复杂"的反馈，设计团队做了一轮大幅简化。
-His assessment is that things now feel much nicer in Codex, and the quality and usability bar will keep moving.
-他的评价是 Codex 现在手感好了很多，质量和易用性的标准还会继续往上推。
-It is a rare public admission of bloat from a product team, followed by the fix rather than the roadmap.
-产品团队公开承认臃肿、然后直接给出修复而不是路线图，这并不常见。
-His words: "We've heard your feedback about the app becoming too complex."
-他的原话是："We've heard your feedback about the app becoming too complex."
-https://x.com/thenanyu/status/2131080812401737931
-https://x.com/thenanyu/status/2131187733632803158
-
----
-
-Peter Yang
-
-Peter Yang, who writes practical AI tutorials and interviews for busy people, spent the day complaining about AI slop on social platforms.
-写实用 AI 教程和访谈的 Peter Yang 这一天主要在吐槽社交平台上的 AI 垃圾内容。
-His argument is that LinkedIn is unusable now, that X is survivable only because a bot blocks the reply spam, and that social media dies if this is not brought under control.
-他的论点是 LinkedIn 已经没法看了，X 还能用只是因为有个机器人帮他屏蔽回复区的垃圾，而这件事要是控制不住，社交媒体会死。
-He also had dinner with a member of the Antigravity team and reported that they are cooking something with the harness comparable to the jump from Gemini 3.5 to Neon.
-他还和 Antigravity 团队的人吃了顿饭，说他们正在 harness 上憋一个堪比从 Gemini 3.5 跳到 Neon 的东西。
-His words: "I swear we're going to see the death of social media if this doesn't come under control soon."
-他的原话是："I swear we're going to see the death of social media if this doesn't come under control soon."
-https://x.com/petergyang/status/2131199082932977989
-https://x.com/petergyang/status/2131183066236465495
-https://x.com/petergyang/status/2131165678736740736
+Nan Yu, head of product at Linear, argued that the model is now good enough to change how single player software gets distributed at all.
+Linear 的产品负责人 Nan Yu 认为，模型现在已经好到足以改变单机软件的分发方式本身。
+The move is to send someone a fairly complete specification and have their codex build it on their machine, then let them prompt a couple of times to customize what they do not like out of the box.
+做法是直接把一份相当完整的规格发过去，让对方的 codex 在自己机器上把它建出来，然后不喜欢哪里就提示几次改掉。
+He calls that malleable software, in contrast to a bucket of parts you stick together that never quite fits.
+他管这叫"可塑软件"，与之相对的是给你一桶零件自己拼，永远拼不到严丝合缝。
+His words: "This is the real malleable software, not a bucket of parts that you stick together and it never fits quite right."
+他的原话是："This is the real malleable software, not a bucket of parts that you stick together and it never fits quite right."
+https://x.com/thenanyu/status/2131499527731589212
 
 ---
 
 Madhu Guru
 
-Madhu Guru, Senior Director of AI at Meta who previously led Gemini, Veo and Nano Banana at Google, wrote the most quotable post of the day about the gap between model progress and human understanding.
-Meta 的 AI 高级总监、此前在 Google 主导 Gemini、Veo 和 Nano Banana 的 Madhu Guru 写了当天最值得引用的一条：模型进步和人类理解之间的落差。
-His point is that model intelligence is growing exponentially while our ability to fake comprehension has not scaled to match.
-他的观点是：模型智能在指数级增长，而我们假装"懂了"的能力并没有同步扩张。
-He recalls a year of pretending to be mind-blown by Navier-Stokes and the Riemann hypothesis, arguing about what true math is and confidently posting about P = BQP.
-他回顾这一年：我们假装被 Navier-Stokes 和黎曼猜想震撼到，争论什么才是真正的数学，还自信满满地发关于 P = BQP 的帖子。
-The warning is that the next breakthroughs land in biology, medicine and materials science, and we will need strong opinions on all of them within hours.
-他的警告是：下一批突破会出现在生物学、医学和材料科学，而我们得在几个小时之内对所有这些形成"强烈观点"。
-His words: "our larping needs to generalize across domains."
-他的原话是："our larping needs to generalize across domains."
-https://x.com/realmadhuguru/status/2131193127457403283
+Madhu Guru posted the best satire of the year about how documentation actually gets written in 2026, split into a "based" path and a "cringe" path.
+Madhu Guru 写了一篇今年最好的讽刺文，讲 2026 年的文档到底是怎么写出来的，分成"真香"路线和"土鳖"路线。
+The based path is dump your thoughts into AI, kick off multiple parallel agents, give increasingly nitpicky feedback, then three days and 50 versions later give up and write the doc yourself, and finally tell everyone a fleet of agents did the heavy lifting.
+"真香"路线是把想法倒给 AI，起一堆并行 agent，提越来越挑剔的意见，三天和 50 个版本之后放弃、自己写，最后告诉大家是一队 agent 干的脏活。
+The cringe path is open an empty doc, stare at it, write every word yourself, fight through being stuck, and finish in a day, at which point someone calls you a boomer.
+"土鳖"路线是打开空文档，盯着它，自己一个字一个字写，硬扛过卡壳，一天写完，然后被人叫 boomer。
+The joke lands because it is the honest accounting: the agent workflow mostly buys you the permission to have already known what you wanted to write.
+这个笑话好笑，是因为它算的是诚实的账：agent 工作流买到的，多半只是"你本来就清楚自己要写什么"的那份许可。
+https://x.com/realmadhuguru/status/2131527015643902347
 
 ---
 
-Matt Turck
+Anthropic 的 Thariq
 
-FirstMark VC and MAD Podcast host Matt Turck drew the data infrastructure overlap map in one sentence.
-FirstMark 的投资人、MAD Podcast 主持人 Matt Turck 用一句话画出了数据基础设施的重叠地图。
-Datadog built a database on ClickHouse's turf, ClickHouse had been building into Datadog's turf, everyone overlaps with Databricks, which overlaps with Snowflake and ClickHouse, and Microsoft both competes and partners with all of them.
-Datadog 在 ClickHouse 的地盘上做了数据库，ClickHouse 又一直在往 Datadog 的地盘里建，所有人都和 Databricks 重叠，Databricks 又和 Snowflake、ClickHouse 重叠，而 Microsoft 和它们全都既竞争又合作。
-He also released a new episode with Factory CEO MatanSF under the thesis that every piece of software will need to be continuously rewritten.
-他还放出了和 Factory CEO MatanSF 的新一期节目，核心论点是"每一份软件都需要被持续重写"。
-His words: "Every piece of software will need to be continuously rewritten."
-他的原话是："Every piece of software will need to be continuously rewritten."
-https://x.com/mattturck/status/2131170165882773775
-https://x.com/mattturck/status/2131126602989760644
-https://x.com/mattturck/status/2131126601186189373
+Thariq, who works on Claude Code at Anthropic, made an argument about why nonprofits are so hard to defend.
+在 Anthropic 做 Claude Code 的 Thariq 讲了一个关于"非营利为什么这么难辩护"的论点。
+His read is that millennials and zoomers see nonprofits and NGOs as forms of grifting, which is exactly why measuring their utility matters, but he also says that cynicism is more a measure of institutional decline than of the sector itself.
+他的判断是，千禧一代和 Z 世代把非营利组织和非政府组织看成某种骗钱形式，这恰恰是用效用来衡量的重要性所在；但他也说，这种犬儒更多衡量的是制度衰退，而不是这个行业本身。
+He wants more diversity of people serving more diverse causes, and his advice to anyone with friends who would be excellent at that work is to encourage them and back them.
+他希望有更多元的人去服务更多元的事业，对任何有朋友适合做这件事的人，他的建议是去鼓励并支持他们。
+His words: "Good non-profits are possible and important."
+他的原话是："Good non-profits are possible and important."
+https://x.com/trq212/status/2131522629748375631
+https://x.com/trq212/status/2131522628024488300
+
+---
+
+Google Labs
+
+Google Labs announced that Project Genie is open to anyone, with no subscription and no invite required.
+Google Labs 宣布 Project Genie 对所有人开放，不需要订阅，也不需要邀请。
+You sign in, drop into a live session, and help steer events in real time alongside other people, which turns the demo into something closer to a shared world.
+你登录进去，进入一个实时会话，和其他人一起实时左右事件走向，这让它从演示变成了某种更接近共享世界的东西。
+Google AI Ultra subscribers get the other half of it: they can pick from the livestream apps and go live themselves.
+Google AI Ultra 订阅用户拿到的是另一半：他们可以从直播应用里挑一个，自己开播。
+https://x.com/GoogleLabs/status/2131529602875174973
+
+---
+
+Replit CEO Amjad Masad
+
+Replit CEO Amjad Masad made the model agnostic case in one line, saying they are always working to find customers the best token at the cheapest price.
+Replit CEO Amjad Masad 用一句话讲清了模型无关的立场，说他们一直在为客户找最便宜价格下的最好 token。
+The more concrete signal is his own ML project, which had plateaued and saw no progress across the last three model generations before 6.3 Astra broke through.
+更具体的信号是他自己的 ML 项目：它已经卡在平台期，过去三代模型都没能推动，而 6.3 Astra 终于突破了。
+That is about as clean a before and after as you will get from someone who is not paid to say it.
+在一个没有义务这么说的人嘴里，这已经是最干净的对照组了。
+His words: "I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through!"
+他的原话是："I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through!"
+https://x.com/amasad/status/2131551171441827898
+https://x.com/amasad/status/2131534965041205721
+
+---
+
+Vercel CEO Guillermo Rauch
+
+Vercel CEO Guillermo Rauch built a demo around Neural Deformable Optimizer, the cloth physics work from NVIDIA and Dalian University, and shipped it as a Vercel store demo you can open in a browser.
+Vercel CEO Guillermo Rauch 围绕 NVIDIA 与大连理工的 Neural Deformable Optimizer 做布料的成果做了个演示，并把它在浏览器里能直接跑的样子做成了 Vercel store demo。
+His framing is that this is an open research contribution worth celebrating, noting that it not only solves cloth physics but runs beautifully in the browser.
+他的说法是这是一份值得庆祝的开放研究成果，不只是把布料物理"解决"了，而且在浏览器里跑得很漂亮。
+Separately he made the compounding argument about his own company: the shipping acceleration at Vercel is astonishing, and the more they use Vercel to build Vercel, the faster they get.
+另外他就自己公司讲了复利效应：Vercel 的出货提速惊人，而他们越是用 Vercel 来造 Vercel，速度就越快。
+His words: "Remember when people questioned whether AI for coding was worth it?"
+他的原话是："Remember when people questioned whether AI for coding was worth it?"
+https://x.com/rauchg/status/2131560563985756662
+https://x.com/rauchg/status/2131440812827525386
+
+---
+
+Anthropic 的 Alex Albert
+
+Alex Albert, who runs developer relations at Anthropic, now hosts a podcast and used the launch to ask for the questions nobody usually gets to ask.
+在 Anthropic 做开发者关系的 Alex Albert 现在主持一档播客，并借上线之机征集那些平时没人问得出口的问题。
+The ask is specific: if you could ask anyone at Anthropic one question, what would it be, hard ones welcome, by reply or by voice note to the podcast address.
+征集方式很具体：如果你能问 Anthropic 的任何人一个问题，你会问什么，难题欢迎，可以回帖，也可以给播客邮箱发语音。
+The payoff is that you might end up on the show, which is a cheaper route into the company than most.
+回报是你可能真的会上节目，这比大多数进这家公司的路都便宜。
+His words: "If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome."
+他的原话是："If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome."
+https://x.com/alexalbert__/status/2131429731061146017
+https://x.com/alexalbert__/status/2131429732638142839
+
+---
+
+Box CEO Aaron Levie
+
+Box CEO Aaron Levie wrote the most useful thing anyone published about agent product management this week, and the argument is that the job has inverted.
+Box CEO Aaron Levie 写了这周关于 agent 产品管理最有用的东西，论点是这份工作掉了个头。
+Every quarter you remove more of the scaffolding you built to make agents barely effective, while simultaneously expanding the systems they can safely work with, because you no longer have to bubble wrap the model with precise workflows and rules.
+每一季你都在拆掉当初为了让 agent 勉强能用而搭的脚手架，同时扩大它能安全工作的系统范围，因为已经不需要用精确的工作流和规则把模型裹成气泡膜了。
+What replaces it is sandboxes, broader tool use, and hill climbing on tasks with evals, and the end state may be letting the model handle almost everything while humans define the domain and the UX.
+替代它的是沙箱、更广的工具使用，以及用 eval 在任务上爬山；终局可能是让模型处理几乎所有事，人负责定义领域和 UX。
+His second point is the one worth stealing: coding bleeds directly into design, cyber, manufacturing, life sciences and architecture, so anything adjacent to coding is about to accelerate.
+他的第二点最值得抄走：写代码会直接渗进设计、网络安全、制造、生命科学和建筑，所以任何与写代码相邻的领域都即将加速。
+His words: "It's no longer about constraining the AI to a specific task so it can be successful, but instead safely enabling the AI to do much bigger work."
+他的原话是："It's no longer about constraining the AI to a specific task so it can be successful, but instead safely enabling the AI to do much bigger work."
+https://x.com/levie/status/2131605029044044078
+https://x.com/levie/status/2131487204321202420
+
+---
+
+Y Combinator CEO Garry Tan
+
+Y Combinator CEO Garry Tan called Capy Captains a change in how he understands his own software factory can work, and put it at state of the art for agentic coding.
+Y Combinator CEO Garry Tan 说 Capy Captains 改变了他对自己软件工厂能怎么运转的理解，并把它放在 agentic coding 的 SOTA 位置。
+His other line of the day was policy: protect general purpose technologies against monopoly capture and every American wins.
+他当天的另一条线是政策：保护通用技术不被垄断俘获，每个美国人都会受益。
+He also teased a ghardwarestack without explaining what it is, which is the most Garry Tan possible way to end a day.
+他还预告了一个 ghardwarestack 却没解释是什么，这大概是最 Garry Tan 的收尾方式。
+His words: "Protect general purpose technologies against monopoly capture, and every American wins."
+他的原话是："Protect general purpose technologies against monopoly capture, and every American wins."
+https://x.com/garrytan/status/2131598959835853265
+https://x.com/garrytan/status/2131531718616400305
+https://x.com/garrytan/status/2131531131057213619
+
+---
+
+FirstMark 的 Matt Turck
+
+Matt Turck, the FirstMark investor who hosts the MAD Podcast, used his feed mostly to tee up the Factory episode covered below.
+FirstMark 的投资人、MAD Podcast 主持人 Matt Turck 主要用他的时间线为下面这期 Factory 节目做预热。
+His one standalone line was a joke about a new level of tech success being unlocked, which is the kind of post that only works if you already have the audience.
+他唯一一条独立的内容是关于"解锁了新的科技成功等级"的玩笑，这种帖子只有在你已经有受众时才成立。
+He is worth following for the framing rather than the one liners, and this week the framing was that every piece of software needs continuous rewriting.
+他值得关注的是框架感而不是段子，而这周的框架是：每一份软件都需要被持续重写。
+https://x.com/mattturck/status/2131484834409111726
+
+---
+
+Zara Zhang
+
+Zara Zhang, who works on AI products and writes about building with them, made the cleanest cultural argument of the day.
+做 AI 产品并写相关文章的 Zara Zhang 提出了当天最干净的文化论点。
+Her claim is that AI is turning everyone into sameness, and that people therefore need a better way to express their individuality and taste.
+她的判断是 AI 正在把所有人变成同一种样子，所以人们需要更好的方式来表达自己的个性和品味。
+She paired it with her own attempt at a personal website, which is the right way to answer that complaint.
+她配上了自己尝试做的个人网站，这正是回应这个抱怨的正确方式。
+Her words: "AI is turning everyone into sameness."
+她的原话是："AI is turning everyone into sameness."
+https://x.com/zarazhangrui/status/2131493777907003718
+https://x.com/zarazhangrui/status/2131510289493622913
+
+---
+
+FPV Ventures 的 Nikunj Kothari
+
+Nikunj Kothari, a partner at FPV Ventures, made the complaint that every heavy user is quietly making about this release.
+FPV Ventures 的合伙人 Nikunj Kothari 说出了每个重度用户都在私下抱怨的事。
+His point is that the model picker has become incoherent: what is default versus latest versus 6.3 Astra, and even someone spending three hours a day on models can no longer tell what to use for what.
+他的意思是模型选择器已经失去条理：default、latest 和 6.3 Astra 到底谁是谁，即便每天花三小时以上在模型上的人，也说不清该拿哪个干什么。
+This is the tax of a fast release cadence, and it lands on the exact people who would otherwise be your best advocates.
+这是快速发布节奏的税，而缴税的恰好是本来最该替你说话的那批人。
+His words: "Even someone like me that spends 3 hours+ a day on models, I can no longer understand what to use for what."
+他的原话是："Even someone like me that spends 3 hours+ a day on models, I can no longer understand what to use for what."
+https://x.com/nikunj/status/2131605451796275568
 
 ---
 
 Peter Steinberger
 
-Peter Steinberger, who came out of retirement to work on AI and now works on OpenClaw and with OpenAI, made one pointed observation about release discipline.
-退休后复出做 AI、现在做 OpenClaw 并与 OpenAI 合作的 Peter Steinberger 就发布纪律说了一句很扎的话。
-His target is projects that keep shipping releases while ignoring security reports, at a scale where that stops being a style choice.
-他针对的是那些一边不停发版本、一边无视安全报告的项目，而在那个量级上，这已经不再是个风格问题。
-The number he attaches is 238 million downloads per month.
-他给出的数字是每月 2.38 亿次下载。
-His words: "Pushing releases while ignoring security reports is pretty wild."
-他的原话是："Pushing releases while ignoring security reports is pretty wild."
-https://x.com/steipete/status/2131220746634695036
+Peter Steinberger, who works on OpenClaw and with OpenAI, dropped one line about agent design that reads like a lesson learned the hard way.
+做 OpenClaw 并与 OpenAI 合作的 Peter Steinberger 丢了一句关于 agent 设计的话，读起来像交过学费才学到的。
+His verdict is that persistent reasoning beats a goal, which is a statement about how you give an agent continuity across a long task.
+他的结论是持久推理比设定目标更有效，这讲的是如何让 agent 在长任务里保持连续性。
+It is the same shift Aaron Levie described from a different angle: less constraint, more room to think.
+这和 Aaron Levie 从另一个角度讲的转向是同一件事：约束更少，思考空间更大。
+His words: "persistent reasoning is way better than /goal"
+他的原话是："persistent reasoning is way better than /goal"
+https://x.com/steipete/status/2131510053069087090
 
 ---
 
-Latent Space: Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special
-https://www.youtube.com/watch?v=BSh9_j5MtOA
+Every 的 Dan Shipper
+
+Dan Shipper, cofounder and CEO of Every, did the closest thing to a controlled study of how Astra writes, plotting each sentence against its word count.
+Every 的联合创始人兼 CEO Dan Shipper 做了最接近对照实验的事：把每句话按词数画出来看 Astra 怎么写。
+His finding is that Astra uses short sentences and short answers, talks about "you" and concrete things in the world far more than other frontier models, and that its concision is both its strength and its weakness.
+他的发现是 Astra 用短句短答，比其他前沿模型多得多的用"你"和世界上具体的东西，而它的简洁既是优点也是缺点。
+He also flagged that Neon stands out visually because its shapes are fresh, which is a design observation most model commentary misses entirely.
+他还点出 Neon 在视觉上很突出是因为它的形状很新，这是大多数模型评论完全漏掉的设计观察。
+His words: "its concision is its strenght and its weakness"
+他的原话是："its concision is its strenght and its weakness"
+https://x.com/danshipper/status/2131471022029160857
+https://x.com/danshipper/status/2131471281119977977
+https://x.com/danshipper/status/2131469106389905879
+
+---
+
+OpenAI CEO Sam Altman
+
+OpenAI CEO Sam Altman marked the anniversary of GPT-5.2 launching a year ago today, which is the kind of post that mostly exists to make everyone feel the pace.
+OpenAI CEO Sam Altman 提到 GPT-5.2 是一年前的今天上线的，这类帖子存在的意义主要是让大家感受一下这个速度。
+He spent the rest of his posts on links and one line reactions, including a wave simulation he found funny enough to point at.
+他其余的内容都是链接和一句话反应，其中包括一个他觉得好笑到值得指给大家看的波浪模拟。
+There is no announcement in any of it, which after a launch day like this one is itself the signal.
+这里面没有任何发布，而在这样的一天之后，这本身就是信号。
+His words: "GPT-5.2 launched a year ago today"
+他的原话是："GPT-5.2 launched a year ago today"
+https://x.com/sama/status/2131569901655429287
+https://x.com/sama/status/2131570395572842785
+https://x.com/sama/status/2131546209353634026
+
+---
+
+🎙️ 播客
+
+The MAD Podcast with Matt Turck — Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)
+https://www.youtube.com/@DataDrivenNYC/videos
+
 一、深度总结
+
 核心论点
-Lovable 讲的故事不是"vibe coding 很好玩"，而是"软件之后的所有摩擦都要被产品吃掉"。CTO Fabian Hadin 的框架很干净：代码只是第一层摩擦，后面还有托管、数据库、支付、分析、A/B 测试，最后是注册公司、开银行账户、给 agent 发一张信用卡。当模型能力成为公共品，护城河就落在你有没有把用户从"写代码"一路送到"赚到第一块钱"。
+
+Matan Grinberg 这期的判断可以缩成一句话：代码不再是资产，而是流水线的输出物。他十年前在做理论物理，现在做的是让 agent 写软件的 Factory，三年做到 50 亿美元估值。他的核心论证是：美国政府在录制当周宣布 AI 公司发现的方法影响了今天大部分加密算法、需要迁移到后量子标准，这件事真正的信号不是"RSA 马上要被破了"，而是"软件必须被持续重写的时代提前到来了"。如果一份软件今天安全，它不会因此在两年后还安全；每出一个新前沿模型，下游代码就得跟着重写一遍。所以真正需要被固定下来的是规格、PRD、linter、测试、以及软件工厂本身，代码则必须是流体。
+
 关键洞察
-• "为未来的模型而建"是个陷阱。Lovable 早期就是因为押注下一代模型能干什么，过度投资在系统里，最后发现白干；Fabian 现在的建议反过来——build for what works today，先把当下模型的智能榨干，再谈前瞻。这是这期最反直觉、也最贵的一条教训。
-• 多 agent 能不能扩，取决于能不能验证。他的判断条件不是 agent 数量而是 reward 信号强弱：编译错误、类型错误好验证，所以可以并行几百个；但"这个改动对我的生意有没有用"极难验证，而那才是 Lovable 用户真正要的东西——80% 的用户是来赚钱的。
-• 他们把自己从 harness 里解绑了（de-harnessing）。为一个模型调优的 harness，下一代模型一出来就全扔。所以他们的策略是保持"快速适配任意模型"的能力，而不是把某个模型榨到极致。模型一换，工程投入不能跟着归零。
-• 定价被模型的话痨程度打穿过。早期一条消息一个 credit，新模型一上线输出变长，毛利立刻崩。后来改成按实际输出 token 计费，才解决"换模型就破产"的问题。这是个很少被公开讲的真实约束。
-• 路由是性价比的核心机制。改个按钮颜色不需要大模型，他们微调开源小模型接住这类请求，又便宜又快；不确定小模型能不能行的时候才升级到最强模型。
-• Rust 重写 Vite 这件事的启示不在 Rust，而在"可验证性"。构建工具是编译器：输入输出一致就算对，所以一个工程师一周能扔出一个叫 Orange Juice 的版本，把一个百万级日活场景里几百 MB 的内存乘数直接砍掉。
-• slop 不是天生的，是被看出来的。Fabian 的说法是生成式 UI 一开始并不"垃圾"，但所有人做得都一样之后，人们就识别出里面没有投入。所以 Lovable 的设计团队跑大规模 eval，在用户没有偏好时替用户做有品味的选择。
+
+• 恐慌本身就是一门生意。他引用了团队里 Teresa 的玩笑，"我们是 PLG 公司，panic led growth"。他的立场是"应该健康地担心，而不是恐慌"：多数公司的修复其实发生在上游供应商里，真正要自己动手的是少数；但这件事的价值在于它是一次警告射击，真正要改的是所有软件的 cycle time，因为下一次可能只有几周甚至几天。
+
+• agent 擅长的是"公式化的长尾"，不是聪明活。后量子迁移之所以适合 agent，是因为它本质上是一个可枚举、可验证的变换：扫一遍代码库找出 RSA 和 Diffie Hellman 的用法，理解每一处与别的系统的接口差异，逐处改造，然后跑测试验证。人类做一千处要几周，agent 做的是同一个框架在一千个微小变体上的重复执行。这条判断标准比"agent 能不能写代码"有用得多。
+
+• 2027 年如果软件工程师消失了，是因为他们都变成了安全工程师。他的原话是，从此以后"不安全的软件"将不再有市场。这是全场最具体的职业预言，也解释了为什么他把自主度交还给用户：懂行的人自己定，不懂行的人应该去学，而不是点"全部批准"。
+
+• 软件工厂不是"更快的 agent"，是把软件开发生命周期的上游也塞进流水线。票据怎么来、谁写、审计和监管在哪一环、设计评审在哪一环，全部要被重新设计。他的比喻很好用：不管你知不知道，你早就有一个软件工厂了，就像你早就有一张日程表，只是它很乱。
+
+• 衡量 agent 能力的指标不是数量，是它能连贯工作的任务尺度。"我有 50 个 agent"这种炫耀没有意义，他要的是 mission 和 workstream 这种能连续跑数周、能动态扩缩的抽象。而且 workstream 是多人协作的：它会把两个人重复烧掉十亿 token 的浪费挡在门外。
+
+• context rot 是工厂烂的症状，不是模型的病。凡是能变成确定性检查的东西都该搬出上下文窗口，进 linter、pre-commit hook、测试。他的说法很硬：能塞进上下文不等于应该塞。
+
+• 让 harness 保持模型无关，反而更强。他的论证是：支持 OpenAI、Anthropic、Google、Grok 和所有开源模型，会逼你捕捉每个模型的细微倾向，结果对每个模型都更强或至少不弱。他给的类比是"数据之于模型，等于模型之于 harness"：想让模型懂你，不是只喂你的数据，而是喂整个互联网再加一点你的上下文。
+
+• 开源模型抢的是 token 份额，不是美元份额。他在 7 月说过 12 个月内 90% 的 token 会是开源的，现在承认还没到，但很多客户已经超过 50%。他真正好奇的是传统企业的美元支出曲线会不会出现 S 型，因为回报周期一长，它们就不敢继续投。
+
+• 企业落地 agent 的真正瓶颈是上下文与信息的架构，不是模型能力。他把 ROI 的障碍明确归到组织知识和部落知识的编码上。写文档、建 design system、把规范接进 MCP，这些"不酷"的活才是新的工程核心。
+
+• 最有意思的边角料：如果被攻击，用前沿模型来防御，请求会被拒。他打了个比方，有人闯进你家，你以为是朋友，结果他把你手反绑在背后，还跟你说"别反抗"。这是他支持在安全场景用开源模型自托管的真实理由之一。
+
 最值得关注的信号
-他说下一片战场不在软件而在现实世界：注册公司、银行、支付这类必须跟人打交道、不能只靠写代码解决的事。他甚至点名爱沙尼亚的公司注册 API。如果 Lovable 真把这条链路打通，"last piece of software"就从口号变成了商业模式。
+
+他把所有赌注押在"人写工厂，工厂写软件"这个转向，并且给了时间表：未来六到十二个月，每一份软件都会被重写至少一部分。配套的政策判断也很具体，前沿模型发布前应该先对关键基础设施做红队、修复、再放出来，而这需要一套"谁算关键基础设施、怎么保证不泄露"的机制。这两件事如果都发生，软件工程的职业形态会在两年内被重画一遍。
+
 二、完整中文逐字稿
-主持人：我们今天在悉尼 NeurIPS 现场，刚办完 AI Engineer Sydney，这场大会很漂亮，直播大家可以去看看。
-主持人：今天放的是我们在 AI Engineer Code 上录的一期，嘉宾是 Lovable 的联合创始人兼 CTO Fabian Hadin。
-主持人：Lovable 是史上增长最快的 coding agent 与软件工厂之一，估值 130 亿美元，年化收入 6 亿，用户在上面建了超过 7000 万个项目，每月访问量超过 10 亿。
-主持人：它们的客户里既有大型传统企业，也有科技公司，而它们在 AI 工程上做的事被严重低估了。
-主持人：我们会聊他在 AI Engineer Code 的演讲，聊他们在底层做了哪些很创新的技术，让"给你的业务、你的云、你的前端做 vibe coding"变得容易得多。
-主持人：他们后端做的工作量之大是很多人看不到的，因为工程师并不是他们的目标用户——但他们确实需要工程师，这也是他们做这些的原因。
-主持人：他们最惊人的故事之一，基本上是用 vibe coding 把 Vite 完整重写成了 Rust 版本，叫 Orange Juice，这既是个有趣的轶事，也牵扯到他们为了承接 agent 负载不得不做的 fork 机制。
-主持人：某种意义上，这是 Stripe、Wix、Squarespace、WordPress 再加上你自己的应用的一次非常激进的组合，而这一点我很晚才真正理解 Lovable。
-主持人：所谓"SaaS 末日""杀掉我的 SaaS"，不管是内部工具还是对外网站，其实是同一类东西，而 Lovable 把云和商业基础设施都建好了。
-主持人：节目最后我们还聊到，Lovable 打算进入帮你在网上注册公司、赚到第一块钱这门生意。
-主持人：这个野心很大，我很高兴能和 Fabian 坐下来聊清楚。
-主持人：另外补一句，这是我们和 Syntax.fm 的 Scott Tolinski 第一次联合做节目。
-主持人：两个原因：一是 Scott 是很棒的开发者、教育者和老师，我当年就是听着 Syntax.fm 学写代码的，那大概是十年前，想起来很离谱。
-主持人：二是他们也是顶级的工程播客，我强烈推荐大家去听。
-主持人：还有一件可能让你感兴趣的事：Scott 在 AI Engineer Code 上有一场很好的演讲，讲他为什么觉得自己更高效了，但同时也更疲惫，讲 AI 时代的心理健康。
-主持人：心理健康不是我们的核心话题，但它对管理你的整体状态、生产力和你对这个行业的感受很重要。
-主持人：本期由 Deepgram 赞助。
-主持人：如果你在做语音 agent，你需要跟上人真实的说话方式：理解语境中的词，并把延迟压到对话能顺畅流动的程度。
-主持人：这正是 Deepgram 的语音模型和实时基础设施擅长的事。
-主持人：超过 5000 家机构在生产环境里用他们的语音转文字、文字转语音和语音 agent API，重点是准确、低延迟和成本效率。
-主持人：你可以用云 API，也可以自部署，包括本地部署。Flux 文字转语音现在有活动：花一美元送一美元额度，最高 500 美元。
-主持人：免费注册或了解更多请访问 deepgram.com/contextiseverything，Deepgram，context is everything。
-主持人：好，进入正题。
-主持人：今天是 AI Engineer Code 的第二天，我们做一期特别的串台，和 Syntax 的 Scott Tolinski 一起。欢迎。
-Scott：怎么样？
-主持人：还有我们的特别嘉宾，Lovable 的 Fabian。谢谢你来。
-Fabian：谢谢邀请。
-主持人：Fabian，你刚做完 keynote，非常精彩。
-主持人：说实话我邀请 Lovable 来讲的时候，并不知道该期待什么。我只知道这是 AI Engineer Code，是 2026 年，你们现在是 200 多亿美元的公司，我必须请你们来。
-Fabian：那是有点夸张了，不过我们就接受吧。
-主持人：我觉得你应该也秀一下 Lovable，讲讲"最后一件软件"到底是什么状态。
-Fabian：好。我们用一句口号概括了这个愿景：最后一件软件。
-Fabian：它的意思，对我个人来说，是我这辈子要写的最后一件软件。
-Fabian：我想，好，我来造这个东西，然后它去造其他所有东西，我们就完事了。
-Fabian：同时也是你所需要的最后一件软件，因为你可以按需生成生成式 UI 软件。
-Fabian：从这两个角度看，它都是最后一件软件。
-Fabian：我们刚开始做的时候，它其实并不太行。你可以做出简单的前端原型，但不是我们想要的样子。
-Fabian：但我们相信技术会继续演进，而它确实演进了。
-Fabian：今天它已经到了一种近乎魔法的程度：你看着这个聊天窗口和这个预览，打着字就把东西建出来了。
-Fabian：两三年前迭代这些东西真的很痛苦，我是被那个阶段伤过的人。
-Fabian：现在它就是一直往前走，你提要求，它就把事做了，而且常常没有错误。
-Fabian：看到任何人、哪怕没有编程基础也能上手用起来，真的很惊人，这也是让我们团队坚持下去的动力。
-主持人：我注意到 Lovable 抓住了"普通人"这个群体。我邻居就在说要用 Lovable 做个东西，他完全不懂技术。
-主持人：他们就这样开了个生意，说"我刚用 Lovable 做了这个"。这是你们刻意培养的体验吗？
-Fabian：我们出发时的信念就是，有了这项技术，你其实不需要事先会写代码。
-Fabian：所以我们选择了一个比较亲和、容易接近的品牌调性。
-Fabian：但"既要又要"是很难的，我们也相信我们做的这个产品仍然非常通用。
-Fabian：我一般会说任何人都能用，包括开发者。
-Fabian：当然，从"完全不会写代码"到"能写出东西"，这批人得到的震撼是最大的。
-Fabian：他们会跑去跟邻居讲自己在做什么。
-主持人：给可能没关注 Lovable 近况的人介绍一下，你幻灯片上有一句很好的话：agent、云、生意。
-主持人：你们都发布了什么，会让这里的人意外？很多人还以为 Lovable 就是做营销页、落地页的。
-Fabian：那确实是我们起步的地方。
-Fabian：很早我们就判断，模型已经到了可以开始做全栈开发的程度。
-Fabian：于是我们进入全栈，先加后端计算，然后是数据库，就是 Postgres。
-Fabian：从那之后，你就开始围绕它加越来越多的服务，让构建体验变得无缝。
-Fabian：从在平台上跑 LLM 推理，到发邮件，到处理支付。
-Fabian：我们的方法论就是：用户在哪里卡住了，我们就把那一格勾掉。
-Fabian：你如果要建任何东西，本来得去各种服务注册、填信用卡。
-Fabian：做一个稍微复杂点的产品，你最后手上会有 10 个、20 个、30 个不同的服务。我们就是想去掉这层开销。
-Fabian：以前的开销是写代码，现在这层开销越来越多地变成了复制 API key、接各种服务。
-Fabian：所以我们一路在做的，就是把它变得完全无缝。
-Fabian：从写代码，到托管代码——既有云开发环境，也有完整的生产环境——再到提供围绕它的全部商业能力。
-Fabian：我提到支付，其实还有分析和自动 A/B 测试。
-主持人：给没看演讲的人一点背景，那场演讲像一个很好的回顾。
-主持人：你说你们现在以"普通人"著称，但一开始其实是最窄的极客群体：GPT engineer、第一个 agent、第一个框架，然后才演变成今天这样。
-主持人：这里面有很多技术教训。你们已经连续几年大规模地让 agent 跑上好几个小时，有什么被低估的技术心得可以分享？
-Fabian：我讲了两个主要的技术部分。一是 agent 的实际运行时。
-Fabian：刚开始我们的系统非常简单：你发一个 LLM prompt，拿到一个响应。
-Fabian：然后我们把它渲染到预览里，再用正则把代码从响应里抠出来。最早期的 GPT engineer 就是这样。
-Fabian：Anton 私信我的时候我还想，这不就是把 GPT engineer 托管起来嘛，我觉得没什么大不了的。我错得很离谱。
-Fabian：从那之后就开始优化，开始爬山。
-Fabian：我们很早就做了基于知识的 RAG，从我们所有应用的机群上学习。
-Fabian：如果有人在某个库上撞到错误，可能是因为模型训练数据里那个库的版本是旧的。
-Fabian：于是你每次都会拿到同样的错误——那就把最新文档 RAG 进去。
-Fabian：你把这些错误捕获下来，确保在相关的时候把那部分知识注入进去。
-Fabian：这只是我们做的众多优化中的一个例子。
-Fabian：现在我们有了比 2023 年好得多的模型，可以围绕你正在构建的东西搭一个非常复杂的系统：多个 agent 互相通信。
-Fabian：agent 可以用电脑，我们可以 fork agent，可以 fork 电脑，可以并行跑。
-Fabian：所以你可以让 100 个 agent 同时解同一个问题，探索不同方案，最后合并成一个给用户的解法。
-Fabian：我们在这方面挖得很深，就是为了让产品更可靠、能处理更复杂的事。
-主持人：我想顺着问一个偏题的问题。我们总听到"1000 个 agent 在解 Navier-Stokes"，我想问：这里有 scaling law 吗？
-主持人：从 100 到 200 有某种关系吗？还是说这只是 fan-out 式的研究任务比较适合多 agent？
-Fabian：只要你能验证你在做什么，你就可以开始扩展。
-Fabian：如果你对 agent 在做什么没有好的信号，那并行也好、长周期也好，都很难做。
-Fabian：做软件的时候，构建错误、类型错误这些很好验证。
-Fabian：但如果你想做更长周期的事，特别是想到 Lovable 的用户——他们往往是想做一个生意。
-Fabian：我们 80% 的用户是来为别人创造价值、并且想用某种方式变现的。
-Fabian：这时候就不只是捕获代码里的构建错误了，那不是生意。
-Fabian：生意是：你到底有没有为你的用户提供价值。而验证这一点，我认为是个相当难的问题。
-Fabian：你可以看产品指标，可以看用户在这个版本下有没有付钱。
-Fabian：有了这个，你其实可以 fan out 出很多 agent，去探索"我还能为我的用户做什么让产品更好"的空间。
-Fabian：可能是很小的事，比如改落地页的文案；也可能是更大的事，比如改 onboarding 流程，或者改产品的整块功能。
-主持人：我注意到一个奇怪的重叠：它像是在取代传统 CMS 的位置，而 CMS 永远被系统本身限制住。
-主持人：现在有 agent 去探索不同的建法，你觉得这是 CMS 的进化吗？不只是做带数据的网站，而是可以扩展和实验。
-Fabian：我很喜欢这个问题。
-Fabian：用一小套原语能做多少事，这件事很有趣。回想 no-code，它过去非常依赖 schema，限制很大。
-Fabian：你有拖拽界面，一旦你想做稍微偏离"黄金路径"的事，就得回去写代码。
-Fabian：但现在我们可以只提供这些基础原语：前端托管、后端托管。
-Fabian：再加一个 React 模板项目作为起点，从那里你就能建出所有这些。
-Fabian：其实一开始我们争论过：是只做落地页，还是让大家建更完整的应用？
-Fabian：当时那些东西还不够可靠，所以我们想，也许只做网站。
-Fabian：但我们又想，不，我们其实有让你建任何东西的能力。
-主持人：你提到 CMS 很有意思。我记得两年前我写过一份内部备忘录，叫 Kill CMS。
-主持人：它的论点就是：你其实不需要 CMS。
-主持人：你可以用数据库处理更动态的内容，或者直接写进文件；你不需要传统 CMS 那种编辑体验，因为你在自然语言加预览里已经有了更好的编辑体验。
-Fabian：是的，这很说得通。
-主持人：你还写过哪些内部备忘录，是你心目中的爆款？
-Fabian：爆款？我猜还有别的备忘录。
-Fabian：是有一些。不过 Kill CMS 那份我不觉得算爆款，我不知道有多少人读过。
-主持人：我觉得它是爆款，如果你两年后还在想它的话。
-Fabian：那倒是。
-主持人：不过说回来，你们现在有 CMS 吗？
-Fabian：没有。我们提供的是能给你同样功能的能力，所以可以说是有的。
-主持人：我好奇其他备忘录。
-Fabian：我觉得一份好的备忘录真的能塑造一家公司。
-Fabian：我之前提到的"横向扩展、把这些能力建出来"，就是我们从那份备忘录里带下来的东西。
-Fabian：这件事让我们建出了一个足够通用的工具，人们用它的方式我们根本没预料到。
-Fabian：比如你今天用它做了幻灯片。
-Fabian：幻灯片是个很好玩的用例。我们建这个平台的时候没想到，但结果你可以用动画和幻灯片玩得很有意思，做出来的东西感觉是活的。
-Fabian：你回头看 PowerPoint 或 Google Slides，它们其实也是某种 no-code 工具。
-主持人：看完你的演示我信了，我不会再用 Google Slides 了，跟你能做的相比它又丑又死板。
-主持人：顺便好奇一下幻灯片这件事：你们怎么保证品牌一致性？这是个 Lovable 品牌感很强的东西，有渐变、有字体。
-主持人：品牌系统是什么？设计系统？我们以前管这个叫设计系统。
-Fabian：对，设计系统这个词还在。它在 Lovable 里其实是一个功能。
-Fabian：一般来说你只要告诉你的 workspace："嘿，用这些素材"，它就会存下来。
-Fabian：这样你建新项目的时候，它就会复用这些。
-Fabian：我们团队里应该是有设计师做过这么一套设计系统，然后我就直接要"Lovable 风格的幻灯片"，它就成了。
-Fabian：我在台上讲过 drafts，本质上就是你在预览上开一个分支，在自己环境里干活。
-Fabian：你可以让 agent"试试这种不同的风格"，做成一个草稿。
-Fabian：因为模型现在也很快，以前试不同方向会有点烦，要等；现在反馈循环够快了。
-Fabian：在这之上我们还有 visual editing，你可以直接进去改文字、改颜色。
-主持人：以前那是 Firebug 干的事。
-Fabian：Firebug，很老的 Chrome 扩展了。
-主持人：我发现这种真正在视觉上做实验的流程很有用：给我五个选项，让我挑对的那个。
-主持人：你们的用户也在 Lovable 里用这种工作流吗？
-Fabian：我们正在探索让它更直觉的方式，比如把所有版本放到一张画布上。
-Fabian：现在你可以在里面建不同草稿，然后在它们之间来回切，我们把这个切换优化得很快。
-Fabian：所以你可以想象开 10 个标签页，同时探索不同方向。
-主持人：你有没有感觉到一种说法：生成出来的网站都长一个样？
-主持人：如果你从零开始、要建新生意、又没有设计规范，大家抱怨的就是这些东西看起来都像模板。
-主持人：模型很喜欢按某种方式来。你怎么回应？这算正常吗？能解决吗？
-Fabian：这就是 slop 有意思的地方。
-Fabian：它一开始并不是 slop。
-Fabian：但当太多人做同一件事之后，你开始认出来，你开始意识到里面没有投入，于是它就成了 slop。
-Fabian：我们在 Lovable 的生成上投入了很多，让它更有主见：设计团队跑大规模的 eval 集，在用户没有偏好时，替用户在初始方向上做出判断。
-Fabian：如果用户有想法，我们当然跟着用户走。
-Fabian：但如果你没有想法，我们不会给你生成那种紫色的 slop。
-Fabian：我们会做出看起来像专业设计师设计过的东西，这对我们的生意也很重要。
-Fabian：因为那正是你在 Lovable 里创建东西时的第一反应。
-Fabian：所以我们在"不要看起来像 slop"这件事上投入很多。
-主持人：昨天我们在大厅做了个"猜这是哪个模型"的游戏。
-主持人：两张截图放那儿，大家判断哪个模型做了什么，准确率大概 90%，连 Muse Wonder 对 Opus 4.5 这种都能猜中。
-主持人：你们需要针对特定模型的怪癖做处理吗？比如我印象里一些老的 Anthropic 模型特别喜欢到处乱撒 emoji。你们是给不同模型加专门的护栏，还是统一的护栏？
-Fabian：早期什么都要加护栏，非常多。
-Fabian：比如你换了个模型，突然就生成不了图标库里的名字了。
-Fabian：然后你就想，我是不是该给这个模型换个库？该怎么办？
-Fabian：现在模型足够聪明，你只要在 prompt 上玩一玩，就能得到想要的东西。
-Fabian：所以我们有大量 eval，也做很多 A/B 测试。
-Fabian：每次有新模型发布，我们都能彻底评估它。
-Fabian：我们和所有闭源实验室、开源实验室都合作紧密，弄清这个模型在我们的 harness、我们的平台上表现如何。
-Fabian：关系好也意味着可以来回沟通，给他们输入，他们也会告诉我们怎么和他们的最新模型配合。
-主持人：能不能讲讲内部基准和 eval 的洞察？一是模型有什么有趣的怪癖，二是你们在意什么、怎么建好这套系统。
-Fabian：你这个问题让我想到我们 Lovable 的定价策略。
-Fabian：我们以前是一条消息一个 credit，然后新模型出来了，那个模型话更多。
-Fabian：我们一看，完了，毛利要崩。
-Fabian：但我们一直希望给用户用最好的模型，所以有时候亏了不少钱。
-Fabian：后来我们把定价模型改成按实际输出 token 计费，这样在模型之间切换时，至少"话多话少"这种怪癖不会把账算崩。
-Fabian：当然，围绕生成还有很多别的事。
-Fabian：我觉得尤其是 harness 这块是最大的问题，我们最后做了很多"去 harness 化"（de-harnessing）。
-Fabian：因为我们要在这些不同模型之间切换，可能已经为一个模型把 harness 优化得很深，但下一代模型或另一个模型家族一来，那些工作就全被扔出窗外。
-Fabian：所以我们花了很多功夫，让系统能非常快地适配任何模型，反过来围着模型去贴合，而不是过度去"驾"它。
-主持人：说到定价，大家很想知道你们怎么扛得住 Codex 和 Claude Code 对订阅的补贴。
-主持人：这是公开的秘密，他们补贴很多，而你们享受不到。但你们还是能跑通。
-主持人：你的用户肯定也知道他们可以用那些，但他们还是选 Lovable。为什么？
-Fabian：我觉得如果你算一下你付了多少钱、拿到了多少价值，那便宜得离谱。
-Fabian：如果雇我来给你建网站，你可能要付我几千美元。
-Fabian：或者找一个真正的专业开发者帮你建，很多人就是这么做的，无论是简单网站还是更复杂的东西。
-Fabian：当你从"请人建"变成"自己建"，首先快很多。
-Fabian：我可能要几天，而且你可能要排队，因为我客户多、我很忙，而且作为人类我并不可靠。
-Fabian：你去用 Lovable，马上就能得到，而且经常我觉得 Lovable 做得比我好。
-Fabian：所以你得到的东西更快，有时质量还更高，而且便宜好几个数量级。
-Fabian：所以大家通常是这么对比的。
-Fabian：那如果你去用 ChatGPT 这些也能写代码的工具，那也很不一样：它们确实写代码，但然后呢？
-Fabian：然后你得找地方托管，得在别处弄个数据库，还得在别处弄个分析平台。
-Fabian：在 Lovable 里我们把这一切都变简单了，我觉得人们很吃这一点。
-主持人：我觉得他们在追你。Claude 上了 Artifacts，ChatGPT 有 Sites，都是迷你版的 Lovable 竞品。
-主持人：虽然离生产级质量还差得远。但如果有人想待在自己家里的工具里，那就留在那儿。
-Fabian：我觉得这类替代品永远会有。
-Fabian：说到底，对我们来说就是听用户的话。
-Fabian：我们一直不太看别人在做什么，因为我们觉得从用户和他们在做的事里学得最好。
-Fabian：我们在这个"让人简单地写、运行、运营软件"的前沿上。
-Fabian：而下一个前沿，就是这些商业能力。
-Fabian：我们要确保你能高效地做营销、做销售外呼、让 agent 回答客服请求，这些围绕经营一家公司的事。
-Fabian：甚至内部的工具，我们会帮你注册公司、帮你开银行账户，给你一张信用卡，再给你的 agent 一张信用卡。
-Fabian：这就是我们现在在做的事。
-主持人：为了把低成本模型的产出最大化，你们投入了多少？我猜你希望用户从你的服务里拿到最大价值。
-主持人：你们有很严格的评测集，那么"选最便宜的模型拿最好的产出"这件事具体怎么做？
-Fabian：我们对用户的承诺是交付尽可能高的质量，当然要在合理范围内。
-Fabian：我们不可能对什么都用最贵的模型、开最大 effort。
-Fabian：但在合理范围内，我们给你最高质量。
-Fabian：在这之上我们有自己的一套路由模型，会看你的请求：如果只是改个按钮颜色，没必要让谁去跑一个大模型。
-Fabian：那种情况我们会走小模型，比如为此微调过的开源模型。这对用户更好，因为更快。
-Fabian：对用户也更好，因为更便宜。对我们更好，因为也更便宜。
-Fabian：而且质量一样，因为你提的就是个简单要求。
-Fabian：所以我们可以很聪明地决定把你路由到哪个模型；一旦我们不确定小模型能不能搞定，就路由到最强的模型。
-主持人：顺着问：你们怎么做到为六个月后的模型而建？
-主持人：推理模型会有很大的阶跃式变化，你需要预判能力走向，同时让 harness 不过时，不至于新模型一出、基准一变，你一夜之间要重写。
-Fabian：我在演讲开场就讲了，我和 agent 的关系很复杂。
-主持人：你们还读代码吗？
-Fabian：因为 Lovable 早期我们做的正是你说的这件事：我们想为未来而建，建一个能利用下一代模型的系统。
-Fabian：结果我们在系统上过度投资了。
-Fabian：从那以后我到处给的建议是：build for what works today。
-Fabian：因为把这些模型的智能用起来、落到具体事情上的价值太大了。
-Fabian：在我们这里是写代码，给任何人一个简单的界面。
-Fabian：也可以是任何事：你可以把这智能和任何东西结合，跳过今天这个巨大机会去为未来优化，其实是很危险的。
-Fabian：当然你得聪明一点，这里没有标准答案。
-Fabian：我们现在到了可以多押一些未来赌注的阶段。
-Fabian：所以当我们建 agent 编排和 sandbox 的系统时，我们会考虑规模。
-Fabian：目前我们的瓶颈已经变成世界上有多少 DRAM，而不是架构。
-Fabian：另一件可能不太面向用户、但技术上很漂亮的事，是你们把 Vite 重写成了 Rust。
-主持人：就是"什么都用 Rust 重写"那个梗，能出什么问题呢。不过你们的数字很惊人。
-Fabian：我们有个同事叫 Rafa，很有才华，是他做的。
-Fabian：但那里面仍然有很复杂的东西，只是和以前相比，现在确实可行了。
-Fabian：团队里一个工程师看了一眼就说，这里可以优化很多，我们只需要重写 Vite。
-Fabian：我说你在说什么，重写 Vite？
-Fabian：我也去翻了那份源码，我说等等，先别。
-Fabian：但他一周就把它扔出来了，当然之后还有很多持续的优化。
-Fabian：好处在于，它是个构建工具、是个编译器：只要输入输出对得上，就是对的。
-Fabian：而且如果你用的工具有好的测试用例，那就容易得多。
-Fabian：我觉得这里发生的事是：我们拿通用的开源软件，针对我们的用例去优化。
-Fabian：如果你只在本地开发环境跑，你根本不在乎多几百 MB 内存。
-Fabian：但如果你每天乘以一百万次，我们就开始在乎了。
-Fabian：所以对我们来说做这些优化很合理，我们大概是最早真的需要这么做的公司之一。
-Fabian：现在它开源了，任何人都可以用。
-Fabian：我觉得越来越多公司会为自己 fork 和优化，不一定要给别人，只是能拿下某个东西、fork 它，然后继续 rebase 到最新上游，让 AI 替你做这份工作。
-Fabian：我觉得我们会看到越来越多公司内部的专用开源项目。
-主持人：给大家留个印象：你的演讲里有很多真正的大规模系统优化，是实打实的系统工程。
-主持人：用你们的梗说，你在 Lovable 里可以在任何一步 fork 任务，包括"把读文件重写成 Rust"。
-Fabian：经典的例子。
-主持人：这就是那种"你在优化某样东西"的例子。也许你该先试试用原来的语言优化。
-主持人：比如 Vercel 那帮人现在在 Cloudflare，在 TypeScript 工具链上用 TypeScript 本身做优化，从 TypeScript 里榨出很多性能，而不是重写成 Rust。
-主持人：所以有很多条路可以让某个东西变快，能 fan out agent 去试这些不同的路，本身就是 fork 电脑和 agent 的一个很好的用例。
-主持人：下一个基础设施或底层技术的"白鲸"是什么？有哪件事你特别想解决、而且正在卡你？
-Fabian：是商业上的事。
-主持人：软件已经解决了？
-Fabian：解决了。
-主持人：那是什么？
-Fabian：如果你想注册公司，爱沙尼亚有一个很好的 API 可以注册企业，所以我们可能会在那边做点事。
-Fabian：但这些和真实世界有关的事，才是下一个前沿的能力，我们得投入去解决，而这些不是写代码就能解决的，你得和人打交道。
-主持人：你们怎么权衡美国和欧洲？你们显然是很强的欧洲名字，但美国也很重要。
-Fabian：我们来自欧洲，总部在斯德哥尔摩，所以当然有一点"从那里做起来"的骄傲。
-Fabian：但我们对美国作为创业地、作为市场都非常尊重，美国对我们也是巨大的市场。
-Fabian：我们其实不是在为某个市场做产品。
-Fabian：Lovable 的托管是分布在边缘的，所以会离你所在的城市很近。
-Fabian：数据库托管这些也一样。
-Fabian：所以产品本身是全球的，除了少数我们不能提供服务的国家，其他任何人都能用，我们是为全球舞台而建。
-主持人：还有别的吗？招聘？
-Fabian：我们在招人，尤其是那种极度关注用户、又很擅长用 AI 的产品工程师。
-Fabian：就是真正的系统性思考者。我们的工程团队在伦敦和斯德哥尔摩。
-Fabian：可以看 lovable.dev/careers。
-主持人：我们聊了不少备忘录。有什么预测，或者你想发出来的备忘录？
-Fabian：那份备忘录就是：build for the current reality。
-主持人：这是份好备忘录，是个很好的提醒。
-主持人：我们太常听到"为未来的模型而建，这样你才不会被干掉"这种建议。但你说的是反过来。
-Fabian：对我来说，下一步真正是这些商业能力，是去解决它们。
-Fabian：我觉得大家正在意识到，我们要走向世界模型、走向机器人，这些帮你和真实世界对接的东西。
-Fabian：有些会是物理的，有些仍然是数字的，但都会有监管。
-Fabian：所以我们会本着"去掉用户摩擦、让产品更无缝"的精神，帮人穿行这些事，而不必自己去穿行。
-Fabian：让 Lovable 或我们的 agent 替你做。
-主持人：非常感谢你抽时间，也谢谢你的演讲。
-Fabian：谢谢你们邀请我。
+
+主持人：接下来六到十二个月里，每一份软件大概都需要被重写，至少其中一部分需要被重写，这很疯狂，也有点吓人。现在是时候——恕我直言——拼命把这些改动做完，因为现实是，如果你在 2024 年问我黎曼猜想在 2026 年被证明的概率，我会说，什么……拿枪指着我的头，把我所有的钱都拿走，也没可能。所以我认为这是一次警钟。
+
+主持人：这位是 Matan Grinberg，Factory 的联合创始人兼 CEO。Matan 在理论物理领域待了十年，然后离开去建会写软件的 AI agent。三年时间，Factory 成了一家 50 亿美元的公司。这一期我们聊 AI 加密领域的这次警钟，聊他为什么认为所有软件都需要被持续重写，以及为什么写代码从来都不是最难的部分。我是 Matt Turck，这里是 MAD Podcast。
+
+主持人：嘿，Matan，欢迎。
+
+嘉宾：谢谢邀请，很高兴见到你。
+
+主持人：好，我们会深入聊 Factory 的 harness 和软件工厂，但我想从录制这周最大的新闻开始。周三，美国政府说，AI 公司取得的发现影响了我们今天使用的大部分加密形式，需要升级到所谓后量子标准。你在理论物理待了十年，包括量子物理，现在你经营一家做软件的 AI 公司，你是回答这个问题最合适的人。公司应该担心吗？
+
+嘉宾：取决于你是什么公司，但总的来说，我认为答案是应该。不过我认为"健康地担心"和"恐慌"是完全不同的两件事。我觉得现在人们可能有点太急于制造恐慌了，也许是因为这能带来更多点击、点赞和浏览量，某些情况下还能带来更多收入。所以这里面有些东西需要被拆开看。我们团队里有位叫 Teresa 的同事发了条我觉得挺有意思的推，她在讽刺地说，嘿，我们是 PLG 公司，panic led growth，恐慌驱动增长。我觉得现在可能有太多公司在采取这种做法，因为它确实有效。
+
+嘉宾：现实是，而且看起来情况是这样的：似乎已经有人证明了 P 等于 BQP，这个我们可以展开聊。基本上，这就是为什么政府和一些公司发布了关于需要向后量子迁移的声明。
+
+嘉宾：公司应该担心，也确实应该为了稳健性去做这个迁移。但据我理解，这不是那种紧急到 RSA 已经全破了、一切在几周内崩塌的事。我确实认为可能是几个月内我们需要做一些改动。重要的是，很多改动会发生在我们所使用的服务商那里。然后取决于你是什么样的公司，可能有些改动需要你自己实施。但如果你不在软件公司，除了遵循标准的最佳实践、在处理不想外泄的讨论时使用 WhatsApp 或 Signal 这类加密通讯工具之外，你并没有需要立刻采取行动的事。所以我认为这值得担心，但不值得恐慌。
+
+主持人：好。对那些确实受影响、应该担心的公司，从现在的 RSA 标准迁到后量子标准，工作量有多大？我们在说什么量级？
+
+嘉宾：我会说，对那些确实需要采取行动的公司，是的，现在是时候——恕我直言——拼命把这些改动做完。因为现实是，如果你在 2024 年问我黎曼猜想在 2026 年被证明的概率，我会说，拿枪指着我的头，把我所有的钱都拿走，也没可能。
+
+嘉宾：所以我认为这是一次警钟，不是说要立刻做这个具体改动——那个你确实应该尽快做——而是说，我们需要改变我们思考如何发布修复、如何更新软件某些部分的方式。因为即便这一次我们还有几个月才会开始公开变得脆弱，我认为更重要的是我们需要改变所有软件的 cycle time。因为这一次我们也许时间更多，但未来可能是几周甚至几天的事，那时现有的周期时间根本不够用。所以我认为这是一次更广泛的警告和警钟。
+
+嘉宾：确实有些改动你需要尽早做，而不是拖。我们在 Factory 也确实发布了一个 skill，能帮你实际去执行一些后量子迁移。
+
+主持人：对，我们聊聊这个。你们的反应是什么？你们在公告之后 24 小时内就做出来了。你们发布了一个叫 migrate post quantum 的开源 skill。它是做什么的？对不太跟这些的人，"skill"到底是什么意思？
+
+嘉宾：好，skill 其实就是一组给 agent 用的指引和说明，里面包含某个特定领域的洞见。在这个例子里，它给 agent 武装的领域是密码学，理解如何审视你现有的工程资产或代码库，理解哪些部分比较脆弱，以及如何实施改动让它们在后量子环境下稳健。这个 skill 做的就是这件事。你把它交给 agent，它会扫一遍你的代码库，理解哪些是脆弱点或薄弱点，然后真的进去做那些改动，提交一个 PR 去修复。这里的想法是，有些人完全不知道发生了什么；网络安全圈里当然有很多人对此了如指掌，我确信他们多年来一直在沙盘推演，"如果这一天来了会怎样"；但我认为世界上大多数人一直抱着这样一种看法：你可以建一份软件，如果它今天安全，那它大概未来几年也安全。所以这不是人们习惯去例行做的事。我们只是想把它放出来，帮那些还没准备好的人完成这些改动。
+
+主持人：而 agent 特别擅长这个，对吧。你在文章里提到，这基本上是个"大海捞针"式的问题。为什么 agent 这么擅长这类问题？
+
+嘉宾：agent 之所以很强，是因为这其实是个相对公式化的过程，大致可以归结为：扫描现有代码库，理解我们在哪里用了现有的加密方法。我抛出几个名词，方便想深入了解的观众去查：这里的关键词是 RSA 或 Diffie Hellman，这些是我们目前做加密的标准工具，它们利用了一种很漂亮的东西叫椭圆曲线，我们可以专门做一整段讲椭圆曲线、质数和计算复杂度。
+
+嘉宾：也许到后面我们会失去大部分听众。包括主持人。是的，也许吧。
+
+嘉宾：说来有趣，很多法国数学家对这个领域有贡献。所以这可能是一种民族性的东西。
+
+主持人：我会把功劳全揽下来。是的，作为一个合格的 VC，我很擅长这个。
+
+嘉宾：太好了。抱歉，你继续说。所以 agent 非常擅长有条理地扫描、理解我们目前在哪里用了这些方法，理解并分诊我们该如何把它改造成更稳健的后量子方案，从而抵御潜在的利用，然后直接实施这些改动。而对一个人类来说，假设在某个代码库里有一千处这样的地方，这是很合理的量级，人类可能要花几周。而且每一处都会略有不同，它与别的软件如何交互的细微差别也各不相同，这很花时间。agent 非常擅长把一个通用的变换或通用框架，以略微不同的细微处理实现在整个代码库里，然后真的去测试并验证我们迁移成功了。
+
+主持人：我很喜欢你文章里还有一节讲 agent 不能做什么。你怎么决定什么交给 agent、什么时候人类接手？
+
+嘉宾：这是我们一般会……在 Factory 里你可以选择自主度等级。你可以选择 agent 做的每件事都要你批准，也可以说你在这个领域不是专家、你把判断交给它、只在真的需要你时才 ping 你。所以某种程度上，我们的假设是信任用户自己决定要多自主。
+
+嘉宾：一般来说，我做事的指导原则是：我是否懂得足够多，能够对这件事该怎么做出有主见的判断？还是这超出了我的领域，那我就信任这个在整个互联网上训练过的模型以及它外面的 harness 去做一些决定。特别是网络安全方面，很多工程师可能不是专家，那种情况下他们大概会用更高的自主度。不过我建议现在是个学习这些的好时机，因为有一个标题正变得非常清晰：关于工程师会消失有很多说法，我认为至少在 2027 年成立的版本是，如果不再有软件工程师，那是因为那些软件工程师变成了安全工程师。我认为从此以后，不安全的软件将不再有市场，如果说以前还有的话。但现在会非常清楚，这是不可谈判的。
+
+主持人：有意思。也许问个宏观问题。我们正处在一个节点：Anthropic 推迟了 Snax 模型的训练，OpenAI 说他们在九月暂停过。我们是不是到了模型强到无法按全速实时发布的时候？
+
+嘉宾：我认为现在确实到了需要更审慎思考模型如何发布、如何扩散到公众中的时候。比如我认为有一件事是确定的，听起来可能有点吓人，但很重要：未来六到十二个月，每一份软件大概都需要被重写，至少一部分需要被重写，这很疯狂，也有点吓人。但它不止于此：每出一个新的前沿模型，每一份软件都需要被持续重写。
+
+嘉宾：那怎么办？有些关键基础设施是没法在几天内重写的。我认为模型向公众发布的过程里，必须包含某种合作：如果我们部署在一家大银行，而有一个新模型会在某些软件里发现新的漏洞，那么在向公众发布这个模型之前，负责任的做法是先对这些软件做红队，找出那些漏洞，修复它们，然后再发布。这里面有大量政策层面的问题：谁算在关键基础设施的圈子里、谁能拿到这种提前预警、怎么确保不泄露？因为哪怕只是泄露"这个包有漏洞"，也足以让对手拿到足够信息，在他们之前找到并利用这个漏洞。但我认为我们肯定需要更审慎地考虑发布时机，它必须在某种程度上分阶段进行，因为有些基础设施我们必须确保能抵御这些模型新能力带来的冲击。
+
+主持人：所以这是否意味着你基本上处在一个持续的软件生命周期里：模型一出，你就重写软件、红队测试，几乎是一种新的软件开发生命周期？
+
+嘉宾：我认为这正是软件工厂如此重要的原因。网上有很多讨论，软件工厂是不是 slop 工厂，它们是真的吗，你到底在里面建什么。我们在企业里看到的特别之处是，这些东西会变得必要，是因为底下的代码必须是一个流动的东西。所以我们需要一个稳健的东西，约束、组织知识和产品需求都住在那里，那就是规格、PRD，或者字面意义上的软件工厂本身。
+
+嘉宾：关于软件做什么、它如何与其他软件或用户交互的信息，住在那里。而底下的代码必须是动态的、不断演化的。我们不习惯那个世界。我们习惯的是，很多这类信息住在代码里，另外还有一些古老的文档比如 PRD 和规格，最初信息以某种形式在那里，但后来被真正固化进代码本身。
+
+嘉宾：我认为我们实际上要倒过来：从信息论上讲，你应该能从规格、PRD、软件工厂本身、linter、测试——所有这些东西里拿到你需要的一切，它们必须定义你软件的轮廓，而真正的代码只是填补缝隙，但它必须持续演化。这里大概有个类比，就是"你不可能两次踏入同一条河"，因为每次它都变了。我认为软件在某种程度上会是这样：河岸看起来可能一样，它走的路径大致相似，但每出一个新模型，可能都会发现新的漏洞。所以底下那份代码必须演化，才不会被攻击。
+
+主持人：好。所以现在似乎正是聊"软件工厂到底是什么"的好时机，这既是公司名字，也是你们所做事情的核心概念。最简单的理解方式是什么？
+
+嘉宾：我通常喜欢这样说：不管你知不知道，你早就有一个软件工厂了。就像作为一个人，不管你知不知道，你有一张日程表，它可能只是非常没有条理，想到什么做什么，非常随性，但总的来说你人生的每一天都有日程，只是可能非常没有规划。
+
+嘉宾：同样，每一个在建软件的人、每一家公司都有一个软件工厂，它可能非常临时、混乱、定制化，或者非常手工。关键在于，我们要进入的这个世界，需要你把那个软件工厂自动化，让它真的……大幅提升吞吐量。
+
+嘉宾：而做到这一点，不只是用 agent 生成代码，它在软件开发生命周期的最前端同样重要。比如一张票据，它是怎么产生的？是因为来了一个客服请求？是一个 bug 报告？还是你在 Datadog 里看到了故障？然后你有一套由人来写这些票据的流程，还是有一个系统来做？我们想把所有这些尽快搬进那条装配线，来精简并提高你的带宽。
+
+嘉宾：聊这个比喻时自然会问：那人怎么办？但我认为重要的是，我们要去的那个世界是：过去是人类工程师写软件，现在人类工程师写的是生产他们软件的工厂。
+
+嘉宾：这仍然是一个非常工程化的问题。你需要在搭建这条装配线时决定，我们有审计和监管、有设计评审、需要和基础设施团队确认、和前端团队确认，组织越大这些流程越复杂。而在建这个软件工厂时，真正正确的流程是什么？不只是基于组织结构一直以来的样子、不只是基于过去因为人而形成的做法，而是从第一性原理去想：从一个想法到一个进入生产环境的代码改动，最优路径是什么？我们又如何持续监控它、优化它、建立让它自我改进的回路？
+
+嘉宾：我最常用的例子是注册引导流程。onboarding 其实是一个你可以真正设置成自我改进的流程。因为如果你是负责 onboarding 流程的工程师，想优化它，你会看数据、看用户在哪里流失，看到如果我们把这个按钮放这里，用户就看不见了，或者他们看见了，但被这段文案搞糊涂了。你可以很容易地追踪这些数据，然后改代码、做 A/B 测试，理解如何优化这个工作流。
+
+嘉宾：我们希望把工厂设置成能尽可能多地优化这类流程。而这对人来说是一个创造性的工程问题。你需要把你的软件工厂搭成能优化所有这些不同子步骤的样子。
+
+主持人：而在实际操作上，就是一串 agent 处理各自独立的任务，然后交给下一个 agent？
+
+嘉宾：是的。而且我认为重要的是，它非常像一个多 agent 系统，就像软件工厂本身。对于一条给定的工作流，会有很多部分，可能有 10 个 agent 或 100 个 agent。
+
+嘉宾：因为从方向上看，一年前你只有一个 agent。现在人们在炫耀，哦，我有 10 个 agent 在为我工作。你可能会说，Matan，我有 50 个 agent 在为我工作。我觉得……
+
+嘉宾：agent 这个单位并不……它不太说得通。我认为短期它说得通，因为我们习惯了人，我们在做那种类比。但真正我们想挂上去的度量单位是……
+
+嘉宾：或者说它在做什么……对我们来说，一个用途是：每出一个新模型，因为我们是模型无关的平台，我们要确保它在我们的 agent Droid 里工作得很好。
+
+嘉宾：在流程中的任何一个时点，可能是三个 agent 并行，也可能是一个、十个、十五个。你希望它是动态的，能根据工作的形态张开又收回来。
+
+嘉宾：这重要吗？那真的是个好指标吗？关键是你在做什么、你实际完成了什么。我认为这比 agent 数量这个单位有意思得多。
+
+主持人：所以价值在编排上？
+
+嘉宾：在编排、在你实际出货的东西、在你实际完成的工作上，也就是工作流。我们在产品里叫 work streams。你拥有的是哪些工作流……
+
+嘉宾：如果我们把组织里的人先忘掉，只去想那些正在发生的、成块的工作，我们会怎么定义它们？不是按数字……
+
+嘉宾：比如优化我们的 onboarding 工作流。这跟产品的其他部分，比如计费部分，是相当不同的。所以优化你的 onboarding 工作流……
+
+嘉宾：然后按需要，它可以随时起停 agent 来完成各种任务。
+
+主持人：好，这就是软件工厂 101。为了帮大家完全理解这个市场，它似乎被切成三块：我们刚聊的软件工厂，然后是 AI……
+
+主持人：然后是 AI 队友这个概念，来自你们在 Cognition 的好朋友。这样描述这个市场对吗？各自的优缺点是什么？以及，大概为什么软件工厂会赢？
+
+嘉宾：我认为大家在一点上是共识：IDE 里的编程助手不再是最优解，因为我们完成的事情太多了。IDE 作为界面，从……它仍然有用。
+
+主持人：所以它没死。IDE 没死。
+
+嘉宾：它没死，它只是不是未来。对吧，我们在 IDE 里花的时间在严格递减。仍然有用，但只是……
+
+嘉宾：它在你的屏幕共享里占的那块时间在减少，也就是它作为一个开发者出现在你屏幕上的时间在减少。这是我们花很多时间思考的事。
+
+嘉宾：显然，我们的名字可能暴露了我们的偏好，但我认为这确实值得彻底想清楚。基本上，你落在哪一边，取决于你认为……
+
+嘉宾：这是个有趣的优化问题。清楚的是，金字塔式的组织结构以及与之相关的信息流，在一个没有……的世界里是说得通的。
+
+嘉宾：因为它不会对每个任务都一样。解决线上故障和优化 onboarding 工作流看起来完全不同，跟分诊 inbound 客服也不一样。
+
+嘉宾：与此同时，如果你选队友范式，你的队友会继承你的权限，于是你本质上是在造一个影子组织。你有你的组织……
+
+嘉宾：我们习惯那种流程，但我认为那会把我们困在一个局部最优。现实是，用软件工厂你其实也可以映射成那样，你只是不被强制。而如果你……
+
+嘉宾：那是短期收益，长期痛苦。
+
+主持人：而在工厂里，你有更多透明度、灵活性和颗粒度。所以你可以决定把光标从完全透明移到某种最终感觉像 AI 队友的状态。
+
+嘉宾：基本上是在说，你从一张白纸开始：我们有一个空的工厂车间，我们要把它搭起来，决定我们想怎么做这个漏洞修复。
+
+嘉宾：你不需要说，这个人是这么设的，他住在这个组织的这个部分，所以自然得去问他。不，我们从第一性原理开始。
+
+嘉宾：如果我们想要中间态，这个工作流长什么样？我认为这把你从组织里已有的结构中解放出来一点。你可能会发现组织里已有的结构……
+
+嘉宾：但它只是允许更大的灵活性。
+
+主持人：代价是什么？
+
+嘉宾：代价是你必须有主见。因为现在你不只是映射成"哦，这就是我的队友"，它一开始是我自己的克隆，给你一个可能相似的初始化。
+
+嘉宾：我想做这件事的最优方式是什么？为了帮上忙，我们有一支很棒的交付团队，去和这些组织一起弄清楚现状是什么、他们怎么……
+
+嘉宾：但很多人说，嘿，我真的不喜欢我们以前的做法，我要确保这些系统生成的新代码比以前好得多、完全不像过去。我认为通过这样做……
+
+主持人：既然聊到 CIO，CIO 们开始用软件工厂的典型方式是什么？是迁移，还是一个全新的项目？
+
+嘉宾：一般来说，大概有三个起点。过去一个半月，全都是网络安全，全都是关键漏洞修复。因为，你知道，这是一回事……
+
+嘉宾：但你不能只用最贵的模型来做，因为成本会高得离谱。所以我们一个很常见的用例是用软件工厂自动化来解决这些漏洞，既有主动的，也有既有的。
+
+嘉宾：这在节省成本上效果巨大。我们很快会有几个案例研究出来。另一个是现代化和迁移。很多人……
+
+嘉宾：这些通常是工程师讨厌做的事。所以即便组织对采用 AI 比较犹豫，如果我们能进去做工程师绝对讨厌做的事，而且不是花……
+
+嘉宾：让我们帮你把它自动化。所以你能看到，我们不是来取代你的，我们是来提高你的杠杆的。我认为现代化和迁移就是个很好的例子。最后……
+
+嘉宾：就是自动化从票据一直到已合并 PR 再到上线的整个过程。每家公司都有巨大的积压，他们不想只标准化在……
+
+嘉宾：所以这也是一直在帮他们做的事。
+
+主持人：我很好奇。2026 年底、接近 2027 年，我们处在瓶颈的什么位置。准备这期节目时，我看到哈佛一项针对 655 家公司的研究，基本上说 agent 很擅长提升……
+
+嘉宾：我认为行业里每个人都该补一堂流体力学。一般来说，当你有条管道，你把某一段加宽，却不处理其他段……
+
+嘉宾：那些会是符合你组织最佳实践、真正交付你需要的东西、能过审计、人类可读、遵守所有这些标准的好代码吗……
+
+嘉宾：现在很多人在感受这种痛。我认为这要求重新关注开发者体验的一些基本功。所以，如果你能……如果有组织标准……
+
+嘉宾：我们该做的时候没在做。软件工厂做的是建立反馈回路：如果某条机构知识没有住在你的代码库或你的知识……
+
+嘉宾：所以把部落知识编码、放进你的工程资产，这基本上是工程师新的最重要工作之一。这就是我们说工程……
+
+嘉宾：去做这件事。做这个改动。这可能要花几周。把那个编码出来长什么样？那意味着建一套 design system，放进 Figma 或别的什么，让它非常稳健。
+
+嘉宾：这套 design system 覆盖所有重要细节，通过 MCP 或某个 connector 把它接进你的软件开发生命周期。然后现在如果一个工程师在做一个……
+
+嘉宾：我们需要改这里的这一部分。错在 design system，因为 design system 没有那条信息。所以设计师的工作就是进去确保……
+
+嘉宾：这就是软件工厂建立的反馈回路：你要确保没有任何信息只活在人们脑子里，尽可能多地把它们编码出来。
+
+主持人：我复述一下，我听到很多机构知识、部落知识、人。所以这既是组织问题也是技术问题，对吧？因为我刚说的……
+
+主持人：是的。
+
+嘉宾：百分之百。事实上我会说，现在企业里 ROI 的障碍，更多是上下文和信息的架构，而不是模型的能力。
+
+主持人：好。我们回到多个 agent 协同这个想法，因为这种 agent 集群的东西太令人兴奋也太重要了。我们聊了工作流。
+
+嘉宾：mission 基本上是一种让 agent 在一个非常大、非常长周期的任务上连贯工作的方式，可能持续数周。我认为这里重要的是，衡量 agent 能力最好的指标之一，是它能在多大的任务上连贯工作，以及能根据所处阶段动态扩大和缩小问题的规模和范围。
+
+嘉宾：到目前为止，它仍然是外面产品里能连贯运行时间最长的。很多大企业用它来承担那些原本可能要交给人类工程师几周才能完成的艰巨任务。而我们实际看到的是 work streams，这个我们很快会更广泛地推出，work streams 是它的后继：mission 是一次性的一笔，比如我们去把这个大东西建出来，要三周；work streams 是这个，再加上它可以持续运行。所以它是一个更高层的抽象，可以按需完成任务，也可以根据你在做的工作无限地持续下去。我认为从高层看，这种简化或合并是合理的，因为作为用户，你并不总是知道这件事我们是要永远做下去，还是一次做完就结束。
+
+主持人：而在实操上，如果一堆 agent 在同一个代码库上工作，你怎么保证它们不互相踩脚？
+
+嘉宾：我认为好的编排在这里很重要。好的信息层级，以及在需要时引入层级，比如有一个 orchestrator agent 去分派……
+
+嘉宾：work streams 好的一点是它还是多人的。因为不仅 agent 之间的信息层级重要，人之间的信息层级也重要。因为如果你……
+
+嘉宾：你在我做同一件事的时候刚刚在这上面烧了 10 亿 token。这样一来，它实际上会把你引到已经在进行的工作流里去。
+
+主持人：在 2026 年底，回顾所有进展，agent 构建里一个大家都在谈的典型问题是 context rot。也就是在……
+
+嘉宾：好问题。我认为一部分原因在于，你的软件工厂越差，你暴露在这个问题下越多。因为如果你的软件工厂等同于一个 agent 什么都临时做，那它就得完全依赖它的记忆和上下文，最终它确实会被填满。而如果你建了一个很稳健的软件工厂，把大量部落知识不是放进必须在上下文窗口里的文档，而是放进确定性的校验器、linter、pre-commit hook、测试，那么其中很多就从 agent 的上下文窗口里卸载到了代码库和软件工厂的静态部分。
+
+嘉宾：所以，能往上下文里塞东西不等于你应该塞。事实上，任何你能卸载并变成可运行的确定性测试的东西，通常都好得多，因为它效率更高、也更稳健。这也是转向工厂工程师的一部分：去想这类事情。因为这些模型越来越强，如果我有一张清单，列着监管要求我在每次改代码时必须检查的五件事，我可以把这五件事放在一个 PDF 里，每次 agent 要提交改动前给它。
+
+主持人：我们聊了代码评审和批准。我们现在是不是到了 agent 检查 agent、agent 批准 agent 的阶段？这是工厂世界的一部分吗？
+
+嘉宾：绝对。这……它其实在每个人手里，由你决定想怎么做。就像你建一座实体工厂，你会有机器人去……
+
+嘉宾：这个看起来能过质检吗？但也有些部分你会说，这里我们需要人的手感或人的眼睛。这取决于……
+
+嘉宾：我认为类似地，在你建软件工厂时，工程师工作的一部分就是决定哪些情况下我们有足够信心让它完全是 agent 验证 agent……
+
+主持人：我想花点时间聊 Factory 的 harness 部分。你们不建模型，如你所说，你们是模型无关的。所以价值很大程度上，如我们所说，在编排上。我很好奇你们学到了什么，什么样的 harness 才是好的，好到能创造这种水平的性能。
+
+嘉宾：我认为最大的心得，是模型公司不喜欢、而人们常常感到意外的：你其实会通过让 harness 保持模型无关，建出一个性能更强的 harness。因为不同模型有各自的细微倾向，当你支持所有模型时就能捕捉到它们，而不是过度拟合某一个模型。正因为需要支持 OpenAI、Anthropic、Google、Grok 和所有开源模型，我们反而让它在每个模型上都严格更强，最差也是同等性能。这并不平凡，但我认为它和训练模型本身有个有趣的类比：朴素地想，如果我想训练一个对我很好的个人助理，理论上你会想，哦，用 Matan 的所有数据训练它，它就会是很好的 Matan 助理。结果我们发现，过去十年学到的是：要让我变成一个好的个人 agent，用整个互联网训练它，然后给它一点关于我的上下文，效果远比只在我自己的数据上训练好得多。所以有个类比浮现出来：数据之于模型，就像模型之于 harness。你给 harness 暴露的模型越多样，harness 就越好，就像你给模型暴露的数据越多，模型就越好。
+
+主持人：这就是 harness 的"苦涩教训"。在 AI harness 构建者的世界里，一直有场争论：是给 agent 一堆通过 MCP 接的结构化工具，还是给它一个……
+
+嘉宾：总的来说，我 belief 是：如果你想让 agent 表现得和人类一样好，就该给它访问和人一样的工具和信息。所以不只是代码库，还有你的 Jira、Linear、Slack 和 Teams、你的数据，人类能访问的，agent 也该能访问。人类通常会拿到一台能执行代码的笔记本电脑，同样，agent 也该有一台它能用的电脑，去执行它写的代码并据此迭代。
+
+嘉宾：我们的产品哲学是非常模块化：我们不想告诉一个组织你必须用这种沙箱、这种运行时或环境。一般来说，我们……
+
+主持人：回到你刚才说的，从 harness 生产者的角度看，底层模型在某种程度上没那么重要。显然……
+
+嘉宾：我认为现实是，我们的命运两边都没有注定。如果模型提供商变懒，它们会很快商品化；如果我们变懒，我们会被商品化。就像……
+
+嘉宾：如果我们变懒，而模型的扩张快于 harness 能力的扩张，那它确实会被商品化；如果 harness 的扩张快于……那……
+
+嘉宾：唯一的出路是让你的模型显著优于所有其他模型，以至于没人会想路由到别的模型。
+
+主持人：我记得你预测开源模型会拿下多数 token，即便落后半代。你在七月说过，12 个月内 90% 的 token 会是开源。现在十二月，你还是这么说吗？
+
+嘉宾：是。我认为我们肯定……我认为我们还没到 90%，但现在已经是两位数的高位了。在我们很多客户那里，已经超过 50%。重要的是……
+
+嘉宾：你当时也提到了这个细微差别。token 份额不等于美元份额，现在仍然如此。这些开源模型的 token 便宜得多，它们的 token 占比在快速扩张。它们便宜很多，而那些非开源的 token 确实更贵，人们仍然在用。
+
+嘉宾：我认为这是一种健康的平衡。我认为那个对我来说还不明显、但我非常想看到的问题是：很清楚，随时间使用的 token 总量在指数增长。我很好奇的是花在 token 上的美元那条曲线长什么样，以及 AI 原生公司和更传统的公司会有何不同。因为你可以想象一个世界：对传统公司来说，如果继续这条 token 支出指数曲线能获得回报的时间太长，它们可能不够积极、不够大胆去继续那笔投资，我们可能会看到一家银行在 token 上的美元支出出现 S 曲线。而研究实验室，我非常预期……
+
+主持人：是的，我很好奇你在这点上看到什么，因为你有一线视角看大企业如何使用商用 API 和开源模型，它们如何决定什么场景用什么。这是成本问题还是……
+
+主持人：Neon 就……
+
+嘉宾：顺便说一句，Neon 是个多了不起的模型。就这个瞬间来说，致敬 Google。之前所有人都在质疑他们，看到 Neon 这么好真是太酷了。
+
+嘉宾：这真的非常令人兴奋。
+
+主持人：是的。我觉得过去几周大家都爱上那个模型了，看着很美好。所以这是成本问题，还是……
+
+主持人：你有没有看到，比如，人们在网络安全上用开源 AI？因为那敏感得多。给我们讲讲你看到的情况。
+
+嘉宾：我们看到几种不同的情况。一方面，有些组织说，看，对这些任务我们显然不需要前沿模型，那把那些工作负载切到开源模型，因为它们够用。
+
+嘉宾：而这一点我认为是目前最重要、最相关的用例。如果你正在被攻击，实际上有好几个例子是：想用前沿模型来防御，请求被拒绝了。想象有人闯进你家，而你以为是朋友的人把你的手反绑在背后，你还说，嘿，别反抗。
+
+嘉宾：这是怎么回事？所以我们很多客户实际上在非常紧急地想建立的一件东西是，我们要确保能……
+
+嘉宾：但还有成本节省，找出哪些地方可以省一点。也对那些非常谨慎、高度敏感的领域……
+
+嘉宾：未来几年它们表现会有多大差异，会非常有意思。我很想知道它们会等多久才看到 ROI。
+
+主持人：那在模型选择上你看到什么？在现实中，对中国的模型和西方的模型，人们有抵触吗？实际情况如何？
+
+嘉宾：有人用中国模型，而且不在意。有些人捏着鼻子用，说，哦，随便吧。
+
+嘉宾：但我们在美国托管它，我们采取了我们能做的安全措施。老实说，美国的开源模型相当不错，它们不完全是前沿，但已经很接近了。
+
+嘉宾：这只会解锁模型生态里更多的多样性，这是好事。
+
+主持人：你们自己用哪些，在可以公开的范围内？是 Reflection、Thinking Machines、Nematron 吗？
+
+嘉宾：很好。Thinking Machines 刚发布了一个非常好的模型。我们和 Nematron 团队合作很紧密，帮他们把模型在编程用例上做得特别好。
+
+主持人：后训练，对。
+
+嘉宾：正是。
+
+主持人：你对 Ergo 兴奋吗？
+
+嘉宾：是的。那真是出乎意料，我当时在 AWS re:Invent 看到它。很高兴看到，真心很高兴。
+
+嘉宾：Amazon 带着一个相当大的模型进入这个擂台。我个人还没用过，所以没法评价它有多好，但数字看起来相当扎实。
+
+主持人：我们聊的是写软件。今天 Factory 有多少是工厂自己写的？
+
+嘉宾：好问题。其实很疯狂。取决于代码的哪一部分，有些部分有 70% 是完全由工厂生成的，基于我们的规范等等。看到这个确实很疯狂。
+
+嘉宾：我们显然一直在推这个边界，但我们也服务企业，所以不能像只服务个人开发者那样随意。
+
+嘉宾：虽然写代码确实可以很有趣，其中也有某种美感。但一般来说，重点在于解决问题、端到端地拥有它。软件工厂让你能……
+
+主持人：这场对话里一直让我觉得迷人的一点是，你确实脚踏两个世界。你在自我编写工厂的世界里，同时……
+
+主持人：你怎么做到的？你怎么说服客户做这一切？
+
+嘉宾：老实说，我认为这其实是巨大的特权。第一，我很好奇，理解所有这些大企业如何构建软件非常迷人。
+
+嘉宾：所以我认为这对我是很好的扎根来源，对我们的工程团队也是，因为他们正在做的正是我们说的：越过前沿往外看……
+
+嘉宾：比如，每一家能更快扩散的企业，都能以更低的成本给客户更好的产品和服务，这对经济更好，对世界更好。
+
+主持人：当你看到一些客户或公司在 agent 上成功、另一些失败，成功的公司有什么共同点？
+
+嘉宾：你必须大胆且有野心。我认为这是很多大企业不习惯的事。在硅谷，我们按 10 倍思考。在大企业里，人们按 10% 思考。
+
+嘉宾：也许不是 10 倍，但我们需要进入 2 倍的心态。怎么能把东西做到 2 倍？这非常难。这也是为什么 founder mode 这个主题这么有意思。
+
+嘉宾：但那需要把很多公司撼动到核心，尤其是有些公司已经存在了整整一百年。所以很多情况下，这需要一个 CIO……
+
+主持人：把镜头拉远，你觉得这一切会把我们带到哪里？如果快进，我不说三年因为谁知道，但几年后，如果一切按预期发展，一家 500 人的软件公司会是什么样……
+
+嘉宾：我觉得很难说，太取决于他们在做什么。我认为无论如何，每家业务现在都能重新聚焦自己的核心能力：少数几件他们独有地能够交付、独有地处于能给用户提供的位置的事，然后极其无情地专注在那上面。其他一切，你可以让 agent 做，或者买软件，或者付钱请人做。
+
+嘉宾：但我认为这会让每个人都能对事情有远为无情的专注。
+
+主持人：最后问个私人问题。如果你回到 20 岁、在伯克利读物理博士的 Matan，你会建议他做什么？物理还值得追求吗，还是应该……
+
+嘉宾：很难说。一方面，显然在理论物理工作十年并不一定每天都帮到我。但另一方面，我总体上……
+
+嘉宾：所以我对自己的决定和花掉的时间总体上是平静且满意的。当然，有些事你回头看会说……
+
+嘉宾：也许最后用一句话结尾。我不知道最近我和法国人是怎么了，但我很喜欢加缪的一句话，我每天都在想它。它是法语的，我确信原文优雅得多，大意是：人必须把每一个瞬间活到流泪的程度。我想这就是我喜欢的心态：每一天都是馈赠，能生活在 AGI 正在浮现的时代，我们太幸运了。所以甚至很难入睡，因为每一分钟、每一个瞬间都有太多可以榨取的东西。我不知道，我就是这样看事情的。
+
+主持人：太棒了。这感觉是个绝妙的落点。非常感谢你，Matan，聊得很愉快。
+
+嘉宾：谢谢你，Matt，很荣幸。
+
+主持人：嗨，我是 Matt Turck。感谢收听这期 MAD Podcast。如果你喜欢，我们会非常感激你考虑订阅，或者留个好评。谢谢，下期见。
+
+---
 
 Generated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders

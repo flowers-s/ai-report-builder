@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Latent Space: Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special · AI Builders 日报</title>
+  <title>The MAD Podcast with Matt Turck — Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory) · AI Builders 日报</title>
   <style>
     :root {
       --bg: #f4f4f4;
@@ -103,27 +103,27 @@
       <a class="pd-close" href="index.html" aria-label="返回列表">×</a>
     </header>
     
-    <h1 class="pd-hero-title">Latent Space: Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special</h1>
+    <h1 class="pd-hero-title">The MAD Podcast with Matt Turck — Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)</h1>
     <div class="pd-source-row">
       <div>
         <span class="pd-source-k">来源</span>
-        <span class="pd-source-name"> Latent Space</span>
+        <span class="pd-source-name"> 🎙️ 播客</span>
       </div>
-      <a class="pd-jump" href="https://www.youtube.com/watch?v=BSh9_j5MtOA" target="_blank" rel="noopener noreferrer">跳转链接 <span aria-hidden="true">→</span></a>
+      <a class="pd-jump" href="https://www.youtube.com/@DataDrivenNYC/videos" target="_blank" rel="noopener noreferrer">跳转链接 <span aria-hidden="true">→</span></a>
     </div>
     <section class="pd-block">
     <h2 class="pd-block__title">核心论点</h2>
-    <div class="pd-block__body"><div class="pd-prose">Lovable 讲的故事不是&quot;vibe coding 很好玩&quot;，而是&quot;软件之后的所有摩擦都要被产品吃掉&quot;。CTO Fabian Hadin 的框架很干净：代码只是第一层摩擦，后面还有托管、数据库、支付、分析、A/B 测试，最后是注册公司、开银行账户、给 agent 发一张信用卡。当模型能力成为公共品，护城河就落在你有没有把用户从&quot;写代码&quot;一路送到&quot;赚到第一块钱&quot;。</div></div>
+    <div class="pd-block__body"><div class="pd-prose">Matan Grinberg 这期的判断可以缩成一句话：代码不再是资产，而是流水线的输出物。他十年前在做理论物理，现在做的是让 agent 写软件的 Factory，三年做到 50 亿美元估值。他的核心论证是：美国政府在录制当周宣布 AI 公司发现的方法影响了今天大部分加密算法、需要迁移到后量子标准，这件事真正的信号不是&quot;RSA 马上要被破了&quot;，而是&quot;软件必须被持续重写的时代提前到来了&quot;。如果一份软件今天安全，它不会因此在两年后还安全；每出一个新前沿模型，下游代码就得跟着重写一遍。所以真正需要被固定下来的是规格、PRD、linter、测试、以及软件工厂本身，代码则必须是流体。</div></div>
   </section>
 <section class="pd-block">
     <h2 class="pd-block__title">关键洞察</h2>
-    <div class="pd-block__body"><ul class="pd-ul"><li>&quot;为未来的模型而建&quot;是个陷阱。Lovable 早期就是因为押注下一代模型能干什么，过度投资在系统里，最后发现白干；Fabian 现在的建议反过来——build for what works today，先把当下模型的智能榨干，再谈前瞻。这是这期最反直觉、也最贵的一条教训。</li><li>多 agent 能不能扩，取决于能不能验证。他的判断条件不是 agent 数量而是 reward 信号强弱：编译错误、类型错误好验证，所以可以并行几百个；但&quot;这个改动对我的生意有没有用&quot;极难验证，而那才是 Lovable 用户真正要的东西——80% 的用户是来赚钱的。</li><li>他们把自己从 harness 里解绑了（de-harnessing）。为一个模型调优的 harness，下一代模型一出来就全扔。所以他们的策略是保持&quot;快速适配任意模型&quot;的能力，而不是把某个模型榨到极致。模型一换，工程投入不能跟着归零。</li><li>定价被模型的话痨程度打穿过。早期一条消息一个 credit，新模型一上线输出变长，毛利立刻崩。后来改成按实际输出 token 计费，才解决&quot;换模型就破产&quot;的问题。这是个很少被公开讲的真实约束。</li><li>路由是性价比的核心机制。改个按钮颜色不需要大模型，他们微调开源小模型接住这类请求，又便宜又快；不确定小模型能不能行的时候才升级到最强模型。</li><li>Rust 重写 Vite 这件事的启示不在 Rust，而在&quot;可验证性&quot;。构建工具是编译器：输入输出一致就算对，所以一个工程师一周能扔出一个叫 Orange Juice 的版本，把一个百万级日活场景里几百 MB 的内存乘数直接砍掉。</li><li>slop 不是天生的，是被看出来的。Fabian 的说法是生成式 UI 一开始并不&quot;垃圾&quot;，但所有人做得都一样之后，人们就识别出里面没有投入。所以 Lovable 的设计团队跑大规模 eval，在用户没有偏好时替用户做有品味的选择。</li></ul></div>
+    <div class="pd-block__body"><ul class="pd-ul"><li>恐慌本身就是一门生意。他引用了团队里 Teresa 的玩笑，&quot;我们是 PLG 公司，panic led growth&quot;。他的立场是&quot;应该健康地担心，而不是恐慌&quot;：多数公司的修复其实发生在上游供应商里，真正要自己动手的是少数；但这件事的价值在于它是一次警告射击，真正要改的是所有软件的 cycle time，因为下一次可能只有几周甚至几天。</li><li>agent 擅长的是&quot;公式化的长尾&quot;，不是聪明活。后量子迁移之所以适合 agent，是因为它本质上是一个可枚举、可验证的变换：扫一遍代码库找出 RSA 和 Diffie Hellman 的用法，理解每一处与别的系统的接口差异，逐处改造，然后跑测试验证。人类做一千处要几周，agent 做的是同一个框架在一千个微小变体上的重复执行。这条判断标准比&quot;agent 能不能写代码&quot;有用得多。</li><li>2027 年如果软件工程师消失了，是因为他们都变成了安全工程师。他的原话是，从此以后&quot;不安全的软件&quot;将不再有市场。这是全场最具体的职业预言，也解释了为什么他把自主度交还给用户：懂行的人自己定，不懂行的人应该去学，而不是点&quot;全部批准&quot;。</li><li>软件工厂不是&quot;更快的 agent&quot;，是把软件开发生命周期的上游也塞进流水线。票据怎么来、谁写、审计和监管在哪一环、设计评审在哪一环，全部要被重新设计。他的比喻很好用：不管你知不知道，你早就有一个软件工厂了，就像你早就有一张日程表，只是它很乱。</li><li>衡量 agent 能力的指标不是数量，是它能连贯工作的任务尺度。&quot;我有 50 个 agent&quot;这种炫耀没有意义，他要的是 mission 和 workstream 这种能连续跑数周、能动态扩缩的抽象。而且 workstream 是多人协作的：它会把两个人重复烧掉十亿 token 的浪费挡在门外。</li><li>context rot 是工厂烂的症状，不是模型的病。凡是能变成确定性检查的东西都该搬出上下文窗口，进 linter、pre-commit hook、测试。他的说法很硬：能塞进上下文不等于应该塞。</li><li>让 harness 保持模型无关，反而更强。他的论证是：支持 OpenAI、Anthropic、Google、Grok 和所有开源模型，会逼你捕捉每个模型的细微倾向，结果对每个模型都更强或至少不弱。他给的类比是&quot;数据之于模型，等于模型之于 harness&quot;：想让模型懂你，不是只喂你的数据，而是喂整个互联网再加一点你的上下文。</li><li>开源模型抢的是 token 份额，不是美元份额。他在 7 月说过 12 个月内 90% 的 token 会是开源的，现在承认还没到，但很多客户已经超过 50%。他真正好奇的是传统企业的美元支出曲线会不会出现 S 型，因为回报周期一长，它们就不敢继续投。</li><li>企业落地 agent 的真正瓶颈是上下文与信息的架构，不是模型能力。他把 ROI 的障碍明确归到组织知识和部落知识的编码上。写文档、建 design system、把规范接进 MCP，这些&quot;不酷&quot;的活才是新的工程核心。</li><li>最有意思的边角料：如果被攻击，用前沿模型来防御，请求会被拒。他打了个比方，有人闯进你家，你以为是朋友，结果他把你手反绑在背后，还跟你说&quot;别反抗&quot;。这是他支持在安全场景用开源模型自托管的真实理由之一。</li></ul></div>
   </section>
 <section class="pd-block">
     <h2 class="pd-block__title">最值得关注的信号</h2>
-    <div class="pd-block__body"><div class="pd-prose">他说下一片战场不在软件而在现实世界：注册公司、银行、支付这类必须跟人打交道、不能只靠写代码解决的事。他甚至点名爱沙尼亚的公司注册 API。如果 Lovable 真把这条链路打通，&quot;last piece of software&quot;就从口号变成了商业模式。</div></div>
+    <div class="pd-block__body"><div class="pd-prose">他把所有赌注押在&quot;人写工厂，工厂写软件&quot;这个转向，并且给了时间表：未来六到十二个月，每一份软件都会被重写至少一部分。配套的政策判断也很具体，前沿模型发布前应该先对关键基础设施做红队、修复、再放出来，而这需要一套&quot;谁算关键基础设施、怎么保证不泄露&quot;的机制。这两件事如果都发生，软件工程的职业形态会在两年内被重画一遍。</div></div>
   </section>
-    <p class="pd-date">2026-12-12</p>
+    <p class="pd-date">2026-12-13</p>
   </div>
 </body>
 </html>
