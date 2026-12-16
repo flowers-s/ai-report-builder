@@ -47,9 +47,16 @@ Thibault Sottiaux handled distribution rather than hype: Skydive is available on
 Thibault Sottiaux 做的是分发而不是造势：Skydive 面向所有 Pro 和 Business 100 套餐开放，假期期间会给 Plus 套餐放一部分额度。
 He was upfront that it is compute intensive, which is why it starts on macOS with Windows to follow.
 他很直接地说这东西很吃算力，所以先从 macOS 起步，Windows 随后跟上。
-His earlier post is the more telling one: "48 days later. Narrator: It turns out, they indeed had locked in."
-他更早的那条更说明问题："48 天后。旁白：事实证明，他们确实已经锁定了。"
+He framed it as a distribution problem before a capability one, which is why the rollout is gated by plan tier rather than by geography.
+他把它先当作分发问题而不是能力问题，所以这次放开是按套餐限制，而不是按地区。
 https://x.com/thsottiaux/status/2132558049995010532
+
+---
+
+Thibault Sottiaux (Codex & ChatGPT at OpenAI)
+
+His follow up is the punchline, a mock narrator confirming the earlier claim: "48 days later. Narrator: It turns out, they indeed had locked in."
+他随后那条是个包袱，用假想旁白确认了先前的判断："48 天后。旁白：事实证明，他们确实已经锁定了。"
 https://x.com/thsottiaux/status/2132579380165849579
 
 ---
@@ -60,9 +67,18 @@ Peter Yang ran the test most people skip, playing real Starcraft 2 matches again
 Peter Yang 做了大多数人会跳过的那件事：不是看演示，而是真的和 Skydive 打星际争霸 2。
 His verdict is specific and useful: it beats Easy and maybe Medium, then dies to Hard, because it is good at macro and poor at microing units.
 他的结论具体且有用：它能赢 Easy，也许能赢 Medium，但会输给 Hard，因为它擅长运营、不擅长微操单位。
-He also gave away the mechanism, arguing that what unlocked faster computer use was models that understand video and audio, and credited Farza and Clicky for pioneering the format six months earlier.
-他还把机制说破了：真正解锁更快 computer use 的，是能理解视频和音频的模型，并把这种形态的首创归给 Farza 和 Clicky，早了六个月。
+The caveat he adds is the honest part, that he might need the 500 plan just to get Skydive's fast mode.
+他补充的保留意见才是诚实的部分：也许他需要买 500 的套餐才能用上 Skydive 的快速模式。
 https://x.com/petergyang/status/2132709803478905193
+
+---
+
+Peter Yang (AI tutorials and interviews)
+
+He also gave away the mechanism, arguing that what unlocked faster computer use was models that understand video and audio.
+他还把机制说破了：真正解锁更快 computer use 的，是能理解视频和音频的模型。
+He credited Farza and Clicky for pioneering the format six months earlier.
+他把这种形态的首创归给 Farza 和 Clicky，早了六个月。
 https://x.com/petergyang/status/2132699950538805428
 
 ---
@@ -120,6 +136,13 @@ His joke is the honest read, that it was more fun when capital could just abuse 
 He also stopped to admire a business compounding at scale, congratulating ClickHouse's CEO and team.
 他也顺手赞叹了一家真正在规模化复利的公司，恭喜 ClickHouse 的 CEO 和团队。
 https://x.com/mattturck/status/2132569245603045706
+
+---
+
+Matt Turck (Partner, FirstMark Capital)
+
+His second post is pure appreciation for a business compounding at scale, congratulating ClickHouse's CEO and team.
+他第二条纯粹是在欣赏一家真正在规模化复利的公司，恭喜 ClickHouse 的 CEO 和团队。
 https://x.com/mattturck/status/2132486500084494343
 
 ---
@@ -151,6 +174,13 @@ Dan Shipper 对新模型做了优秀编辑该做的事：发一份"手感评测"
 His best line of the day was about ghostwriting, noting that op eds by famous people have always been largely ghost written, and now it is just cheaper.
 他今天最好的一句是关于代笔的：名人的 op ed 历来大部分就是别人代写的，现在只是更便宜了。
 https://x.com/danshipper/status/2132636143149887702
+
+---
+
+Dan Shipper (CEO, Every)
+
+His best line of the day was about ghostwriting, noting that op eds by famous people have always been largely ghost written, and now it is just cheaper.
+他今天最好的一句是关于代笔的：名人的 op ed 历来大部分就是别人代写的，现在只是更便宜了。
 https://x.com/danshipper/status/2132616806405726342
 
 ---
@@ -164,6 +194,15 @@ His second post is a corrective to an entire genre of commentary, which keeps as
 His answer is the only honest one available: no one knows, just chill, more will be revealed.
 他给了一个当下唯一诚实的答案：没人知道，放松点，更多东西会自己显形。
 https://x.com/adityaag/status/2132698868924170478
+
+---
+
+Aditya Agarwal (GP, South Park Commons)
+
+His second post is a corrective to an entire genre of commentary that keeps asking what it all means and when it will happen.
+他第二条是对一整类评论的纠正：那些评论一直在问"这一切意味着什么""什么时候会发生"。
+His answer is the only honest one available: no one knows, just chill, more will be revealed.
+他给了一个当下唯一诚实的答案：没人知道，放松点，更多东西会自己显形。
 https://x.com/adityaag/status/2132617294014734762
 
 ---
@@ -177,6 +216,13 @@ He framed it as a small reminder of how much better technology can get, which is
 He also set expectations deliberately, saying this is not their Christmas present but that he is nonetheless very happy about it.
 他还特意管理了预期：这不是他们的圣诞礼物，但他对此依然非常开心。
 https://x.com/sama/status/2132570430586376613
+
+---
+
+Sam Altman (CEO, OpenAI)
+
+He also set expectations deliberately, saying this is not their Christmas present but that he is nonetheless very happy about it.
+他还特意管理了预期：这不是他们的圣诞礼物，但他对此依然非常开心。
 https://x.com/sama/status/2132547936395403413
 
 ---
@@ -190,6 +236,15 @@ Widgets can pull from a connected app and stay up to date, and the beta covers P
 The Android detail is the one that matters for interaction design, since you can scroll through and type into the widgets you made, like typing groceries and getting them sorted by aisle.
 Android 上那个细节对交互设计最关键：你可以在自己做的小组件里滚动和输入，比如把要买的东西打进去，然后按货架顺序分好。
 https://x.com/claudeai/status/2132534213522149429
+
+---
+
+Claude (Anthropic)
+
+The Android detail is the one that matters for interaction design, since you can scroll through and type into the widgets you made, like typing groceries and getting them sorted by aisle.
+Android 上那个细节对交互设计最关键：你可以在自己做的小组件里滚动和输入，比如把要买的东西打进去，然后按货架顺序分好。
+Widgets can pull from a connected app and stay up to date, with the beta on Pro, Max and Ultra plans for iOS 26.4 or later and Android 12 or later.
+小组件可以从已连接的应用取数并保持更新，beta 面向 Pro、Max 和 Ultra 套餐，要求 iOS 26.4 以上或 Android 12 以上。
 https://x.com/claudeai/status/2132534218920202273
 
 ---
