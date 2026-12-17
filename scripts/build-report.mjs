@@ -630,7 +630,7 @@ function parseItems(text) {
   // Strip leading emoji/icon prefixes like "🔗 " before URL matching
   // Strip leading emoji/icon/label prefixes like "🔗 " or "Source: " before URL matching
   const stripUrlPrefix = (line) => String(line)
-    .replace(/^\s*(?:Source|来源|链接|URL)\s*[：:,]\s*/i, '')
+    .replace(/^\s*(?:Sources?|来源|链接|URL)\s*[：:,]\s*/i, '')
     .replace(/^[^\w\s]*\s*(?=https?:\/\/)/i, '')
     .trim();
 
@@ -649,11 +649,28 @@ function parseItems(text) {
 
   const items = [];
 
-  for (const rawBlock of parts.slice(1)) {
+  // Header may carry a leading podcast block before the first "---"
+  // (e.g. "🎙️ PODCAST: ..." with its own Source: URL).
+  const headerLines = header.split("\n").map((l) => l.trim()).filter(Boolean);
+  const headerRest = headerLines.slice(1).join("\n").trim();
+  const blocks = [];
+  if (headerRest && /https?:\/\//i.test(headerRest)) blocks.push(headerRest);
+  blocks.push(...parts.slice(1));
+
+  for (const rawBlock of blocks) {
     const raw = String(rawBlock ?? "").trim();
     if (!raw) continue;
 
-    const lines = raw.split("\n").map((l) => stripUrlPrefix(l.trim())).filter(Boolean);
+    const lines = raw
+      .split("\n")
+      .flatMap((l) => {
+        const t = stripUrlPrefix(l.trim());
+        if (/^https?:\/\//i.test(t) && /\s\|\s/.test(t)) {
+          return t.split(/\s*\|\s*/).map((u) => u.trim()).filter(Boolean);
+        }
+        return t ? [t] : [];
+      })
+      .filter(Boolean);
     if (lines.length === 0) continue;
 
     if (lines.length === 1 && isDigestSectionLine(lines[0])) continue;
@@ -673,6 +690,7 @@ function parseItems(text) {
       author &&
       author.length <= 52 &&
       !hasCjk(author) &&
+      !/^[🎙️🎥🎧]/.test(author) &&
       !author.includes("：") &&
       !author.includes(":")
     ) {
@@ -686,13 +704,24 @@ function parseItems(text) {
 
     if (isPodcast) {
       // For podcasts, keep all non-url lines as contentLines.
-      const headLine = (tweetLines[0] || "").trim();
+      const rawHead = (tweetLines[0] || "").trim();
+      const cleanHead = rawHead
+        .replace(/^\s*(?:🎙️\s*)?PODCASTS?\s*[：:]\s*/i, "")
+        .trim();
+      const headLine = cleanHead || rawHead;
       let showName = author;
-      if (headLine && (/[：:]/.test(headLine) || headLine.length > 8)) {
+      if (headLine) {
         const seg = headLine.split(/[：:]/);
-        if (seg.length >= 2 && seg[0].trim().length <= 40) showName = seg[0].trim();
+        if (seg.length >= 2 && seg[0].trim().length <= 40) {
+          showName = seg[0].trim();
+        } else {
+          const dm = headLine.match(/^(.{1,40}?)\s+(?:—|–|-)\s+/);
+          if (dm) showName = dm[1].trim();
+        }
       }
-      const pod = parsePodcastBlock(raw, tweetLines, headLine || author);
+      const podLines = tweetLines.slice();
+      if (podLines.length) podLines[0] = headLine;
+      const pod = parsePodcastBlock(raw, podLines, headLine || author);
       items.push({
         kind: "podcast",
         author: showName,
