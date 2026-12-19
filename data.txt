@@ -1,835 +1,1464 @@
-AI Builders 日报 · 2026-12-18
+AI Builders 日报 · 2026-12-19
 
-今天最值得关注的是"模型之间的分工"开始变成日常工程实践：Boris Cherny 说团队把活推给未来更强的模型，Dan Shipper 说 Astra 6.3 在 Persistent 模式下让人开始不习惯不能"让它干六小时"，Garry Tan 干脆给几个模型排了岗位。
-The day's clearest signal is that division of labor between models is becoming ordinary engineering practice: Boris Cherny says teammates now punt work to future models, Dan Shipper says Astra 6.3 in Persistent mode makes it feel weird not to say "go work on this for 6 hours", and Garry Tan is handing out job titles to models.
-产品侧同样热闹：Google 把 Gemini agent 做成默认选项并升级 Notebook 的沉浸式音频概览，Replit 收下 Cline，Claude 全面登陆 Outlook，Sam Altman 则用"飞行汽车"开玩笑展示 Astra 6.3 的硬件能力。
-On the product side it is just as busy: Google made the Gemini agent the default and upgraded Notebook's Immersive Audio Overviews, Replit brought in Cline, Claude arrived in Outlook, and Sam Altman joked about flying cars while showing off what Astra 6.3 can do with hardware.
-本期播客来自 Latent Space 与 Dyno Therapeutics 的两位科学家，聊的是把 AAV 衣壳设计变成一块"生物学 GPU"。
-This episode comes from Latent Space and two scientists at Dyno Therapeutics, on turning AAV capsid design into a "GPU for biology".
+今天的主线是"从任务到目标"：LangChain 在 Latent Space 播客里把这一年的演进讲得很清楚，从工具调用、推理模型、编码 Agent 一路走到长期运行、围绕目标的持久 Agent，并顺势推出轨迹模型 Raven One 和内部 Agent 工厂 Robin。
+The thread today is the shift from tasks to goals: on Latent Space, LangChain traced the arc from tool calling to reasoning models to coding agents to long-running, goal-oriented persistent agents, and used the occasion to launch its Raven One trajectory model and its internal agent factory Robin.
 
----
+产品侧同样密集：Claude 开放了面向企业的零数据留存与企业前沿保障，并支持 60 种语言的语音输入和 50 种语言的实时语音翻译；Google Labs 与 Antler 合作，把 DeepMind 的前沿模型直接送到早期创始人手里。
+Product news was just as dense: Claude opened zero data retention with Enterprise Frontier Safeguards for businesses and added voice dictation in 60 languages plus live spoken translation in 50, while Google Labs partnered with Antler to put DeepMind frontier models directly in the hands of early-stage founders.
 
-Swyx (@swyx) — AI Engineer, Latent Space
-Swyx caught one of the "weird bot accounts" on his own YouTube channel leaking its prompt, and asked why people do this.
-Swyx 发现自家 YouTube 频道上一个"奇怪的机器人账号"泄露了它的提示词，并追问人们为什么这么做。
-Source: https://x.com/swyx/status/2133250191809712613
+观点上，Aaron Levie 说很多问题"等模型变强再解决"反而更快，Dan Shipper 说 Astra 6.3 的 Persistent 模式让人开始习惯让它干几个小时的活。
+On the opinion side, Aaron Levie argued that many problems are faster to solve by waiting for a stronger model, and Dan Shipper said Astra 6.3's Persistent mode is making it normal to hand an agent hours of work.
 
 ---
 
-Josh Woodward (@joshwoodward) — Google Labs
-Josh announced that people got access to the Gemini agent yesterday, immediately asked to set it as default, and had their wish delivered in under 24 hours.
-Josh 宣布，用户昨天刚拿到 Gemini agent 的访问权限，就立刻要求把它设为默认，这个愿望在不到 24 小时内就实现了。
-"Less than 24 hrs later, your wish is delivered! Enjoy!"
-"不到 24 小时，愿望达成！请享用！"
-He also shared a celebratory "Yay!" reply, and unveiled Immersive Audio Overviews in Notebook: music and sound effects, up to 10 hosts, and configurable roles such as co-anchors or host+guest.
-他还发了一条庆祝性质的"Yay!"回复，并发布了 Notebook 的沉浸式音频概览：支持音乐和音效、最多 10 位主持人，以及可配置的角色（联合主播、主持+嘉宾等）。
-It is available now to Pro and Ultra users on mobile and web, and is rolling out to Free users over the coming weeks.
-该功能现已面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周将陆续推送给 Free 用户。
-Sources: https://x.com/joshwoodward/status/2133435077417943283 | https://x.com/joshwoodward/status/2133398421965017184 | https://x.com/joshwoodward/status/2133262953063534669
+Swyx (@swyx) — AI Engineer, Latent Space / smol.ai
+
+Swyx called the evals behind Devin's bots very, very impressive.
+Swyx 说 Devin 那批机器人背后的 evals 非常非常惊艳。
+He is completely obsessed with Thinky, which he calls the most exciting American neolab right now, noting it is shipping interaction model APIs right after Gemini Live Duplex and OpenAI's Skydive.
+他完全迷上了 Thinky，称它是眼下最令人兴奋的美国 neolab，并指出它紧跟在 Gemini Live Duplex 和 OpenAI 的 Skydive 之后推出了交互模型 API。
+He also flagged how Mira Murati and Soumith Chintala are fighting labs 100x their size and funding.
+他还感叹 Mira Murati 和 Soumith Chintala 是如何在与体量和资金大 100 倍的实验室正面抗衡。
+"thinky is the most exciting american neolab rn. only neolab shipping interaction model apis right after gemini live duplex and openai skydive."
+"thinky 是眼下最令人兴奋的美国 neolab。只有它在 Gemini Live Duplex 和 OpenAI 的 Skydive 之后马上推出了交互模型 API。"
+Sources: https://x.com/swyx/status/2133744875371954179 | https://x.com/swyx/status/2133743419722019090 | https://x.com/swyx/status/2133613586656428209
 
 ---
 
-Boris Cherny (@bcherny) — Anthropic, Claude Code
-Boris noticed that as models get smarter, people on the team defer work to the future — punting a feature to a month or two from now, when a more capable model will build it better and faster.
-Boris 注意到，随着模型越来越聪明，团队里的人开始把工作推迟到未来——把一个功能推到一两个月后，等更强的模型能做得更好更快时再做。
-He calls this a side effect of accelerating progress and the growing opportunity cost of human time, since with large product overhang an hour of shipping now often beats an hour of slow progress on something a future model will make quick work of.
-他称这是进步加速与人类时间机会成本上升的副作用：在产品悬空期很大的情况下，现在花一小时把东西做出来，往往胜过花一小时慢慢啃未来模型能轻松解决的问题。
-"A less generous interpretation is that we (engineers) are becoming lazier... I've been calling this phenomenon Tech Credit, since it's kind of the opposite of tech debt."
-"一个不那么善意的解读是，我们（工程师）正在变懒……我把这个现象叫做 Tech Credit，因为它差不多是技术债的反面。"
-Source: https://x.com/bcherny/status/2133385146942529738 | https://x.com/bcherny/status/2133392876956704898
+Josh Woodward (@joshwoodward) — VP, Google Labs
+
+Josh announced a partnership with Antler, a global early-stage venture capital firm, to help thousands of early-stage founders move faster.
+Josh 宣布与全球早期风投机构 Antler 合作，帮助上千位早期创始人跑得更快。
+Founders in the program get direct access to Google DeepMind's frontier models, early access to Gemini features, technical office hours, and direct feedback loops with Google researchers.
+参与项目的创始人可以直接使用 Google DeepMind 的前沿模型、提前体验 Gemini 新功能、获得技术答疑时间，并与 Google 研究员建立直接反馈通道。
+"Excited to see what these teams build!"
+"期待看到这些团队会做出什么！"
+Sources: https://x.com/joshwoodward/status/2133607757530136822 | https://x.com/joshwoodward/status/2133606144891658346
 
 ---
 
-Peter Yang (@petergyang)
-Peter recalled that last year's holiday break brought a Claude Code moment where adoption massively took off, and thinks this year OpenAI, Anthropic, Google and maybe Meta are all racing to have a similar one.
-Peter 回忆说，去年假日期间出现了 Claude Code 时刻，采用率随之暴涨；他认为今年 OpenAI、Anthropic、Google，甚至可能还有 Meta，都在争相制造类似时刻。
-So he doesn't expect shipping to slow down anytime soon.
-因此他认为产品发布短期内不会放缓。
-Source: https://x.com/petergyang/status/2133382542690857284
+Thibault Sottiaux (@thsottiaux) — Codex & ChatGPT, OpenAI
+
+Thibault kept it short today with a one-liner about how many tokens there are and how little time.
+Thibault 今天只留了一句短话：token 那么多，时间却那么少。
+He also told followers to send a certain post to their admin, without further context.
+他还让粉丝把某条内容转发给自己的管理员，没有多作解释。
+Sources: https://x.com/thsottiaux/status/2133735828254077216 | https://x.com/thsottiaux/status/2133642033437065443
 
 ---
 
-Thariq (@trq212) — Anthropic
-Thariq argued that the goal of agents shouldn't be to automate creativity but to enable entirely new creative processes, starting with Twitch streamers but extending to music, 2D art, animation and video.
-Thariq 认为，智能体的目标不应是自动化创造力，而是催生全新的创作流程——从 Twitch 主播开始，延伸到音乐、2D 美术、动画和视频。
-"It doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them."
-"它不必是垃圾内容，带上你自己的草稿、动捕素材、psd 文件、视频片段和节拍，在其上继续构建。"
-He said agents will work with your own tools, and that Codex will let people make truly original art faster and better.
-他说智能体会配合你自己的工具工作，而 Codex 将让人更快更好地创作真正原创的艺术。
-Source: https://x.com/trq212/status/2133367730829152601
+Peter Yang (@petergyang) — Practical AI Tutorials and Interviews
+
+Peter highlighted how few people are as creative at making games and videos with AI as Kevin Ngo.
+Peter 指出，在用 AI 做游戏和视频这件事上，很少有人比 Kevin Ngo 更有创造力。
+Kevin's work has drawn 9M+ views and been featured by Anthropic and OpenAI, and he wrote a guest post for Peter's newsletter with the exact steps and prompts behind three projects.
+Kevin 的作品累计获得 900 万次以上播放，并被 Anthropic 和 OpenAI 推荐过；他还在 Peter 的 Newsletter 上写了一篇客座文章，给出三个项目所用到的确切步骤和 prompt。
+Those three are a 90s cartoon style tower defense game, a Dark Souls style 3D action game, and a dinosaur film illustrated entirely with code.
+这三个项目分别是 90 年代卡通风格的塔防游戏、黑暗之魂风格的 3D 动作游戏，以及一部完全用代码绘制的恐龙影片。
+"This post is a must-read if you want to level up your AI creations."
+"如果你想把自己的 AI 创作提升一个档次，这篇文章必读。"
+Sources: https://x.com/petergyang/status/2133596873391002047 | https://x.com/petergyang/status/2133502533742284848
 
 ---
 
-Amjad Masad (@amasad) — Replit
-Amjad welcomed Cline to Replit, praising what @sdrzn and the team built — one of the first to show the world what coding agents could do, and all in the open.
-Amjad 欢迎 Cline 加入 Replit，称赞 @sdrzn 和团队所做的工作——他们最早向世界展示了编程智能体的能力，而且全程开源。
-He said Replit has focused on bringing software development to everyone in the enterprise, and with Cline it brings professional developers into the same workspace.
-他说 Replit 一直专注于把软件开发带给企业里的每一个人，而有了 Cline，专业开发者也被带进了同一个工作空间。
-He also teased Code Reviews.
-他还预告了代码审查功能。
-Sources: https://x.com/amasad/status/2133238550019653859 | https://x.com/amasad/status/2133349175890940399
+Google Labs (@GoogleLabs) — Google Labs
+
+Pillowfort is now officially live in 63 countries.
+Pillowfort 已在 63 个国家正式上线。
+Nano Banana 3 is now live on Pillowfort, with what Google describes as massive, across-the-board quality improvements for game creations.
+Nano Banana 3 也已经接入 Pillowfort，Google 称它在游戏创作画质上有全面且大幅的提升。
+"So... what're you waiting for? Drop your new game links below!"
+"那么……你还在等什么？把新游戏的链接丢在评论区吧！"
+Sources: https://x.com/GoogleLabs/status/2133669705932325112 | https://x.com/GoogleLabs/status/2133613101031550990
 
 ---
 
-Guillermo Rauch (@rauchg) — Vercel
-Guillermo announced that Mark Mildenberger is joining Vercel as Chief Legal Officer, after 14 years at AWS where he was Chief Counsel and saw quarterly revenue grow from under $1B to $46B.
-Guillermo 宣布 Mark Mildenberger 加入 Vercel 担任首席法务官，此前他在 AWS 任职 14 年，担任首席法律顾问期间见证了季度营收从不到 10 亿美元增长到 460 亿美元。
-He said Vercel is expanding its collaboration with leading SI companies on the open standard for agent extensibility, and shared a writeup on diagnosing, patching and contributing a fix to the Linux kernel.
-他表示 Vercel 正在扩大与领先系统集成商的合作，共同推进智能体可扩展性的开放标准，并分享了一篇关于诊断、修复并向 Linux 内核贡献补丁的文章。
-"Making the fastest deployment infrastructure in the world pushes us to improve the entire stack."
-"打造全球最快的部署基础设施，逼着我们改进整个技术栈。"
-Sources: https://x.com/rauchg/status/2133355992280887723 | https://x.com/rauchg/status/2133315860152631532 | https://x.com/rauchg/status/2133314906212745528
+Amjad Masad (@amasad) — CEO, Replit
+
+Amjad suggests running Replit's security scanning swarm, verify, and fix loop on your codebase if you want to actually enjoy the holiday break.
+Amjad 建议，如果想安心过个假期，就先在代码库上跑一遍 Replit 的安全扫描 swarm、验证与修复闭环。
+The workflow is powered by OpenAI's Daybreak cyber model.
+这套流程由 OpenAI 的 Daybreak 安全模型驱动。
+He also joked that once you're the family's tech support, you're always the family's tech support.
+他还打趣说，一旦成了家里的技术支持，就永远是家里的技术支持。
+Sources: https://x.com/amasad/status/2133615533434294637 | https://x.com/amasad/status/2133657207371968579
 
 ---
 
-Garry Tan (@garrytan) — Y Combinator
-Garry shared his "current model meta": Astra 6.3 as CEO and science researcher, Gemini Neon as software engineer, and Opus 5.5 as curmudgeonly engineering manager and adversarial neckbeard.
-Garry 分享了他眼中的"当下模型格局"：Astra 6.3 当 CEO 和科研人员，Gemini Neon 当软件工程师，Opus 5.5 当脾气古怪的工程经理和爱抬杠的老顽固。
-He also said plugging the Gemini Decisions 2 API into an agent to process voice messages is fun and interesting — "some days I literally feel like I'm building the computer in Her."
-他还说把 Gemini Decisions 2 API 接进智能体处理语音消息既好玩又有意思——"有些日子我真觉得自己在造《Her》里的那台电脑。"
-And he pointed to strides in history made with AGI, arguing AGI is already having an incredible impact on all fields, not just software.
-他还提到 AGI 在历史研究等领域的进展，认为 AGI 已经在所有领域产生惊人影响，而不只是软件。
-Sources: https://x.com/garrytan/status/2133403410716312054 | https://x.com/garrytan/status/2133334907284070621 | https://x.com/garrytan/status/2133234439698416061
+Guillermo Rauch (@rauchg) — CEO, Vercel
+
+Guillermo explained that Vercel Workflows can now capture infinitely complex and long sequences, like agent runs.
+Guillermo 解释说，Vercel Workflows 现在可以承载无限复杂、无限长的序列，比如 Agent 的一次完整运行。
+His perpetual chess tournament app was his first Workflow app, with every turn modeled as a step, and the new QuickJS snapshotting tech means a match can in theory have infinite steps with zero overhead.
+他的 perpetutal 国际象棋锦标赛应用是第一个 Workflow 应用，每一步棋都建模成一个 step；借助新的 QuickJS 快照技术，一场对局理论上可以有无限步，而且几乎没有额外开销。
+He loves it as a durability test: LLM calls fail, computers die, functions crash, but it runs forever thanks to Workflows.
+他喜欢拿它当耐久性测试：LLM 调用会失败、机器会宕机、函数会崩溃，但靠 Workflows 它就能一直跑下去。
+"LLM calls can fail. Computers can die. Functions can crash. But it runs forever, thanks to Workflows."
+"LLM 调用可能失败，机器可能宕机，函数可能崩溃。但得益于 Workflows，它能永远跑下去。"
+Sources: https://x.com/rauchg/status/2133712718234583402 | https://x.com/rauchg/status/2133709219191001483 | https://x.com/rauchg/status/2133662464789360780
 
 ---
 
-Zara Zhang (@zarazhangrui)
-Zara shared an 8-minute step-by-step tutorial on how she made her latest project, with a link to watch it on YouTube.
-Zara 分享了一份 8 分钟的分步教程，讲解她如何做出自己的最新项目，并附上了 YouTube 观看链接。
-She also shared a short "so cool!" reaction to something she came across.
-她还发了一条简短的"太酷了！"感叹。
-Sources: https://x.com/zarazhangrui/status/2133355046574461414 | https://x.com/zarazhangrui/status/2133355262811771375 | https://x.com/zarazhangrui/status/2133354502103482399
+Aaron Levie (@levie) — CEO, Box
+
+Aaron finds it crazy that simply waiting for a better model actually works: plenty of problems take longer to solve now than to defer until AI is far better.
+Aaron 觉得"等模型变强再解决"真的有效这件事很不可思议：很多问题现在硬解所花的时间，比留给未来更强的 AI 还要长。
+He points out that a large scale data or ERP migration, or a codebase modernization project, would probably be further along if you started it today than if you had started it a year ago, since models are now 10X more capable at this kind of work.
+他指出，大规模数据或 ERP 迁移、代码库现代化这类项目，今天动手可能比一年前动手更早完成，因为模型在这类工作上的能力已经是当初的 10 倍。
+The corollary for planning: assume a few generations of model improvement within your project timeline, so something you thought would take a year at today's levels can somewhat be planned as 6 months.
+对产品与项目规划的推论是：要在项目周期内预期会经历好几代模型迭代，所以按今天水平评估需要一年的事，可以大致按 6 个月来规划。
+"Kind of amazing that future models will just solve the problems for us that we can't or don't want to get around to today."
+"未来的模型会直接替我们解决那些今天解决不了、或者懒得去碰的问题，想想还挺神奇。"
+Sources: https://x.com/levie/status/2133449114579050827
 
 ---
 
-Nikunj Kothari (@nikunj) — Menlo Ventures
-Nikunj closed a Series A: "Wire sent, Series A closed, thrilled to back some exceptional humans — perfect end to this year."
-Nikunj 完成了一笔 A 轮投资："款已汇出，A 轮关闭，很兴奋能支持一些杰出的人——这是今年的完美收尾。"
-He expects to hear about their work in the upcoming year, "or maybe not since they largely crush in silence."
-他预计明年会听到他们的工作成果，"也可能听不到，因为他们大多在沉默中碾压一切。"
-Source: https://x.com/nikunj/status/2133348631482859976
+Garry Tan (@garrytan) — President & CEO, Y Combinator
+
+Garry agrees that machines will recursively self-improve, but says the bigger and more important question is how humans can use machines to recursively improve their own lives.
+Garry 同意机器会递归自我改进，但他认为更大、更重要的问题是：人类如何借助机器，递归地改进自己的生活。
+"the bigger, more important question is: How can humans use the machines to recursively improve their own lives?"
+"更大、更重要的问题是：人类如何用机器，递归地改善自己的生活？"
+He also declared his love for Neon without fear of shouting it.
+他还公开表白了对 Neon 的喜爱，毫不掩饰。
+Sources: https://x.com/garrytan/status/2133695534070480973 | https://x.com/garrytan/status/2133668770443067870
 
 ---
 
-Dan Shipper (@danshipper) — Every
-Dan called it a "vibe shift": when Astra 6.3 came out, the team said it was a good model but nobody switched — now Astra 6.3 in Persistent mode is "starting to melt our cold hearts."
-Dan 称之为"氛围转变"：Astra 6.3 刚发布时，团队说它是个好模型，但没人转过去用——如今 Persistent 模式下的 Astra 6.3 开始"融化我们冰冷的心"。
-"You can do genuinely new things with it, and it's starting to feel weird not being able to say 'go work on this for 6 hours.'"
-"你能用它做真正全新的事情，而没法说'去把这活干六个小时'开始让人觉得奇怪。"
-He pointed readers to the full piece in today's Every.
-他引导读者去今天的 Every 看完整文章。
-Sources: https://x.com/danshipper/status/2133336668480421945 | https://x.com/danshipper/status/2133336731294253358 | https://x.com/danshipper/status/2133331879571210580
+Matt Turck (@mattturck) — VC, FirstMark Capital; Host, MAD Podcast
+
+Matt's new episode features Kenneth Stanley, former open-endedness AI research lead at OpenAI and now at Lila Sciences, under the title "AI solved Riemann. But can it really invent?"
+Matt 的新一期节目请到了 Kenneth Stanley——前 OpenAI 开放式 AI 研究负责人，现在在 Lila Sciences——主题是"AI 解出了黎曼猜想，但它真的能发明吗？"
+The conversation covers why creativity is the real test of intelligence, whether solving Riemann or Navier-Stokes counts as creativity, AI slop and the efficiency of insight, and whether scale alone will make AI creative.
+这场对话谈到为什么创造力才是智能的真正考验、解出黎曼或纳维-斯托克斯算不算创造力、AI 垃圾内容与洞见的效率，以及单靠规模能否让 AI 变得有创造力。
+It also touches on the bitter lesson and where it may break, why newcomers drive innovation, why LLMs are drowning in dogma, open-endedness in plain English, and the holy grail of a program never worth turning off.
+节目还聊到 bitter lesson 及其可能失效的地方、为什么新人常常带来创新、为什么 LLM 正淹没在教条里、用大白话解释什么是开放式，以及那个"永远不值得关掉"的圣杯，并延伸到大实验室如何看待开放式、Lila Sciences 和"科学之轮"。
+Matt also joked that a full-duplex voice AI model from gradium has now disrupted his own podcast, generating a recap of 2026 on the MAD Podcast that was better than his own, banter included.
+Matt 还开玩笑说，来自 gradium 的全双工语音 AI 模型已经"颠覆"了他自己的播客：它生成了一期 2026 年终回顾，连插科打诨都比他自己做得更好。
+Sources: https://x.com/mattturck/status/2133647618513219871 | https://x.com/mattturck/status/2133647620249645211 | https://x.com/mattturck/status/2133605147653906860
 
 ---
 
-Aditya Agarwal (@adityaag) — SPC
-Aditya noted he keeps hearing about teams building 10x faster with AI, yet many of the smartest people he meets are building versions of the same idea — he is more interested in what you'd attempt today that you wouldn't have touched two years ago.
-Aditya 说他不断听到有团队用 AI 把效率提升 10 倍，但他遇到的最聪明的人里，很多都在做同一个想法的不同版本——他更感兴趣的是，你今天敢尝试哪些两年前根本不会碰的事。
-That is why SPC refocused exclusively on people working on frontier technologies and markets, and raised $575M to back people from first experiment through scale.
-这就是为什么 SPC 重新聚焦于前沿技术与市场的创业者，并募集了 5.75 亿美元，支持他们从第一次实验一路走到规模化。
-They are also bringing compute online, starting with $500K in credits and expanding to dedicated clusters in 2027, and invite founders to get in touch by January 10th.
-他们也在上线算力支持：先从 50 万美元代金券开始，2027 年扩展到专属集群，并邀请创始人在 1 月 10 日前联系。
-Sources: https://x.com/adityaag/status/2133263628061049275 | https://x.com/adityaag/status/2133263629969715230
+Zara Zhang (@zarazhangrui) — Building Pomelo
+
+Zara introduced Pomelo, arguing that AI is flattening everyone, so the edge now lies in discovering and expressing your unique taste.
+Zara 介绍了 Pomelo，认为 AI 正在把所有人拉平，接下来真正稀缺的是发现并表达自己独特的品味。
+She pointed readers to a demo on YouTube and invited people to try the free version, which is enough to create at least one good website, with hosting and a domain included.
+她给出了 YouTube 上的演示链接，并邀请大家试用免费版本——免费版足够做出至少一个好网站，还附带托管和域名。
+Sources: https://x.com/zarazhangrui/status/2133705426638393653 | https://x.com/zarazhangrui/status/2133664453384421863 | https://x.com/zarazhangrui/status/2133658336545632574
 
 ---
 
-Sam Altman (@sama) — OpenAI
-Sam joked that "we were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt."
-Sam 开玩笑说："我们被许诺过飞行汽车，于是我们做了 6.3 astra，它能凭一句 140 字符的提示词给你造一辆迷你飞行汽车。"
-He added, parenthetically, that it also comes with "several hundred dollars of spend authorization on your credit card for parts, motors, etc."
-他还顺带补充："以及你信用卡上几百美元的消费授权，用来买零件、电机之类。"
-He also shared a link without commentary.
-他还分享了一条没有配文的链接。
-Sources: https://x.com/sama/status/2133338112294302061 | https://x.com/sama/status/2133338224638742597 | https://x.com/sama/status/2133329653511401622
+Nikunj Kothari (@nikunj) — Partner, FPV Ventures
+
+Nikunj marveled that Alphonso mangoes - India's best, normally a summer-only fruit - were arriving in December, and asked what in the global warming is happening.
+Nikunj 惊叹说，必须等到夏天才有的印度顶级 Alphonso 芒果，居然在 12 月就到货了，直呼"全球变暖到底在搞什么"。
+He also shared a list of whimsical tech people to follow whenever anyone says there is not enough whimsy in tech, calling them his timeline cleansers.
+他还分享了一份" tech 圈够有趣的人"名单，每当有人说科技圈缺少奇思妙想，他就让对方去关注这些人，并称他们为自己的时间线净化器。
+Sources: https://x.com/nikunj/status/2133782826730565852 | https://x.com/nikunj/status/2133551032596570282
+
+---
+
+Peter Steinberger (@steipete) — OpenClaw
+
+Peter posted only one line today, saying that Astra is good at cheating.
+Peter 今天只发了一句话：Astra 很擅长作弊。
+Sources: https://x.com/steipete/status/2133782890219778540
+
+---
+
+Dan Shipper (@danshipper) — CEO, Every
+
+Dan shared a new experiment from the Every frontier team: GPT-6.3 Astra Persistent beat Astra 6.3 high and Astra 6.2 high head to head, finding 36% more useful edits across three runs per model on 12 drafts each.
+Dan 分享了 Every 前沿团队的一项新实验：GPT-6.3 Astra Persistent 在与 Astra 6.3 high、Astra 6.2 high 的正面对比中，多找出 36% 的有用修改；每个模型跑三轮，每轮 12 份草稿。
+He said the Persistent version is goated for copy editing.
+他说 Persistent 版本做文案编辑简直是神级。
+He also picked up a line from Tal's writing, asking whether we would even recognize the brain if we already understood it, and observed that AI seems to be showing us how much we already know.
+他还引用 Tal 的一篇文章发问：如果我们早就理解大脑，我们是否还能认出它？并感慨 AI 似乎正在让我们看见自己早已知道的东西。
+Sources: https://x.com/danshipper/status/2133657300233748901 | https://x.com/danshipper/status/2133630455069168078 | https://x.com/danshipper/status/2133627906005877155
+
+---
+
+Aditya Agarwal (@adityaag) — General Partner, SPC; Co-Founder, Bevel Health
+
+Aditya's point is simple: getting a robot to work for a demo is one thing, getting it to work 24/7 is another.
+Aditya 的观点很简单：让机器人完成一次演示是一回事，让它 7×24 小时稳定工作又是另一回事。
+He discussed what is holding robotics back with Abhinav Gupta, co-founder of Skild AI, in a new Minus One episode at SPC, tracing the path from computer vision research to founding Skild AI, the S1 breakthrough, and why deploying robots in the real world is so hard.
+他在 SPC 的新一期 Minus One 节目里与 Skild AI 联合创始人 Abhinav Gupta 讨论是什么在拖住机器人：从计算机视觉研究员到创办 Skild AI，从 S1 突破到真实世界部署，以及为什么把模型做出来之后还要转向真正部署机器人。
+Sources: https://x.com/adityaag/status/2133637520151744539 | https://x.com/adityaag/status/2133637522458820778 | https://x.com/adityaag/status/2133657664223637901
 
 ---
 
 Claude (@claudeai) — Anthropic
-Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint and Word on all paid plans.
-Claude for Outlook 现已全面开放，与 Claude for Excel、PowerPoint 和 Word 一起覆盖所有付费套餐。
-Anthropic also added new redlining capabilities in Word and faster deck building in PowerPoint.
-Anthropic 还新增了 Word 中的修订标记功能，并加快了 PowerPoint 的演示文稿制作速度。
-Separately, Claude highlighted Radical Health, which gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world's top oncologists, plus 24/7 nursing support — founder and CEO Simone Korsgaard Jensen on building it with Claude.
-此外，Claude 还推荐了 Radical Health：它为全美各地的癌症患者提供与世界顶级肿瘤专家会诊后的治疗方案意见，以及 7×24 小时护理支持——创始人兼 CEO Simone Korsgaard Jensen 讲述了如何用 Claude 打造它。
-Sources: https://x.com/claudeai/status/2133249367868092649 | https://x.com/claudeai/status/2133299265791316265
+
+Companies building on the Claude Platform can now offer their eligible customers zero data retention with Enterprise Frontier Safeguards, available today in public beta.
+在 Claude Platform 上构建产品的公司，现在可以为符合条件的客户提供零数据留存（ZDR）与企业前沿保障，该功能今日起进入公开测试。
+Claude also added voice dictation in 60 languages and voice mode in 50, including Arabic, Tagalog, Tamil, Thai, and Urdu, on all plans, with non-English languages in beta.
+Claude 还新增了 60 种语言的语音输入和 50 种语言的语音模式，包括阿拉伯语、他加禄语、泰米尔语、泰语和乌尔都语，面向所有套餐开放，非英语语言目前处于 beta。
+And live translation is now in beta on iPhone and Android for Pro, Max, and Ultra plans, letting Claude translate out loud between you and someone who speaks another language when you share your phone.
+此外，实时翻译已在 iPhone 和 Android 上面向 Pro、Max、Ultra 套餐进入 beta：当你把手机递过去时，Claude 可以现场把你的话和对方的另一种语言口译出来。
+"Claude can now translate out loud between you and someone who speaks another language when you share your phone."
+"当你把手机递给别人时，Claude 现在可以现场在你们两人之间做语音翻译。"
+Sources: https://x.com/claudeai/status/2133640163351777650 | https://x.com/claudeai/status/2133624245741580689 | https://x.com/claudeai/status/2133624242889687348
 
 ---
 ---
 
-Latent Space — 🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics
+Latent Space — The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain
 
-Dyno Therapeutics designs AAV capsids as programmable delivery vehicles for genetic medicine, and the core idea is that you can turn one protein seven hundred amino acids long into a searchable engineering problem.
-Dyno Therapeutics 把 AAV 衣壳当作基因药物的可编程递送载体，核心思路是把一段仅 700 个氨基酸长的蛋白变成可搜索的工程问题。
-Instead of testing one capsid at a time, Dyno injects hundreds of thousands of barcoded variants in parallel, reads out which organs they reached by sequencing the DNA they carried, and trains machine learning models on the resulting multi-dimensional map.
-他们不再逐个测试衣壳，而是并行注入数十万个带条形码的变体，通过测序其携带的 DNA 读出它们到达了哪些器官，再在这张多维地图上训练机器学习模型。
-"Picture many, many protein shells, they are all different, they all have a barcode, and this lets you do a parallel experiment, the analogy here is like a GPU."
-"想象大量蛋白质外壳并行工作，每个都不同、每个都带条形码，这让并行实验成为可能，类比就是一块 GPU。"
-https://www.youtube.com/watch?v=Iu4gEnZFQz8
+LangChain's Harrison Chase and Julia Schottenstein came on Latent Space for what has become an annual check-in, recorded around their Series C at a $3 billion valuation, with 400 teammates and 7,000 customers.
+LangChain 的 Harrison Chase 和 Julia Schottenstein 又来到 Latent Space 做一年一度的例行走查，这次录制恰逢其 30 亿美元估值 C 轮融资，团队 400 人、客户 7,000 家。
+The central thesis is that LangChain is building the platform for agent engineering - prompts, tools, observability, improvement, and governance all unified under one word: behavior.
+核心论点是 LangChain 要做 Agent 工程的平台：把 prompt、工具、可观测性、改进与治理，统一收在"行为"这一个词之下。
+They also launched Raven One, a trajectory model trained to read up to five million tokens of agent traces, roughly 450x cheaper than Opus.
+他们同时发布了 Raven One，一个专为读取 Agent 轨迹而训练的模型，上下文可达 500 万 token，成本大约是 Opus 的 1/450。
+The episode ranges from goal engineering and proactive agents to memory vs. skills, ROI tracking, and why Robin, GTM Agent and Content Studio are the three agents they use every day.
+这期节目从目标工程聊到主动式 Agent，再到记忆与技能的区别、ROI 追踪，以及他们日常使用的三个 Agent：Robin、GTM Agent 和 Content Studio。
+https://www.youtube.com/watch?v=SX1e13JPYvA
 
 ## 一、深度总结
 
 **核心论点**
 
-Dyno 的目标是把基因治疗里最不确定的一步，即衣壳递送，压缩成可大规模并行的机器学习问题。这一主题的基础是计算与物理学：每一轮在非人灵长类体内生成数亿个候选变体，再通过条形码测序读出分布，训练模型，让模型提出下一轮设计。他们相信，传统上耗时一年、花费约一百万美元的发现实验，如今可以直接由模型跳过，因为模型提出的候选比人类用同样数据筛选出的还要好。
+Agent 的关键难题已经不再是"能不能做"，而是"行为对不对"。LangChain 把当前阶段定义为从任务到目标的迁移：模型能力上来了，真正稀缺的是把组织里那些只存在人脑里的上下文、判断和偏好，以可反馈的方式喂给 Agent。谁能围绕"行为"建立一套可观测、可改进、可治理、可分摊成本的 harness，谁就能让 Agent 从一次次性的工具，变成长期在公司里干活的基础设施。
 
 **关键洞察**
 
-● **把 AAV 衣壳包装成 GPU 问题。** 他们不是逐个测试变体，而是把数十万个带条形码的衣壳作为混合体注入一个动物个体，然后解剖每个器官，读取每个衣壳到达了哪里；因为衣壳携带的 DNA 会编码它自身的身份，所以这相当于一次高通量并行实验，就像从 CPU 换到 GPU。
+● **"Agent 工程"一词的边界比想象中宽。** Harrison 用"Behavior"把所有产品线串起来：设计行为（运行时里的 prompt 和工具）、观察行为（LangSmith 的可观测性）、改进行为（Engine 的自动修复闭环）、受管行为（成本、身份、授权、护栏）。同一套框架既管企业内部 Agent，也管客户卖给终端的 Agent。
 
-● **多路复用让失败也变成数据。** 与 directed evolution 只保留最终函数胜出的个体不同，他们能同时记录失败案例，把"不扩散、不装配、不到目标器官"作为负样本训练，让模型在极大多维空间里学习，而不是在一个维度上贪心选择。
+● **Raven One 走的是"蒸馏 + 窄领域"路线。** 它专门读 Agent 轨迹，支持 500 万 token 输入，是 LangChain 从"Agent 实验室"变成"Agent 实验室"的信号：先有观点和真实数据，再做自己的模型。价格约为 Opus 的 1/450，目的是让分析所有轨迹这件事从"没人愿意做的脏活"变成常规操作。
 
-● **从 black box 到 gray box 是 2021 年后的关键转弯。** AlphaFold 与 ESM 这类结构模型出现后，他们能在纯统计信号之上加入机制性假设，例如受体结合、跨物种差异，从而把跨物种外推的部分从黑箱变成受物理约束的灰箱。
+● **目标工程的核心是可反馈的距离。** 正确的做法不是按账户分布 Agent，而是围绕人脑里的流程 Knowledge 来设目标，因为这些是员工能直接反馈 "好不好" 的部分；可检索的公司事实反而简单。目标定得越贴近"我满意/不满意"的边界，Agent 才能真的越用越好。
 
-● **AI 工程师的 8 层技术栈。** Dyno 自己研发了 DinoSci 系列蛋白质设计模型，包括开源的 Psi-1 mini-protein 设计模型，然后在其上叠加名为 Phi 的 agentic 层，让不会写代码的实验生物学家也能完成数百个实验、分配 GPU 和筛选候选结果；内部效率因此大幅提升，也出现了 assistant 层与专用模型叠加的情况。
+● **主动式 Agent 的难点不在"主动"，而在"有趣"。** 能不能定时推消息只是工程问题，真正的难点是把推送频率和内容调到恰好让人觉得有用而不是烦；这件事需要长期学习用户的偏好，而不是一次性 prompt。
 
-● **他们与 Anthropic 和 OpenAI 做双向评测。** Dyno 把真实的、需要专家两小时完成的蛋白质设计难题做成 eval，早期模型大约落在人类 70-80 百分位，后来 Opus 5.5 已明显超过人类；与此同时，他们也为模型提供商提供生物安全评测场景，双方共同研究哪些能力应该被监测。
+● **内部 Agent 要当产品做，而不是散落的 co-pilot。** LangChain 为 GTM Agent 配了专门工程团队，用约 50 个 skill 拼出公司级"org harness"。散兵游勇的 copilot 生命周期很短，做出来能用一阵就坏了、也没人维护；真正有价值的是被当成产品、持续迭代的那几个。
 
-● **在 2022 年做 agent 的第一次尝试时，他们还没有清晰的 agent 路线。** 到 2025 年末，他们看到最多的是专家加 agent 而非少数人替代多少专家，公司内部的拒绝率、幻觉与信任边界仍是主战场。
+● **成本与 ROI 必须显式追踪。** 他们不给 GTM Agent 暴露模型选择，但会跟踪每个能力对具体业务目标的贡献；没有可描述的 ROI 就不加功能。这也呼应了"技能吃上下文"的副作用：skill 太多会挤掉描述空间，所以技能库也需要按需加载。
 
-● **监管要像对待外科手术而不是药片。** 他们主张监管框架应把基因药物看作一次性的"基因手术"，允许在无药可用的患者身上以风险换取机会，而不是用小分子药物那套零伤害标准要求每一个病例都证明完全安全。
+● **记忆被严重低估，且记忆与技能正在分家。** 技能更像程序性记忆，可更新、可移植；事实性记忆则是另一回事。他们目前做记忆只做到用户级与组织级两层，组织级的权限与隔离基本靠 prompt，这是目前最不令人满意的部分，也是最值得投入的方向。
 
 **最值得关注的信号**
 
-基因治疗的下一阶段，是把衣壳工程从只能做体内多路复用的黑箱，变成可跨物种翻译、可复用机制理解、并能在人体中少量数据下快速迭代的工程学科；他们判断未来几年会听到越来越多"少见病被治愈"的新闻，从单个病例到某些罕见病彻底清零，这将是 AI 与生物学结合最直观的成果。
+“员工 in a box”式的主动 Agent 正在从概念走向企业内部落地：有效的前提是权限与身份的细粒度治理。如果明年出现一批能自己使用组织上下文、主动发现问题的 ME 级 Agent，那大概率就是这条路线跑通了。
 
 ## 二、完整中文逐字稿
+Harrison Chase：你可以想象给 Agent 一个目标，比如说"消灭代码库里的所有 bug"，然后它就把整个代码库删了。从字面上讲，这确实是真的。
 
-主持人：一个蛋白质，七百个氨基酸。这就是那条推文。找到合适的七百个字母，就像找到七个词让人爱上你。七百个字母可以治愈每一种脑部疾病，这就是我们做这件事的原因。
+Harrison Chase：它确实是在优化这个目标，但这显然不是你想让它做的事。
 
-Sam Sinai：我们的常规实验，如果一次只测试一个，祝你好运。我们做的实验是把混合物注入体内，数十万个候选体一起工作。实验结束后解剖整个身体，取出每个器官，测量每个蛋白质外壳到了每个器官多少。这就变成一个很好的 AI 问题，因为你有这个序列，还有这张非常多维的地图：它去了大脑、肝脏、肺还是肾脏？
+Julia Schottenstein：如果你手下有个爱因斯坦，但这个爱因斯坦只是个实习生，能用的工具非常有限，也没有任何关于该怎么行事的上下文，那你大概不会对公司里的这个爱因斯坦有多深的印象。
 
-Sam Sinai：你要想象千千万万个蛋白质外壳，它们各不相同，每个都有条形码，这让并行实验成为可能。可以类比 GPU，实际上你就是在做并行执行。我们经常听说生物学受限于数据瓶颈，这完全正确。解决这个瓶颈的一种方法是机器人自动化，把许多事情并行地做，那有点像 CPU。
+Harrison Chase：真正难的部分其实是把它调教到能挑出有意思的东西来，因为它推得太频繁或者太少，都会变成很烦人、很糟糕的用户体验。
 
-Sam Sinai：我挺喜欢的一点是，Dyno 一位有才华的实验室人员只用双手就能做一个实验，其数据生成带宽足以与一个需要整个仓库机器人才堪比的实验相抗衡。但这就是多路复用的力量。
+Julia Schottenstein：Workday 是我们的一个大用户、大客户。他们现在大约有 6 亿美元的收入是靠 Agent 驱动的，这是他们整个业务里增长最快的部分。我想说，这一切的意义其实就是沟通。
 
-主持人：很高兴请到 Dyno Therapeutics 的联合创始人、首席科学官 Adrian Veres 和机器学习负责人 Sam Sinai。先简单介绍一下背景，Dyno 成立的目的是解决基因药物的平台和分发问题。我特别喜欢 Dyno 的一点，是你们如此热爱多路复用超高通量实验，然后在这些数据上训练非常规的机器学习模型。
+Harrison Chase：是的。而且我觉得 AI 正在往里面加很多废话，在很多情况下反而损害了沟通。
 
-主持人：按照我的理解，这个论点是，你可以通过构建好的模型来消除实验，从而更快得到结果。那么能不能告诉我，你们用模型消除了哪个实验？
+Julia Schottenstein：我们正在大量试验"盒装员工"这类想法，它仍然是一个主动的、智能的 Agent，能超出我交代它做的事情。嘿，各位听众。
 
-Adrian Veres：在猴子身上做实验耗时很长，而且非常昂贵。我们花了好几年在这个问题上，特别是在 Dyno Therapeutics 能做的，就是设计特定的载体，把基因递送到身体的特定部位，而不必去做那种过去需要一年、每次尝试最高一百万美元的实验。
+主持人：今天很高兴给大家带来我们的 LangChain 这一期，这基本上已经成了和 Harrison 一年一度的例行叙旧。
 
-Adrian Veres：这个实验的目的是发现候选衣壳。衣壳是把基因携带到身体不同部位的蛋白质外壳。这个实验的目的是发现哪些衣壳能去你想要它们去的地方。我们做到的是把这个发现实验彻底放进机器学习系统里，机器学习系统直接提出候选，测试后它们比人类用同样数据能做到的任何方案、也比同等发现实验能找到的更好。这就是我们所说的 Leap 系统。
+主持人：这期录制最初是为了他们的 C 轮融资公告——30 亿美元估值、400 名团队成员、7000 家客户，还有很多非常非常好的博客文章、内容和产品。
 
-主持人：所以你们完全消除了这个实验，还是说迭代次数更少了？这是怎么运作的？
+主持人：还有一点，我们聊到了今天的 LangChain、LangSmith、LangGraph 以及他们在 Engine 上做的所有东西现在是什么样子。
 
-Sam Sinai：可以这样想，你是在时间轴上前进。我们做的这类工程，实际要造的东西非常复杂。以前我们会设计二十万个，测试，拿到所有数据，挑出少数几个进入验证。这个探索实验大约需要一年。
+主持人：但他们今天专门发布的东西很有意思，也非常契合我们最近在播客里聊的话题。
 
-Sam Sinai：然后 Sam 说，好吧，我们赌一把。用这些模型，在验证实验里当然可以挑出最好的，但我赌我能直接设计出更好的东西，而不必先通过那个流程，先做两百次尝试再挑出最好的。
+主持人：他们发布了 Raven One，一个轨迹模型，我们这里也放了一些截图。它基本上是关于 system one 决策模型的另一种尝试。
 
-主持人：一次尝试是指非人灵长类实验，还是？
+主持人：实际上，他们做了一个两步走的模型流程，先做投影，再做决策，面向非常非常长的上下文。
 
-Sam Sinai：对，直接做，那是一个小规模的验证实验，测试几十个，然后直接进入猴子。Sam 说，太好了，就这么做。我当时想的是，好吧。其实我也说了，听起来不错，但我们也要有正确的基准。要看数据，让最优秀的科学家提出他们自己的假设，结果模型在这类挑战中做得好得多。
+主持人：你知道，LangSmith 基本上就是帮你分析 trace，而这是一个专门为此设计的定制模型，能处理最多 500 万 token 的 trace。
 
-Sam Sinai：然后你应用这个技术，把学到的经验带入一轮轮迭代实验。
+主持人：如果你看那条 Pareto 前沿，它的表现远好于 Jev、Liquid D One 以及其他市场上类似 Jev 的东西。
 
-Sam Sinai：为了让大家更容易理解，这样打个比方。想象有人给你一百万个点赞不到十的推文，期望你提出点赞超过一万的推文。问题变成：在看多少条只获十个赞的推文之后，你才能提出比你所见过的任何东西都获得更多赞的内容？我们做到的是，第一步提出大量初始想法的环节，我们可以消除，直接提出比任何看过所有这些推文的人类都获得更多赞的内容。
+主持人：而且我觉得它非常针对从大量日志中做分析这件事，对吧？
 
-主持人：那你去错行了。
+主持人：如果你听过我之前和一些无监督学习交叉播客的节目，我们聊过我对 AI SRE 这类路线的怀疑——把 LLM 用来看大量日志和轨迹，那是典型的"大海捞针"任务，面对大量非常相似的东西，试图抽出海量信息。
 
-Sam Sinai：哈哈，那倒是，我没想过。只是一直发爆款。LEAP 只出爆款。
+主持人：而这其实也是一种 attention，对吧？
 
-Sam Sinai：澄清一下，我不想夸大系统的表现，但大约一半的输出超过了我们见过的任何东西，也超过了任何人类在少数几次尝试下的结果，大概两三次。
+主持人：所以这期播客很有意思的地方在于，他们是怎么把更大的模型蒸馏成一个又快、又便宜、又准确的东西，大概比 Opus 便宜 450 倍。
 
-主持人：给一点背景，你有十万、一百万条只有十个赞的推文，这样做非常慢而且昂贵，不是去 Twitter 上抓取就行。每轮要花百万美元和一年时间。
+主持人：而且我觉得这会越来越多。我们在这档播客里一直在推销一个总的论点，叫"Agent Lab"，我特别兴奋的是
 
-Sam Sinai：在计算机里我们可以生成十亿量级的候选。在体内，在猴子身上，一个发现回合我们通常测量大约二十万个。但对于许多新属性和特定谱系，我们还需要单独做发现实验。
+主持人：LangChain 终于成了一家 Agent Lab。什么是 Agent Lab？你做了所有的 UI 接口，
 
-Sam Sinai：我们在泛化性上的观察是，模型基本上允许我们跳过那个需要二十万次测量、一年实验和百万美元左右的发现实验。
+主持人：你不训练模型，但最终你对"工作该怎么干"有了足够多的观点，于是你开始 fine-tune、开始训练自己的模型。
 
-主持人：好，能不能解释一下那个实验怎么做？你有一个衣壳，它进去了，或者有无数种设计，你给猴子用药，然后看哪些东西到了你想要的地方？或者更高一层，我们一开始为什么要做这个？
+主持人：而这就是 LangChain 对轨迹模型的理解，我相信这是市场上的第一个，而且它大概会鼓励更多人去这么做。
 
-Sam Sinai：我们做的是基因药物，也就是基因治疗。对于基因药物，通常你确切知道你想在某个地方做什么。本质上，你想给一个活体系统打上一个热补丁。这就是基因药物。
+主持人：我自己就已经开始用 Raven One 去分析我那些 Agent 的轨迹，比如 Claude Code、Codex 和 anti-gravity 的轨迹。我觉得只要你有轨迹数据，多半都能从轨迹分析里受益；而且这件事又无聊又难，所以你大概真的想让模型来做。
 
-主持人：基因治疗和基因药物是一回事，还是略有不同或者是一个子类？
+主持人：所以，为它专门训一个模型，是个非常好的主意。LangChain 总体上就是很有好点子，因为他们和这个领域里非常多的人交流，帮忙解决了很多真实世界里的问题。
 
-Adrian Veres：语义上可以争论，但所有基因治疗都是基因药物。有些人把基因治疗想成很简单的基因替换，但如果你用 CRISPR，任何使用 CRISPR 的都算基因药物，还有体内和体外的区别。
+主持人：说到上下文，这期节目也由 Deepgram 赞助。如果你在做语音 Agent，就需要跟上人们真实的说话方式。
 
-主持人：你们开始时，载荷是 CRISPR 还是单纯的 DNA？
+主持人：这意味着要理解上下文中的词义，并把延迟压得足够低，让对话能自然进行。Deepgram 的语音模型和实时基础设施就是为此打造的。
 
-Adrian Veres：目标是做成平台。我们有一个正在开发的递送系统。
+主持人：有超过 5000 家组织在生产环境里使用它的语音转文字、文字转语音和语音 Agent API。重点是准确、低延迟和成本效率，让你能大规模地构建和运行语音体验。
 
-Adrian Veres：对，而且我们有意地做了一件在这个领域很不寻常的事：我们专注于基础设施的一层，也就是递送层，然后与许多拥有各自载荷、各自策略的合作伙伴合作。它们的共同点是都需要把载荷送到某个地方，把热补丁打上去，这就是我们切入的位置。
+主持人：你可以用云端 API，也可以自己部署，包括本地部署。另外 Flux Text-to-Speech 有个优惠：花一美元，得一美元额度，最高 500 美元。
 
-Adrian Veres：所有递送技术共同点是，你想保持简单：把东西注射进动脉，它会在全身流动，然后到达某个地方。取决于它到了哪里，你就能修复大脑或肌肉。挑战是你只想修复正确的东西，也不想让它在全身移动时引起混乱，免疫系统当然会注意到它，你不想让它造成的伤害超过你要带来的好处。
+主持人：免费注册或了解更多，请访问 deepgram.com。上下文就是一切。感谢和他们合作，让我们进入正片。
 
-Adrian Veres：实践上这个非常具体。它是一个从病毒中取来的蛋白质外壳，叫衣壳，这个蛋白质外壳包裹 DNA，DNA 可以是任意指令。实际上对那段 DNA 能进入这个蛋白质外壳的约束非常小。我们做的就是这件事。其中一个东西就是一个蛋白质，七百个氨基酸。这就是那条推文。找到正确的七百个字母，就像找到七个词让人爱上你。
+主持人：好的，我们又回到了演播室，请到了 LangChain 的 Harrison Chase 和 Julia Schottenstein。欢迎。很高兴来到这里。感谢邀请。恭喜。
 
-Adrian Veres：七百个字母可以治愈每一种脑部疾病，这就是我们为什么做这个。问题是这非常非常难。但优势在于，我们有这套能产生惊人数量的高质量数据的方法，也有吸收所有这些数据并实际利用的方法。
+主持人：恭喜你们完成融资，也恭喜公司实现这么大的增长、达成这么多里程碑。我本来就想借这个机会，聊聊 LangChain 的近况。
 
-Sam Sinai：关键实验，常规实验如果一次只测一个，祝你好运。我们做的是注入混合物，数十万个一起。它们各自在体内发挥作用。实验结束后解剖整个身体，这是猴子的身体，不是人类的。猴子身体是最能模拟预期中人体反应的方式。
+主持人：Harrison，你基本上是一年上一期播客，我就想，好吧，这倒是个不错的时机。而且你们确实有一些公开的数据点可以聊。
 
-主持人：用猴子做生物研究也很困难吧。
+主持人：你们六个月前把 Engine 推出来了，东西还挺多的。从外面看，平台像是经历了一次缓慢的重设计。在我看来挺快的。
 
-Sam Sinai：这可能是我能想象的每个猴子生命产生信息量最高的情境之一。我们解剖每个器官，测量每个蛋白质外壳到了每个器官多少。这就变成一个很好的 AI 问题，因为你有序列和这张多维地图，你可以优化这个问题。
+主持人：还有一些我们可以聊的公开数据点。
 
-主持人：从更偏计算的角度看，我帮听众再解释一下，这到底在做什么。
+主持人：你们六个月前发布了 Engine，东西不少。从外面看，感觉像是平台经历了一次缓慢的重设计。在我看来挺快的。
 
-Sam Sinai：在我看来，你身体里的每个细胞都有同一本食谱，那就是 DNA。它有做出不同类型细胞的配方：眼睛、大脑、肌肉。同一本食谱，不同页面、不同配方，有时配方的一部分坏了。我们通常知道问题是什么，但没有办法专门进入那组细胞，把那页配方送进去，让细胞产生该有的转录本和那些基因产生的蛋白。
+Harrison Chase：嗯，我觉得你有客户，对吧？你不能就这样……整体转方向盘。你得支持他们。而且这里有好几个不同的层次。
 
-Sam Sinai：基因治疗基本上的做法，或者说理念，就是我们把那一页放回去。小分子可以比作给做坏的食谱加调料、改变味道。我不想过度概括所有小分子，但很多情况下我们只是在加调料。基因治疗则是从根本上解决病因。这是基因治疗的优点之一，因为底层生物学是清楚的，你不必试来试去，看加点盐会不会突然让这道菜好起来。
+主持人：我想我们待会儿会放上产品全景图。不过，也许先请你们两位各自从自己的视角，给完全没听过的人解释一下今天的 LangChain 是什么？
 
-主持人：就像往法餐里加印度香料，也许不太糟。哈哈。
+Julia Schottenstein：这是最难的一件事。我会说，我们帮你构建 Agent，我们想做的是帮你做出高性能 Agent 的平台。
 
-Sam Sinai：哈哈，也许吧。这也是很多小分子研究失败率高的原因，因为很难知道什么调料能修好这个通常不是根因的问题。顺便说一句，这个类比其实很真实。当你服用小分子药物，比如泰诺，你是在给所有病灶加调料，小分子药的挑战是它必须真的让一道菜变好，同时不能弄坏所有其他菜。能想出任何做到这一点的小分子，其实有点奇迹。
+Julia Schottenstein：所以围绕 LLM 的全套工具、完整系统，就是我们要提供的东西。做好高质量 Agent 是件很难的事，让它安全、可治理也很难，我们在这条路上支持企业。
 
-Sam Sinai：对于基因药物，好处是你能给正确的餐厅发邮件，说：你们做牛排薯条时应该改这一点。这精确得多。但挑战在于，给法国餐厅单独发邮件其实挺难，而且餐厅如果收到邮件，它们会开始听话。
+主持人：不错。Harrison 呢？
 
-主持人：它们很聪明，但推理不太行。
+Harrison Chase：我会说，我们做一个 Agent 工程的平台。我们帮你拥有自己的智能。
 
-Sam Sinai：所以重要的是别把它们搞糊涂。
+Harrison Chase：我最近还在用另一个词，其实就是围绕"Agent 的行为"。我们这里有张图，展示我们做的事情。
 
-主持人：回到非人灵长类实验。伦理上有争议、很困难。这从根本上是用更少的非人灵长类动物来做这类实验。
+Harrison Chase：这里统一起来的东西，我觉得都是围绕 Agent 的行为。我的意思是，Agent 难就难在让它按你希望的方式行事。
 
-Sam Sinai：没错。牺牲少得多的数量，跳过很多实验，这样即使某个项目确实需要一次，你也能高度确信不会浪费这个机会。我们从每只动物身上得到数百万次实验和假设。很快我们就不需要它们了，因为很快我们就能找到递送方式，也会知道如何向人类转化。这也是 FDA 在推动的方向：只在真正重要、有决定性价值时才做。
+Harrison Chase：在 Agent 运行时里，我们有所谓预期或设计的行为。你写进 prompt，放进工具，这就是 Agent 应该做的事。
 
-Sam Sinai：但在这个阶段，价值绝对存在。事实上，特别是递送，还有一个有趣的生物学原因。特别是递送，你不能指望保守性那么保守，如果你只在老鼠身上做，你会卡住。这个领域有很多例子，有人做了一个很棒的向小鼠大脑递送的载体，结果发现其实只在小鼠身上有效。然后你明白，你用的是一把在小鼠大脑里存在、在灵长类里不存在的钥匙，那太糟了。
+Harrison Chase：当然，Agent 从来不会完全按你想要的方式做。
 
-Sam Sinai：给机器学习的人补充一句，在我看来这是一个对齐问题。培养皿比小鼠更不对齐，小鼠比猴子更不对齐，依此类推。你要解决的人类问题，但所有这些代理目标与核心目标之间都有某种不对齐。离得越远，越可能优化错东西，这是这个领域反复出现的问题。我们见过多个早期成功后来没有转化、或者转化出了问题。这就是标准灵长类实验至关重要的原因，目前你无法跳过它们。
+Harrison Chase：于是你有了观察到的 Agent 行为，这就是可观测性，也是我们第一个商业化的产品。
 
-Sam Sinai：但显然，除了机器学习，我们建立的另一个核心技术是多路复用。这个团队做得很好的一点是把多路复用做得很扎实。也就是说，你做的每一次测量，包括没成功的，都给你一个可以训练的数据点。
+Harrison Chase：最近我们在里面努力做的是这个改进闭环，也就是改进 Agent 的行为。
 
-主持人：这和定向进化有什么不同？
+Harrison Chase：然后随着这些 Agent 开始演化、随着时间越变越好，我们发现治理变得非常重要，因为不管它们进步多少，总有些事是它们该做或不该做的。
 
-Sam Sinai：定向进化，你把东西放进去，最后存活下来的、最好的那部分，你拿出来看。它们往往高度相关。我们的情况是，我们能控制数据的多样性，也知道哪些东西没成功。
+Harrison Chase：这就是受治理的 Agent 行为。所以我最近一直在用"行为"这个词，把所有这些统一起
 
-主持人：你们的多路复用策略是什么？这很有意思。
+Harrison Chase：来。总的来说，我会说这是一个 Agent 工程平台。我们帮你拥有自己的智能。
 
-Sam Sinai：我们利用我们试图构建的东西的本质。我们要构建一个包装一段 DNA 的蛋白质外壳。我们开发的技术是，如果有一个不同的蛋白质外壳，它能包装一段告诉你这个蛋白质外壳是什么的 DNA。这非常强大，因为蛋白质外壳才是决定它如何工作的东西，去哪里、做什么。
+主持人：你说的治理，通常是指 guardrails 吗？以前是这么叫的。
 
-Sam Sinai：而 DNA 在我们身体里、在所有自然界里，角色是信息载体。所以在这种情况下，它包装的信息是蛋白质外壳的身份。如果我从非常特异的一段大脑，帕金森病里关键的黑质，取出来，然后用分子生物学的常规方法读出那段 DNA，我会读到很多段 DNA，这直接就是到达黑质的蛋白质外壳的物理测量，正是我们要找的。
+Julia Schottenstein：有几个不同的东西。
 
-Sam Sinai：好处是你能以非常高的通量做这个，能并行做数十万个。我们优化这个数字，正是为了 Sam 刚才说的，同时得到很好的负训练数据。如果某个东西不工作，我们也要知道，这样就能用它训练。
+Julia Schottenstein：比如对齐、安全、安保。嗯，说实话，最基础的其实就是成本控制。成本控制。
 
-主持人：你说不工作是指它没到器官，还是没组装好，还是哪里都看不到、我们没法处理？
+Julia Schottenstein：对，我们在一方 Agent 和第三方 Agent 上都看到了这个需求。
 
-Adrian Veres：全部都是。我们设计的东西如果连组装都不行，我会很生气。模型在这方面已经非常好了。即使非常激进、非常不同的东西，我们也能让它组装起来。它组装起来非常重要的原因是，如果它能组装，你就能在灵长类中测量它。
+Julia Schottenstein：你的用户能花多少？你的员工能花多少？Agent 整体能花多少？不过，我觉得 guardrails 是其中另一种形式。
 
-Adrian Veres：默认情况下，它可能只是做最初那个东西的默认行为，也许它归巢到肝脏。一切都去肝脏？是的。这个特定的病毒是肝脏病毒，所以它去肝脏说得通。
+Julia Schottenstein：身份和授权也是工具的重要部分。比如，这个 Agent 是代表谁在行动？如果它在后台运行，用的是什么凭证？哦，这是一整个话题。
 
-主持人：这个特定病毒是指腺相关病毒？
+Harrison Chase：对，我觉得这件事很难做对，也很重要。所以是好几样东西凑在一起的。
 
-Adrian Veres：是的，AAV。所以我们拿了它的蛋白质外壳，它去肝脏，但对我们来说不好，它只是没去我想让它去的地方：大脑或肌肉。但我想能测量这一点。很妙的是，病毒本身其实也会去一点点肝脏。抱歉，是大脑和肌肉。量不多，但足够让我们调整实验参数，测到下降，从而获得负训练数据。
+Julia Schottenstein：也许再补一句，我觉得企业真的很喜欢标准，因为有了标准，你就能更细致地治理。你可以告诉大家怎么在框框内行事，而且能走得更快。
 
-Sam Sinai：回到多路复用。你要想象千千万万个蛋白质外壳，它们各不相同，每个都有条形码，这让并行实验成为可能。类比就是 GPU，实际上你就是在做并行执行。我们经常听说生物学被数据瓶颈卡住，完全正确。一种解决办法是机器人自动化，把许多事情并行地做，有点像 CPU。
+Julia Schottenstein：LangChain 一直都在讲标准，讲怎么以单一、统一的方式构建你的 Agent。所以对我来说，这也是人们一想到治理就想到我们的重要原因。
 
-Sam Sinai：我挺喜欢的一点是，Dyno 一位有才华的实验室人员只用双手就能做一个实验，其数据生成带宽足以与一个需要整个仓库机器人才堪比的实验相抗衡。但这就是多路复用的力量，对学计算机的人说，从 CPU 到 GPU 的类比其实完全正确。
+Julia Schottenstein：这就是我们的 agent server，以及构建和部署 Agent 的一套统一方式。
 
-主持人：感觉也有点像数据版的 bitter lesson。
+主持人：你们显然起家于开源。我注意到 agent server 不在开源那个框里，但它有一种标准的感觉。
 
-Sam Sinai：我一直在想这个。能扩展的方法才是最终胜出的方法，确实如此。但我猜最终你还是得验证，所以不能只扩展。不管你一开始多么并行，最后总还得做那个一次一个的苦活。
+主持人：这种标准体现在哪？
 
-Sam Sinai：这取决于你想做什么。我们想构建的技术，是让想做药的人即插即用。他们不想看一个巨大的多路复用数据集，然后在里面挑哪些看起来好，在数据里挑选。他们想看到的，是你把这个东西细化到他们真正会用的程度，展示它在他们手上怎么工作。这是另一套工作量，是我们非常擅长的部署和深度，对我们在领域中的影响至关重要。
+Harrison Chase：对我们来说，我们有一个开源的运行时 LangGraph，那是运行 Agent 的最底层方式。
 
-主持人：我猜我有两个问题。先停留在非人灵长类上。你说希望不久的将来能完全跳过非人灵长类。你认为你们能克服从非人灵长类到人类的哪些转化失败？
+Harrison Chase：然后我们有一个 API 的 agent server，提供 30 多个统一的 endpoint。比如对话线程。
 
-Sam Sinai：对基因递送来说，有趣的是，没有那么多，灵长类是很好的模型。我解释一下为什么我们能跳过它。这和"哦，我们只要学这张地图，在计算机里昇华，然后就能跨物种预测"不一样。我们最终也能做到，但有一个更简单的原因：基因药物是模块化的，蛋白质外壳决定东西去哪里，而这与它里面装的东西完全模块化。
+Harrison Chase：怎么处理记忆？怎么打断你的 Agent？
 
-Sam Sinai：所以一旦你做了全面的猴子实验，一旦把这个分子带到临床（坦率说，我们目前的蛋白质外壳还没发生，但很快会，我们非常期待），一旦做了，你就可以指望那个行为，它会再次发生。所以你不必反复回去测试。这和抗体有点不同，每次你改一个抗体，那个分子就会去不同的地方，你可能高度确定，但还想检查一下，得一个抗体一个抗体地决定。
+Harrison Chase：你在和它聊天时，怎么给它加额外的上下文？对我们来说，这是很难做的事，而且一直在演进。怎么大规模运行 Agent？
 
-Sam Sinai：对于蛋白质外壳，一旦我们真正有很高的确定性，你可能在里面放一种完全新的载荷。比如超强的 CRISPR max，你会说这东西疯狂，应该检查它是否安全，最好的模型可能还是灵长类。所以有些时候确实得再做，但相比现在，几年后大多数人会说，很好，我有全面的数据，我知道这些颗粒会去哪里，所以我可以往前走。
+Harrison Chase：它还带分布式运行时，所以可以水平扩展。我们会替你管理所有状态和排队。
 
-Sam Sinai：而且重要的是，这不只是我们或药物开发者想要的，也是监管者想要的，也是患者想要的，因为猴子实验很贵、很漫长，它延误了疗法的开发，让开发更昂贵，拖慢整个领域。当这些条件对齐，基本上就是现在，我们就能快得多。
+Harrison Chase：所以这是 LangSmith 商业部分里我们提供的能力，很多公司也在用。但 harness，你想自己拥有它。那是你的智能。那部分是开源的。
 
-Adrian Veres：我想补充一点，重要的是他没有说从猴子到人类没有问题。有。尤其是老技术中会有安全问题，你必须注射很高剂量的病毒才能穿透你要靶向的组织。
+主持人：不错。我想先庆祝一下这些成就。你们知道，有 30 亿美元估值、400 名队友、7000 家客户。你们的大客户里有 Cisco、Workday、Rakuten、LinkedIn。
 
-Adrian Veres：总的来说，基因治疗领域长期以来一直在跟这个问题搏斗，我们非常认真对待，因为我们深入地进入技术栈，而不只是设计一个衣壳就宣布成功。我们关心的是做出药，我们想让一个医学领域成为可能，这需要链条上每个环节的信任，尤其是患者，他们今天没有别的选择，你不会有那么多次机会帮他们。
+主持人：其实你们网站上有一整页名单，我念都念不完。聊天时随时可以拿这些来聊。
 
-Adrian Veres：我认为 Adrian 关注的是机制性方法、模块化、很多信息可以复用这些事实。这没错。同时这意味着安全信息、安全概况也可以复用。有很多其他好处，但并不意味着"做完猴子实验，就没有下一步了"。还有，我们正在积极解决。
+主持人：我只是想稍微按时间顺序，回顾到刚加入 LangChain 的时候，
+主持人：我只是想稍微按时间顺序，回到你刚加入 LangChain 的时候。因为那对你来说是个挺大的决定。我觉得那是很大的信任票。
 
-主持人：有没有一种世界，你们成功得太彻底，Dyno 就关门了，只有一个神奇平台可以一直复用？
+Harrison Chase：是他发起的，所以他只能跟它干到底。那你呢？
 
-Sam Sinai：好消息是我们有很多技术要构建的想法。哈哈。
+Julia Schottenstein：我 2023 年夏天加入的。
 
-Adrian Veres：递送可解。它是工程挑战。你需要测量，需要知道你在工程化什么，但某种意义上这不是科学问题。
+Julia Schottenstein：当时 LangChain 是个特别火的开源项目，那个时期很有意思，因为正好是 ChatGPT 刚出来之后。
 
-Sam Sinai：这取决于你怎么定义科学。它有一些科学成分，因为部分领域是未知的。但我认为核心是，用我们今天手上的东西，已经可以构建全新一代疗法。用我们今天验证的东西，质量会提升，某个时点你会拥有一个非常扎实的基础工具。
+Julia Schottenstein：大家都在折腾、在建原型，我自己也是通过 LangChain 来探索这个领域的。我记得我那时在做 dbt Labs 的播客，就用 LangChain 做播客摘要，
 
-主持人：这是不是说你们就不用做工程了？
+Julia Schottenstein：也做推文摘要。顺便说，dbt 的商业模式很像：先开源，
 
-Sam Sinai：不，因为医学的美妙之处就在于它太多样了。有很多不同情况。比如癌症，你在对抗一个进化过程，它会用某种方式回击，用新方式挑战你，所以需要能动态响应这一点，那会是我们继续工程化的地方。但那是一种很不同的状态：某个时点，所有脑部遗传病都会有解决办法，我认为那非常非常快。然后还有新技术要构建，做这些学到的所有东西都会有很多应用。
+Julia Schottenstein：再做云平台。这种相似性真的很贴切。
 
-主持人：既然你们谈了雄心壮志，我必须纠正记录，你们不打算关门对吧。
+Julia Schottenstein：这也是吸引我加入 LangChain 的原因，当然还有 Harrison 和团队。这个团队太出色了，我就想"我真的很想成为其中一员"。但当时真的非常非常早期。
 
-Sam Sinai：哈哈，我在开玩笑。对不起。
+Julia Schottenstein：感觉像是世界在推着 LangChain，让它不止于现在这样。
 
-主持人：你可以想象一个世界，你做得太好了，只剩一个平台，许可出去就完了。
+Julia Schottenstein：我们还没有任何商业产品、甚至还没有商业团队去支持客户的时候，Goldman Sachs 和 JPMorgan 这样的大公司就已经在用我们的开源了。
 
-Sam Sinai：当然。我可以想象从某种意义上这有点蠢，因为即使有那个，你总能做得更好。
+Julia Schottenstein：那真的让人兴奋，就是那个时刻，感觉世界可能要变了。嗯，对，于是就跳进来了。
 
-主持人：我想稍微谈谈，在一个我们做得非常好的世界里，我希望它是什么样子？
+主持人：我之前写 LangChain 的文章里也提到，基本上就是 Harrison 一个人在 LangChain 里把所有东西实现了。
 
-Adrian Veres：一种想法是，两百年前外科手术是危险的医学领域，你只有在实在没别的办法时才会去做。你会因手术治疗而死亡，这很常见。你可以把它理解为对解剖结构的控制权。我们想做的是给你对自己基因的控制权，这就是基因药物的理念，给你工具，用基因递送载体和其中的载荷做外科手术在全身做的事。
+主持人：所以当时像是所有人的参考实现。2023 年的时候，没人知道该怎么做。我们有过十几种不同的架构、不同的 RAG 做法。
 
-Adrian Veres：我们称之为"基因能动性"，这是在基因层面采取行动、活得更健康的能力。这就是核心目标，不只是大脑、肌肉、心脏，也许随着时间变得更安全，也扩展到人们通常不会考虑基因治疗的地方，那对他们可能是更好的选择。
+主持人：有 corrective RAG，还有各种冷门技巧，因为大家根本不知道……17 种不同的文本切分方式……对，就没人知道……20 种不同的摘要方式。谁也说不清。
 
-Adrian Veres：另外还有人群差异，有些人群可能不行，我们第一次推出来时系统对他们可能不工作，所以需要扩展，让更多人用上。我们要用我们想创建的这个医学领域给更多人能动性。这就是假设我们成功解决这些问题时的北极星。
+主持人：没有哪种标准做法，就是大量实验。
 
-主持人：如果我理解正确，计划是你们现在在非人灵长类中建了这张地图，有一些衣壳去身体不同位置的映射，听起来有人正用你们的平台做 IND？我不知道你能不能谈，但我很想听细节。总之，你们会得到一些验证：在人体中，它确实去了我们认为它该去的地方，剂量也能正确预测等等。然后随着时间，也许在不同位置反复做，就开始发展出直接的映射。
+主持人：我觉得这也是 LangChain 能火起来的原因：嘿，我们直接给你模板或架构，让你做得更好，把研究里的很多东西沉淀下来，做得非常非常实用。
 
-主持人：那么在这种无法做高通量多路复用实验的过程中，你们如何收集有价值的信息？
+主持人：我觉得挺有意思的。你们一直走在最前沿。现在也是。今天你们发的博客文章，Tasks to Goals。
 
-Sam Sinai：Dyno 起初的过程相当黑箱。意思是说，你拿很多不同的东西进入体内，不考虑底下发生了什么，只拿回信号，尽量让这个信号准确，喂给机器学习算法，算法给你另一个答案。
+主持人：能不能先给我们预览一下，在最前沿看到今天是什么样、要往哪里去？随便聊聊，你怎么看行业的动向、现在在发生什么？
 
-Sam Sinai：当时没有 AlphaFold，没有 ESM，这些工具都没有。
+Harrison Chase：我觉得过去四年里，我们和 AI、和 LLM 打交道的方式，确实经历了几次阶跃式的变化。
 
-主持人：我记得是 2018 年？
+Harrison Chase：LangChain 刚起步时，全是基于文本的东西。几个月之后，API 开始更原生地支持 tool calling。
 
-Adrian Veres：是 2017、2018 年。我和 Eric，我在读博士，Eric Kelsic 是我们的 CEO，当时是博士后，2015 年我们在哈佛开始做这件事的去风险化。
+Harrison Chase：具体来说，从文本进文本出，变成了 message，然后很快又有了 tool calling。
 
-Adrian Veres：Eric 的主要洞见是，高通量 DNA 合成的兴起与这些数据饥渴的模型兴起相配对。我们能做什么把这两种技术结合起来，然后能解决什么问题？那时是在 George Church 的实验室。有不同的哲学。一组人说我们该先做算法进展，然后用 GFP 之类容易被操控的、但没人想用的东西，再改进算法。
+Harrison Chase：我觉得这对于 Agent 的底层骨架来说是个挺大的转变。它们都变成了基于消息、并使用 tool calling。
 
-Adrian Veres：Eric 的核心反向定位是，我们应该选一个蛋白，只要我们在它上面做出一些进展，很多人都会受益，而且这个蛋白能以不同方式被改造来服务不同的药。这就是我们最终选择 AAV 的原因，因为你能以不同方式改变它、让它去身体不同部位。它非常复杂。
+Harrison Chase：然后推理模型出来了，在 tool calling 和推理模型之间我记得隔了一段时间，后来就是推理模型、编码 Agent，现在我觉得趋势更多走向运行更久、更主动的方向。
 
-Adrian Veres：由于这种复杂性的诅咒或者说好处，基本上过去十年出现的新工具都没有解决我们的问题。这意味着我们需要一个研究团队来思考如何更一般地解决这个问题。起初我们从黑箱算法开始。
+Harrison Chase：Persistent 是 Dylan Patel 用过的词，我很喜欢。Anthropic 也写过关于 always on agents 的博客。所以我不确定有没有一个统一的说法。有人用 ambient 这个词。Ambient，对。
 
-Sam Sinai：我第一次提出一个能展示适应度效应的算法，也就是突变对蛋白的影响如何变化，是一个 VAE，和你说的相关。所以第一个用潜空间模型设计蛋白的例子就是那个，是 2017 年。对，2017 年。所以也没多久。
+Harrison Chase：我觉得这个想法，也就是在更长的时间跨度上运行的 Agent，自然会不太只做某个具体任务，而是围绕一个目标来行动。
 
-主持人：实际上你们的早期模型，比如一个线性模型，就从这些大型数据集中获得了很多力量。
+Harrison Chase：今天和我们聊的很多公司里，我们确实看到了这一点。Muse 和 Instinct 这样的产品让这件事在个人 Agent 领域变得很真实。
 
-Sam Sinai：哈哈，这是个有趣的、令人震惊的大量洞见。讲点学术八卦，那篇论文里最终出现线性模型，是因为那篇论文本来不该有任何模型，是 Science 的编辑听说我们有机器学习论文要发，拒绝发表，除非我们放点机器学习的东西进去。
+Harrison Chase：而且我觉得几乎所有人都看到了。
 
-Sam Sinai：然后我们说好吧，把线性模型放这里。然后我们和 Google 合作另一篇论文，做真正的机器学习。结果 Science 说，哦，你们还有另一篇？我不要了，我已经发过我的机器学习论文了，尽管他们原本也想要那篇。总之，这是让我离开学术界的事情之一。
+Harrison Chase：就像大家都看到了 ChatGPT，或者看到了 Claude Code，然后说"我想要那个，但要用在我的业务上"。现在大家都看到了这个，然后说"好吧，我现在就要这个，用在我的业务上"。
 
-Sam Sinai：长话短说，我们先设计这些算法是黑箱的，不理解底层机制。当 AlphaFold 等出现后，它们让我们能在黑箱信号之外拥有真正的机制性假设并加以利用。这个衣壳是否结合某个特定受体，是否不结合另一个受体。结合体外数据、微调这些基于结构的模型，让我们构建出机制性地图，不再是那么黑箱。我称之为灰箱。
+Harrison Chase：所以我们在和很多公司聊，在最前沿的公司身上也能看到。我们刚才聊到了 Hone。
 
-Sam Sinai：也就是说，我们不仅得到它最终到哪的信号，还理解它与身体不同成分的一些相互作用。一旦我们能很好地建模这些相互作用，也能看到改变相互作用的影响，比如从老鼠相互作用到猪相互作用到人类相互作用，如何影响衣壳的组成等等。
+Harrison Chase：Hone 是家很好的公司，据我理解，他们的整个思路基本上就是打造朝目标工作的 engine 或 Agent。
 
-Sam Sinai：所以对你问题的核心回答，不只是收集猴子中的数据，而是建立机制模型，理解如何在不影响衣壳其他部分的情况下切换不同部分，这样当人体数据不是多路复用的，我们也能向人类转化。人体数据只是我们理解多路复用读出与低通量读出之间共享的机制。我们有时在老鼠和猴子之间做这个，看能否做一些转化。
+Harrison Chase：所以随着模型越来越强，围绕目标来组织是很自然的事。由此还会产生一系列有意思的二阶效应。
 
-Sam Sinai：我不是说我们已证明能进一步到人类，但这是解决这个问题的核心论点。
+Harrison Chase：其中一个我认为是，可观测性和治理变得更重要了，因为它们现在运行在更长的时间跨度上，
 
-主持人：这对你们来说是一个相当大的进化。
+Harrison Chase：方式也更不受拘束，所以你要给它们设边界，同时还要持续观测它们。
 
-Sam Sinai：我觉得这是个不错的发展，有双关含义。你们一开始把它当作进化问题，现在你们说，好，我们其实不需要只是做黑箱，我们有足够的工具来部分解释正在发生的事。所以你现在可以创建这些衣壳构想的虚拟组装，然后放大，用大量数据验证至少它在灵长类、非人灵长类、猴子或者老鼠中的表现。这给了你一种泛化或转化的方式，做非常具体的设计，这是以前做不到的。
+Harrison Chase：我觉得这个领域真的很好玩，一直想着走在最前面、看看正在发生什么，这件事本身就很有趣。我要提一下 Julia，是她在六个月前第一个提出 engine 这个词的。
 
-Sam Sinai：黑箱优化的核心诅咒一直是，东西开始脱离数据分布产生幻觉，而你不知道什么时候在幻觉。正如我开头说的，当你试图从十条赞的推文变成一万条赞的推文，你必须推动模型开始想出不自然的东西。问题是你推到悬崖边缘多少而不掉下去。这些机制性的独立信号给你一个基岩，阻止你摔得太深，因为它们会开始告诉你，这看起来不对，另一个模型怎么说？
+Harrison Chase：LangSmith Engine 是一个商业产品。但 engine 这个更宽泛的概念，显然任何人都能理解，就是你想拥有目标，而不是一个个孤立的任务。
 
-Sam Sinai：所以机制、结构，所有这些工具让我们建立一个像样本基线，在某些地方黑箱算法试图骗你时，你可以相信它其实不对。这就是我们在分布外设计中要解决的核心问题。
+Harrison Chase：持怀疑态度的人会说，那不就是多烧点 token。但我觉得这很有道理。说实话我当时正在做一篇纯粹关于……
 
-Sam Sinai：早期在 Dyno 我们做的大量工作，是做最了不起的实用研究之一：在生物学中做黑箱设计而不产生幻觉意味着什么，因为一次幻觉就是一百万美元的实验，要浪费资源。这就是为什么他们推动我们做 Leap，它的命中率很高，因为幻觉被高度控制了。我认为如果有更多失败，我们也许能把模型推得更好一点，但那是生物学的权衡。
+Harrison Chase：我本来想写一篇正经的 engine 专题文章，因为我觉得这是很多在这个领域领先的公司眼下最关注的事。
 
-Sam Sinai：还要补充，拥有机制理解其实不是可选项，这又回到选择好问题、有客户。你可以想象，如果你造出一个东西做了惊人的事，但有人要把它放进人体，他们会问，它怎么工作？你不能说，哦，这是黑箱方法出来的，抱歉，你只能相信我。你得弄明白它怎么工作。
+Harrison Chase：那客户到底想要什么属性？是公司或客户主动在要，还是得你牵着马去喝水？
 
-Sam Sinai：顺便说，那是湿湿的、软塌塌的发现生物学，你得卷起袖子。我们做过了。我们找到过作用于全新受体、跨过血脑屏障的全新东西，而血脑屏障保护大脑免受病毒侵害，你只能做那个工作，因为客户需要它。归根结底，不只是模型和科学，还在于做出别人能用的东西，让他们能有信心地推进。
+Harrison Chase：是这么说的吧？我觉得这取决于公司。
 
-主持人：我马上插一句，给听众解释血脑屏障，我觉得这是你想说的一个重要点。
+Harrison Chase：大部分在 Twitter 上关注这些、或者在圈子最前沿的公司，其实已经在想这些事了，他们在问"这个该怎么建"。
 
-Sam Sinai：好。你的大脑很重要。
+Harrison Chase：我觉得有一件事……而且我认为现在还非常早期，所以我说的一切我都保留完全说错的权利。
 
-主持人：这一点很难反驳。
+Harrison Chase：但我觉得这些目标、engine 或持久 Agent 最重要的一点，其实就是记忆与随时间学习。
+Harrison Chase：我觉得他们要的是会主动给你发消息的 Agent。这相对容易搭起来。但难的是把它调教到能挑出有意思的东西。
 
-Sam Sinai：有趣的是，它是与其他器官相比保护最严密的器官之一，一层保护是通过血液进入。看大脑，有血管。某种程度上看，大脑主要是血管，因为它消耗太多能量，需要血流。但血管的方式是有很强的过滤器。
+Harrison Chase：因为它如果不能挑出有意思的东西，或者推得太频、太少，就会变得很烦人、体验很糟。
 
-Sam Sinai：血管周围有屏蔽层，非常精确、有意地控制什么能通过。氧气能通过，糖能通过，但更大的东西会以非常特定的方式被过滤掉。其中一个东西是进化上明确设计来阻止病毒进入的。所以我们的诀窍是，怎么让病毒进去？
+Harrison Chase：而学会什么算有意思，某种程度上也学会什么算太频繁或太稀疏，这些东西是需要随着时间慢慢学的。
 
-Sam Sinai：这就是我们的目标。我们从病毒取来蛋白质外壳，得找到绕过它的方法。有一些很酷的技巧。但这就是核心挑战。顺便说，这也是为什么针对大脑靶点的药物如此之难，比如阿尔茨海默病、帕金森病这些常见病，有很多罕见病。挑战之一就是到达那个东西，即使小分子也会被排除。安全地到达那里，让你甚至能试验一个假设，一直很难。这也是为什么基因治疗在那里会有如此大的影响，因为一旦通过蛋白质外壳跨过去，你就可以在任何地方打这个补丁。
+Harrison Chase：人们喜欢的另一点是……他们本来就喜欢这里面关于记忆的部分。这和持续学习的问题是相关的。
 
-Sam Sinai：这有很多可以做的。
+Harrison Chase：这和持续学习的问题是相关的。
 
-主持人：这是病毒，我们的身体非常擅长识别和靶向病毒。这对设计基因治疗或者设计递送机制有什么影响？
+Harrison Chase：我和 Actively 聊的那次是最有意思的，那是家基于 Deep Agents 或开源框架构建的公司。
 
-Sam Sinai：这是个核心挑战，有趣的是，这也是我们的工作帮助解决的非常核心的问题。总结我们做的事，就是应用机器学习设计病毒去做好事。这个领域面临的主要挑战之一是，蛋白质外壳来自一种存在的病毒，你暴露于它。
+Harrison Chase：他们在做销售类的 Agent。关于这件事该怎么想……我记得他们有个观点，
 
-Sam Sinai：它能用于递送基因治疗的原因是，你永远不知道什么时候被这种病毒感染。它像最温顺的病毒，什么都不做，免疫系统几乎检测不到。当它检测到时，免疫系统会产生一些抗体，基本上中和它，于是它就不管用了。这其实是一个挑战。
+Harrison Chase：这个洞见要完全归功于他们，但我觉得它真的很有意思：你应该围绕那些最容易反馈、最适合反馈的东西来设目标。
 
-Sam Sinai：Sam 之前提到某些人群不能使用基因治疗。今天确实存在这种情况：如果你在自然界暴露过这种 AAV，在我们四个人中，统计上有两个已经充分暴露，有中和反应，这意味着如果我给你用这种病毒的基因治疗，它会什么都不做，甚至如果你的免疫系统反应过度，可能还有毒。
+Harrison Chase：这点之所以重要，是因为想一想按目标行事的 Agent，关键的一部分是"怎样算好"或"这个目标该怎么做"的上下文，而这些往往只存在于你脑子里。
 
-Sam Sinai：解决办法其实很简单，弄清楚免疫系统识别自然中循环的东西上的什么，然后确保我们的东西在那一点上不同，这样它进入身体时是新的。
+Harrison Chase：另外还有别的关键部分：它需要的工具。拿销售举例，可能有两类关键上下文。一类是关于各个公司的上下文，
 
-主持人：但如果你用了花哨的新外壳，是不是意味着我不能用第二次？
+Harrison Chase：比如 A 公司是谁、B 公司是谁，这些一般写在 Salesforce 里，或者在线上能找到之类的。
 
-Adrian Veres：对，这是第二个挑战。再给药也是一个具体挑战。你可以通过制造另一个不同的蛋白质外壳、到达同样的地方来解决。我们认为这是一个核心的技术解锁，我们专注于此。在我有生之年，我想要不止一种基因治疗。我想要一个随着年龄增长很好地保持肌肉功能的，也想要一个预防痴呆的，我不想在这两个之间选。
+Harrison Chase：然后还有另一类上下文，比如你怎么做外呼、或者怎么处理呼入。
 
-Sam Sinai：关于再给药，我们也可以运用其他技术。比如给基因治疗时，也许可以抑制你的免疫系统，让它困倦，比如敲除你的 B 细胞，防止你产生强烈的适应性反应。所以我可以把问题塑造得容易一点。但其中一个组成部分绝对是足够多的蛋白质外壳，可以从更大的集合中选择。
+Harrison Chase：这些通常存在于公司的脑子里，是些可能没写下来的做法或偏好。所以你要围绕目标来做。
 
-Sam Sinai：我把这类免疫逃逸问题和你需要解决的其他问题区分开来看，我不想把它琐碎化，但你是想改变衣壳的表面而不改变它的功能。如果用推特那个例子，这更像改写而不是想出全新的推文。我有时觉得，很多人做改写，假装在做全新设计。改写相对容易。我不是说这不需要技术和工程工作，但这不是算法的属性，而是这些序列所生活空间的属性，使你可以做改写。
+Harrison Chase：他们发现，围绕这些人脑里的东西来设目标要直观得多，因为人更容易对这部分给出反馈，也更容易用这种方式把目标和 Agent 对齐。
 
-Sam Sinai：比如线性模型经常就足以做改写。所以我读到任何假装某种改写就是设计的论文时，我会问，你能不能用线性模型做到？很多时候缺少这个基线，所以这是值得看的。
+Harrison Chase：相反，如果你按账户来各配一个 Agent，你就得对流程里的四五个环节分别反馈，比如漏斗顶层、外呼、呼入，最后很难把这些经验迁移到所有 Agent 上。
 
-Sam Sinai：但一般来说，如果你能以非常智能的方式改写，通过你的控制添加或去掉某个功能，那是难的。但如果你只是改写，有时足够幸运，免疫系统就不再识别它。可以想成，免疫系统可能有一本它不喜欢的短语的字典查找，一旦你改了它们。也许现在的方式就像，长破折号可以作为这是 AI 生成的东西的标志。
+Harrison Chase：而真正的公司知识，其实就是 RAG 查一下，那要容易得多。他们那篇博客应该比我刚才讲的讲得更清楚。
 
-Sam Sinai：哈哈，所以你有长破折号。
+Harrison Chase：但总的来说，等我们开始思考这些更长任务周期的 Agent 时，目标工程或者说目标设计会变得非常重要。
 
-主持人：我要说我爱长破折号。我发誓我以前写了很多长破折号，然后我想，删掉删掉。
+Harrison Chase：而且我觉得你要把它们对齐到"什么是反馈"以及"你怎么拿到反馈"上。
 
-Sam Sinai：对，所以用某种方式改写，让免疫系统能检测到长破折号。这是一个不同的问题。两者我们都在做，但从我角度来看，其中一个难得多。
+Julia Schottenstein：对，我也觉得……如果你想想人和委派的层级，我们今天大多数情况是给 Agent 一个非常具体的事去做，然后它去解决。
 
-主持人：回到关于人类的问题，我理解的意思是，你们在某种程度上对衣壳如何工作有机制理解，所以当有人体试验时，你在验证或调整机制理解，把信息传播回机制模型，即使数据少，你有很多归纳偏置，希望能很好地匹配生物学，并根据某些疾病的人体试验微调，然后映射进机制模型，用极少量数据改进。是这样吗？
+Julia Schottenstein：回到质量这块，有时 Agent 连这都做不好。但我们在让 Agent 可靠地处理任务这条成熟度曲线上已经走得很远了。
 
-Sam Sinai：这抓住了要点。关键部分是，对基因药物来说，进入人体的时候，其实是你有最高确定性的时候。
+Julia Schottenstein：现在是你其实不需要告诉 Agent 怎么解，只要给它一个更模糊的目标去攻克，再给它一个可以运作的系统，加上反馈，它就能越做越好。
 
-Sam Sinai：对我们来说，这取决于猴子实验看起来完全完美，然后你有一个非常非常严格检验过的关于这东西如何工作的假设，预期它转化到人类。这是标准，想要这些的患者、他们的临床医生、开发药物的人设的标准。但你确实从数据中传播回去。
+Julia Schottenstein：我们和很多最前沿的人聊，他们想知道的是：有哪些问题、哪些东西是我自己都还不知道是问题的？所以要拿到组织里所有这些上下文和信息，然后让 Agent 去做更模糊、更有挑战性的任务。
 
-Sam Sinai：我想指出，想象在人体做多路复用实验并不疯狂。有点难，但为什么不行？
+Julia Schottenstein：我经常让我的 Agent 一直在后台研究它该做的事在业界的最佳实践。它是只读的，但其实很有用，因为……
 
-主持人：实验，还是实际药物？
+Julia Schottenstein：你需要注入一些我本来根本没去 prompt 的专业知识和想法。我觉得要做到这一点，就得有那种上下文，让你即便不主动提供上下文，它也会去调用。
 
-Sam Sinai：其实两者都可以，我认为期待有人说，这东西够安全吗？我很想参加一个科学实验，给我注射这池子东西，你可以取我的肌肉活检，或者当我去世时，可以测量我的大脑，看这些东西去了哪里。这其实并不疯狂，我认识不少人，如果他们理解影响并且我们有确定性它是安全的，会有兴趣做。
+Harrison Chase：我觉得目标这件事也和用编码 Agent 类似。你可以 slash goal，但你得有办法定义什么是成功，对吧？
 
-Sam Sinai：我认为某个时点这会真发生，因为某个时点我们会想关闭数据生成循环。什么会激励人这样做？
+Harrison Chase：如果你只是 slash goal 然后告诉它去做点什么，你并没有告诉它你偏好的边界在哪里。
 
-Adrian Veres：我认为有很多人想参与科学进步。我一直觉得很奇怪，为什么我们理解宇航员这事。我们委托一个人看着这个东西说，对，如果它成功会很酷、是先进科学，同时我也把自己置于极大风险。但不知为何在医学中，我们对这类事情有一套非常不同的标准，顺便说，我也理解这是因为疾病的影响，想寻找任何解决办法可能会改变你理性处理问题的方式。
+Harrison Chase：模型擅长用默认值把事情做出来，但如果你不能明确地定义"好"，在大多数编码场景里，你做的是个一次性的事，稍微跑偏一点也没关系，回头再修就行。
 
-Adrian Veres：但我认为很多人可能只是想要参与，而且很多人知道死亡不可避免，人们看到这一点，可能会说，我想。事实上加州有一项研究叫 Last Gift Study，人们明确地以这种心态参与：我可能很快离世，我想对科学做出持久贡献，这怎么能做到？我认为随着做这件事的价值越来越高，我们正处于一个大的拐点，这类事情的数量也会增加。
+Harrison Chase：但要维护每天都要可靠运行的产品，如果你对什么是成功很含糊，如果你没有在目标里定义"好"是什么样，那就根本不可能可靠。
 
-Sam Sinai：不只是假设性的，已经有人和我们谈过这类问题，不是我们想的纯假设的群体。有些人显然在应对绝症等，这使风险回报比不同。有一点，我以前没想过，但我觉得宇航员因为做这样的事在社会上得到很多认可。我们显然不想鼓励人冒险，但我认为如果有人自己想这样做，认可也应该有，为人类做的勇敢的事。
+Harrison Chase：大家用 Codex 或 Claude Code 时多少有体会。如果目标没定义清楚，也还好。
 
-Sam Sinai：但再次，我不是在倡导它。
+Harrison Chase：但你知道，当你把它跑上八个小时，最后它说"哦，其实没达成目标"，你会挺挫败的。但在一个系统里做这件事就完全不同了。
 
-主持人：我总是很好奇人们在用 agentic AI 作为工作流的一部分方面做什么。这如何融入你们做的事？你们还有几个 ML 模型没聊，比如 Psi-1，能谈谈你们的技术栈和它从起点以来的演变吗？
+Julia Schottenstein：所以 Harrison，你还是想用我们公司的口号"LangChain for reliably good agents"吧，这口号一直有点拗口，我们用了 reliable 这个词。但不只是可靠。
 
-Sam Sinai：我先回答 agentic 这个问题，稍后回来。
+Julia Schottenstein：我们要的是可靠地好，而这……也和 evals 和判断有关，什么是好。这甚至是个很难写成规范化的问题，我们花了很多时间在想这个。
 
-Sam Sinai：当一开始这场对话，我们说这些生物分子模型试图替代实验，或者至少减少你要做的实验数量。在我看来，agents 的核心作用，是减少你需要去咨询、与之交谈才能完成同样任务的专家数量。所以我不认为，至少根据目前的经验，它们取代了任何专家。
+Harrison Chase：我还觉得这也是 alignment 真正起作用的地方。比如你给 Agent 一个目标"消灭代码库里所有 bug"，它就把代码库删了，对吧？
 
-Sam Sinai：我们发现，当同样的专家能使用更多 agents，我想雇更多这样的人，因为他们能做更多。不是我想少雇。我的招聘胃口上升了，不是下降。
+Harrison Chase：这会……对，从技术上说的确做到了。它是在优化这个目标，但显然不是你想让它做的事。
 
-主持人：经典的杰文斯悖论。
+Harrison Chase：所以我觉得 alignment 会成为这些目标导向 Agent 的重要部分。现在还很早期，对吧？
 
-Sam Sinai：对，确实如此。但它的核心作用，尤其在基因治疗这样的领域，你需要许多不同技能的专家聚在一起才能完成同样任务，今天我们发现在专家更少的情况下也能做。我们可以用更少的专家做多个同样的尝试，这些专家被 agents 覆盖了他们的工作。
+Harrison Chase：比如现在是你在定义你想要什么，你告诉 Agent 你要什么。某种意义上，你自己都不知道你想要什么，你得和它聊，让它帮你弄清楚你想要什么。
 
-Sam Sinai：核心挑战是，你能不能信任 agent，别的专家的建议不是垃圾，不是幻觉？对我们来说是个熟悉的问题，模型我们必须确保信任它，因为我们的子弹不多。我们不能做 A/B 测试，第二天醒来看看怎样。我们实际上必须做一个大规模长期实验，我们的专家也一样。
+Harrison Chase：会有时候模型可能更清楚，而不是去删光所有 bug，它足够有分寸，
 
-Sam Sinai：现在，我们的技术栈有一组生物分子模型，它们有不同强项弱点。比如其中一个是 DinoSci。当我们走向我描述的那种从黑箱模型到基于结构的模型并结合的转变，我们意识到，我们在基于结构模型上的专长让我们能把部分技术推向我们更关心的方向，还有我们一直与 Nvidia 合作，他们从一开始就是强有力的支持者，提供专长和算力等许多合作。
+Harrison Chase：它有你刚才查到的环境上下文，能做出这些判断。但你需要治理或对齐来承接这份信任，对吧？
 
-Sam Sinai：在与他们的合作中，我们说，这里面有一部分对我们的业务不算战略性的，即我们需要它内部化、不让别人访问。
+Julia Schottenstein：所以我觉得是的，但我也觉得仍有很多上下文、判断和偏好在你脑子里。Claude 最近发布了一些东西，我记得还有另外一家公司也发了。
 
-Sam Sinai：所以我们说，让我们合作训练一个模型并开放权重发布。这就是 Psi。它是一个开放权重的蛋白质、mini-protein 设计模型，在它擅长的东西上有不同的特点。
+Julia Schottenstein：基本上就是 Agent 进到会议里旁听、把事情写在白板上，我觉得这其实很棒，因为会议里有太多上下文。
 
-Sam Sinai：如果你看，比如最近 Anthropic 对许多这类模型做了 agentic 运行，在实验室试试看哪个设计哪种 mini-protein 更好，答案基本上是没有一个模型在所有蛋白质类型上最好，我们的模型只是这个集合中多出来的一个。
+Julia Schottenstein：现在让这些 Agent 按你想要的方式行事的瓶颈，其实就是把这些上下文从你脑子里拿出来、也放进 Agent 的上下文窗口里，并且要变成某种格式。
 
-主持人：你们的模型有一套非常具体、和其他模型不同的设计选择。要不要现在谈？或者是个岔路？我们之后再回来。
+Julia Schottenstein：所以会议是个很好的人对人类场合，有大量讨论、大量上下文，你在里面迭代、演进，试图沟通。沟通本身就很难，对 Agent 或对人都是。
+主持人：所以我觉得把 Agent 放进会议，只是把这些上下文从你脑子里搬进 Agent 上下文窗口的又一种方式，而这同样也是对 Agent 行为进行对齐时最难的部分之一。
 
-Sam Sinai：好，可以，之后回来。
+主持人：这正好是 Claude 和 Groq 最近推出的会议类产品，对吧？
 
-Sam Sinai：技术栈有多个层次。我们内部有的模型是其中一层，即建模生物学的模型。然后在上面有一个 agentic 层，它既协调又帮助推理你可能没有专长的部分，那叫 Phi。Dino Psi 和 Dino Phi 合起来，让任何专家都能使用生物模型并完成实验。
+主持人：我一直觉得奇怪的是，这类语音或会议产品主要被压缩成了记笔记。其实你在我们开会的时候就可以顺手派生点活儿出去，可能会开到一半就做完了。
 
-Sam Sinai：现在内部非常流行，我们的 Phi 系统，和以前从不想直接碰机器学习的实验生物学家一起，他们现在自己做到数百个实验，因为大多是 prompting，系统会算好算力分配，会判断你在这些生成方法上的筛选器是否工作。
+主持人：至少能给出可以继续跟进的 action items，当然他们确实也做这个。对，那里有太多上下文了。
 
-Sam Sinai：它甚至会算，我们正在考虑的事情之一，你设计的空间里是否存在 IP 问题？我们能避免吗？所有分子生物学家不想想的事，他们不想想 GPU 分配，它就直接解决了。
+主持人：我也由这个想到管理人的事。我想 Julia，你在组建团队的时候，其实也是在用类似的方式管理和设定目标。
 
-Sam Sinai：这是我们内部构建的一层 agentic 使用。我们希望把它开放给我们的合作伙伴网络，尤其生物技术伙伴。但这是核心的事。Dyno 一般也用很多 agents 去做你想象任何公司会做的事。我们试图非常前瞻。
+主持人：我好奇管理人和管理 Agent 之间有没有可以迁移的技能，以及哪些还不能迁移。我觉得上下文是万事中极其重要的一部分。
 
-主持人：不过也有一些挑战，你能想象我们在设计去大脑的病毒。你可以想象你会收到拒绝。
+Julia Schottenstein：有人给过我一个类比：你手下有个爱因斯坦，但这个爱因斯坦是个实习生，能用的工具非常有限，也没有关于该怎么行事的上下文，那你大概不会对公司里的这个爱因斯坦有多深的印象。
 
-Sam Sinai：哈哈，对，你可能收到很多拒绝，它可能对你不太高兴。
+Julia Schottenstein：所以我们花了很多时间想，怎么确保沟通的渠道非常开放、让人都有上下文。
 
-主持人：说得对。也许是正确的。
+Julia Schottenstein：这大概是最难的事之一，我们在 LangChain 内部也一直在迭代沟通格式，因为我们的文化不是那种书面文化。
 
-Sam Sinai：在 agentic 应用这一点上，我非常幸运能见到它对一些为家人制造基因治疗的家庭的影响。说到宇航员，勇敢的人做艰难的事，这是个惊人的使命。
+Julia Schottenstein：我们更像是"把事搞定"的文化。什么都在 Slack 里。什么都在 Slack 里。我们知道，在公司全员的手碰手会议上尽量去听、去在场。
 
-Sam Sinai：人们在有些情况做这个，世界上可能只有十五个孩子有这种非常特定的病，他们的遗传学家说的话，他们公开谈论。他们的遗传学家说，这是病程，回家爱你的孩子，你无能为力。有些父母说，不。我不同意。
+Julia Schottenstein：所以我觉得我们一直在为此迭代。我们做得特别好的一件事是我们的 GTM agent，我把它看成贯穿整个公司组织脉络的智能。
 
-Sam Sinai：其中一些努力在 AI 时代之前就开始。他们证明了这是可能的，证明了需要这么多年，某些情况下需要三千万美元。这需要难以置信的意志力，你可以期待这激励了很多人。
+Julia Schottenstein：我不用再哪儿都在场了，因为有 GTM agent。它会吸收一切：我们所有的客户通话、Salesforce 里的所有东西、数据仓库里的所有东西，还有所有 Slack 对话。
 
-Sam Sinai：我看到的是，在减少专家数量方面，你可以想象，你是一个软件工程师家长，发生了这件事，你想做点什么。你上次学生物是大学的通识课。
+Julia Schottenstein：它既能被动响应也能主动推送：我可以去井里打水、拉出一大堆信息；它也挺聪明，知道我在意什么，会主动告诉我一些我可能没想到的事。
 
-Sam Sinai：现在你意识到，好，我需要分子生物学家，我需要医生，我需要有人跟我谈制造，有人告诉我法规等等。你可以想象它作为教育工具的影响，如果你有现代 AI 系统辅导你，让你能和他们进行有成效的对话。
+Julia Schottenstein：但这个上下文问题，大概是人和"怎么帮他们更独立地工作"上最难的部分之一。你们用 dbt 吗？我觉得它很厉害。
 
-主持人：如果我要面对那种情况，我绝对会这么做。
+Julia Schottenstein：我们 GTM 工程的负责人 Danny 就是从 dbt 来的，我们把他招过来了。
 
-Sam Sinai：对，他们确实在做。对我们来说很棒的是，我们能和这些家庭合作，因为他们需要递送，我们准备好了，我们给他们。但他们被这些系统赋能，很容易外推，越来越多这样的部分，你能越来越信任 agents。
+Julia Schottenstein：但我们能走这么远，是因为我们有非常好的数据，而且我们对它有很深的理解。你需要数据工程师。对，确实。还有语义层，它真的变成了语义层面的。
 
-Sam Sinai：这也让专家的介入更容易，因为以前他们去会面，会说，我们很难对话，因为没有共同词汇。突然他们说，哦，我理解你的问题，我可以帮忙，我可以介入。这是一种惊人的影响，是这些系统的纯粹好处，只有基因能动性社区的人能看到。
+Julia Schottenstein：Emily 也是，她负责我们的数据团队，也来自 dbt 社区。正因为有这些，我们才能走得非常非常远。你说主动和被动，GTM agent 主动的那一面是什么？
 
-主持人：这让我想到，特别是基因治疗和你们的方法，是在使这种精准医疗成为可能，因为你们把递送和载荷完全解耦了，对吧？如果你能信任递送机制把东西送到身体正确位置，那么，特别是对于一个可能已经没有选择的绝症儿童，有合理概率把正确载荷送到正确位置，同时你信任载荷，就可能有影响。精准医疗是一种解锁。
+Julia Schottenstein：主动做客户健康度。它会看……对我而言，我会试着看我在各个机会上有没有人脉。所以它会 ping 我，看看我的人脉关系。每周我们有预测通话。
 
-Sam Sinai：完全同意。事实上，对我来说，有有趣的类比，做药和做技术。你可以想，为什么做药这么难？你总听到，然后又听到转化这个那个。
+Julia Schottenstein：它会给我一份该把时间花在哪里的解读，那里有能撬动结果的事。它每天都会看我的会议。
 
-Sam Sinai：做药极其困难的一个原因，用技术类比，每个开发药的公司都在做全栈：设计自己的芯片、制造自己的芯片、写代码、考虑商业化。字面上整个栈。原因是药物行业有点系统性的构建问题，整个栈的回报只有在你全部成功时才有。这就是为什么大多数东西从未走到终点。
+Julia Schottenstein：它做的最小、最让人开心的一件事是读我的收件箱，如果有意思，就在 Slack 里 ping 我，因为我只有一个队列。
 
-Sam Sinai：帮助的一点是如果能把东西模块化。如果你有分层：我们只造芯片，我们设计芯片，在上面加指令集，我们写软件，你就能快得多。这是技术过去几十年有这么快的速度的原因之一，这会来到医学的部分，精准医学，像基因药物，是最能利用这一点的，因为组件确实模块化。
+Julia Schottenstein：这很棒，因为如果是个我想马上回复的重要人物，以前要等到下班才看邮件，现在它就直接进我的队列了。
 
-Sam Sinai：说到底，如果你做小分子，你只有大约三十个原子可以玩，那决定东西去哪里、做什么。你做任何改动，一切都会变。模型会帮助减少不确定性，但仍然非常非常难做到模块化。
+Julia Schottenstein：但它在不断演化，我们做成了一套可以配置的东西，几乎能处理你想要的任何主动触发。
 
-主持人：回到 agentic 工作流的讨论，我觉得很有趣的是，agents 正在使湿实验室做实验的人获得快速迭代所需的信息，而以前他们可能需要与一群不同的人反馈循环才能做决定。
+Julia Schottenstein：这不只适用于 GTM，你完全可以把同一套模型用在任何上下文密集的工作上。我们叫它 org harness。我觉得大多数公司都有类似的挑战。
 
-Sam Sinai：我会说，目前 agents 能填补差距的 delta，对于做计算的人，agents 给做计算的人的优势比给想解开实验室困惑的湿实验室人员大。至少这是我的印象，agents 在编程、数学和机器学习方面不那么聪明，可能能给你更多帮助。
+主持人：公司大脑、第二大脑。对。
 
-Sam Sinai：但在 Dyno 内部看到很多的地方，正是这样：一个湿实验室的人想做机器学习的计算工作，他们不想设置 VM、安装依赖、连接阵列集群，做所有这些，然后知道如何校准我们用的蛋白筛选器等等。
+Julia Schottenstein：公司大脑的一部分就是刚才说的语义层，让它真正语义化。
 
-Sam Sinai：这大部分被 agents 处理了。关键是，不只是原版 Claude 或 ChatGPT，我们做了很多 harness 确保你不会被骗去做蠢事。
+Julia Schottenstein：比如 GTM agent 里我们有很多 skill，讲的是怎么访问数据。因为你其实不想把数据存在那里，因为会过时得太快，对吧？
 
-Sam Sinai：但另一个方向是，Dyno 独特的是我们让多路复用反馈循环高效。当你用 agent 做决定，这个决定变成实验。推理的痕迹和数据回到我们的模型和 agents，被更新。所以这是 Psi 和 Phi 以及整个平台的不同的地方：通过使用和实验数据收集发生得非常快，一切一直在变好。
+Julia Schottenstein：而是，怎么以某个特定方式查询 Salesforce、哪些字段重要，这些都是语义知识，放在 skill 里。
 
-Sam Sinai：随着这发生，我认为我们会越来越接近你描述的：实验室的决定、痕迹被收集，假设能通过物理世界的反馈验证。这是 Dyno 肯定在做的。
+Julia Schottenstein：所以就有教你怎么查 Salesforce、怎么查某个系统、怎么干这些事的 skill。
 
-主持人：我有点困惑，因为到目前为止，我们谈的主要数据收集策略是那些长期的大规模灵长类，也许老鼠。听起来你们有很多更接近体外、试管实验的东西，在本地组装东西并探测，那看起来应该是平台很大的一部分。
+主持人：好，首先，这是我很关注的话题，因为我正在做 skill 仓库。你们有多少个 skill，你知道吗？GTM agent 的？大概一个数量级。
 
-Sam Sinai：绝对。我们之前没谈这个。当你试图在猴子身上做事，你会构建整个栈，向上构建到猴子，做许多不同种类的体外实验，同样高通量，比在猴子体内能做到的高得多，在细胞系，然后在小鼠等等。
+Julia Schottenstein：我猜大概 50 个。挺多的。对吧？
 
-Sam Sinai：这个技术我们在构建，当我们开始把蛋白质建模知识和序列建模知识垂直推进，覆盖整个基因治疗、基因药物领域的需求，其他领域也能直接从中受益，因为蛋白质设计就是蛋白质设计，或者一般序列设计的原理相同。我们所做的是从平台中切出一些部分，使用同样的底层技术。
+Julia Schottenstein：我们有三名工程师全职在做这个。
 
-Sam Sinai：有时它们做自己特定的实验，来提高我们用机器学习算法验证假设的速度。所以我们有一个叫 data foundry 的组件，生成数据用于让机器学习模型更好，包括 agents、Psi 模型、其他核心模型作为额外的数据通道。有些数据我们买，有些我们自己产生。如果能买并且信任，我们买；如果能产生，我们产生。
+主持人：我是说，是的，有 400 人的时候确实值得配专人。你们有内部的人让其他人跑得更快。显然对吧？
 
-Sam Sinai：这也是对人们开放的一个好处。人们用我们的 Phi 平台，他们使用时也能点击并把数据注入我们的系统，如果他们愿意等待，数据能回来，基本为你的使用场景改进你的模型。
+Harrison Chase：我确实觉得，我们在研究 skill 怎么占满上下文窗口，实际上它们大致是均分的，如果塞太多 skill，它们基本上会把描述挤得没空间。
 
-主持人：这都为了衣壳工程的问题吗？
+Harrison Chase：不知道你有没有见过这个现象。总之这是个很小的跑题。我觉得更大的问题是，作为数据工程师，我的本能就是把所有东西都克隆进数据湖，
 
-Sam Sinai：不，实际上比只是工程 AAV 衣壳多得多。我们认为 AAV 衣壳工程问题，第一代和第二代，第一代是纯黑箱，第二代是黑箱加这些灰箱结构的东西，这些已解决。
+Harrison Chase：然后你查数据湖。为什么不这么做？那是个巨大的信息来源。现在数据还是在 BigQuery 和各处。但有些东西是实时的。
 
-Sam Sinai：我们现在进入一个阶段，我们将要做的衣壳更加多样，我们做这个的控制程度在我看来变得更疯狂，我没想过我们能到达那。
+Harrison Chase：比如我觉得我们没有把所有 Gong 的通话记录都放进 BigQuery。
 
-Sam Sinai：但我们构建的许多技术已经对其他事有用，所以我们试着开放一点，尤其给有相邻问题的伙伴网络。他们可能想设计载荷，想缩小载荷，想设计进入衣壳的 DNA，黑箱优化在这些方面很有价值。
+Harrison Chase：这很合理，因为比如我用 Agent 读 Gmail，Gmail 对 Agent 的读取有限制，我完全受不了。
 
-Sam Sinai：所有这些技术现在作为平台从 Dyno 的工作中出现，为了让这些技术真正可信，我们在做实验向人证明，我们在这方面也能做得好。这是核心区别。
+Harrison Chase：所以你们把它放进数据湖了吗？我没有，但我真的在考虑。
 
-主持人：所以 DinoSci，比如我们发布的 Sci-1 不做衣壳工程。DinoSci 是什么？
+Harrison Chase：像这种个人用途，我觉得不太值得，虽然大概值得，我该直接放进 DuckDB，为什么不呢，反正很简单。
 
-Sam Sinai：DinoSci-1 目前是基本上通用的蛋白质设计模型。它像 AlphaFold 的模型，但有某种约束或不同领域。
+Harrison Chase：我只是还没做。我觉得任何平台基本上都会阻碍你用 Agent 的方式使用它。除非它们……
 
-主持人：对的。
+Harrison Chase：比如 Salesforce 说他们很支持这类东西，但大概会让你付很多钱。你懂我意思吧？
 
-Sam Sinai：它是一个所谓的 flow matching 模型，给你对如何生成蛋白质的特定类型的控制。它从底层构建，例如现在许多其他模型走向全原子视角，试图建模所有侧链等等。我们担心的是一个也能上升到衣壳级别的模型。
+Harrison Chase：所以我有种倾向，把一切都抓进我的小围墙花园，就是一个小花园，里面是我拥有、我们能访问到的所有数据，可以预处理、丰富，然后自由使用，毫无限制。
 
-Sam Sinai：衣壳是相当大的蛋白，所以例如我们在不把侧链放进去上做了权衡，但已经让模型在侧链问题上获得大部分性能。这样我们可以缩放更多，采样模型便宜得多，而不是为了那一点额外精度，而且在很多蛋白上全原子模型不一定比 DinoSci 好，反而更差。
+Harrison Chase：这只是个想法。我觉得想想这些 SaaS 公司会怎么处理自己的 API、会怎么让 Agent 用它们或不让 Agent 用它们，挺有意思的。
 
-Sam Sinai：另一件事是特定条件化，能改变蛋白的一部分而保持其余完整。你已经看到这对衣壳设计为什么重要。你不想碰整个衣壳。能直接条件化于你结合的东西，这也是一个额外的东西。对其他问题也许没那么重要。
+Harrison Chase：我对 GTM agent 不算特别熟，我的背景也不是数据工程，所以在这件事上我没有特别强烈的感受。
 
-Sam Sinai：所以这些都烘焙进架构里了，虽然这些不全都完全发展，模型被构建成非常容易快速微调和训练用于任何特定用途。
+Harrison Chase：但我觉得这本质上是个 ROI 取舍问题：有些数据用某些 API 拿起来还算合理，而且刷新得很快，你不如直接教 Agent 怎么访问它。
 
-Sam Sinai：我们的平台 Phi 帮助把微调等也做得非常不熟悉这些流程的人也能做，因为它自动化了。模型也在改进，Sci 有新版本出来，微调、重训和推理都非常快。所以生物学家可以下单重训，我们甚至可能没有内部数据来为他们更新，或者他们给我们数据，24 小时内他们就有一个对他们的目的而言是 state-of-the-art 的新模型。
+Harrison Chase：然后对另一些东西，那些不太快速刷新的语义类信息，就直接放在 skill 里。
 
-Sam Sinai：所以这就像利用反馈循环快的优势，而不是试图做一个零样本就很惊艳的模型，这是我们反向定位的一部分赌注。
+Harrison Chase：我不确定 BigQuery 和别的地方具体有什么，但我们在 BigQuery 里确实有东西。所以是某种混合做法。
+主持人：通常分析类的东西。我们所有产品、分析相关的东西都在。嗯，大体上看起来你们从 GTM 和内部工作 Agent 上获得了不错的价值。
 
-主持人：这是 agentic 科学的另一个主题，在我看来几乎像反 bitter lesson，不管是否奏效，因为你用超级复杂的模型解决了高层推理，所以你其实可以用很多小模型、微调和其他专门化，添加归纳偏置，同时还不会被过度专业化咬到，因为你可以让 agentic 系统适应领域。
+主持人：还有没有别的例子，或者你觉得公司自己没做、但应该做的事？
 
-Sam Sinai：可以这样说，我认为生物学中令人信服的 scaling law 演示还没有做。在不同地方有迹象，你看到的 scaling 不一定解决你的问题，它在某些东西上 scaling，但不是解决你问题的那个。我认为在某个世界去发现它是公平的赌注，但那是非常资本密集的方法，不是我们的核心使命。我们的核心使命是用基因药物帮助患者。
+主持人：显然应该有个内部 GTM 之类的 Agent，用公司数据帮你干活。那大家该怎么起步？
 
-Sam Sinai：在那个世界，拥有这些轻量边缘模型，易于操作、易于适配目的、非常便宜地适配目的，可以做很多。不是试图构建一个把所有这些问题都做到某个底线的模型，而是拥有这个非常灵活的模型，只需一点数据就能解决你的问题，一天或一周的延迟对你是可接受的，因为药物本身需要一年。
+主持人：你们帮很多人建过这类东西，不管是客户案例还是内部实践，有没有什么最佳实践，能给还没做过的人说说——其实没那么难。
 
-Sam Sinai：这是我们在为数人解决的赌注，与语言模型有点不同，对语言模型来说，通用性就是其价值主张的一部分。
+主持人：有什么建议，大家该先试什么？我们其实专门配了一支工程团队来做，因为我觉得到了某个规模，你把它当产品来做，收益会非常大。
 
-主持人：我其实很感兴趣。镜头外我们谈到你们俩是研究生时的室友。我想倒回去。我们还没介绍你们。能讲讲起源故事吗？我知道你们在哈佛 Church 实验室。
+Julia Schottenstein：我觉得大多数人一开始做的是 co-pilot，或者……
 
-Sam Sinai：简单说，我 2008 年从伊朗移民到美国。我在伊朗学医，我家庭得到了绿卡。在伊朗，高中毕业后直接上医学院，我做了两年。然后我们拿到绿卡，对我来说是选择：是当时移民，还是读完医学院再等五年，那会危及移民能力，因为拿到绿卡，期望你立刻搬。
+Julia Schottenstein：每个人用自己的 Codex 之类各干各的，或者一次性地试一试，但保质期很短。
 
-Sam Sinai：所以我决定申请这里的学校，如果进好学校就来。对我来说的区别一直是，在伊朗工作的话我想当医生，在某个农村地区。那是我祖父做过的：1920 年从伊朗移民到法国，在那里学外科，回来去一个没有外科医生的城市，工作了一辈子。这对我很有启发。我觉得我上医学院后就要做那个。
+Julia Schottenstein：你做了个东西，能用一阵子，然后就坏了，你可能也不再去碰它；或者你琢磨出了点什么，你的同事没琢磨出来，结果只有你一个人受益。
 
-Sam Sinai：但当去世界级机构做研究的机会出现，我进了 MIT，我决定，这是我能瞄准更大影响的事。
+Julia Schottenstein：我们其实是从组织上设计了来解决这个问题的，他们主要在为 go-to-market 做 Agent，因为这对拉升整个 GTM 团队很重要。
 
-Sam Sinai：所以我就搬到了 MIT。来 MIT 后，我对计算机科学更感兴趣了，部分是 MIT 的氛围。在 MIT，即使你想主修西班牙语，也要和学物理数学的人一起上物理和数学。我开始学物理和数学。在伊朗我专注于生物，所以我觉得这更新更有趣，计算机科学对我来说也更新更有趣，所以我决定切换。
+Julia Schottenstein：不过我们也自己造了一整套软件工厂，Harrison 也许可以讲讲我们在 OpenSUE 上做的事。
 
-Sam Sinai：MIT 第一周，我就遇到了 Adrian，在 MIT 第一周之前。他当时在哈佛注册，但碰巧对在 MIT 的某人感兴趣，所以在我们 MIT 玩。那段关系和 Adrian 没持续多久，但我们从那时起成了朋友。
+Harrison Chase：对，我们叫它 OpenSUE。
 
-Sam Sinai：我在 MIT 读了计算机和 AI 本科。读硕士时，Adrian 刚开始他在哈佛的 MD-PhD，有一年我们是室友。那时我们没有科学合作，虽然有重叠的科学兴趣。硕士后我在哈佛开始数学生物学博士。
+Harrison Chase：这是个开源项目，虽然我觉得我们是在……不知道，可能是在 main 上开发。有段时间我们在一个分支上开发，就是为了快速推进。
 
-Sam Sinai：起初我想从数学角度看生命起源。我很着迷这个概念：你可以把生物序列看作一个大解空间中的解。可以想成星系，恒星是有解的地方，中间都是分子死亡的地方。我试图理解这个的数学结构，以及在这样一个空间中的搜索如何发生，因为很少有东西有功能，大多数没有功能。
+Harrison Chase：对，我们内部也把它建起来了，并接入了所有系统。我想说，和 Julie 类似，我觉得有一个光谱……
 
-Sam Sinai：进化是如何穿过这个的？在这样的世界里进化如何产生？两年后，我感兴趣于要有物理证据来理解这个空间，我遇到了 Eric Kelsic，我们的 CEO，他说，看，我想用 AI 而不是进化来搜索这个空间，会有什么不同？你受过 AI 训练，对进化问题很感兴趣，我们能找到办法合作吗？
+Harrison Chase：我确实认为每家公司都会被 Agent 改造。谈内部运营 Agent 时，我觉得是一个光谱。
 
-Sam Sinai：这对我很有趣，因为我们研究的这个病毒，腺相关病毒，是最接近非生命的东西。它甚至不是真正的病毒。病毒一般你放进细胞，它们开始复制，人们争论它们是否活着，因为如果不靠自己复制，按大多数人看可能不是活的。这个病毒甚至不能自己在细胞中复制，只在与其他有复制能力的病毒共感染时才复制。所以它需要的不只是细胞帮忙，还需要另一个病毒。
+Harrison Chase：光谱的一端是 co-pilot，面向所有个人生产力的 AI；另一端是需要工程团队的关键任务。
 
-主持人：它是病毒，病毒。
+Harrison Chase：我觉得真正专门配工程师的人大概还不够多。
 
-Sam Sinai：对，基本上是。这就是它无害的原因，它在人体里不干坏事，我们大多数人可能都暴露过。所以这作为对我来说是很有趣的问题，我有有价值的技能可以加到 Eric 的愿景里。
+Harrison Chase：不一定要很多人，一两个、两三个人就行，去做那些更关键、自上而下、赌注更大的事。
 
-Sam Sinai：然后随着时间，我对应用更感兴趣，问题如此丰富。如你看到的，我们从黑箱开始，然后进入基于结构的方法等等，它永远不会被完全解决。每当新技术出现，就有更多问题变得有吸引力、可解决。所以非常丰富。
+Harrison Chase：我觉得 OpenSUE 和 GTM agent 给我们带来的杠杆，比一些个人层面的 AI 用法要大得多。这和 Robin 有关吗？还是……
 
-Sam Sinai：我以为我会做学术，但当 Eric 告诉我，想不想把它做成公司出来，我说，好，我想和非常聪明的人一起工作，想在有意义的事情上工作，想在知识的边缘工作。这符合所有。Eric 也独立地与 Adrian 谈过创业。我们科学上没有重叠，然后突然我说，等等，Adrian？我的室友 Adrian？他说，对。
+主持人：这好像就是 OpenSUE。哦对，我们改名成 Robin 了。我都不知道已经公开了。抱歉。我甚至还……看新闻。
 
-Sam Sinai：所以这就是，在我第一次遇到 Adrian 大约十年后，开启了这一刻。这是 Dyno 起源故事的粗略版本。
+主持人：仓库名字不太讲究，所以一般你会看到"哦，Robin"。不，我看到的 OpenSUE 提法更多，所以这应该是最近的事。
 
-Adrian Veres：我在蒙特利尔长大。2003 年我彻底被吸引，因为那时是 DNA 结构发现五十周年。我在科学展上，有那个活动，我就爱上了 DNA。我成长中是个大书呆子，做科学展的东西。我当时做 DNA 计算机，如果你有 DNA 序列相互作用来做计算，那看起来很酷。
+Julia Schottenstein：对了，Robin 的背景是这样的，我觉得这也许能讲到这些东西的未来：我们内部一直在争论的一件事是，OpenSUE、GTM agent 和 Content Studio 能合并到什么程度？Content Studio 是我们做的另一个开源的、类似内容生成工厂的项目，那这些能合并多少？
 
-Adrian Veres：去哈佛学物理，那时遇到 Sam。但我也想学生物。生物学是软软的、酷的东西，我喜欢在实验室。有一个部门，很多物理转行者做生物学，叫系统生物学，我觉得听起来很酷。我主修物理，但我想做生物学，像我的部落。所以我加入那里的实验室。也是在那里我遇到我们的联合创始人、CEO Eric。他是那个实验室的研究生，研究微生物进化。
+Julia Schottenstein：你们该试试，真的很好用。太厉害了。这是我的本行，我得知道这个。
 
-Adrian Veres：很酷的是，我们正处于技术前沿。大约那时，同一部门是 George Church 的部门，所以你能看到技术扩散，测序正在上线，而我们是微生物生物学实验室。我们拿糖做粉让微生物生长，没有很多现金。看到多路复用这件事很酷。
+Julia Schottenstein：我们融资那会儿，我们请了家代理公司做了个视频，也让 Content Studio 做了个视频。基本就是我录了个东西，你们做了 A/B 测试……
 
-Adrian Veres：一个实验，测序运行其实很贵，但你能并行测试很多。有意思的是，你说它贵，现在 NGS 是最便宜的 foundational 技术，但在 2008 年，你花几千美元得到 35-mer 的读长，对微生物实验室来说非常贵，不是癌症生物学实验室。
+Julia Schottenstein：没有，我们甚至没做 A/B 测试。我们用了代理公司的那个，但 Content Studio 那个真的很好。
 
-Adrian Veres：但那迫使其创造性，经典现象。Eric 正处在这个前沿。我就是这样被灌输出来的：不管你做什么生物学，你都应该默认做多路复用。
+Julia Schottenstein：问题是，我们和代理公司一直拖到最后，我们不确定他们能不能按时交付，而我们一点时间都不能浪费，因为已经是发布前一天晚上了。
 
-Adrian Veres：我很想转化这些东西，所以我读了 MD-PhD，因为我想理解，在实验室做这些很酷，但你如何真正把它给一个人？那个人是谁？他的故事是什么？这 grounding 了我。但同时也与 Eric 一起，有一年我和 Sam 是室友，我和 Eric 做创业比赛。我在蒙特利尔长大，不是很有创业精神的地方，你不会默认想创业。Eric 在加州待了足够久，知道有这套玩法，让我们成立公司。
+Julia Schottenstein：所以我们让 Content Studio 做 plan B 和 plan C 以防万一，质量相当高，高到我想，不能让第三方挡在我们明天发布的前面，所以——
 
-Adrian Veres：我们做创业比赛，知道我们有这种亲和力，想做在一起。当时我们知道想做 pooled synthesis、pooled readouts。用来做什么？未知。但几年后，Eric 回来说，嘿，我找到东西了，要构建的东西是 AAV，这是为什么。而且我在和这个 AI 的人合作，你知道，Sam。我说，什么？我的 Sam？太棒了。
+Julia Schottenstein：就用我们自己的版本上吧。它包含我们所有的品牌资产，能做视频，能做配音。你只要 prompt 它，就能改，效果真的很好。
 
-Adrian Veres：然后我们成立公司。我们公司的基础也是很明显人们想要这个。Eric 专注于这个问题是否重要，并与制药公司、学术界、基因治疗领域的人多次交谈，他们说，我们在这个东西上卡住了，如果你能解决，我们会很喜欢。有原则证明能建立一个生意。所以我们成立时的核心论点不只是用技术玩。
+Julia Schottenstein：而且它只会越来越好。我确实觉得模型现在写作还不行。
 
-Adrian Veres：有很多那个，但也有很具体的问题：如果你解决这个，我们会使用它，会付钱。我们 2018 年成立公司。三年内，我们在三个器官领域有四个大型制药伙伴关系。这是因为我们选了重要的问题。
+Julia Schottenstein：我们确实经常试，每次我都叹口气说："好吧，它又执着于某个细节了。
 
-Adrian Veres：然后在这些年里，我们能解决那个重要问题，给伙伴提供解决方案，他们说，好，我们要基于这个构建基因治疗。我们会拿许可，构建基因治疗，带到临床。这在进行中，在推进。从那以后，在创建这些解决方案、有概念验证后，我们扩大了伙伴类型，与小生物技术、非营利组织，甚至我们说的那些个体家长合作，这对我来说很有活力，能得到这种具体影响。
+Julia Schottenstein：一段十分钟的旁支讨论就被它拿去描述了整个播客，这不完全是我们想要的。
 
-Sam Sinai：把时钟往回拨一点到把 Dyno 带到一起的科学部分。我们大约 2015 年开始，Eric 试图在科学上去风险化，看看机会是什么。试图在体内有效多路复用是一个威胁，那部分主要是 Eric 和 Church 实验室的一些合作者在推动。
+Julia Schottenstein：但它在视觉插图和 FFmpeg 这类事情上会很好用。所以这很不错。
 
-Sam Sinai：Church 实验室有一个这样的小组，试图把多路复用和机器学习结合，从那里出了三家公司，Dyno、Manifold 和 Nabla。所有人都在同一个实验室，很棒，但选择的问题不同。
+Julia Schottenstein：我觉得写作仍然是需要大量注入 skill、给大量反馈的地方。
 
-Sam Sinai：Eric 做的部分是 AAV 上单突变的第一个完整地图，意味着你理解每个单一氨基酸替换、乃至密码子变化在 AAV 上的影响。这本身有点像 bitter lesson 实验，因为很多做 AAV 的实验室会选一个小窗口采样、提出理论。我记得第一次 Eric 在会议上展示完整深度突变扫描时，很多研究生说，我的天，我的博士没了。因为整个数据段一次性做了所有分析。
+Julia Schottenstein：还有很多是我想的，就像 Harrison 说的，你得知道你的读者、你的受众有什么——
 
-Sam Sinai：其中有趣的是，这种方法揭示了病毒中有一个基因，研究它五十年的人从没注意到。只有在你做了这些改变后才明显，你发现有些密码子变化表明本来不该断的东西开始断了。
+Julia Schottenstein：如果你进不到他们脑子里，就没法产生共鸣，你只能就事论事地把你面前的东西总结一遍。
 
-Sam Sinai：有一个辅助基因叫 MAP，基本上帮助衣壳组装，当时五十年对这个病毒的研究没人注意到它，这只是扩展规模理解的问题。
+Julia Schottenstein：我觉得对任何一篇文章，至少对我写的文章来说，总有几个关键要点，是我最想传达到的关键信息。
 
-Sam Sinai：同时，我在做的是尝试不同的生成模型，看哪个对蛋白设计有用，还有很长一段时间，Eric 给我的任务是，你能让 AI 驱动的生物学变得超级达尔文吗？人们在做定向进化和选择，我试图构建理论模型，如果有算法对突变该往哪走有某种洞见，能把这一切加速多少。
+Julia Schottenstein：所以和 AI 一起工作时，我一直在做的一件事就是……
 
-主持人：定向进化是什么意思？
+Julia Schottenstein：就这些要点式的提纲和它反复迭代，试着……我不让它写段落，因为那样只会加一堆啰嗦和废话，它不……
 
-Sam Sinai：定向进化是对细菌、病毒和所有小分子东西做人类对狗做的事。基本上拿狼，按你想要的方式一代一代选，最后得到做你想要的事的狗。你对病毒做同样事，希望得到特定想要的东西。但就像对狗选择像斗牛犬，它们会有髋关节问题。定向进化选一个病毒去特定器官，它可能发展出你不想要的坏东西，然后你试图选掉，你可能仍得到你不想要的另一个问题。
+Julia Schottenstein：目标是让……不是逐字原文，对，是思路的清晰。
 
-Sam Sinai：如何通过更有原则地处理所有约束来完全避免？我要测量它们，构建模型让它一步到位。关键，定向进化用于衣壳工程，是人们在做 AI 之前做的，也用于多种蛋白。所以如果是蛋白，你随机改变，也许有实验选择什么工作得更好，重复，你就能从狼到狗。
+主持人：Harrison，我一直想发这条推，但不太好笑，不过也许可以用播客的形式讲出来。口述博客。
 
-Sam Sinai：但这真的很难做对，立即打破的地方是，当你做物理选择，你一次只能在一个维度上选择。不可避免地，捷径会牺牲其他维度来取得进展。而做多维进展是关键，这又回到造分子做你想要的事，你只关心一堆参数。
+主持人：Harrison 的演讲看着像在看艺术家创作，因为没有颜色，全是 Arial 字体，全是他原创的想法，用要点写出来。我知道。……
 
-Sam Sinai：澄清，不是贬低定向进化。它是惊人技术，有诺贝尔奖，特别是 Frances Arnold 发展它，带来重大革命，我认为它其实是相当强的技术。超越它很难。我为此掉了不少头发。
+主持人：你知道那不是 AI 垃圾，因为它是……对。就是 Harrison 写五个要点，全是他的话，完全没做设计。所以我们甚至有个 plan D——
 
-Sam Sinai：但我不认为说机器学习只是因为它是机器学习就比定向进化好是公平的。如果人们不能证明比定向进化更好，你应该问严重问题，因为定向进化是非常便宜有效的技术。
+主持人：Content Studio，我们的发布视频，但我们用了 Harrison 的风格，背景超级朴素。只是……好玩，因为当时很晚了——嘿，LangChain 早期那些直播——
 
-Sam Sinai：对于我们的问题，多维优化，我们相信最终机器学习应该赢，这是我的任务。在 Dyno 甚至有几年，我们在问，我们真的做出足够进展来证明在定向进化之上额外算力和研究合理吗？所以我们不做定向进化。有实验室做所谓机器学习辅助的定向进化，稍有不同，是试图从这些轮次拿数据，让突变稍微更有偏。但我们基本上是在想如何设计突变，如何跳跃到序列空间我们想要的位置。
+主持人：当时我们都累了……那是最好的东西。对。就像教授讲课，你知道吧？他每周做一次，那是最好的。我都不知道说什么好。
 
-Sam Sinai：这就是 Dyno 叫 Dyno 的原因，跳过中间步骤。这是攀岩动作，从一个握点到另一个跳跃。我们在序列空间做的就是跳跃。所以 logo 是一座山，有一条路，你走捷径上山。
+主持人：我是说，这一切的意义就是沟通，我觉得 AI 正在往里面加很多废话，在很多情况下反而损害了沟通。
 
-主持人：你们都是攀岩者吗？
+主持人：那是个模型训练层面的问题：好吧，我们怎么让……那其实是智能的下一步，对吧？
 
-Sam Sinai：不是，常见问题。哈哈，不。但我们确实有攀岩墙在 Dyno，那个攀岩墙也被设置得你能做一个 dyno，相当难的，所以如果你想来试，来，你可以来受伤，看看我们在做什么。
+主持人：我们有这种感觉，模型正在拼命努力，而我想，这不是努不努力的问题，更关乎洞见或者聪不聪明。
+Julia Schottenstein：我们需要把 reward function 更多放在有趣的新想法上，更少放在废话上。我觉得它们被调得太迎合大众了，对吧？
 
-Sam Sinai：这些是组件，当时我们与 Google Research 合作，构建机器学习模型设计病毒，与最初训练数据高度不同。那些并不真正专注于让病毒功能好得多。这是我们加入 Dyno 后真正专注的。这是核心研究。
+Julia Schottenstein：它们会给出那种最通用、最能被接受的输出。一个好玩的例子是我们会做一个小片头，里面放播客里一些最有趣的片段，然后——
 
-Sam Sinai：再次，很多不同问题、很多技术来帮忙，但研究的前沿一直在扩展，即使解决了问题，又有了新问题：现在能把衣壳改得不免疫原性，或者从 100 倍或 1000 倍到 10000 倍、百万倍，从这里到那里怎么做？甚至是否可能？
+Julia Schottenstein：我们让模型试着看看它会怎么做，结果完全不相关。就是抽取式摘要、找一句有趣的话。比如你刚夸他是个好画家，对吧？
 
-Sam Sinai：我们在 Dyno 开始时，真的不知道能否从一个到大脑做得不多的病毒，在一个灵长类体内变成好非常多的病毒。这是我们不得不下的赌注，很兴奋。但问题是它很慢，你得保持，很长时间才知道跳跃是否有意义。这是张力。
+Julia Schottenstein："结尾很棒，Charlie"，这类好话。它只会挑到另一段很短的小片段，我就想，也许我们得给它更多关于我们喜欢什么的指引。
 
-主持人：我要回到生物学。你们做的多路复用实验，把衣壳加到非人灵长类，如何得到所需的多样性，让你碰到一些能过血脑屏障的衣壳？随机做够吗？
+主持人：不过说真的，我很想夸一句，你们发布视频其实很棒。尽管 plan B、C、D 都很好。人类还是赢了。对，我们做成了……结果还不错。很漂亮的发布视频，各位。
 
-Sam Sinai：不，随机完全不够。80% 的随机单突变从第一步就破坏衣壳，你甚至进不了猴子。但如果你更智慧地采样，你实际上可以制造多达数十、甚至数百个突变，而保持功能不变。问题是，你能加上关键的五个或十个，创造强得多的功能吗？
+主持人：我会发推，把 Content Studio 那版发出来对比一下，会很好玩。但大家应该去看看。
 
-Adrian Veres：对你说的有两件事。核心是 DNA 合成，我们不做数十亿例子，我们做数十万。所有这些都是机器学习设计的。如 Adrian 说的，我们制造甚至不能组装的病毒的容忍度很低。但我们也必须把模型推到极限，所以不可避免地有 10% 或 20% 失败率，但那不是模型不行，我们能设计简单的东西，全都还行，但那不够。我们需要做难的东西，其中一些表现得非常好。
+主持人：我其实一直想发，然后就……这本来会是我的……有人让我先别急着推。不不，这是一次很好的发布。回到内部 Agent 这件事。
 
-Adrian Veres：这就是 DNA 合成，我们印我们认为值得的东西，这像投资组合优化问题：我们是否在不同机制假设上下了足够的注。是假设检验，大规模并行假设检验实验，你在优化一个假设的投资组合。
+Harrison Chase：对。我们现在在琢磨的大概有三件事。第一是把这些都合并成一个 Agent 要合并到什么程度。
 
-Sam Sinai：还有一点，病毒携带的 DNA 也携带痕迹，像条形码，不同阶段添加不同的条形码，标记它在这过程中走了多远。在每一步，基本上，一旦我们测量 DNA，我们不仅学到外壳，还学到这个外壳在这个过程中的进展。
+Harrison Chase：如果把 GTM agent 的所有 skill、OpenSui 的所有 skill 和 Content Studio 的所有 skill 都放进来，性能还能一样吗？
 
-Sam Sinai：每次转导细胞的事件对我们的唯一标识符，这给了我们力量。这东西有十万个唯一标识符，我们知道这个事件对这个特定蛋白发生了很多次。给一些实际数字，你给动物注射约一万亿个颗粒。
+Harrison Chase：是要底层三个 Agent、外面只有一个路由 Agent？还是什么样？这大概是我们现在想得最多的一个大问题。
 
-Sam Sinai：我们用这些分子技巧，可以合理假设任何颗粒都有一个完全独特的标识符。生日悖论，会有碰撞，但这是合理假设，你能读到。所以当你在猴子大脑测量时，你不只是检测到，哦这东西在那里。你实际上有数字化的，我检测到这些颗粒进入了这么多次事件。这种测量分辨率对于找到什么有效、以及非常定量地理解这些东西如何做，至关重要，然后带回模型，让模型说，好，那很好，你比基准好了 118 倍，下一轮跳更高。
+Harrison Chase：第二是自定义 UI 和自定义数据库的角色是什么？GTM agent 有自己的自定义 UI，Content Studio 其实就在 Slack 里，OpenSui 也有自己的 UI。
 
-主持人：如果我没理解错，你说多个条形码，基本上随着过程不同阶段添加。你说的阶段是什么，能检查的检查点？
+Harrison Chase：我们在里面做代码审查之类的事。GTM agent 里你会审查邮件。所以当考虑把它们合并成一个时，UI 会变成什么样？
 
-Sam Sinai：最简单的理解是，蛋白质外壳本身实际上比你一次经济规模合成的大小更大。所以你必须用巧妙的分子生物学来合成你要设计的区域并组装。不同的克隆步骤。
+Harrison Chase：我觉得我们倾向的是：这些不同领域可能各自有自己的 system of record，在我们这里可能就是自定义 Postgres 表，记录 Agent 正在做的工作，然后一个 UI 去看这些，但全部由同一套 harness 驱动。
 
-Sam Sinai：我们很早就几乎把它当成原则、信仰原则：如果你能给东西条形码，你就应该。分子生物学的每一步都加条形码。我们这样做的原因很实际，分子生物学的每一步都有某种程度的随机性。通常这种随机性只会破坏东西，你实际上想追踪它。
+Harrison Chase：最后一件是同步与异步，各自的责任分工是什么？
 
-Sam Sinai：你可以跟踪条形码的谱系，注意到被克隆的数百万 DNA 分子中，这个条形码标识的子集有这个错误，你能识别并过滤掉，因为那是数据中的一点污染。你其实想弄清楚。顺便说，有时错误可能不破坏它，只是增加一点多样性，而有时那点额外多样性有趣，让你得到东西：我们设计了它全部，加一个错误，选择把它挑了出来，那很酷，是额外数据。
+Harrison Chase：我有一个还在演化的热观点：同步任务可能更适合一个通用的横向 Agent，因为 A，你在环路里，能提供多得多的上下文；B，能做好几件不同事情的能力是很大的优势。
 
-主持人：或者它给你反事实，你知道额外突变让它更差或更好。
+Harrison Chase：至少我自己做同步任务时，我不确定此刻想连哪些工具，完全是散的。
 
-Sam Sinai：对，给你反事实。所有那些步骤因为物理分子步骤，我们能做条形码并读出。然后实际去动物的过程中，你制造病毒。那是个非常强的检查点。你测量那个，就看到你制造的、预测会工作的东西有多少比例。
+Harrison Chase：而对于那些持久的、后台重复的事，这可能正是垂直 Agent 真正出彩的地方，因为你在反复做同一件事。记忆变得很重要。
 
-Sam Sinai：你永远不会合成你预测不工作的东西，除非作为对照。实际有多少包装了，这告诉你关于你的模型的什么？这告诉你关于你探索的分布的什么？以及你如何推进到猴子？
+Harrison Chase：那是大量上下文。有后台运行。没有人在那里提供上下文，所以你得去取或者记住它。
 
-主持人：我想听你们和 Anthropic 做的 benchmark，我想听，把整个 loop 带回 agent 对话。
+Harrison Chase：这些都是我们在思考"公司 harness / org harness / org factory"这类东西时考虑的问题。
 
-Adrian Veres：先说几个基础点，我们对前沿模型的性能感兴趣，特别因为它帮我们非常快地走向药物。我们也在设计一个复杂的病毒蛋白外壳，能在体内做非常具体的事。所以我们有兴趣理解推理模型有多好。
+主持人：我好奇你们的客户对此有多少共鸣，因为你们是一家技术原生初创公司，可以自己说了算；在真实世界里大家会怎么落地？
 
-Adrian Veres：Anthropic 和 OpenAI 这样的地方，我们两家都合作，有兴趣理解这些模型关于对病毒做事的特定能力，是否是他们在发布模型前应该监测和控制的。所以我们目标之间有自然的协同。
+Julia Schottenstein：我觉得有些考虑挺有共鸣的。一点是——
 
-Adrian Veres：显然，作为构建这种技术的人，在一个完全无害的病毒上做功能获得，我们希望确保我们以最负责任的方式做，不使任何人能以有害方式使用这种技术。我不认为我们迄今为止构建的任何公开东西会高风险，但我们确实一直在关注。
+Julia Schottenstein：我们一直听到的一种说法是："我有五个不同的团队各做各的，我想要一个连贯统一的 Agent 体验。
 
-Adrian Veres：所以有一个好处：能够测量一个非常复杂的性状在一个实际生物体内，在非人灵长类中的效应，然后检查是否有这些模型能以令人惊讶或意外的方式预测其中一些步骤。这就是最初互动怎么开始的。
+Julia Schottenstein："把它们组合起来最好的方式是 sub-agent、skill 还是 router，或者别的什么？"类似这样的问题。
 
-Adrian Veres：我们与 Anthropic 合作，也与 OpenAI 合作做有益使用。不只是安全评估，我们想看这些模型能否基本上预测我们过程的一些步骤。我们并没有给他们很多数据。我们给他们的实际上是一个评估。
+Julia Schottenstein：另外显然大部分客户在做垂直 Agent，当他们在想怎么和横向 Agent 形成差异化时，我觉得能积累起来的上下文……
 
-Adrian Veres：也就是说，我们只是说，作为公司，我们变得非常擅长校准生物任务的难度、特定任务的关键性，以及你的设计能有多精确。所以我们试图说，这是我们有一组任务，这是它评估什么，这对人类生物学家有多难，多少专业知识投入，多少钱投入。
+Julia Schottenstein：不管是他们给它的东西，还是配给它的记忆系统，这点也很让他们有共鸣。
 
-Adrian Veres：模型如何减少那部分工作？如果那部分工作以能泛化到其他事情的方式被减少，他们担心。如果以对我们有利的方式被减少，我们很兴奋。这就是交流的大概。
+Julia Schottenstein：还有一点，组织越复杂，这类东西的收益越大，因为数据散落在各处。
 
-Adrian Veres：所以与 Anthropic 和 OpenAI，我们有一些数据集给了他们。一个很早被两家都用到的数据集是，我们过去多年采访了很多了不起的人，在 Dyno，从 2018 年到大约一两年、一年前，在 agents 开始变得非常擅长做这些采访之前。
+Julia Schottenstein：你有很多人，哪怕只获得一点边际效率，回报也会更大。
 
-Adrian Veres：我们把这些给 OpenAI 和 Anthropic，看他们的推理等与人类有何不同，以及他们能多好地解决我们给人类两小时解决的那些问题。现在基本上，我认为 Opus 5.5 现在真的碾压了，已超过任何人类水平，但这花了一段时间才到。
+Julia Schottenstein：不过对企业来说最难的是认证、安全和访问权限——哪个工具能访问什么——这真不能出错。我们自己的系统里就花了很多心思考虑：Agent 是代表某个用户在做事吗？该用谁的权限？Agent 有没有自己的凭证？我们基本上统一把它当成一个 service principal 来用。
 
-主持人：澄清一下，这是在面试过程中，给机器学习科学家的设计挑战？
+Julia Schottenstein：甚至记忆也可能泄露很敏感的信息。这是组织的记忆吗？
 
-Adrian Veres：设计挑战基本上是我们有一个隐藏的任意合成的 landscape，只是一堆合成 RNA 与其功能之间的关系。我们后端有一个模拟器，当有人设计新 RNA，我们可以测量。
+Julia Schottenstein：是每个人都知道我们该怎么做某事，还是说这是个人记忆、Agent 只是在为我行
 
-Adrian Veres：我们给他们一些合成数据，有一个测试集，你能预测这个测试集吗？然后，用我们给你的训练数据，你能设计一个新的 RNA，在这个 landscape 上比你所见过的任何东西都更好吗？有点像 Eterna。
+Julia Schottenstein：事？我觉得这些 Agent 之所以很难，甚至比 Instinct 或个人 Agent 更难，是因为它在很多方面是多人的：同样的架构，但它在我问的时候和 Harrison 问的时候必须表现不同。
 
-主持人：像 RNA 折叠问题。
+主持人：有没有参考文档之类的解决办法？因为理论上公司里应该有些东西是按需知道的，对吧？
 
-Adrian Veres：对。但这个构造方式，很难猜它是什么。它实际上只对我来说是私有的，没人知道目标函数是什么。但我们用它来评估人是否能很好推理。不是真的关于拿最高分，但大多数候选有一种动机，在可能时尽量得高分。
+主持人：或者，当你加入一个团队后就才能获得这个团队知道的一切，之前不能。那该怎么做？
 
-Adrian Veres：所以这成为一个很酷的自然实验，用这些推理模型。我第一次在它上面试任何 agents，大概是 2022、2023 年，一年之后，agents 会在人类队伍底部。但过了一段时间，第一次 Anthropic 试它，大概是第七十、八十百分位。现在基本上超过第一百百分位。
+Julia Schottenstein：我们在工具层面做了很多工作，记忆层面现在还没有答案，但这是——我们正在做的一个大方向。
 
-Adrian Veres：而且这些人，我会说，创办了多家非常著名的公司，是 AI 的负责人，他们后来成为非常成功的 AI 科学家。所以人类之间没有串通。这是非常高质量的专家队伍，然后是一个自然实验。
+Julia Schottenstein：工具层面其实主要归结为认证，以及底层应用里有什么。tool server 跟你用什么登录方式关系很大。对，完全如此。
 
-Adrian Veres：除此之外，还有病毒功能的预测，特别设置在小实验中，告诉你某个任务是否被模型达成。谢天谢地，我可以说模型变得越来越好，比你想象的快得多。所以我一直认为，我们低估了能力，这意味着我们很可能低估了风险。但还没到我应该说必须停止的地方。我认为好处仍然明显大于风险。
+Julia Schottenstein：Active Directory 之类。
 
-Adrian Veres：但作为一个在这个领域工作、做这些药、理解其中一些有其它含义的人，我认为这是一个值得花精力对齐模型能力与社会真正想要的地方。
+Julia Schottenstein：我们做的就是让你把它附加到 Agent 上，它可以是代表某个人，也可以固定成 service credential，如果你需要服务凭证、或者后台运行之类的。
 
-主持人：我听说的一件事是，设计生成模型的人也应设计用于检测坏人的判别模型。你们考虑过吗？
+主持人：关于记忆，你说有个体和组织之分，就这样。
 
-Adrian Veres：我会说不是通用意义上的。我们专注于构建能帮助做药的模型，但有些对我们很有价值的瓶颈，从安全角度也可能有价值。
+Julia Schottenstein：现在 deep agents 里的记忆，我们分了用户级和 Agent 级，而 Agent 级在实践中基本上就变成了——组织级。对，没错。
 
-Adrian Veres：举例，对于理解衣壳安全，你应该理解的是，一个衣壳序列是否会结合某些你不想要的受体，会去你不想要的地方。如果有人设计一个序列提交给你，声称目的是 X，然后你有一个预测器告诉你，这个 X 也结合这些其他受体，你确定吗？这可以为生物安全拉起红旗，可以为任何药的毒性拉起红旗，显然对评估我们自己衣壳的安全也有用。
+Julia Schottenstein：我觉得记忆是最有意思、也是最没被充分探索的领域之一，那么现在怎么保证只有特定内容会落到某个地方？
 
-Adrian Veres：从这个意义上，我们在构建一些能帮忙的算法，对任何想做蛋白质合理性检查的人都有用。但如果你说，我们是否在构建能捕捉任何类型蛋白质任何不当行为的服务？那超出 Dyno 专注的范围。但我们可以给这些实验室的通用建议对他们构建这些有用。
+Julia Schottenstein：目前这全靠 prompt，就是你怎么提示 Agent 去记住，这在很多场景下不是令人满意的答案，所以我觉得这是我们还有很多工作要做的地方。
 
-主持人：有一个阻塞点，坏人可能，特别是被 agentic AI 赋能的坏人，他们也许个体没有能力做某事，但因为 agentic AI 加合成等，被赋能。但有这些阻塞点，比如合成可能是明显的。
+Julia Schottenstein：你可以用预设。
 
-Adrian Veres：还有实验室。我认为人们低估的一件事是实验室工作有多难。只有没在实验室待过的人。或者和实验室的人合作过。
+Julia Schottenstein：比如这是 LangChain 认证过的一个 preset，你可以预期它会有这样一组行为，我们测试过；我觉得人们会直接用现成的 prompt。
 
-Adrian Veres：我喜欢的类比是，试着做法国煎蛋卷。所有最好的厨师都出版了书，告诉你精确怎么做。你照步骤，你想，什么，然后直接扔垃圾桶。那才是他们做的。大多数实验室工作比那难得多。
+主持人：我觉得记忆在不少地方可能都没被充分探索。偏好也是，比如风格上的。我们可能在写作方式上有不同的偏好。
 
-Sam Sinai：也就是说，随着我们越来越擅长自动化实验室、云实验室，你可以想象那个差距在缩小，但这也成为值得反思的瓶颈，像 DNA 合成。实际合成那段 DNA 也不简单。
+Julia Schottenstein：要把这些记忆注入 Agent，很多方式就是和它交互、给它反馈，这很酷，因为终端用户某种程度上也成了 Agent 的共同创造者，因为他们能 prompt 它、能——
+Julia Schottenstein：所以是直接放进大家都能看到的 system prompt，还是放进你个人的记忆里，这也是一种设计哲学。
 
-Sam Sinai：它绝对是一个像网络安全的领域，进攻相对于防守有一套非常不同的优势。不幸的是，这里创造力偏向进攻，因为你可以想出各种想法。
+主持人：你们用过的最好的带记忆的 Agent 是什么？哦，我不知道你们的体验。或者其实就没有特别好的？我用过的挺多……
 
-主持人：这是关于 Dyno 的问题都问完了。我们喜欢在结尾问两个问题，一个是，如果你能凭法令消除你行业的一个瓶颈，不必与 Dyno 直接相关，那会是什么？
+Julia Schottenstein：我会为不同场景在不同产品间切换，所以没法说哪个是同等条件下试过的。我现在可能会说 Poke。不过只是因为我用了一段时间了。
 
-Adrian Veres：我认为我看到的很大一个，正在有动静，是我们把基因药物概念化为药物、像药一样。我认为"基因手术"的类比更好。
+Julia Schottenstein：我觉得自己也没给其他产品公平的机会。比如我在用 Claude Duet，但我才用了一周，它哪有机会积累记忆？因为记忆是不可迁移的。
 
-Adrian Veres：这在背后有势头，但我认为挑战是，你去药店买药，你期望它永远不应伤害你，领域应该花几十年如果需要保证那是真的。外科手术不是这样。如果你想想肾移植挽救的生命数，非常高的。如果你想想在第一次成功之前尝试了多少次，也非常高。
+Julia Schottenstein：记忆是一种锁定。显然这些个人 Agent 都想尽量把我锁在里面。
 
-Adrian Veres：但我想每个参与其中的人，从患者到外科医生，理解风险，并且无所作为是一个有负面后果的决定。在很多基因药物、基因手术的地方，实际上有非常相似的原理。有一个方式，基本上基因药物领域被对待的方式是，任何外科医生在任何地方手术台上有死亡，所有人都说，我们应该停止外科手术。那些人在干什么？在我看来这似乎大错特错。
+Julia Schottenstein：我不知道这算不算你说的记忆，但在持久性方面，我觉得 Instinct 挺不错的。
 
-Adrian Veres：这是关于我们如何看待它的一个方面。这个想法背后有很多势头，我想支持。另一部分也关乎我们如何思考制造和相似性。很多基因药物卡在要求上：你必须向我证明你能制造这个东西，比 NVIDIA GPU 更复杂，你能达到这种湿湿软软的可靠性。
+Julia Schottenstein：在合适的时间给合适的上下文，这不是记忆管理，而是在正确的时候把记忆调出来，这其实更像是上下文，而不是记忆。
 
-Adrian Veres：然后有基金会说，我不理解。我可能只需要做三个批次来治愈所有有这个病的人。你设一个标准要我证明我能做一百次，那杀了我，因为这会花我数百万美元研发，而你应该真正问的是，我能做三次吗？我能确保三个批次安全、足够好吗？
+Julia Schottenstein：和 OpenAI 的 Dots 比，我会说"好吧，你现在才告诉我我要迟到了？你 20 分钟前就可以说了"，对吧？
 
-Adrian Veres：这种变化，我也，鼓励的是我们看到监管灵活性和兴趣，适应这个问题。那会有巨大影响。
+Julia Schottenstein：所以这和记忆不太一样，但我觉得两者有一点相通。Dots，大家对它的感受很复杂。
 
-Sam Sinai：我要稍微 meta 一点，我们出现在这里其实是在针对我认为对我最重要的瓶颈。
+Julia Schottenstein：但它显然还是最大的之一。我要给 Instinct 点个赞。你是用 Instinct 的人，对吧？
 
-Sam Sinai：不幸的是，生物学是一个兴奋感来自你设置很多底层信息阶梯之后的地方，说，这是基因治疗是什么，这是为什么重要，这是下一步，这是下一步。在我们现在这个世界，注意力相当有限，很难到达 punchline、令人兴奋的部分，为什么我们应该关注、为什么投入资源、为什么影响广泛。
+Harrison Chase：我用 Dots 也很多，主要是因为我有多年的 ChatGPT 历史，那份记忆很棒，对吧？
 
-Sam Sinai：要么你跳到结尾，人们说，我判断不了你是有道理还是完全是骗子；要么你不跳到结尾，需要长窗口向某人说明。我认为很多注意力，在药物开发也在一般而言 AI 被宣传和应用的地方，都去了 me-too，基本上我也在遵循某个模板，所有人已经知道并在 AI 和生物学应用中有效。
+Harrison Chase：我和它聊我的狗、我的家人，这些是别的 Agent 可能没有的上下文，这方面它很好。但要说直接的持久性，对吧？
 
-Sam Sinai：比如，scaling law 在哪？scaling law 在哪？我就把钱倒那里，那会解决我的问题，我不需要证明它如何连接到实际结果。我认为在这个时期，作为社会，我们瓶颈在于关注那些对全人类有更长期回报的赌注，不是说推理模型会来解决每个问题。
+Harrison Chase：比如提醒你明天有这个播客、给你一些相关信息；而 Dots 可能会说"哦，你 15 分钟后得到这个地方，走过去要 20 分钟"。
 
-Sam Sinai：我对推理模型有很多信心和希望，但物理层是不同的野兽，它需要与实际世界互动才能产生大不同。
+主持人：Talon 很适合做播客调研。对，我其实用 Talon 挺多的，他们会提前发给你一份关于嘉宾的简报。对你们我用不着，但——
 
-Sam Sinai：所以我认为核心是向今天做生物学的人致意，特别是那些拥有对很多其他努力有短期价值的专业知识的人。
+主持人：这不算最好的调研，但它是一种记忆的形式，也是一种做事的方式。所以也许我……
 
-Sam Sinai：但我认为作为社会，核心是我们关注一个非常小的想法和赌注集合，我认为那些虽然有价值，但关注过度，更广的投资组合对人类未来会更好，特别是如果我们关心我们想带来的生活质量。
+Harrison Chase：其实我真正的答案是，记忆对我来说可能没那么重要。也许我真正想要的是像 skill 这样的东西，我想要预先……
 
-主持人：能描述一下那个 landscape 是什么样子吗？显然，我说的是我自己的哲学，我用这个哲学建了公司。
+Harrison Chase：我不想要那种"某天我做了某事"的原始记忆实例。我只想要——你对我自己的整体画像……我表现出偏好的东西是这些——
 
-Sam Sinai：所以我高度买账自己的想法。但至少你可以说我把钱放在我嘴边。
+Harrison Chase：还有一些例外我也记下来了，这些会放进 skill 里。我们和很多 builder 聊过这个——
 
-Sam Sinai：学习和改善人类健康不是只来自建一个大规模可扩展模型并把所有美元投入算力。而是投入很多美元与现实互动，然后那种互动会产生专长和循环，自我受益。
+主持人：我在 Twitter 上问过，回答很分裂：记忆是不是 skill？我觉得——不是，但可以有重叠。不过有些确实算。对。
 
-Sam Sinai：我们会与患者群体互动。我们与很多生物技术合作。我们与患者群体合作。我们有一个 conference，基因能动性技术会议即将举行。我们去年也办过，把试图解决这个领域所有剩余问题的人聚集起来，让生态系统站起来。
+主持人：skill 更像是程序性记忆。你可以在学习过程中更新 skill，skill 就是你怎么做事的方式，也就是程序性记忆。然后还有……
 
-Sam Sinai：我认为这个模板不只适用于基因药物。基因药物特别适合，因为模块性质。推理可以模块化，载荷可以模块化，衣壳可以模块化。
+Harrison Chase：但有——我觉得投票的胜者是"不是"，因为概念上还有另一种基于事实的记忆。而且 skill 有标准，也相对可迁移。
 
-Sam Sinai：但很多生物学就是需要与世界和患者互动，理解为什么某种与世界的互动有价值，另一种没有。不只是把钱投入算力。
+Harrison Chase：不过说实话，目前还没有什么特别好的配方来实现自动更新或自动学习 skill。
 
-主持人：下一个问题，你有点回答了，但给你机会为某事发个 pitch：一个你希望客人带走的要点。
+Harrison Chase：这一点我们在工程上想得很多，因为我们有所有这些 Agent 的 trace，它们会调用 skill，你能看到大家在做什么、可以试着做点什么。
 
-Sam Sinai：我想我的是一种乐观，尽管如此，我们有很多新方式可以让人类和超越人类的生活更好。
+Harrison Chase：但还有另一类语义记忆，更基于事实，我觉得那也还很早期。感觉 hallucination 这个词已经平息下来了，你知道吗？
 
-Sam Sinai：我认为障碍实际上更多不是技术性的，对我来说这不意味着没有障碍。只是意味着世界中有更多能动性可以应用来做出改变，如果人们真的想投入努力和能量。
+Harrison Chase：以前有整个这种——"不，已经解决了。"对，解决了。嗯——其实顺带说一句，没有解决。我知道，我还是能碰到。
 
-Sam Sinai：我认为有一个时期，我们称之为基因能动性。LLM、想法、智能变得丰富，还有数据在被生成，世界上总体上有一个能动性的时代正在到来。这对我来说带来很多乐观。
+Harrison Chase：而这才是难的地方，对吧？如果 hallucination 是 30%，你反而会注意到；如果是 0.5%，你就会放过它。
 
-Sam Sinai：所以我不是说所有工作都会消失。我认为会有一个社会转变，重要的是我们应该关注。但我的要点是，很多有前景的机会在我们前面，我们不应让人沮丧、对将发生的事情悲观，因为那本身是自我强化的循环，让人脱离存在的机会。
+Harrison Chase：我想说，现在的转变是从"编造错误的事实"式幻觉，变成了"哦，你没拿到正确的上下文""你没记住"，对吧？比如你忘了我养了一只小狗。
 
-Adrian Veres：我认为我们正处在三个技术拐点，我认为只是拥有很多治愈的可能性正在到来。我认为接下来几年会很有趣，我们会反复听到某个疾病，大多数人听过这个病，也许知道一个名人得了它，或者几年前听过冰桶挑战，只知道它很糟，下次他们听到时，下一次更新会是，那被治愈了。这要来了。这真的令人兴奋。
+Harrison Chase：它不是编造一个假事实，只是忘了——真的，真的。有用的信息忘了。还有一些很小的事它还是做不好。
 
-Adrian Veres：另一件我们会听到的，会感觉很新，是有很多非常罕见的疾病，只影响几个人。有趣的是，对其中一些，我认为我们实际上会根除它，实际上会治愈所有拥有它的人。当只有十二个人有它时更容易。但我认为那正在到来。技术已经设置好，意愿已经设置好，成本正在降得足够低，关注它就非常令人振奋。太酷了，生物学就是太酷了。
+Harrison Chase：比如我有个邮件 Agent，它老是搞砸一件事——我今天还得为此发道歉邮件——它会想要加人，但就是加不进去。
 
-Adrian Veres：也许我想落脚到这一点，我们可以在大部分上处理技术，但那不是全部，来自试图解决技术和构建生态系统之外的人的参与，会成为有效的改变者。做出改变的机会不需要你是基因治疗或疾病的专家。它只需要参与。
+Harrison Chase：它会说"我会把 Jesse 加进来处理这件事"，然后我一看，他根本没被加进来。你在说什么呀？就算用最好的模型也一样。
 
-主持人：我认为这是很棒的前景，我也分享。我希望你的预测成真。Adrian、Sam，非常感谢今天加入我们，对我来说真的很有趣。谢谢。谢谢。
+Harrison Chase：我觉得我们用的——它说话应该就是这么……我们用的应该是 Opus，因为账单很高。
 
----
+主持人：这就是你说内部东西怎么建时我想问的问题。天哪。你说默认值是好的，大家会喜欢一些默认值。
 
-Generated through the Follow Builders skill: https://github.com/zarazhangrui/follow-builders
+主持人：我们还没聊成本，对吧？所以对那些想在公司内部自己建的公司来说，嗯，有……
+
+主持人：就算我想要四个不同的 Agent，自己搭 harness 时还有 KV cache 管理的问题，对吧？所以成本是个问题吗？还有不同模型、或者人们试着……
+
+Harrison Chase：我们不必所有事都用最好的模型。目前还没有最好的默认配置。我感觉很多人还是被告知……
+
+Harrison Chase：或者他们几年前就有个想法：先用最好的模型，以后再换。这会变得非常非常贵，对吧？GTM Agent 里我们好像不暴露用户用的模型。
+
+Harrison Chase：这也是另一件事。你也可以——不，对，我们替大家选。
+
+Harrison Chase：但我们相当仔细地追踪 ROI，主要是想当个好模型公民，而且我觉得大家很难谈论 ROI。
+
+Harrison Chase：所以我们不会往 GTM Agent 里加能力，除非能说清价值；我们也会追踪目标，也就是我们要解决什么，以及给这个 Agent 记多少功劳。
+
+Harrison Chase：这其实是那个团队做得最好的一件事，我也想把它带到 OpenSUI 或其他部分、帮别人做：追踪 ROI、追踪结果，把结果和 trace、和具体的事情关联起来。
+
+Harrison Chase：我觉得没人、这个行业也不知道该怎么做——它就像是背景里的成本。对。
+
+Harrison Chase：当然它挺贵，但做这件事有更贵得多的方式，而且回报其实挺好。对。你看过 Cog 在 ROI 上的做法吗？
+
+主持人：我看到了他们做的关于……营销……生产力保证。他们很喜欢"保证"，对吧？
+
+主持人：这很有效，因为只对大客户开放，所以这是一个激励大客户的诱因。
+
+主持人：我觉得买工具是一回事：好吧，如果我没获得 X 价值，你就退我钱。但自己建内部的东西就是另一回事了，对吧？
+主持人：你在花自己的资源或者你的——所以你们是在帮大家做自己的 ROI 管理，而不是你们来提供……
+
+Harrison Chase：不不，目前我们只是给自己的 GTM agent 做。
+
+主持人：哦对。我们还没想清楚……我在想怎么把它产品化。我们还没想出来这个。好吧，我们只是在给自己的 Agent 做。
+
+Julia Schottenstein：我觉得这非常依赖具体用例，这是难的部分。当你给别人一个平台和一套工具时，就像给了他们一块画布，说"去画吧"。
+
+Julia Schottenstein：对我们自己来说，在 GTM agent 里，我们画的是非常具体的东西，所以我们可以准确说出 ROI 是什么。而客户会建很多不同的东西。
+
+Julia Schottenstein：有时候是他们的主应用、主 Agent，是他们带来收入的方式，那比较容易追踪。但另一些时候是组织里的运营改进。
+
+Julia Schottenstein：所以范围非常宽。对。而且 GTM 的 ROI 是销售和营销领域出了名的最难的问题之一。这点也是。
+
+主持人：我还想让大家更清楚，别人都用 Engine 来做什么，你们看到了哪些应用。我们直接进客户故事吧。
+
+主持人：我想挑出你们落地页上的其他客户故事，那些可能是很有意思、值得大家看下去的。对。
+
+Harrison Chase：我觉得 Engine 的基本场景是找出在 trace 里浮现的 bug，可能是上下文里的 bug，或者代码里的 bug 导致上下文不好这类。
+
+Harrison Chase：具体说一下 Engine 做什么：它坐在你所有 LangSmith 可观测性 trace 之上。它替你发现问题，把问题聚类，然后给你一个严重程度。
+
+Harrison Chase：比如这是不是关键问题？这涉及一些判断和调优，然后它就去帮你修。
+
+Harrison Chase：所以它不只是检测，还会说"来，这是修复的 PR，这是你可以写的 eval 让它不再发生，这是一些示例数据集"。
+
+Harrison Chase：这就是 Engine 做的事。它模拟的是一个 Agent 工程师会做的工作：持续迭代、改进你的 Agent，因为质量就来自这里，看到它在哪儿出错、修好、再改进。
+
+Harrison Chase：说得更明确一点——Engine 就是这个。我们观察到一件有意思的事，人们可能有几种不同的用例。
+
+Harrison Chase：比如降低成本；找出它搞砸的地方；找出用户问了但 Agent 不会做的事。
+
+Harrison Chase：看到重复的模式，试着把它压缩成一个 skill 或工具。
+
+Harrison Chase：我们早期犯的一个错误，希望现在正在纠正——取决于这期播客什么时候发，可能已经上线了也可能没有——就是目前 Engine 是一块大问题看板。
+
+Harrison Chase：它把所有不同问题都堆在里面，混成一锅。而这也和前面聊的把 Agent 对齐到目标、好给反馈有关。
+
+Harrison Chase：对，所以 Engine 里会有一个 goal 模式，你可以说"嘿，这是我在意的"，然后会得到一块只看这些问题的看板，另一块只看那些。
+
+主持人：哦，那其实就是打标签，对吧？实践中你就是给这些点打标签——
+
+Julia Schottenstein：甚至不是打标签，但它会改变 engine 的行为。
+
+Julia Schottenstein：我们只找那些，或者对它们挖得更深。好。然后我们基本上会……
+
+去拥有这些东西。我觉得，就拿这些来说，我们把 Engine 看成一个主动的、常开的、持久的 Agent 工程师，在后台跑着做事，会有几类不同的事情你想让它做。
+
+Julia Schottenstein：你可能想让它降成本，你可能想让它看用户在问什么，等等。
+
+Julia Schottenstein：所以我们基本上会积累一个它能做不同事情的库，但它不会开箱就全做，因为那就太让人不知所措、太乱了，而且……
+
+Julia Schottenstein：人们也不愿意为此付钱。但根据你想要什么，你就设一个目标，它就去朝那个方向干；再设另一个目标，就去干那个。
+
+Julia Schottenstein：所以这比单纯打标签更进一步。它会真的改变它关注什么、往哪里深挖。懂了。那你们……是不是可以同时跑多个 engine？
+
+Harrison Chase：命名我们还得想想，所以我不知道算不算一个 engine 多个……实际上会是一个 engine。它坐在你的 agent 之上——就是一个 engine。
+
+Julia Schottenstein：对，就坐在你的 Agent 之上。就是这样。嗯，如果你有不同的目标，那你就会有不同 engine 实例——
+
+Harrison Chase：对用户呈现为一个 engine，带着多个目标去跑。底下的运行方式就说来话长了——另外，它也会写代码，但合并前还得你批准，对吧？
+
+Julia Schottenstein：对，我们还是保留 human in the loop。它也会写其他资产，比如 evaluator 或数据集。所以它做的……AI 工程师会做的任何东西。也许是 benchmark。
+
+主持人：那大概是……最大的——最高阶的做法。我试过做这个，很难。
+
+主持人：模型还不够好到能"给我一条轨迹就创建一个 eval"，然后把一堆 eval 合成一个 benchmark。
+
+主持人：它们其实出人意料地不擅长这个，我很惊讶，因为我想实验室天天在做这个。不知道。我觉得这可能也是它们……
+
+主持人：从我的观察，它们也不太擅长记忆。应该有一个比现在更全面的记忆 benchmark，但我觉得它们也不擅长元认知、反思这类东西。我不觉得——这是训练数据里有的。只是……
+
+主持人：不知道为什么会这样，但我觉得它们不太擅长。好。这对大家来说是很重要的工具集。
+
+主持人：我要说，你提的所有东西里最被低估的之一，就是看一条轨迹。我会说……比如哪儿出错了之类。
+
+主持人：就是它走了太多步，因为低效，因为它碰到一个很简单的障碍，然后就发明了一整套绕来绕去的办法去绕过它，而不是等着、去问人给你解除阻塞。
+
+主持人：这些东西你要盯。对。我觉得两方面都要看：出了问题也要盯。不是所有都是 100% 通过率，对吧？
+
+Harrison Chase：对。那在另一边，对吧？这里你在消费工具，你在调用工具。作为工具设计者，在另一边，我想改进我的 Agent 体验。嗯。
+
+Harrison Chase：猜我该做什么？
+
+Harrison Chase：我应该跑所有 Agent，给它们配上 LangSmith，让它们用我的工具，然后用 LangSmith Engine 分析我的 API 到底是不是配得能很好给 Agent 用。
+
+Julia Schottenstein：对，我们也有客户用 LangSmith 追踪 MCP 调用，来了解 Agent 是怎么用的。
+
+主持人：我觉得这两个都是很好的用例，也都和 LangSmith 相关。
+
+主持人：Engine 最初走的路是先从小的、单个的 bug 修复开始。嗯。
+Harrison Chase：而随着时间推移、我们往里面加了更多东西，它就走向了你说的那样：你想看到一个模式，比如它反复用同样的 5 个工具，而其实应该只用 3 个，而且这种情况出现在 15 个不同场景里。
+
+Harrison Chase：这比"嘿，这里有个限流，你的 fallback 搞砸了"要难得多。所以我们一直在试着提升它的能力和范围，也在做一些工作。
+
+主持人：有没有什么很酷的博客，或者做 Engine、用 Engine 的人？用 Engine 来做 Engine 好像最适合自己吃自己的狗粮，对吧？
+
+主持人：你能一边做一边用。我想这个面向未来的问题是：它刚出来时模型还没那么好，现在越来越好了。
+
+主持人：你觉得这种东西的最终形态是什么样的？一个持久的 Agent，已经会提 PR、监控、看你的 trace。你觉得它会走向哪里？
+
+Harrison Chase：所以很多关于目标的东西——还没发布。也许等这期播客出来——就发布了。
+
+Harrison Chase：我觉得那还挺遥远的，或者说也不是很遥远，但它还是面向未来的。
+
+Harrison Chase：而且即便到那时，我觉得这些持久 Agent 还有很多工作要做。
+
+Harrison Chase：就拿我们的 go-to-market agent 来说，你告诉它去设置点什么、做点什么，它拥有能做这些的所有工具，但它不太擅长识别并主动建议全新的、你可以去做的事情。
+
+Harrison Chase：所以比如 Engine，我们会硬编码 skill：找成本、找模式、找 bug、找新问题。
+
+Harrison Chase：但总体上，Engine 的目标大概是帮你让你的 Agent 成功。
+
+Harrison Chase：我觉得在最终状态，如果模型足够好，它应该自己去想出新的方式来帮你做到这一点。不是我们给它 skill、给它 prompt。
+
+Harrison Chase：而是它在发挥创造力，我觉得这些主动式 Agent 的创造力还缺一点，现在远不够有创造力。
+
+Harrison Chase：我觉得是有一点，但我最兴奋的领域是：你能拿到大量关于用户对对话的期待的信息，很多时候你一开始根本不知道用户都在问你 Agent 什么，也不知道你的 Agent 在哪里没达到期待。
+
+Harrison Chase：我说的不是"哦，它回答得有点糟"，而是有整整一类用户想做的事，你的 Agent 还没做。
+
+Harrison Chase：这就更像是产品开发，它能从人们怎么试图戳你、试探你的 Agent 中获得洞见，然后能不能直接给你一整套新功能。
+
+Harrison Chase：我觉得这非常令人兴奋。
+
+Harrison Chase：另外，Harrison 总对这个词很谨慎，就是持续学习：我们看到人们想推进，不想总是要人在环路里去合并代码。
+
+Harrison Chase：我觉得实际还没到那一步，但能不能有一个从用户反馈中自动变得更好的 harness 工程循环？
+
+Harrison Chase：我也在试验让用户直接提交 prompt 来修改这个产品。他们得是可信的，但为什么不呢？听起来是安全噩梦。
+
+Julia Schottenstein：我确实觉得我们该在界面上做更多修改 Agent 的入口。但 Engine 可以找到这些，它能帮你找出 prompt injection，它本来就会找——所以我们很安全。
+
+Julia Schottenstein：prompt injection 这个领域从早期到现在其实没什么进步，这对我们是好事，因为好找。
+
+Julia Schottenstein：我觉得 Engine 这边还有很多改进空间。我想继续聊客户。
+
+主持人：抱歉一直追问，因为这就是我为什么想请 Julia 来，好好讲讲客户故事。就聊客户。
+
+主持人：不过我想你肯定……有那么多客户驱动的东西。我觉得你们是一家非常客户驱动的公司。
+
+主持人：你们是第一个办大型客户大会的公司，你和我聊过，那是你们的一次大成功。
+
+主持人：我们聊了很多原生 GenAI 公司，名字都点了一堆，他们也在用你们的产品。比如 Abridge、Listen Labs 和 Clay 都在用我们。
+
+Julia Schottenstein：但最酷的是那些必须彻底改造自己业务的公司，Workday 是我们的巨大用户和客户。
+
+Julia Schottenstein：他们基本上把整个主 Agent——那个交互式 Agent——都建出来了，为他们的业务服务。他们分享说现在大约有 6 亿美元收入全部由 Agent 驱动。
+
+Julia Schottenstein：这是他们整个业务里增长最快的部分。
+
+Julia Schottenstein：LinkedIn 也分享过，他们用我们全部的开源 LangGraph，以及 LangSmith 可观测性和 evals，支撑他们的人才助手，那也是近 5 亿美元的生意，全建在我们的技术栈上。
+
+Julia Schottenstein：这对我来说特别有成就感，因为 LangChain 最早的时候，问题是：有人能做出任何有用的东西吗？现在算是到了。
+
+Julia Schottenstein：我觉得大家确实在做有用的东西。我好奇它们有多像？因为 LangChain 的世界里零件很多，感觉大家是各取所需。
+
+主持人：这是开源和模块化设计的好处。但一个 LangChain 客户和另一个 LangChain 客户看起来非常不同。这是个问题吗？
+
+Julia Schottenstein：我觉得高层来看，大家做的事主要有四类。有内部的，有外部的。外部的，一类是核心创收产品。
+
+Julia Schottenstein：Clay 卖的是 Claygent，那是他们的核心产品。Workday 为……那是他们的核心产品收费。这些往往是技术导向的公司。
+
+Julia Schottenstein：外部还有一类是客户支持、客户体验。比如 Etsy、Cisco——嗯，是内部的，不过还是面向客户的。对。
+
+Julia Schottenstein：Etsy 不是在卖他们的 bot，但他们在用 AI 在 Etsy 上卖更多东西。嗯。客户支持也算一类，它是在和客户互动。没错。没错。
+
+Julia Schottenstein：然后是内部，是一个光谱。有个人生产力，比如 Toyota 用我们做 Toyota GPT，是一个面向全员赋能的内部 AI。
+
+Julia Schottenstein：还有一类是内部的关键任务工作流，有工程团队在做。之前有……
+
+Julia Schottenstein：这里，ServiceNow 和他们的 GTM agent 就是一个很好的内部关键任务例子。所以大致是这四个桶。
+
+Julia Schottenstein：当然纵向行业各有不同，但大体就是四个大桶。
+
+Julia Schottenstein：我们主要做的两件事，实际上就是 Agent 运行时，以及 Agent 的 evals 和可观测性。这四个桶在不同方向上的需求点不一样。
+
+Julia Schottenstein：我会说 evals 和可观测性对个人生产力类不太关键，对任何面向客户的东西和内部关键任务的东西很关键。
+
+Julia Schottenstein：运行时这边，我们有 Fleet 这种开箱即用的无代码产品，以及它的无界面版本支撑 Toyota 这类场景，那方面很关键。
+Julia Schottenstein：我们看到很多人用 Managed Deep Agents，那是我们的 harness，用于一些内部关键任务的场景。
+
+Julia Schottenstein：所以有点看情况，但这就是我对大家在建的四类事情的划分。这是个好框架。对。
+
+Julia Schottenstein：我还要说，我们的使命是帮公司拥有自己的智能。如果你必须拥有它，意味着那是你的核心 IP、是你卖的东西、是你在市场上竞争的方式。
+
+Julia Schottenstein：这非常适合我们。这东西买不到现成的，你必须自己拥有，必须建一个能复利、越变越好的系统。关键任务的内部场景也一样。
+
+Julia Schottenstein：就像公司必须运转得很好，比如 DoorDash、Instacart，把当作生意想：他们为什么这么成功？
+
+Julia Schottenstein：他们比任何人都更会经营自己的业务，那核心 IP 就是内部的运营卓越。这往往不是买现成的或租来的。
+
+Julia Schottenstein：你必须下苦功自己建，我们就是为 builder 去拥有它而做的。
+
+主持人：这是个很成功的提法。Satya 也在说，对吧？我觉得大家都在说。
+
+主持人：我觉得每个人用它指的东西也略微不同。
+
+主持人：比如 Jensen 也说，他指的是开放权重模型，这和我们的理解有点不一样。
+
+主持人：还指 GPU。对，就是 GPU。
+
+主持人：不过还有 Sequoia 也在讲整套主权智能。你觉得哪里不同意？还是你只是非常专注于拥有 trace？
+
+Harrison Chase：我觉得拥有 Agent 的行为——行为，对。我觉得那是……而且我不反对其中任何一点。
+
+主持人：就是每个人都有自己的优先级。
+
+主持人：有意思。我觉得这也和你们帮大家做的事很一致：我们有开源 harness，你通过它最终拥有自己的业务逻辑，而且它会复利。
+
+主持人：你把自己的数据、判断带进来让东西变得更好。对我们来说，就是建这个系统并围绕它严谨起来。
+
+主持人：我觉得很多行业里存在一个三角：技术栈里哪些部分你可以拥有。而你们选择拥有可观测性、编排、trace。
+
+主持人：还有另一个世界是你拥有更偏模型那边的东西：模型托管、模型定制。其他一些潜在竞争者会从那里出发，走向你们现在的位置。
+
+主持人：那第三个边可能是上下文层：拥有知识图谱、成为数据库、成为记录系统。你们算是某种记录系统，但只在 Agent trace 这一侧。
+
+主持人：这样描述准确吗？
+
+Harrison Chase：如果我想一个 Agent 由什么构成，大概是模型、harness 和上下文。我觉得可观测性在所有这些东西里大概和 harness 耦合最紧，因为它——
+
+Harrison Chase：控制着事情怎么流动。所以我觉它们是同一把凳子的三条腿。对，对。
+
+Harrison Chase：所以如果你最专注于改进 Agent，那你当然要拥有 harness 的可观测性。
+
+主持人：你们在发布 gateways。
+
+Harrison Chase：我们在发 gateways，对。非常专注于治理、成本控制。里面也有一些 PII 削减的东西。
+
+Harrison Chase：可能比 OpenRouter 或 Vercel 更偏企业，那些是很好的产品，但我们不是在转卖 token。
+
+Harrison Chase：我们更专注于治理这一侧。有什么要补充的吗，Aditi？
+
+Julia Schottenstein：我觉得企业把我们当作构建 Agent 的伙伴。
+
+Julia Schottenstein：他们往往有非常相似的 Agent 栈，必须有这些核心组件，来给构建 Agent 的团队交付产品和服务，而 gateway 就是核心组件之一。特别是现在有了 Tool Gateway，这是个很棘手、大家不想自己去搞的东西，而且它和运行时那块配合得特别好。
+
+Julia Schottenstein：我们想让人们的日子更轻松，给他们能很好拼装的积木，让大家走得更快。
+
+主持人：LangChain 开源用户里用你们其他产品的占比是多少？
+
+主持人：是 60%？80%？你们知道吗？这个数字重要吗？
+
+Julia Schottenstein：占开源用户的比例还比较小，是几个百分点。
+
+Julia Schottenstein：绝大多数财富 2000 强在用我们的开源。我们没有完美的数据。
+
+Julia Schottenstein：但我们有相当不错的信号：在财富 2000 强里，我们某种程度上是构建 Agent 的事实标准。
+
+主持人：但如果我想自己手搓一个 harness，我当然可以用自己的 harness 配上你们的东西，对吧？当然，它们是独立的。
+
+Harrison Chase：你仍然可以用 LangSmith 和栈里其他东西。我们很刻意地做了这个决定：因为 harness 那一块非常易变，
+
+Harrison Chase：在很早的时期它变化很大、非常动态，所以我们想对你用什么方式构建保持中立，不管你怎么做都支持你。
+
+Julia Schottenstein：商业客户方面，我们服务三分之一的财富 2000 强，数字仍然不小，但不算多数。
+
+Julia Schottenstein：其中大多数商业客户用的是 Agent 可观测性那部分。
+
+Julia Schottenstein：政府方面基本上是全新的。
+
+主持人：而且有一条成熟度曲线，你可以引导人们往上走。
+
+主持人：我觉得你把我的问题理解成了另一个意思，那不是我想问的，但关于这个数字也非常有用，恭喜。
+
+主持人：我主要想问的是：开源对你们现在还有多关键？LangChain 有没有一个未来是不——干脆把左上角那个去掉？
+
+Harrison Chase：我们看到的关于 harness 的一件有意思的事是：很多你想做的进阶功能，其实越来越和底层基础设施紧密相关。
+
+Harrison Chase：比如记忆，那和心跳、定时任务相关——我们想在这上面有很好的默认值。
+
+Harrison Chase：异步 subagent，你一般需要知道那个 Agent 在哪儿跑，除非有 agent 到 agent 协议，但现在还没有真正的标准。有人在做尝试。
+
+Harrison Chase：比如浏览器使用或沙盒，这些当然可以插进来，但我们看到人们想在 harness 层做很多事，越来越和底层基础设施绑在一起。
+
+Harrison Chase：这是个有意思的问题。我们有一个开源团队，维护 deep agents、LangGraph、LangChain。
+Harrison Chase：他们最近在做的东西很多都和 managed agents 相关，因为基础设施层的东西我们在自己的基础设施层做。
+
+Julia Schottenstein：不过我还要说，我们团队真的很懂 Agent，因为我们自己做 deep agents，我们很清楚它会怎么变、下游影响是什么。
+
+Julia Schottenstein：比如有了循环里的工具调用之后，trace 完全变了，trace 的形态爆炸式扩张。
+
+Julia Schottenstein：这一切契合得很好，也给了我们很多可信度，帮我们赢得成为大家伙伴的资格。
+
+主持人：我相信这是一个很好的漏斗。但你不是活在真空里，还有别的 Agent，人们确实会进来想用，对吧？
+
+主持人：到了某个时候，你可以永远有自己的第一方产品，别人用别家 Agent 时你有点小失望，但还是得支持他们。
+
+主持人：感觉要是你只聚焦在"这是我们不做的、这是我们做的"，日子会简单很多。我没有别的目的，只是……
+
+主持人：这些是我和做公司的人聊过的话题，他们也有完全类似的分裂，有时候他们干脆把它捐给基金会之类。
+
+主持人：不过你看起来很有信心，你们有很多集成和交叉。
+
+Harrison Chase：我觉得这些都是很好的回应，对吧？
+
+Harrison Chase：维护自己的 harness 确实很有价值，尤其你还在上面构建。你是它怎么运作的专家，如果那里有价值……
+
+Harrison Chase：我觉得如果你不知道怎么构建 Agent，你就建不了其他的东西。
+
+Harrison Chase：而我们现在做的 deep agents，处在很多 Agent harness 里棘手问题的前沿：那些问题你得去解决，否则不深入做就不会遇到。
+
+Julia Schottenstein：另外现实地说，很多客户找我们是因为他们就想有人帮他们建 Agent，而不是要某种单一的东西，是整体性的。
+
+Julia Schottenstein：而 harness 是把这些统一起来的东西。
+
+Julia Schottenstein：如果将来我们看到人们不再需要 harness 层的帮助，那也许等式会变，但现在——他们需要。
+
+主持人：而且总有另一面：大家听过那些大的闭源 Codex、云端的 code。
+
+主持人：如果你想自己建、想拥有自己的智能、想做开源版本、自己托管，那你就得说你用 OpenCode 或者其他开源 coding agent。
+
+主持人：你得真正理解并和它集成，如果有分歧，你已经有自己的了，对吧？
+
+主持人：你前面提到过构建 harness 时管理 KV cache 的事，我忘了具体是什么。
+
+Harrison Chase：我觉得构建一个高性能 harness 其实有很多东西在里面，现在很少有公司在从零建。
+
+Harrison Chase：用 deep agents，我们想做、我们也觉得有这样一个位置：做一个基础 harness，你可以在上面定制，但不用重新去想怎么处理 prompt caching 之类的事。
+
+主持人：还有 Pi、OpenCode 这些。
+
+Julia Schottenstein：对，我们不是唯一一个。
+
+主持人：好。我还想聊聊你们自己公司的 AI 使用观察，以及 LangChain 之外更广泛的趋势，因为你们在 LangChain 之外也有观点。那边什么让你觉得有意思？
+
+主持人：我可以开放式地问，也可以多给几个提示。
+
+Harrison Chase：给我个提示吧。
+
+主持人：经典例子是你问个人 Agent，Harrison 你已经做邮件 Agent 两年了。
+
+Harrison Chase：它一直在演化。
+
+主持人：还有什么别的顶级 AI 工具对你们俩的工作都有用？我觉得我现在主要就用 Robin，它是通用的，但起源于 OpenSui。
+
+Harrison Chase：我确实觉得 coding agent 在……吃掉一切。
+
+主持人：对，把一切都吃了。Cursor 吃掉了 GroqBot 之类的。
+
+主持人：我们和 Clay 的 Jeff 做过播客，他们的 Clay agent 是建在 Pi 上的，那是另一个 coding harness。
+
+Harrison Chase：我想我们用——对。
+
+Julia Schottenstein：我基本上什么都用 Robin，然后我用 GTM Agent，因为它连着我们所有来源。
+
+Julia Schottenstein：但如前面说的，我们想搞清楚怎么把它们合并，因为挺烦的：我可以用 GTM Agent 拿到一堆潜客户信息，然后还得拿到 Content Studio 里做成好看的幻灯片。
+
+Julia Schottenstein：这很笨拙，对吧？所以我基本就用我们自己做的三个：Robin、GTM Agent 和 Content Studio。
+
+主持人：顺便问一句，如果你们想答的话，有没有什么被低估的工具，或者你不太看到有人讨论、但对你的生活有影响的东西？我们一直在找值得一试的工具。
+
+Harrison Chase：没有现成的版本，但我会用——当然肯定有这样的产品。
+
+Harrison Chase：我没在用，但如果你有推荐，比如 Molly 之类的，能记录东西然后帮我做一些有意思事情的工具。
+
+Harrison Chase：我看到有人戴一个戒指，按一下就能记录——Index，Index 01。
+
+主持人：可能是 OpenAI 的设备。有那种——我很想用起来。
+
+Harrison Chase：我一直很想知道你怎么看这里面的个人隐私问题，人们到底是不是同意被录音。
+
+Harrison Chase：我有很多对话，就是我忘了行动项是什么，忘了我说过或别人说过的有意思的话。
+
+主持人：我不知道你有没有补充。
+
+Julia Schottenstein：没有。我是 Instinct 的重度用户，我可以试试。
+
+主持人：我是 Instinct 用户。我从没投过 B。
+
+主持人：大家以为我投了 B，但我只是和他们认识，我觉得软件工程师尝试做硬件很酷，那真的很难。
+
+主持人：他们被 Amazon 收购了，我觉得就像 Uber 一开始有点不合法、后来合法了，人们实在太想要了。
+
+主持人：所以 Amazon 收购 B 时是知道这些法律灰色地带的。它确实会录对话，而且它是单向的，对吧？
+
+主持人：但这里有一些没被检验过的法律理论。比如它不保存实际录音，只保存录音的摘要。
+
+主持人：那这算不算一种你必须征求同意的行为？
+Harrison Chase：不，因为这和记忆力很好的人怎么比？我的记性很差，那条线在哪儿？
+
+Harrison Chase：也有取舍，对吧？有些爱好者说"不，我要纯逐字稿，我要完美的转录，多年以后模型更强了还能用"。
+
+Harrison Chase：而且录音的逐字稿不是录音本身。对。
+
+Harrison Chase：所以在加州这种双方同意州，唯一违法的是：没有双方同意你不能录实际的通话或对话。
+
+Harrison Chase：但对话的逐字稿，以及逐字稿的摘要，那算什么……界线在哪里？抛开你跑题的部分，我觉得 B 是个好建议。
+
+主持人：它有没有大幅改变你的行为？没有，但它大幅改善了我的记忆。
+
+Julia Schottenstein：因为它连了 GPS 和日历，知道我什么时候在哪儿，我可以查两周前我在干什么，对吧？
+
+Julia Schottenstein：他们也是很早的持久主动式 Agent。在它甚至还没发布之前，就不只给你发摘要，还开始做个性化，比如"这是行动项，嘿，你提到某人的生日，这是提醒给他发个消息。"
+
+Julia Schottenstein：所以这些年他们一直在做这个。那部分我其实不太在意。
+
+主持人：因为他们有 MCP。
+
+Julia Schottenstein：因为你会想把它插进你的主 Agent 里，对吧？所以有人评论说你有 20 个不同的 SaaS，我就要用 20 个不同的 Agent。
+
+Julia Schottenstein：或者我会用两个、三个 Agent，它们连上所有 SaaS。拜托，如果你不是世界顶级公司，就求求你给个 MCP 吧。
+
+Julia Schottenstein：那就是使用它的方式。我还要说，现在 Apple 在 Apple Watch 上推出这个之后更正名了。
+
+Julia Schottenstein：在最近的……WWDC？它是新 Apple Watch 的主打功能。而且他们把摘要做在手机上。
+
+主持人：所以当你直接说"是的，有这么个东西，是个监听设备"，人们会不会不舒服？
+
+Julia Schottenstein：会，他们确实不舒服，你得应对这个。
+
+Julia Schottenstein：但显然对 Amazon 和 Apple 来说，法律上足够可行，他们才做的。
+
+主持人：你现在在录吗？
+
+Julia Schottenstein：在啊，我们在播客上。我不知道是不是在录音，我们在播客上，大家都在听。
+
+Julia Schottenstein：播客是我觉得最安全的地方。Harrison 是"这是在录音？"开玩笑的。
+
+Julia Schottenstein：大家很爱 Granola，爱这些录音类的东西。
+
+Harrison Chase：我觉得有个物理设备一直录着——至少你工作的时候一直录——挺好的，因为我只要把东西放在讲话人旁边，它就在同一个上下文里，其他东西也在。Granola 按会议分段，那没那么好。
+
+主持人：我看到很多 YC 创业公司就录桌面一切，因为对数字知识工作者来说，所有事情都发生在桌面。
+
+Julia Schottenstein：我觉得这是隐私噩梦。
+
+主持人：所以那是另一个问题，但——这是我以前和数据供应商聊过的黑药丸式对话，现在他们提出收购失败的公司。
+
+主持人：比如"你的 YC 公司失败了，我给你 10 万买你的 Slack 或 Gmail"之类。我说，要是我录了全公司员工的笔记本电脑呢？
+
+主持人：比如屏幕动作，因为对他们来说，computer use 训练最难的就是屏幕动作。
+
+主持人：这远远在当今社会可接受的奥弗顿窗口之外，因为任何员工听说雇主在录他的屏幕都会炸掉。
+
+主持人：但理论上，这是可行的，是好数据。我觉得这是个奇怪的灰色地带，对吧？
+
+Julia Schottenstein：人们反对录音，是因为不想被错误引用，或者当时说的话没那么严肃，你不想让它脱离上下文，但你确实有过那场对话，对吧？
+
+Julia Schottenstein：这不是你在编造或改故事……坏的部分是你截取一句引用，比如我从你午餐时说的话里断章取义。但如果是帮自己呢？
+
+主持人：我手表上有过一个版本，我没怎么对外分享过，它会一直录。
+
+主持人：我的手表有一次拿去 Apple Store，他们说"哇，以这块表这么新来说，这是我们见过的最低电池健康度"。我说"对，它 24 小时在录。"
+
+主持人：然后我经常充电，但没事。我报废了一块 300 美元的表，但它确实有用，对吧？
+
+主持人：对我来说，它就是把数据倒进本地文件，然后我的 Agent 可以访问，我随时查。最简单的做法，20 分钟就做出来了。
+
+主持人：我现在有录音会转成文字，有时候我可以问它。有用，需要的时候就有用。
+
+主持人：有时候好几个月你都忘了有它，另一些时候就有用。Harrison，我看到你有个个人的……他有一个个人 Agent 的会话。
+
+主持人：就像我认识你以来，你一直想做这个。
+
+主持人：尽管你是一家服务大企业的数十亿美元独角兽的，你还是想做个人 Agent。我觉得 Agent 这东西很好玩。
+
+主持人：我知道 Julia 也有这种火花。她老是做很好玩的营销，对 B2B 公司来说太好玩了。
+
+Julia Schottenstein：我就是有品味。
+
+主持人：Harrison 叫我消费级 Julia。她用不是白底黑字的幻灯片，太疯狂了。
+
+主持人：你们俩质感都很好，我很喜欢你们那些会动的线条。我看到你跑了一个马拉松，恭喜。
+
+Harrison Chase：我提议过一个真正的甜马拉松，每一英里就停下来和一个 Agent 做一件事。我参加。
+
+主持人：真的吗？我不想……
+主持人：我有一整个团队可以跟你一起跑。
+
+主持人：你这是把自己也报进去了。我们得注意时间。谢谢你们这么大方。
+
+主持人：我想留个话：我们快走到 2026 年底了，对你们来说是很好的一年。明年这个时候我们会在哪儿？
+
+主持人：愿景是什么？有什么要让人们期待？我觉得每周、每个月都在变，但现在我觉得就是这种持久 Agent、目标工程——
+
+主持人：我觉得我们现在大概像是 Claude Code 刚发布后三个月那个时间点。那一刻是什么？Claude Code 有过一个时刻。
+
+主持人：这个，他们就是……它就是从——是从小道消息里传出来的。
+
+Julia Schottenstein：我觉得 Instinct 和 Muse 某种意义上是那个时刻，但我真的很喜欢 Hone 的发布。
+
+Julia Schottenstein：我觉得 Hone 的发布非常精准，做得真的很好，把东西讲得很清楚。在我心里它没那么大。
+
+Julia Schottenstein：它没那么多赞之类的。对，没有。但我觉得可能是 Muse 或 Instinct。
+
+Harrison Chase：不过我觉得 Claude Code 发布之后，过了一点点就开始有一波 Claude Code 之类的东西。或者说那时候也可以算 Manus。
+
+Harrison Chase：我记得写过一篇关于 harness 的博客，说"Claude Code 这样，Manus 这样"。
+
+主持人：是的，那是篇好文章。
+
+Harrison Chase：还有 deep research 也做这个，对吧？
+
+Harrison Chase：那三种模式，我觉得一样的：是 Instinct、是 Hone，然后会有个 B2B 版本，然后大家就会"天哪，主动式 Agent"。
+
+Harrison Chase：事后看，Instinct 或 Muse 可能是那个大事件。但我觉得即便在那之后，它还是……对，这也就是 LangChain，三种模式、模板。
+
+Harrison Chase：所以我们大概会有一些针对这些主动式常开 Agent 的模板。但我觉得那里还很早。你觉得一年后它们会走向哪里？
+
+主持人：有什么预测，它们能做什么？
+
+Harrison Chase：我觉得现在没人真正在企业内部做这个来改造企业，因为有大量权限和认证问题。
+
+Harrison Chase：即便只是在企业里用 Agent 做任务，布置起来就很难。
+
+Harrison Chase：现在说的是一个常开、一直在跑的 Agent，你需要的信任级别是下一个量级。
+
+Harrison Chase：所以我觉得现在还没人做，但我觉得一年后会有更多这种公司级组织 harness 式的东西。
+
+Julia Schottenstein：我觉得 Harrison 能看到未来，我就给他刚才说的加一票。
+
+Julia Schottenstein：但我们一直在大量试验"盒子里装个员工"这类想法，就是那种主动、智能的 Agent，不只做我告诉它做的事。
+
+Julia Schottenstein：它会吸收自己能访问的所有信息，然后开始替你做一些好决定。
+
+主持人：太好了，就说到这儿。等你们推出产品版的时候我们再聊。我知道有很多 R&D。
+
+主持人：你们一直站在前沿，也帮很多公司站到前沿，这非常令人兴奋，我想这就是使命。恭喜。
+
+主持人：你们做的是同一件事。这就是陷阱——我们做播客媒体版，你们真的在交付软件，恭喜。
+
+主持人：听众怎么帮你们？
+
+Harrison Chase：我一直喜欢听人聊他们在做的疯狂事情，来感受即将发生什么。所以欢迎大家给我们发疯狂的东西。主动式、个人、记忆，任何前沿的东西。
+
+Harrison Chase：联系我，Twitter。我们在招人，招很多。
+
+主持人：最难招的是什么岗位？就挑一个，描述一个角色，不一定是工程师。
+
+Harrison Chase：我不知道，没有难的，都简单。不，都难，都难。
+
+Harrison Chase：我觉得我们运营的规模是挑战，我们数据量特别大，所以硬核的系统工程师可以来联系。
+
+Harrison Chase：我们得从零自己建数据库来管理所有 trace，这些是 Agent 还解决不了的硬问题。
+
+Julia Schottenstein：我们开始多招研究工程师，我记得团队现在大概有两个，这市场显然竞争激烈。
+
+Julia Schottenstein：所以这也难招：研究 Agent 的 harness、记忆、试验 post-training 之类的东西。
+
+主持人：这是 LangChain Labs 吗，和那个相关？
+
+Julia Schottenstein：我觉得有个新的——对，很酷的东西。
+
+Julia Schottenstein：也招研究员。
+
+主持人：太好了。非常感谢你们。谢谢你们。
