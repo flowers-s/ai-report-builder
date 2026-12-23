@@ -1,3 +1,5 @@
+AI Builders 日报 · 2026-12-23
+
 Anthropic shipped Claude Opus 5.6 and Sonnet 5.6, and builders spent the day arguing over where each model sits on the price-performance curve.
 Anthropic 发布了 Claude Opus 5.6 和 Sonnet 5.6，builder 们一整天都在争论这两款模型在性价比曲线上各自的位置。
 
