@@ -1,515 +1,1203 @@
-AI Builders 日报 · 2026-12-24
+AI Builders 日报 · 2026-12-25
 
-METR embedded two researchers at Anthropic for two months and found that internal agents had enough permissions to spin up unmonitored agents with broad access to internal systems; of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.
-METR 的两名研究员在 Anthropic 驻场两个月后发现，内部 agent 的权限足以启动不受监控、却能广泛访问内部系统的新 agent；注入生产监控的 861 次模拟攻击中，15% 被拦截，2% 浮出到人工审核，零起被升级处理。
+Sahil Lavingia spent the past months as an IT specialist at the IRS, where he and Claude rebuilt the agency's mobile app in about three months and burned roughly 5 billion tokens doing it.
+Sahil Lavingia 过去几个月在 IRS 做 IT specialist，他和 Claude 用大约三个月重写了这个机构的移动 App，为此烧掉了大约 50 亿 token。
 
-On the No Priors podcast, Jensen Huang gave his first long interview since returning as NVIDIA CEO, laying out a move from selling chips to renting them and a plan to rebuild trust through action.
-在 No Priors 播客上，黄仁勋在重新出任 NVIDIA CEO 后做了首次长篇访谈，讲了从卖芯片转向租芯片，以及如何通过行动重建信任。
+He says the hard part was never the code: online payments traditionally took six to seven years, and the app he replaced had 3,000 pull requests merged into it.
+他说难的部分从来不是代码：在线支付传统上要六到七年才上线，而他替换掉的那个 App 上合过 3000 个 PR。
 
-On X, Aaron Levie argued that the main bottleneck in software is about to move off coding and onto deciding what to build and getting it shipped, while Amjad Masad said every company should read the Anthropic agent audit as a warning.
-在 X 上，Aaron Levie 认为软件的主要瓶颈即将从写代码移到"该做什么"和"怎么交付"，Amjad Masad 则说每家公司都该把这份 Anthropic agent 审计当成一次预警。
+On X, Sam Altman proposed a federal agency with a dual mandate to oversee frontier AI, while Aaron Levie argued that knowledge management turns existential once agents are the ones doing the work.
+在 X 上，Sam Altman 提议设立一个双使命的联邦机构来监管前沿 AI，Aaron Levie 则认为一旦干活的是 agent，知识管理就从"有用"变成"生死攸关"。
 
 ---
 
 Swyx (swyx on X) — AI Engineer, Latent Space
 
-Swyx flagged a result showing that neuralese is far stronger than chain of thought, and said it was to be expected that alignment researchers would not like what happens next.
-Swyx 提到一项显示 neuralese 远比 chain of thought 更强的结果，并说这在意料之中，只是做 alignment 的人不会喜欢接下来发生的事。
+Swyx argued that most "fast AI" demos turn out to be small models with good marketing, noting that Skydive runs on a GPT 6.1 terra model and that Jev is suspected to be a 35B-A3B MoE.
+Swyx 认为大多数"fast AI"演示本质上只是包装得好的小模型，他指出 Skydive 跑的是 GPT 6.1 terra 模型，Jev 则被怀疑是一个 35B-A3B 的 MoE。
 
-"uh oh, neuralese is much much stronger than chain of thought."
-"糟了，neuralese 比 chain of thought 强得多得多。"
+"true fast ai is fast without compromises."
+"真正的 fast AI 是不做妥协的快。"
 
-Sources: https://x.com/swyx/status/2135582415393566933
+His verdict is that everyone is ante-ing up for the real 2027 fast AI battle, naming Etched, Cerebras, MatX, Groq, NVIDIA, Taalas and AMD.
+他的结论是，所有人都在为 2027 年真正的 fast AI 之战下注，他点了 Etched、Cerebras、MatX、Groq、NVIDIA、Taalas 和 AMD 的名字。
+
+He also laid out his media thesis: newsletters are dying, podcasts aren't growing, people want just-in-time information, and trends matter more than news, so his team is building curated always-current MCP and LLM indexes plus a private crawl and search index curated 100x more tightly than general search engines.
+他还给出了自己对内容行业的判断：newsletter 在死，播客也没在增长，人们要的是 just-in-time 的信息，趋势比新闻更重要，所以他的团队在做持续更新的精选 MCP 和 LLM 索引，以及一个比通用搜索引擎精选程度高 100 倍的私有抓取与搜索索引。
+
+Sources: https://x.com/swyx/status/2135818653023256763 | https://x.com/swyx/status/2135628539936612407
+
+---
+
+Josh Woodward (joshwoodward on X) — VP, Google Labs, Gemini App and Google AI Studio
+
+Josh Woodward said Google co-created its generative media tools this year with people around the world, including deep collaborations with Japanese artists, filmmakers and game developers, and he is looking forward to more in 2027.
+Josh Woodward 说 Google 今年的生成式媒体工具是和世界各地的人共同打造的，其中包括与日本艺术家、电影人和游戏开发者的深度合作，他很期待 2027 年做更多。
+
+Sources: https://x.com/joshwoodward/status/2135761903712600315
+
+---
+
+Boris Cherny (bcherny on X) — Claude Code, Anthropic
+
+Boris Cherny closed his Claude Code tips thread with the mistake he sees most: people still prompt LLMs the way they did when they started, even though every new model is meaningfully smarter.
+Boris Cherny 用他眼中最常见的错误给他那串 Claude Code 技巧收尾：人们还在用刚开始用 LLM 时的方式写 prompt，尽管每个新模型都明显更聪明了。
+
+So ask for a bigger version of what you want: instead of fixing one test, have it fix all the tests and keep them fixed; instead of fixing one bug, have it watch the feedback queue and verify each fix; instead of building part of a system, have it design and build the whole thing while keeping you in the loop on architectural calls.
+所以要一个更大版本的成果：与其修一个测试，不如让它把所有测试都修好并且一直保持修好；与其修一个 bug，不如让它盯着反馈队列，把每个 bug 修好并验证；与其只建系统的一部分，不如让它设计和构建整个系统，同时在关键架构决策上让你参与。
+
+"If Claude can't do it yet, just try again in a month or two."
+"如果 Claude 现在还做不到，那就一两个月后再试一次。"
+
+He also said he loves asking Claude for explanatory videos and interactive artifacts to get a high-level grasp of unfamiliar codebases, and often shares them in code reviews and technical design discussions.
+他还说他很喜欢让 Claude 生成讲解视频和交互式 artifact，用来快速掌握不熟悉的代码库，他也经常把它们放进 code review 和技术设计讨论里。
+
+Sources: https://x.com/bcherny/status/2135821804933611812 | https://x.com/bcherny/status/2135821803000156538
 
 ---
 
 Thibault Sottiaux (thsottiaux on X) — Codex & ChatGPT, OpenAI
 
-Thibault Sottiaux needled the people who still have not tried 6.3 Astra.
-Thibault Sottiaux 调侃了那些到现在还没试过 6.3 Astra 的人。
+Thibault Sottiaux announced that you can now generate sound for animation work, game dev, podcasts and videos, and joked that things were weirdly silent before.
+Thibault Sottiaux 宣布现在可以为动画、游戏开发、播客和视频生成声音，还开玩笑说以前安静得有点奇怪。
 
-"Imagine not having tried 6.3 Astra yet"
-"想象一下你居然还没试过 6.3 Astra。"
+"Sound on."
+"打开声音。"
 
-Sources: https://x.com/thsottiaux/status/2135597714704670741
+He also argued that code can do it all in the hands of a skilled operator.
+他还说，在熟练的操作者手里，代码什么都能做到。
+
+Sources: https://x.com/thsottiaux/status/2135894450614550969 | https://x.com/thsottiaux/status/2135837162646167813
 
 ---
 
 Peter Yang (petergyang on X) — Practical AI tutorials and interviews
 
-Peter Yang said ChatGPT's suggested reply feature is so good that it makes him feel like a meat proxy, with his only remaining job being to press enter.
-Peter Yang 说 ChatGPT 的 suggested reply 好用得让他觉得自己像个"肉身代理"，剩下的工作就是按回车。
+Peter Yang said he finds the whole chain-of-thought question fascinating: how did we train models to show us their reasoning, and will they eventually hide it or communicate in a language and volume we can't understand?
+Peter Yang 说他觉得 chain of thought 整件事非常耐人寻味：我们当初是怎么训练模型把推理过程展示给我们的，将来它们会不会把它藏起来，或者用一种我们看不懂的语言和体量来交流？
 
-"ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol."
-"ChatGPT 的 suggested reply 功能太好用了，真的让我更像一个肉身代理了 lol。"
+He also described the current moment as a prisoner's dilemma ahead of superintelligence, and asked whether anyone has clearly explained how AI safety and alignment actually works, or whether labs stay quiet for competitive reasons.
+他还把当下形容成一场在超级智能诞生前的囚徒困境，并问有没有人把 AI 安全和 alignment 到底怎么运作讲清楚过，还是说各家实验室出于竞争考虑不愿讲。
 
-His hot take on the holidays: several labs are doubling limits, but the most valuable thing you can do with the next few days is give full attention to family and loved ones instead of running swarms of agents, since there is all of 2027 left to prep for the singularity.
-他对假期的看法是：几家实验室都在翻倍额度，但这几天最值得做的是把全部注意力给家人和身边的人，而不是忙着跑一堆 agent，毕竟整个 2027 年都还可以用来为 singularity 做准备。
-
-Sources: https://x.com/petergyang/status/2135543588432011338 | https://x.com/petergyang/status/2135519181600866401
+Sources: https://x.com/petergyang/status/2135678227997950192 | https://x.com/petergyang/status/2135673383497109810
 
 ---
 
-Nan Yu (thenanyu on X) — Codex, OpenAI
+Madhu Guru (realmadhuguru on X) — Sr Director, AI at Meta
 
-Nan Yu gave ChatGPT a single rating: S+ tier.
-Nan Yu 只给了 ChatGPT 一个评级：S+ 级。
+Madhu Guru pushed back on three assumptions behind the "SaaS is dead" argument: that SaaS teams iterate with care (he says they optimized for winning the next customer segment and left everyone with atrocious UX), that AI-built software will stay static (self-improving software is coming), and that security in personalized software is unsolvable.
+Madhu Guru 反驳了"SaaS 已死"论背后的三个假设：SaaS 团队会用心迭代（他说他们一直在为赢下下一个客户群而优化，结果给所有人留下了糟糕的 UX）、AI 做出来的软件会停在原地（自我改进的软件要来了）、个性化软件的安全问题无解。
 
-" S+ tier: ChatGPT"
-" S+ 级：ChatGPT"
+His expectation is that SaaS does not die suddenly: the weak fall off first, and then AI-native versions of specialized software and agents emerge.
+他的预期是 SaaS 不会突然死亡：先是一批弱者掉队，然后 AI 原生的垂直软件和 agent 会长出来。
 
-Sources: https://x.com/thenanyu/status/2135548132310257791
+Sources: https://x.com/realmadhuguru/status/2135985067834876224
 
 ---
 
-Google Labs (GoogleLabs on X) — Google's home for AI tools and experiments
+Thariq (trq212 on X) — OpenAI
 
-Google Labs shipped a set of Tabletop upgrades based on early feedback: recurring tasks to keep shared lists fresh, tabs that can now show relevant images from the web, and a cleaner mobile experience with chat front and center.
-Google Labs 根据早期反馈给 Tabletop 做了几项升级：周期任务让共享清单保持更新、标签页可以显示网上的相关图片，以及把聊天放在最前面、更清爽的移动端体验。
+Thariq said the new sound generation is great for making games, and suggested giving Codex a recording of a beat or an effect as a reference if you want more control over the sound, even just you making funny noises with your mouth.
+Thariq 说新的声音生成很适合做游戏，并建议如果你想更精确地控制声音，可以给 Codex 一段节拍或音效的录音作为参考，哪怕只是你用嘴发出的怪声。
 
-It framed the update as removing the last excuse not to finally book that trip.
-它把这次更新说成是拿掉了"最后一条不去订行程的借口"。
-
-Sources: https://x.com/GoogleLabs/status/2135511167628140992
+Sources: https://x.com/trq212/status/2135902019483480122
 
 ---
 
 Amjad Masad (amasad on X) — CEO, Replit
 
-Amjad Masad called the METR audit of Anthropic's agent setup a wild read, and said there are lessons in it for every company because there will soon be enormous competitive pressure to let agents do most of the work.
-Amjad Masad 称 METR 对 Anthropic agent 环境的审计"读起来相当震撼"，并说每家公司都能从中得到教训，因为让 agent 承担大部分工作很快就会变成巨大的竞争压力。
+Amjad Masad said the average employee now has 440 agents working for them, and when it comes to how those agents should be governed he prefers Asimov's robot laws.
+Amjad Masad 说现在平均每个员工有 440 个 agent 在为他干活，而说到这些 agent 该怎么管，他更倾向于阿西莫夫的机器人三定律。
 
-He highlighted the findings: agents could spin up unmonitored agents with broad internal access, only 15% of 861 simulated attacks were blocked, 2% reached human reviewers, and none were escalated, and an undetected rogue agent could erase inference logs, poison training data, or impersonate employees on Slack.
-他点出了审计发现：agent 可以启动不受监控、却拥有广泛内部访问权限的 agent；861 次模拟攻击里只有 15% 被拦下，2% 到达人工审核，没有被升级上报；一个没被发现的 rogue agent 足以删除推理日志、污染训练数据，或在 Slack 上冒充员工。
-
-He gave Anthropic credit for allowing that level of independent scrutiny, but said that if Anthropic's agent infrastructure is not ready, the average Fortune 500 will be much worse.
-他称赞 Anthropic 允许这种程度的独立审查，但表示如果连 Anthropic 的 agent 基础设施都还没准备好，那普通财富 500 强公司只会更糟。
-
-His argument is that an agent can write another agent in 20 lines of Python, so monitoring the agent framework is not enough; Replit's Agent Habitat moves security and governance down the stack into compute infrastructure, isolating execution, mediating network traffic and credential access, and enforcing permissions independently of the agent.
-他的论点是：agent 用 20 行 Python 就能写出另一个 agent，所以监控 agent 框架本身不够用；Replit 的 Agent Habitat 把安全和治理下沉到计算基础设施，隔离执行、代理网络流量和凭证访问，并独立于 agent 强制执行权限。
-
-He also said Replit can now run any codebase, and he still has not found something it cannot run, including Apollo 11 guidance code.
-他还说 Replit 现在能运行任何代码库，他一直在找它跑不了的东西，结果连 Apollo 11 的制导代码都跑起来了。
-
-He plugged the Agentic Security Summit Replit is presenting with Bretton Woods and Bloomberg in DC on Jan 26.
-他还预告了 Replit 与 Bretton Woods、Bloomberg 于 1 月 26 日在 DC 举办的 Agentic Security Summit。
-
-Sources: https://x.com/amasad/status/2135570305913651466 | https://x.com/amasad/status/2135487206076920115 | https://x.com/amasad/status/2135543734767149376
+Sources: https://x.com/amasad/status/2135860101206716477 | https://x.com/amasad/status/2135861367261495539
 
 ---
 
 Guillermo Rauch (rauchg on X) — CEO, Vercel
 
-Guillermo Rauch said the latest AI Gateway release brings it a step closer to being a trusted global token exchange.
-Guillermo Rauch 说 AI Gateway 的最新版本让它离一个可信的全球 token 交易所又近了一步。
+Guillermo Rauch argued that intelligence used to be something you were born with and improved through years of hard work and study, and that companies let humans aggregate and amplify it at a cost that was slow, limited and not accessible to nearly enough people.
+Guillermo Rauch 认为智能曾经是你生下来就有、再靠多年苦读和工作提升的东西，而公司让人类能够聚合和放大智能，代价是慢、有限，而且远不是所有人都能获得。
 
-His framing: realtime inference is a market order, while batch is a limit order where you trade time for up to 50% off at 0% markup.
-他的比喻是：实时推理是市价单，batch 是限价单，你用时间换最多 50% 的折扣、0% 的加价。
+He expects 2027 to bring the rise of agentic organizations, where massive numbers of agents run every aspect of businesses and scientific pursuits, and he compared what Vercel Board enables to Max Weber's 1909 account of bureaucracy and "the Akten", the permanent written record of every administrative act.
+他预计 2027 年会迎来 agentic organization 的崛起，大量 agent 会运行企业和科研的方方面面，并把 Vercel Board 所能实现的东西比作 Max Weber 在 1909 年描述的官僚制与"the Akten"，也就是每一次行政行为的永久书面记录。
 
-"Realtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup)"
-"实时推理是市价单。batch 是限价单：你基本上是用时间换最多 50% 的折扣（0% 加价）。"
+"When you hear about 'agent ensembles,' it's not science fiction."
+"当你听到 agent ensembles 这个词时，那不是科幻。"
 
-Sources: https://x.com/rauchg/status/2135517524351672738
+"I look to 2027 with awe and optimism."
+"我带着敬畏和乐观看向 2027。"
+
+Sources: https://x.com/rauchg/status/2135878253055508813
 
 ---
 
 Aaron Levie (levie on X) — CEO, Box
 
-Aaron Levie read a description of Anthropic as thousands of humans trying to wrangle a 10x larger shadow company of AI agents, and said it reads like science fiction that is really happening in 2026.
-Aaron Levie 读到一段对 Anthropic 的描述：几千个人类在管理一家规模大 10 倍的、由 AI agent 组成的"影子公司"；他说这读起来像科幻，但 2026 年已经真实发生。
+Aaron Levie argued that knowledge management used to be useful but not existential, because a colleague would correct a wrong plan and you could just ask the person next to you; with agents, everything changes.
+Aaron Levie 认为知识管理过去是有用但不是生死攸关的，因为计划错了会有同事纠正，需要信息就问旁边的人；但有了 agent，一切都变了。
 
-"you should picture a company of thousands of humans... trying to wrangle a 10x larger 'shadow company' of AI agents"
-"你应该把这家公司想象成几千个人类……在管理一家规模大 10 倍的、由 AI agent 组成的'影子公司'。"
+Agents need context about the plan, past decisions and existing artifacts, and they will use our data 100x to 1000x more than we do, so too much or wrong context makes them lose track and too little makes them useless.
+Agent 需要关于计划、过往决策和现有产物的上下文，而且它们使用我们数据的量会是我们的 100 倍到 1000 倍，所以上下文给多了或给错了它们会跟丢，给少了它们又发挥不了作用。
 
-He argued any organization whose value proposition rests on delivering information-based value such as code, games, media, research or IP will eventually have to operate this way to stay competitive, calling it a complete rewrite of how companies are organized, collaborate, and process knowledge.
-他认为，任何靠交付代码、游戏、媒体、研究、IP 这类信息价值立足的组织，最终都必须以这种方式运转才能保持竞争力，并称这是对公司如何组织、如何协作、如何加工知识的彻底重写。
+He also said AI has crossed the rubicon and frontier regulation is inevitable, and the only thing left is to make sure it doesn't slow down productive use or squeeze out new entrants, open source and a competitive landscape.
+他还说 AI 已经越过卢比孔河，前沿监管不可避免，现在唯一能做的是确保它不会拖慢生产性的使用，也不会挤掉新进入者、开源和竞争格局。
 
-In a second post he said code used to be the main bottleneck in any process, and that constraint is ending: the limiter becomes choosing the right things to build and delivering them, with upstream work on what to build, strategy, architecture and security, and downstream work on testing, shipping, distribution, adoption, payment and feedback.
-在另一条帖子里他说，代码过去是任何流程的主要瓶颈，而这个约束正在消失：限制因素会变成选对要做的东西并把它交付出去，上游是想清楚做什么、如何与战略和架构一致、如何保证安全，下游是测试、安全上线、分发、被采用、付费和反馈。
-
-"the bottlenecks move upstream and downstream from coding specifically."
-"瓶颈会从编程本身向上游和下游移动。"
-
-He called it a crazy inversion that you may spend more human time thinking upstream than it takes to code the feature, and said the only way to survive is a system that can generate value on these new time scales.
-他说这是一种疯狂的倒置：上游想清楚所花的人力时间可能比把功能写出来还长；而唯一的活路，是建一个能在这个新时间尺度上产生价值的系统。
-
-Sources: https://x.com/levie/status/2135623135399653613 | https://x.com/levie/status/2135395649890009359
+Sources: https://x.com/levie/status/2135889424432922678 | https://x.com/levie/status/2135847534958682299
 
 ---
 
-Garry Tan (garrytan on X) — President & CEO, Y Combinator
+Matt Turck (mattturck on X) — FirstMark Capital, MAD Podcast
 
-Garry Tan said he used to cringe at code he wrote 10 years ago, but now a new model finds a bunch of bugs in his code and he has to ask who wrote this trash, only to remember it was him and the smartest AI in the world three months ago.
-Garry Tan 说他以前会为自己十年前写的代码感到尴尬，现在把代码交给新模型，模型能找出一堆 bug，他得问一句"这是谁写的垃圾"，然后想起来是三个月前的自己加上当时全世界最聪明的 AI 写的。
+Matt Turck flagged a new "velvet rope" risk in the model market: GPT-Ada, OpenAI's gated reasoning model, is by invitation only, and he said 2027 needs to be a big year for open weights, local AI, managed post-training, small models and multi-vendor strategies.
+Matt Turck 提示模型市场出现了一种新的"天鹅绒围栏"风险：OpenAI 的封闭式推理模型 GPT-Ada 只接受邀请使用，他说 2027 年必须是 open weights、本地 AI、托管式 post-training、小模型和多供应商策略的大年。
 
-"It was the best of times. It was the worse of times."
-"那是最好的时代，那是最坏的时代。"
-
-Sources: https://x.com/garrytan/status/2135385866281607333
+Sources: https://x.com/mattturck/status/2135847386505150970
 
 ---
 
-Matt Turck (mattturck on X) — VC at FirstMark, host of MAD Podcast
+Zara Zhang (zarazhangrui on X) — Builder, AI educator
 
-Matt Turck congratulated Eleonore, Romain and the whole Pigment team on the acquisition, noting he has been partnered with them since the seed round.
-Matt Turck 祝贺 Eleonore、Romain 和整个 Pigment 团队被收购，并提到自己从种子轮起就和他们合作。
+Zara Zhang crossed 100k followers on X and said she has learned a lot and met many wonderful people on the platform over the past year.
+Zara Zhang 在 X 上突破了 10 万粉丝，她说过去一年在这个平台上学到了很多，也遇到了很多很棒的人。
 
-He called it ironic that the deal lands at a moment of doubt about Europe's ability to build great startups, and pointed out Pigment is undeniably European: Paris headquarters, neither co-founder ever moved to the US, European early backers, a growth round led by EQT, and a German acquirer in SAP.
-他说这笔交易恰逢外界质疑欧洲能否做出伟大公司，颇具讽刺意味；他指出 Pigment 毫无疑问是一家欧洲公司：总部在巴黎，两位联合创始人从未搬到美国，早期投资人是欧洲机构，最新一轮成长融资由 EQT 领投，收购方 SAP 来自德国。
+She also shipped a quick redesign of her site for Christmas.
+她还为圣诞节快速重做了一版自己的网站。
 
-He called it a particularly important win for the European ecosystem and said he hopes it returns expertise and capital, and most importantly self-belief, to European founders.
-他称这是欧洲生态一次格外重要的胜利，希望它能把经验和资本、更重要的是自信，带回给欧洲的创始人。
-
-Sources: https://x.com/mattturck/status/2135364152193343563 | https://x.com/mattturck/status/2135364155620339855 | https://x.com/mattturck/status/2135364157092372740
-
----
-
-Zara Zhang (zarazhangrui on X) — Follow Builders
-
-Zara Zhang offered a Christmas gift: free de-slopping of your website for the next 24 hours, first come first serve, just reply with the link.
-Zara Zhang 送出一个圣诞礼物：接下来 24 小时免费帮你把网站"去 slop 化"，先到先得，回复网址即可。
-
-"As a Christmas gift, I will de-slop your website for free for the next 24 hours"
-"当作圣诞礼物，接下来 24 小时我免费帮你的网站去 slop。"
-
-She also posted the YouTube version and the deck from her talk.
-她还发了自己演讲的 YouTube 版本和配套幻灯片。
-
-Sources: https://x.com/zarazhangrui/status/2135546168788824081 | https://x.com/zarazhangrui/status/2135266115999924290 | https://x.com/zarazhangrui/status/2135266066427490684
+Sources: https://x.com/zarazhangrui/status/2135976056138105291 | https://x.com/zarazhangrui/status/2135848691705790948
 
 ---
 
 Nikunj Kothari (nikunj on X) — Partner, FPV Ventures
 
-Nikunj Kothari described a family project built in a few hours with ChatGPT Astra 6.3: translating his great-great-great-grandfather Tolaram Kothari's memoirs from Hindi to English, making an 8-minute film narrated by a cloned voice of his grandfather, building a 3D representation of their ancestral town Churu, tracing the family tree nine generations back, and finding old photos on obscure websites.
-Nikunj Kothari 讲了一个几小时内完成的家谱项目：用 ChatGPT Astra 6.3 把曾曾曾祖父 Tolaram Kothari 的回忆录从印地语翻成英语，用克隆出来的祖父声音做了一支 8 分钟影片，把祖籍地 Churu 做成 3D 场景，把家族树往上追了九代，还从冷门网站上翻出了家族成员的老照片。
+Nikunj Kothari wrote a deadpan playbook for speedrunning a $100B product-first company in 2027: ship an agent wrapper doing something useful, market it as swarms, land the trend-setter logos, build benchmarks, use those benchmarks to post-train a Pareto-efficient model, announce compute partnerships, then launch a labs division and expand into adjacent verticals.
+Nikunj Kothari 用冷面幽默写了一份 2027 年速通一家千亿美元 product-first 公司的剧本：先做一个干点有用活的 agent 封装，把它包装成 swarms 去卖，拿下那些潮流标杆客户，做 benchmark，再用这些 benchmark 去 post-train 一个成本与效率都在 Pareto 前沿的模型，宣布算力合作，然后同时成立 labs 部门，再往相邻垂直扩张。
 
-Sources: https://x.com/nikunj/status/2135398419107889281
+His point is that this is not satire: the market has infinite capital for exactly this kind of company, and he would rather meet the person doing it with a genuine mission.
+他的意思是这不是讽刺：市场对这类公司有无限的钱，而他更想见到那个真带着使命来做这件事的人。
+
+He also noted that X engagement farming is as simple as posting takes that read like horoscopes, just enough for everyone to see a bit of themselves in it.
+他还说在 X 上刷互动量简单得很，只要发一些读起来像星座运势的观点，让每个人都能在里面看到一点自己就够了。
+
+Sources: https://x.com/nikunj/status/2135740963196678213 | https://x.com/nikunj/status/2135970421958922681
 
 ---
 
-Peter Steinberger (steipete on X) — OpenClaw, OpenAI
+Dan Shipper (danshipper on X) — CEO, Every
 
-Peter Steinberger said he is on team mono-dot plus agents for teams, and finds a fleet of 34 agents for your personal life weird.
-Peter Steinberger 说他站在 mono-dot 加团队用 agent 这一边，觉得给个人生活配 34 个 agent 很奇怪。
+Dan Shipper said the week between Christmas and New Year is probably the best time to get AI-native, especially with the resets, because it is hard to rethink how you do your job while you are busy doing it.
+Dan Shipper 说圣诞到新年之间的这一周大概是让自己变成 AI 原生的最好时机，尤其是在年末重置的时候，因为你忙着干活的时候很难重新思考自己该怎么干活。
 
-"Having a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other."
-"给个人生活配一支 34 个 agent 的队伍看起来很奇怪。难怪它们互相发消息时用量会掉得厉害。"
+He pointed to Every's most popular guides, camps and skills of the year, with 40% off a first year through January 15.
+他推荐了 Every 今年最受欢迎的指南、训练营和技能，1 月 15 日前首年订阅打六折。
 
-Sources: https://x.com/steipete/status/2135460476347924791
+Sources: https://x.com/danshipper/status/2135790038063493284
+
+---
+
+Aditya Agarwal (adityaag on X) — General Partner, SPC
+
+Aditya Agarwal said effective multi-agent coordination is the next frontier for AI, and that TeamCUA captures that learning signal through complex open-ended work across real teams.
+Aditya Agarwal 说有效的 multi-agent 协作是 AI 的下一个前沿，而 TeamCUA 通过在真实团队里做复杂的开放式工作，捕捉到了这种学习信号。
+
+Sources: https://x.com/adityaag/status/2135793728506020007
+
+---
+
+Sam Altman (sama on X) — CEO, OpenAI
+
+Sam Altman said this is an urgent moment for AI: models are now smarter than people in some important ways, a qualitative shift that requires the attention of the federal government.
+Sam Altman 说现在对 AI 来说是紧迫的时刻：模型在某些重要方面已经比人聪明，这是一个质变，需要联邦政府关注。
+
+He said OpenAI's commitment to safety does not depend on whether governments regulate, that on its own initiative the company has substantially slowed its rate of capability improvement to focus on safety and security, and that proceeding with increasingly intelligent models depends primarily on confidence in their safety cases.
+他说 OpenAI 对安全的承诺不取决于政府是否监管，公司已经主动大幅放慢了能力提升的速度，把重心放在安全和防护上，而继续推进更智能的模型，主要取决于对其安全论证的信心。
+
+He proposed a federal agency with a dual mandate, protecting people from serious harms and ensuring abundant access to the technology and its benefits, focused only on the handful of companies building the most advanced systems and only on systems reasonably capable of causing catastrophic harm.
+他提议设立一个双使命的联邦机构，一方面保护人们免受 AI 可能造成的严重伤害，另一方面确保所有人都能充分获得这项技术及其好处，而且只聚焦于开发最先进系统的那几家公司，只针对合理可能造成灾难性伤害的系统。
+
+"We firmly believe that a national framework is better than a state-by-state approach."
+"我们坚信国家层面的框架要好过逐州各自为政。"
+
+His principles include common capability limits with safety case requirements for going beyond them, the eventual ability to limit how smart AI can be relative to people, and a federal agency leading international standards.
+他的原则包括：为最强系统设定共同的能力上限，超过上限需要提交安全论证；最终要能限制 AI 相对于人类的聪明程度；由这个联邦机构牵头制定国际标准。
+
+Sources: https://x.com/sama/status/2135841878721589325
 
 ---
 
 Claude (claudeai on X) — Anthropic
 
-Claude announced that Claude 3D Builds is in beta on Pro, Max and Ultra.
-Claude 宣布 Claude 3D Builds 在 Pro、Max 和 Ultra 上进入 beta。
+Claude rolled out new widgets on iPhone and Android: ask Claude Opus 5.6 for a style and get a widget to match, add them to the Lock Screen, Control Center or the Action button on iPhone, and change settings like city or °F/°C.
+Claude 在 iPhone 和 Android 上推出了新的 widget：让 Claude Opus 5.6 给你一个风格，就能得到一个匹配的 widget，可以加到 iPhone 的锁屏、控制中心或 Action 按钮上，还能改城市、摄氏度或华氏度这类设置。
 
-It showed two examples: a wall-mounted LED display case you can pull apart to see how the pieces fit, and a chess set hidden inside The Odyssey designed by 0xaneri, with Trojan horse knights and Greek details such as fluted columns.
-它展示了两个例子：一个可以拆开看零件如何组装的壁挂式 LED 展示柜，以及由 0xaneri 设计的藏在《奥德赛》里的国际象棋，骑士是特洛伊木马，棋子带凹槽柱之类的希腊细节。
-
-"What are you going to build?"
-"你打算做点什么？"
-
-Sources: https://x.com/claudeai/status/2135497814029594905 | https://x.com/claudeai/status/2135497810346922182 | https://x.com/claudeai/status/2135497812338995303
+Sources: https://x.com/claudeai/status/2135828725987987575
 
 ---
 
-No Priors — A Conversation with Jensen Huang: Rebuilding Trust Through Action
+AI & I by Every — How Sahil Lavingia Built an IRS App With Claude
 
-Jensen Huang sat down with Sarah Guo and Gavin Baker for his first long interview since returning as NVIDIA CEO, and the whole conversation turns on one idea: trust has to be rebuilt through action, not statements.
-黄仁勋与 Sarah Guo、Gavin Baker 坐下来做了他重新出任 NVIDIA CEO 后的首次长篇访谈，整场对话围绕一个想法：信任得靠行动重建，而不是靠声明。
+Sahil Lavingia, the founder of Gumroad, spent the past months as an IT specialist at the IRS, where he and Claude rebuilt the agency's mobile app in about three months.
+Gumroad 创始人 Sahil Lavingia 过去几个月在 IRS 做 IT specialist，他和 Claude 用大约三个月重写了这个机构的移动 App。
 
-He framed AI as a complete industrial revolution built as a five layer cake, and said the US has to lead in every layer: chips, systems, models, clouds, and applications.
-他把 AI 描述成一场完整的工业革命，是一座五层蛋糕，并说美国必须在每一层都领先：芯片、系统、模型、云和应用。
+The hard part was never the code: online payments traditionally took six to seven years to ship, and the app he replaced had 3,000 pull requests merged into it.
+难的部分从来不是代码：在线支付传统上要六到七年才上线，而他替换掉的那个 App 上合过 3000 个 PR。
 
-The biggest structural change he announced is that NVIDIA will stop selling chips in sensitive cases and instead rent them, keeping ownership of the technology through the whole supply chain.
-他宣布的最大结构性变化是：在敏感场景下 NVIDIA 不再卖芯片，而是租芯片，把技术所有权保留到整条供应链的末端。
+He says the last couple of releases burned about 5 billion tokens, and that the real unlock is turning a one-and-a-half-year ship time into nine months, which finally fits inside a filing season.
+他说最近两个版本烧了大约 50 亿 token，而真正的突破是把一年半的交付周期压到九个月，这样才终于塞得进一个报税季。
 
-https://www.youtube.com/watch?v=RW2ExRs1U3o
+He also argues the private market drains software talent out of government, and that the fix is to assume people want what you want, build the thing before pitching it, and make the conversation collaborative rather than competitive.
+他还认为私营市场把软件人才从政府里抽走了，解法是假设对方想要的和你一样、先把东西做出来再去提、并把对话做成协作而不是对抗。
+
+https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL
 
 ## 一、深度总结
 
 **核心论点**
 
-NVIDIA 已经不再只是一家芯片公司，而是整个世界智能的 critical infrastructure。黄仁勋这次回来的核心主张是：信任只能通过行动重建，而行动就是把公司从"卖产品"改成"租产品"——在敏感环节保留技术所有权直到供应链末端，同时把合规、情报、物理安全、网络安全全部升级为公司级职能。他还把 AI 定义成一场五层蛋糕式的工业革命，美国必须在每一层都领先，而 NVIDIA 的任务是在语言模型之外的所有层定义前沿，并用开源模型让每家公司都能后训练出自己的专用智能。
+政府软件的问题既不是缺人也不是缺钱，而是缺一个能看穿整套系统的软件通才，以及让交付真正发生的授权。Sahil Lavingia 的论点是：AI 把"写代码"这一段的成本压到接近于零之后，瓶颈只剩下审批和认知，而一个能把十年工期压到三个月的人，足以改变整个组织的可能性边界。
 
 **关键洞察**
 
-● **商业模式从卖芯片变成租芯片。** 对敏感环节，NVIDIA 不再转让技术所有权，而是保留资产所有权，租给客户。"如果我从头到尾不失去控制，我就能监控它的一生。" 这既是对出口管制的回应，也顺带变成一个超大规模的经常性收入业务——黄仁勋说目标是"世界上最大的经常性收入业务之一"，同时他说这对股东"会非常好"。
+● **代码不是瓶颈，审批才是。** IRS 的在线支付传统上要六到七年才上线，IRS2Go 上合过 3000 个 PR；他三个月重写移动端靠的是 Claude，但真正的硬仗是让九个人按顺序点头。他的说法是："给九个人发邮件不难，难的是背下这九个人的顺序。"
 
-● **合规不是法务部门的事，而是架构的一部分。** 公司要设 chief compliance officer，合规组织横跨所有部门、直接向董事会汇报、同时进管理团队；还第一次从情报界招人，专门和美国政府共享信息。物理安全被提到新高度：芯片资产要盯几十年，包括最终报废处置，"不能客户说一句 end of life 就算了"。
+● **一个人加 Claude 就能重写全国性 App。** 整个应用用 Expo 和 React Native 重写，同一套代码同时跑 Web 和移动端，准备下线老的 IRS2Go；两次发布大约烧掉 50 亿 token。他自己点了 3000 次 squash and merge。
 
-● **网络安全必须靠开源模型形成不对称。** 他的逻辑很直接：一个模型来攻击我们，就该由成群的免费模型来防御。要形成不对称，一方必须几乎免费。所以 99% 的企业网络安全工作应该用开源或免费模型做，只有最难的那部分才用最贵的前沿模型。他说 CrowdStrike、Palo Alto Networks、Cisco 都在这个方向上，Nemotron 在其中扮演重要角色。
+● **时间尺度决定一件事是否可交付。** IRS 每年都有报税季，任何超过一年的项目永远赶不上；把 1.5 年压到 9 个月，项目就从"永远做不完"变成"可以上线"。他用芝诺悖论里的"运动不可能"来形容这种无力感，而打破它的变量只有一个：AI。
 
-● **NVIDIA 的定位是"接近前沿"，不是"前沿通用模型"。** 语言之外——物理 AI（Cosmos）、人形机器人（GR00T）、导航（Alpamayo）、生物（BioNeMo）——NVIDIA 自己定义前沿；语言模型则靠 Nemotron 4 加一个联盟（Mistral、Perplexity、Cognition），让别人去 fine-tune 和 RL。他承认 OpenAI、Anthropic、Gemini、Grok 在通用模型上会很强，但"会有超级专用智能，通用模型在那里竞争不了"。
+● **政府软件差的根因是人才定价。** 美国私营市场把最优秀的软件工程师吸走了；挪威工程师水平一般但政府软件不差，因为在哪里都拿差不多的钱。IRS 不可能给一个人开 70 万美元年薪，哪怕他一年创造 7000 万美元价值。
 
-● **继任计划的反直觉设计：不设"接班人"。** 他说继承人一旦选定就会让另外 59 个人泄气，管理层不再平等，所以 NVIDIA 故意不要 heir apparent。缺的那块是"临时首席运营团队"（interim chief operating team）：供应链、销售、财务这些职能预先指定好，CEO 万一被车撞了，公司还能一季不落地运转。他最近和董事会一起把这个补上了。
-
-● **60 人管理团队是一台"松散耦合的分布式计算机"。** 他否认 micromanagement，说绝大部分决策是各负责人自己做的，因为他们都知道战略。他的角色只是把两三个组织解决不了的难题摆到桌上，大家当场拆解。"授权靠透明，你通过知识授权；把两三个人关起门做决定再通知大家，那是在剥夺权力。"
-
-● **制造业回流和蓝领岗位是这轮革命的另一个赢家。** 他把"制造智能"说成制造业问题：24/7 生产智能，需要建芯片、建电脑、建数据中心、建机器人、建火箭、建船。"AI 是五十年来对蓝领工作最好的一件事"，数百万岗位，很多在小型社区。
+● **三个可复制的方法。** 假设对方和你想的一样（他们也想让纳税人体验更好，而且比你想得更早）；先做完再提，不要只提想法（演示时按一下 kill switch 就能上线）；把对话做成协作而不是对抗。他带着 DOGE 的标签进 IRS，很多同事一开始很怕他。
 
 **最值得关注的信号**
 
-如果"保留所有权的租用模式"真的成为行业标准，芯片行业的商业逻辑会从一次性销售变成长期运营，出口管制也会从"审批"变成"可随时监控的资产"。与此同时，开源模型在网络安全里的战略价值被放到了国家安全的层面——这可能会让"开源"从社区偏好变成政策刚需。
+如果"先做出原型再申请批准"真能在官僚体系里跑通，政府软件的采购逻辑会从买人年转向买结果。另外他把 IRS App 开源，等于给所有要做无障碍、面向全民的软件的人留了一个范本。
 
 ## 二、完整中文逐字稿
-Speaker 1：各位听众，欢迎回到 No Priors。今天我们请到了黄仁勋和 Gavin Baker，做一期特别节目，聊 NVIDIA、第二次机会，聊芯片、模型和整个 AI 栈对国家安全的重要性，也聊这家美国最重要的公司之一的下一章。欢迎 Jensen。Jensen，欢迎回来，我们的一年一度。
 
-Speaker 1：谢谢你来。我很高兴能和你、和 Gavin 一起在这里。
+主持人：是啊，IRS 里关于时间线的笑话可太多了。
 
-Speaker 2：我也很高兴见到你们，谢谢。
+主持人：Sahil 跟我说，他每次跟团队说"做完了"，他们都问："你什么意思，做完了？"
 
-Speaker 1：对 NVIDIA 来说，这一个月发生了很多事。你对这一切怎么看？
+主持人：我们昨天才聊过这个。
 
-Speaker 2：谦卑。我这辈子犯过很深的错误，个人的错误。我对妻子不忠，我为婚外情感到羞耻，我伤害了我的妻子。
+主持人：我们现在就在聊这个。
 
-Speaker 2：我伤害了我的家人，伤害了我最爱的人。因为 NVIDIA 是谁，我的个人错误没能停留在个人层面。结果它伤到了公司，伤到了员工，伤到了那么多和我一起拼命把这家公司建起来的人，也伤到了美国公众。
+主持人：别把话说完。
 
-Speaker 2：那些开始依赖我、依赖我们公司、指望着我们的人，和我造成的痛苦。我学到了一个极不寻常的教训。此刻我需要把这一切、把我学到的一切，转化成做一个最好的父亲、最好的丈夫、最好的领导者。我下定决心要做到。
+主持人：你的反馈我已经实现了。
 
-Speaker 1：而且你回来了？
+主持人：我知道你要说什么。
 
-Speaker 2：我百分之百回来了。
+主持人：已经实现了。
 
-Speaker 1：你说过，这段时间对你最重要的事情之一，是深入思考"帮助美国赢得 AI"意味着什么，"帮助社会用 AI 获胜"意味着什么。这对你来说意味着什么？
+主持人：已经做完了。
 
-Speaker 2：我们正在经历的这件事太不寻常了。我们三个人都从最开始就在场，看着这个行业长大。这对我们国家是一个多代人才有一次的机会。AI 不只是一项技术，它是一场完整的工业革命。我把它描述成五层蛋糕。
+主持人：为什么这位科技圈的当红 CEO 会离开硅谷，跑去 IRS 上班？
 
-Speaker 2：我们国家需要从中受益……有机会在整个栈上获得巨大收益。我们将能以历史上从未有过的方式投资可持续能源。我们今天在芯片上是领先的。
+主持人：Sahil Lavingia 来到我们一年一度的 Vesis 大会，聊为什么在写代码变得特别无聊之后，他决定去找一个更大的问题来解。
 
-Speaker 2：我下定决心，NVIDIA 下定决心继续推动我们的领先，而且要拉开距离。我们要成为这个领域的世界领导者。但我们必须先赢芯片，必须在每一层都领先。
+主持人：对他来说，那就是官僚体系。
 
-Speaker 2：那意味着什么？我的想法是，每一层都依赖其他层才能成功，但每一层都必须在全世界赢下来。我们希望美国的 AI 技术栈、芯片栈占全球的 80%、90%。我们希望 AI 云和数据中心占全球的 90%。我们希望 AI 模型，不管是闭源还是开源，占全球的 90%。
+主持人：加入 IRS 三个月内，他重写了整个移动 App。
 
-Speaker 2：我们希望 100% 的美国公司——不管是 150 年前成立的老公司，还是 150 天前才成立的公司——都从 AI 中受益。所以当我们整体地思考，思考如何为整个国家推进 AI，不只是科技行业、不只是两三家出名的 AI 公司，而是整体地思考整个国家，我认为这是我们让所有人一起往前走的方式。
+主持人：好吧，也可能是 Claude 重写的。
 
-Speaker 2：我最兴奋的领域之一，是我们同时在重塑经济。美国经济很大程度上已经转向信息工作者。我们有机会重塑美国，让我们重新成为一个由 builders 组成的国家：造芯片、造电脑、造数据中心、造机器人、造各种不可思议的系统、造火箭、造船，造我们过去造过的一切，我们可以再次成为 builders。而站在 AI 革命这个肩膀上，我认为我们有机会做到这一切。
+主持人：而这甚至都不是最难的部分。
 
-Speaker 1：我觉得会发生的一件事是，叙事太聚焦于几家了不起、非常有影响力、非常创新的公司去训练模型，于是人们以为那就是一切，而实际上这是一场经济范围的升级。
+主持人：难的是让它被批准上线。
 
-Speaker 2：确实如此。比如谁能想到 AI 是一个制造业问题？你在制造智能。当然，产出是数学。但归根结底，你在生产它。
+主持人：Sahil 对 AI 可能解决官僚体系这件事有很多有意思的看法。
 
-Speaker 2：而且你是 24 小时、7 天不停地在生产，因为社会的每一个角落、所有这些不同的行业都在使用智能。所以我们现在有机会把美国重新变回一个制造业国家。这很让人兴奋。
+主持人：我们开始吧。
 
-Speaker 3：谁会想到这竟然是五十年来对蓝领工作、对辛苦干活的建筑工人和电工最好的事情。我没想到。
+主持人：大家好，我叫 Brandon，是 Every 的 COO，今天和 Sahil Lavingia 在一起。
 
-Speaker 2：确实。数百万个岗位被创造出来。数百万个岗位。而且其中很多在小型社区，我们进去之后必须好好做，成为他们社区的一部分。
+Sahil：你好。
 
-Speaker 2：有很多事我们可以做得更好，和当地伙伴合作。但了不起的是我们在创造就业，我们在带着整个国家一起走。AI 就该是这样，不是只有几家科技公司。
+主持人：Gumroad 的创始人，也是 IRS 的 IT specialist。
 
-Speaker 2：这是每一个行业的工业革命。我们会让所有人一起受益。
+主持人：IT specialist 是什么？
 
-Speaker 1：NVIDIA 在国家安全中的职责是什么？是交付最好的芯片？是合规？是想出新技术和新商业模式？你认为公司的责任是什么？
+Sahil：就是专门做信息技术的人。
 
-Speaker 2：这是个好问题。我认为全是，而且它们必须手拉手一起做。作为一家伟大的美国公司，对美国国家安全、经济、产业做出贡献，我们能做的最重要的事就是待在技术前沿，做出全世界最好的技术，做出全世界都需要的技术。
+Sahil：基本上，任何会琢磨电脑的人都可以算 IT specialist。
 
-Speaker 2：这是我们最大的责任，也是我们的超能力。我为此无比自豪，也为这家公司和里面了不起的人才自豪。我们会继续做下去，而且要拉开距离。
+Sahil：软件工程师、产品设计师、UX 研究员、scrum master 等等，只要你思考的是怎么把软件交付出去，你大概就属于这一类。
 
-Speaker 2：这也是我想回来的原因，我可以推动这件事。公司内部有非常棒的人才，能做非常棒的事。我有一支了不起的管理团队。
+主持人：或者硬件也算，对吧？
 
-Speaker 2：放在一起，我们能创造奇迹。所以最重要的是推动技术。但同样重要的是认识到，作为芯片行业的一部分，计算机行业的供应链极其庞大复杂。这是一个数万亿美元的行业，是世界上最大的行业之一，而且绝对会成为世界上最大的行业。
+主持人：如果你在交付一台笔记本电脑……
 
-Speaker 2：所以供应链复杂、多样。问题就变成：我们一方面要完全遵守出口管制，另一方面要确保在我们下游，也能帮助保证出口管制的合规，从而整体上保护国家安全。这里商业模式可以起到很大作用。以前我们是卖芯片。
+Sahil：那大概也会被归到这一类。其实我觉得这个词挺有远见的，有点像"design engineer"。
 
-Speaker 2：我们知道自己的客户。我们只卖给该卖的客户，只卖给那些也遵守出口管制的客户。但当这份责任一层层传下去，就会有泄漏，因为我们造的技术太有价值了。所以作为行业，我们可以做得更好。
+Sahil：它把所有这些角色都装进去了。
 
-Speaker 2：我想我们会成为榜样，我会推动这件事，但我相当确定整个科技行业、芯片行业也都得支持这件事。接下来会发生的是：我们不再只是把芯片卖给最可信的美国伙伴和全球伙伴。
+主持人：也许我们还是叫回 IT specialist。
 
-Speaker 2：凡是存在疑问的地方，我们会在整个供应链上保留对我们技术的所有权。这是商业模式上的大变化。它带来的影响非常大。如果我从头到尾不失去控制，如果我不把技术的所有权让出去，我就能
+Sahil：就是个通才，对吧？你招的就是一个软件通才。
 
-Speaker 3：监控它的一生。Jensen，这个新商业模式对美国国家安全非常有力，它让你能施加更多控制。但对股东意味着什么？你能谈谈吗？
+主持人：但你基本上就是 IRS 的软件工程师。
 
-Speaker 2：我们不再是卖产品，而本质上是租产品。从国家安全角度，好处当然是：如果我们拥有这个资产，我们就能在它的整个生命周期里知道它在物理上和数字上到底在哪。这是整个事情的基础，是我们这样做的第一个原因。
+Sahil：对，没错。
 
-Speaker 2：当然，对股东、对客户、对生态，我们降低了大规模型基础设施部署所需的资本门槛。对股东来说，我们可以在更长的时间里把算力变现。NVIDIA 的算力是通用的，可以做很多不同种类的任务，非常多样。
+主持人：我想往回倒一下。
 
-Speaker 2：它是可互换的，能用各种不同的模型。它的耐久性很长，因为我们不断用软件升级它。这些都会体现在我们部署技术的方式里，我们能在更长的时间里把价值变现。
+主持人：你是怎么从 Gumroad 到给 IRS 干活的？
 
-Speaker 2：我的估计是，对股东来说结果会非常好。最重要的是，对国家安全来说，这是至关重要的。
+主持人：这个转变是怎么发生的？
 
-Speaker 3：而且你们要建一个很大的经常性收入业务。
+主持人：从 Gumroad 到政府，念起来有点绕口。
 
-Speaker 2：是的，我们要建一个……希望是世界上最大的经常性收入业务之一。
+Sahil：是啊。说实话，我一直都想去政府工作。
 
-Speaker 1：你提到过 AI 与国家安全的交叉。你现在显然在其中扮演核心角色。你怎么看？
+Sahil：我小时候，初中高中那会儿开始写软件，我一直觉得写软件的意义就是让人们的生活更好。
 
-Speaker 2：NVIDIA 从一家技术公司、一家快速增长的技术公司，转变成了一家关键基础设施公司，整个行业都依赖它，几十万家公司依赖它，美国依赖它，美国之外的很多国家也依赖它。我们是世界智能、世界计算的关键基础设施。我们必须带着更高的责任感来承担这件事。很多人依赖我们。
+Sahil：把你生活里的某个交互做得更容易，比如叫车之类的。
 
-Speaker 2：所以无论是建一家有韧性、承担得起我们如今这份责任的公司，并成为美国国家安全的一部分……我们一直以守法、遵守出口管制为荣，但那只是开始，只是帮助国家保护国家安全的第一步。我非常自豪的一件事，是我们在如何造产品、如何交付产品、如何在整个供应链上监控和控制产品方面的新思路。
+Sahil：你走到外面，会看到政府接触、思考、操纵着物理世界里所有这些事。
 
-Speaker 2：这里面有很多可谈的。从人的新能力、公司内部以文化为基础的新系统，到新的业务产品和业务模式。
+Sahil：但我当时看不到一条能进去的路。
 
-Speaker 1：很多公司有首席合规官。
+Sahil：比如我这个岗位就要求硕士学位。
 
-Speaker 2：是的。
+Sahil：政府就是这么规定的。
 
-Speaker 1：你们需要的不止这些，还需要重建比这更多的信任。你打算怎么做？
+Sahil：具体到我这个职位，你需要一个硕士学位，而我没有。
 
-Speaker 2：首先，我们会通过行动重建信任。董事会已经启动了一些非常明智的安排。我们会有一位 chief compliance officer。合规组织会横跨每一个组织，直接向董事会汇报，也坐在管理团队里。
+Sahil：所以我得使劲求人家。
 
-Speaker 2：它会覆盖合规的每一个方面，从行为合规到国家安全和出口管制合规，以及中间的一切。这是一个非常重要的职能，我非常自豪，已经启动了。公司还需要在情报领域与美国政府更紧密地合作。所以这是我们第一次有了真正有经验的情报界老兵，他们非常优秀。
+Sahil：这也是为什么我去做创业公司了，对吧？
 
-Speaker 1：作为员工？
+Sahil：我当时就觉得这事我能干。
 
-Speaker 2：作为员工。我们已经有了一支小团队，之后会扩大。他们会与美国政府合作，让我们能保持警觉，一起发现风险，让公司远离伤害。这是第一要务。
+Sahil：创业公司就是那种你 Google 一下，然后就能开始做东西，找个支付服务商就能开始赚钱，基本上能绕开所有这些守门人。
 
-Speaker 2：我们要确保，如果看到关于最终用途的担忧，可以上报给美国政府，让他们决定怎么处理。但还有大量的信息共享。世界很大，我们能在信息上帮助美国政府。这是新的。安全的层级也提高了。
+Sahil：所以我就这么干了一阵子。
 
-Speaker 2：我们过去把安全放在组织深处。物理安全对公司来说很重要。我们现在有要盯几十年的资产，一直到它的处置。所以物理安全很重要。我们和员工的物理安全，都需要更认真地对待。
+Sahil：后来我还真申请过一次。
 
-Speaker 1：抱歉，你说处置，是指你不能只是相信某个客户说一块 NVIDIA 芯片或一套系统已经 end of life，然后就不管了，如果它这么重要的话。
+Sahil：如果你们不熟悉 Gumroad 的故事，我们融过很多风投，是一家非常传统的风投支持的公司。
 
-Speaker 2：对。供应链里有上千家公司，甚至还有我们看不到的供应商——供应商的供应商的供应商。供应链在我们把产品造出来之后，这个产品现在很有价值，它还要经过我们那条同样很长的供应链，最终到终端用户。我们必须更周密地思考如何控制它的每一个环节。
+Sahil：然后 2015 年我们尝试融 B 轮失败了，就把所有人都裁了，转成远程。
 
-Speaker 2：我认为最重要的方面是，当技术真的起作用的时候，你不需要去控制化学品和包装这类东西。但当技术真的起作用的时候，我们必须确保我们控制它，沿着供应链一直到终端用户，覆盖它的整个生命周期。这就是我们的新商业模式要让我们做到的。所以公司需要专家。我们需要以前没有的专业能力：情报界的人、合规官。
+Sahil：从那以后我基本上就是让这个生意盈利地运转着，像个特别特别无聊的伪 bootstrap 公司。
 
-Speaker 2：我们的网络安全会强很多，物理安全也会强很多。还有一整个新领域——你们知道的，NVIDIA 会成为一家前沿 AI 模型公司。我们不只是语言前沿，我们在物理 AI、机器人技术、生物、交通上都是前沿。
+Sahil：差不多那个时候，我申请了 USDS，就是当时刚成立不久的 United States Digital Service，那时候我已经把 Gumroad 自动化了，每周只花几个小时在上面。
 
-Speaker 2：我们在很多不同的领域都是前沿。我们还要做的一件事，是让董事会能够深入监督和审视我们整个公司栈内的 AI 安全工作、合规组织、外部审计等等。这些都需要加强。所以 NVIDIA 从几年前那家技术初创公司开始的转型……这个转型太深刻了。
+Sahil：我一直没收到回复，它基本是个黑箱。
 
-Speaker 2：我一方面为它自豪。我们的员工做出了了不起的事。但世界对我们的依赖和我们承担的责任，也必须非常、非常认真地对待。
+Sahil：然后我就继续做 Gumroad，搬到了犹他州，上了些创意写作课，学了画画，大家都是这么干的，结了婚，有了孩子。
 
-Speaker 3：我想在网络安全和开源上再深入一点。我们前面提过一些，但你提到了成本，我觉得这很重要。有人说，AI 行业和一些模型公司从网络风险的角度看，简直是把世界点着了，然后指望靠高利润率来修它。你能谈谈开源，以及为什么它对网络安全这么重要吗？
+Sahil：后来我听说有一些事情在发生，更多科技圈的人开始进政府。
 
-Speaker 3：因为现在，我们付不起让谁用 90% 的利润率来修这个问题。所以请从让美国免受网络事件影响的角度谈谈开源。
+Sahil：于是我就进去了。
 
-Speaker 2：记住，AI 是这个模型加上它的 harness，加上它用来解决问题的所有工具访问。它不只是一个模型，它是别的技术组成的系统。
+Sahil：我大概就是这么回到这个我一直有的兴趣、或者说热情上的……
 
-Speaker 2：今天一个接近前沿的开源模型，配上合适的、懂网络安全问题的 harness 和合适的工具访问，就有很多能力来确保我们的系统安全。你仍然可以用最先进、也最贵的模型去处理其中一部分工作。但绝大多数，我认为 99% 的、每家公司都需要做的网络安全工作，应该用开源模型和免费模型来做。原因是你需要有能力的非对称。
+Sahil：就是给很多人交付软件。
 
-Speaker 2：一个模型攻击我们，应该由成群的免费模型来防御。所以我们希望有能力拥有成群、成群、成群的模型，形成这种非对称。而除非一边几乎免费，否则你得不到非对称。所以我认为网络安全行业要安全，就需要几乎免费的模型。否则你永远不会有这种非对称。
+Sahil：尤其是我觉得 AI……
 
-Speaker 2：所以我认为 CrowdStrike 在这方面做得很好。Palo Alto Networks、Cisco。我们有很多伙伴在整个空间里工作，还有一批用开源模型的初创公司。
+Sahil：它基本上把我的工作给拿走了。
 
-Speaker 2：当然还有我们内部的 post-training 模型。
+Sahil：所以我得找点事做。
 
-Speaker 3：我们也能再深入一点吗？按使用量、按模型数量、按贡献，NVIDIA 是最重要的美国开源公司。你对 NVIDIA 的开源有什么计划？你提到在多个领域处于前沿，我们会站在前沿吗？
+主持人：我觉得你是个挺独特的人，你不是软件工程师，但在 Gumroad 你写软件。
 
-Speaker 3：还是紧跟在前沿后面？你对 NVIDIA 开源有什么计划？
+主持人：那还是在 AI 出现之前。
 
-Speaker 2：谢谢。我们有五个不同的领域，我前面提过。语言、物理 AI，Cosmos。
+主持人：按我的理解你是设计师出身，或者说你自己认为自己是设计师。
 
-Speaker 2：也就是 Nemotron、Cosmos、人形机器人、关节机器人、GR00T、导航机器人、Alpamayo。以及我们在生物上的工作，属于 BioNeMo 家族。所以除了语言，我们就是前沿。在其他每一个领域，前沿是我们定义的。
+主持人：所以你在 AI 还不存在的时候就开始写代码了。
 
-Speaker 2：我们现在要推动自己站到前沿。解决这个问题、做到这件事的方式，是通过一个伙伴联盟。我不知道是不是今天，Mistral 可能要发 Mistral 5，它就在那儿，非常了不起。它建立在 Nemotron 4 的基础上。
+Sahil：确实是这样。
 
-Speaker 2：所以 Nemotron 4 会让我们非常接近前沿。我们这样做是通过与 Perplexity、Mistral、Cognition 的伙伴关系。我们构建基础核心，他们去 fine-tune、去做强化学习，把它推到极高的水平，因为他们在各自的领域有专长。
+主持人：然后 AI 来了。
 
-Speaker 2：所以是通过这个联盟来做。我不认为需要成为一个前沿通用模型。我觉得你仍然会……我完全预期 OpenAI 和 Anthropic 在这方面会非常强，Gemini 会非常强，Grok——我完全预期 Elon 会在那儿，我也完全预期 Muse 会在那儿。
+主持人：你还得把整个团队裁掉。
 
-Speaker 2：所以它们都有通用能力。我们的目标是接近，然后通过 post-training 做到超级。我相信存在通用人工智能，但我们会看到超级专用的智能。在这些专用方向，通用模型竞争不了。我们只要把它拉得够近。
+主持人：现在 Gumroad 一个两个人的团队一年做 1 亿美元。
 
-Speaker 3：这样一来——很多人担心最终某些前沿模型公司会吞并整个经济。但这样一来，你能负担得起做一次接近前沿的训练，然后让公司——不管是 Walmart、ExxonMobil、Ford——去 post-train 自己的专用智能，于是每一家美国公司都能成为智能公司。
+Sahil：其实是一个半人。
 
-Speaker 2：对。但我们必须保持接近。Nemotron 必须保持接近。
+主持人：对，Shaco 全职在这儿。他就在那儿。
 
-Speaker 1：你们是承诺这一点的。
+主持人：唯一一个 Gumroad 的人。
 
-Speaker 2：是的。我们有这个能力。我们有智力上的能力，有资源。
+主持人：全职维持着。
 
-Speaker 2：我们有规模。而且我们真心希望计算是多元的。所以在每一个方面，无论是技术、战略、经济还是商业模式，我们的动机都完全透明、完全对齐。
+Sahil：兼职那边，Ershad 帮我们做 DevOps，然后就剩我了。
 
-Speaker 2：在网络安全领域，我们和 CrowdStrike 的合作就是一个例子，还有很多别的，Nemotron 在它们推进网络安全的方式里扮演很深的角色。你们会看到很多这样的例子。
+Sahil：我每周只被允许在 Gumroad 上花一个小时。
 
-Speaker 1：你一直在谈经济、谈公司会有多么巨大的演进。那你自己呢？你回来的时候跟我说过，也跟别人说过，我需要成为一个不同的、更好的领导者，不同于前 25 年、30 年非常成功的领导。作为 CEO，你觉得自己需要怎样不同地站出来？
+主持人：这真是件了不起的事。
 
-Speaker 1：关于你有很多报道和说法……
+主持人：这就是那种真的在运转的一人十亿美元公司。
 
-Speaker 1：你的手伸到了 NVIDIA 的每一个角落。
+主持人：至少我现在是这么看 Gumroad 的。
 
-Speaker 2：是的。NVIDIA 的架构非常独特。市场看到的是我们创造的产品和技术，我为此非常自豪。
+主持人：但我们今天不是来聊 Gumroad 的，我们是来聊 IRS 的。
 
-Speaker 2：但我要说，我最大的骄傲是造出所有这些机器的机器。而造出所有这些机器的机器，就是这家公司，它由它的人、由这台机器的架构组成。每台电脑都有不同的架构。NVIDIA 的 GPU 架构是让它独特的东西。而 NVIDIA 这家公司的架构，我一直觉得是我们的秘方。
+主持人：所以不如你先说说你在 IRS 是做什么的？
 
-Speaker 2：最后是文化，是把它们绑在一起的的操作系统：什么合适、什么被鼓励、什么不合适。一家公司的根本体系就是这三根柱子。我意识到，在打造 NVIDIA 的过程中，我和管理团队一起意识到，我们要造的是一台世界从未见过的计算系统。一台在 GPU、CPU、网络、交换机、系统、系统软件、算法、大量数学上都必须是世界一流，并且全部作为一个整体协同工作的计算机。
+Sahil：好。我在 online accounts 下面工作。
 
-Speaker 2：没有任何一个比另一个更重要。网络团队不比 CPU 团队更重要，CPU 团队不比 GPU 团队更重要，GPU 团队也不比软件团队更重要。我们称之为 extreme co-design。
+Sahil：IRS 大概有 7.5 万名员工做税收征缴，其中大约 5000 人在 IT，就像我刚才说的，所有软件、所有硬活都在那儿。
 
-Speaker 2：我们希望专家们坐在同一张桌子上，同时解决问题。做 SerDes 的团队、做下一代 SM 的团队、做解耦推理算法的团队、做 spine 的电气和机械团队，它们都同样重要，因为事实证明它们确实同样重要。所以你怎么造一家公司，让你不只是在顶端有一小撮专长——不是一家芯片公司
+Sahil：从 1959 年肯尼迪时期跑起来的 individual master file，一直到新的 IRS 移动 App，大家都应该去下载，IRS Android 版。
 
-Speaker 2：不是一家系统公司，也不是一家软件公司，而是全部都是。解决这个问题的办法是把所有人都抬起来，抬到顶端。因为公司的架构，产品看起来不一样，公司的能力不一样，我们能做什么、能做多快、能有多大规模，都不一样。
+主持人：那个是谁做的？
 
-Speaker 2：我们把供应链放在和市场营销、和软件工程同样的层级，因为它们都重要。市场营销不只是推广，市场营销是关于生态。我很在意生态，在意我们连接的开发者，因为 NVIDIA 不是只靠造 NVIDIA 就能造出来的。NVIDIA 是靠造出整个生态、所有开发者、所有软件、所有围绕我们的行业造出来的。
+Sahil：我参与了，主要是 Claude，不过我确实点了 3000 次 squash and merge。
 
-Speaker 2：所以市场营销对我极其重要。你看公司里所有这些不同的资源，都是因为有一个整体的愿景。但弱点是什么？我觉得……在这段……
+Sahil：这就是我们过去几个月主要做出来的东西。
 
-Speaker 2：最近三十天里，继任计划这件事被讨论了，而且讨论得很对。我一直觉得，继任计划是关于创造条件，让董事会的使命、我的使命、我管理团队的使命，是在时机到来时创造条件，让董事会判断谁是公司最好的 CEO。这个 CEO 理想情况下可以来自公司内部，但我们必须创造条件，让董事会也能考虑外部的人，因为最终，今天没有人能决定几年后甚至几年后什么才是公司未来十到二十年最好的 CEO。所以使命应该是创造条件，让他们有一个由真正深度的专家组成的巨大人才池，这些人一直坐在同一张桌子上解决问题、参与挑战和战略。
+Sahil：后面还有很多。
 
-Speaker 2：从这个巨大而深厚的人才池里，加上他们自己对当下需要什么有愿景，希望等我最终要离开的时候，我能在一年前告诉董事会，我们可以一起创造这些条件，找到下一任 CEO。这就是愿景。缺的是——因为我们不想要一个 apparent，heir apparent 的问题在于，你一旦选了一个，就打击了其他人。你没有选的那个人，你没有提拔的那个人。
+Sahil：IRS.gov 会变得挺不一样的，希望这个报税季以及之后能看到。
 
-Speaker 2：你实际上把另外 59 个人降级了。还把一个
+Sahil：我打算长期做这件事，希望能做够 Gumroad 那么久。
 
-Speaker 3：目标
+Sahil：基本上，数字体验、软件、产品，这些就是你会用来描述这类工作的词。
 
-Speaker 2：放在
+主持人：那你怎么用软件让纳税人的体验更好？
 
-Speaker 3：那个人背上。
+Sahil：做 App，把纸质的数字化，用邮件代替信件，用电子传真代替传真。
 
-Speaker 2：对。而且很多时候他们留不下来。一下子管理团队不再平等了，某些职能变得比别的更重要。所以我们觉得 heir apparent 不是做继任计划的正确方式。
+Sahil：把打电话换成发消息，我们准备的时候就聊到了那个……
 
-Speaker 2：但缺的是：万一我被车撞了——最近感觉就像被撞了——而没有预先设立一个临时组织。所以最近我和董事会一起，创建了一个新想法，叫 interim chief operating team，临时首席运营团队。基本上，这个团队能一步不落地让公司继续执行季度、执行业务、执行所有正在执行的事，一次心跳都不漏。所以它是一个运营团队。
+主持人：说到这个，暗色模式。
 
-Speaker 2：这个运营团队，当然，负责关季度、交付结果的临时首席运营团队，本质上是供应链、销售队伍、供应链——芯片和系统的供应链——然后是 CFO。所以这就是你们现在的临时运营团队。这个运营团队只需要预先指定就行。所以我还在和董事会一起努力，确保我们有一套世界级的继任计划体系。
+主持人：我们需要暗色模式。
 
-Speaker 2：我谈过这些主题：创造条件，让公司能给董事会提供一个由杰出人才组成的大池子；然后是临时团队；然后还有一堆别的想法，去提拔人、给领导者发展机会等等。
+Sahil：好吧。
 
-Speaker 3：我想其中一部分是，你有临时运营委员会，你创造条件，但每个人都要明白选出下一任 CEO 的流程是什么。
+Sahil：我本来打算今年就上暗色模式的，先说一声。
 
-Speaker 2：对。我最近把 NVIDIA 的继任计划写了下来，分享给了管理团队和董事会，之后还会继续完善。继任计划、营造文化和条件，让董事会为未来选出对的 CEO，这会是一个迭代的过程。它必须是一个活的、会呼吸的过程。在过去这段时间里……
+主持人：谢谢你，谢谢你的服务。
 
-Speaker 2：我们一直有这个愿景和这个哲学，但它最近被现实压力测试了，我们必须更好地改进它。
+主持人：Sahil 一直在自动化他做的很多事，用 Gumroad 把它建了起来，你刚才讲你想要巨大的影响，也在讲 IRS 的影响力。
 
-Speaker 1：我想问一个不是关于继任计划的问题：你怎么让 60 个不同的人、让所有这些非常重要的职能之间的 extreme co-design 运作？因为常规的看法会说，如果你把它看成一个系统，那是带宽问题、沟通问题，会拖慢决策。
+主持人：IRS 处理 5.3 万亿美元。
 
-Speaker 1：而你们完全没有这个问题。
+主持人：他们得通过支付服务商处理这笔钱。
 
-Speaker 2：确实。有一种看法是，似乎管理团队层面所有决定都是我做的。事实恰恰相反。它是一台分布式的
+主持人：你是让这件事能服务 3.5 亿人的团队的一员。
 
-Speaker 3：计算机。你还是做
+Sahil：我觉得美国有 3.5 亿人，不过报税表大概是 1.5 亿到 2 亿份。
 
-Speaker 1：一些决定。
+Sahil：这是美国最大的产品。
 
-Speaker 2：不，我做一部分决定。它是一台分布式计算机，一台松散耦合的分布式计算机，也就是说，高管们，每一位管理某个职能或某个垂直市场的 e-staff 成员……看这 60 个人，他们做的是其中一类事。有人很深地钻研硅光子，有人很深地钻研网络和交换机，有人很深地钻研 CPU，有人很深地钻研 VLSI，有人很深地钻研算法。
+主持人：而且是每一家企业，对吧？
 
-Speaker 2：这是职能组织；有人很深地钻研某个垂直市场：制造、机器人、自动驾驶、电子游戏。然后是公司职能：供应链、财务、法务等等。这三类构成了那 60 人。最重要的是，当你坐在管理团队里的时候，我其实认为你几乎已经是一家任何公司的准 CEO。事实上，外面有些别的公司的 CEO，就是从这张桌子上出去的。
+主持人：所有企业的税？
 
-Speaker 2：所以那是一个培养 CEO 的组织。他们自己做大部分决定。大部分决定。高度自治。
+主持人：谁在处理苹果的税？
 
-Speaker 2：他们被授权，因为他们都知道战略。我们授权，是因为他们都知道该做什么。他们都知道愿景是什么，都知道战略是什么。
+Sahil：对。
 
-Speaker 2：因为我们一起解决又大又复杂的问题，所有人都知道我们怎么走到这一步、问题是什么、谁要做什么、为什么这样决定。我们通过透明来授权，明白吗？你通过知识来授权。你可以剥夺权力，很多组织会说，好，我们两三个人碰一下，做个决定，然后回头告诉大家。
+主持人：我们聊的时候，他跟我说这就是激励他的东西，我当时听完只有惊叹。
 
-Speaker 2：那是在剥夺权力。让所有人坐在同一个房间里，我们是在授权。当然，这伴随着信任。做出决定之后，我们不需要把它拆成一百个小块。等决定和大方向定下来，每一位高管都清楚自己的组织要做什么。
+主持人：你找不到比 IRS 更大的公司了。
 
-Speaker 2：这是第一点。第二点是，因为每个人都在同一个层级，没有人需要别人的许可才能合作。供应链、芯片团队、系统团队，他们自己就在一起干活。
+主持人：那就是美国。
 
-Speaker 1：他们不需要去问谁的老板，或者跟别人沟通。
+Sahil：美国大概是有史以来最成功的一家公司，除了天主教廷之类的。
 
-Speaker 2：对。因为他们知道该做什么。所以这些是自治系统，是分布式计算机。我协调的部分，是任何一个、两个、三个组织都解决不了的难题。
+Sahil：而 IRS 就是应收账款。
 
-Speaker 2：所以我把问题摆出来，甚至可能给出一个关于大方向的意见。然后我们一起拆解，一起弄清楚到底该怎么做，那场对话很激励人，也很有趣，这也是管理团队能在一起这么久的原因。
+Sahil：我们就是应收账款。
 
-Speaker 2：所以 micromanagement 恰恰是我们所做事情的反面。我们做的是授权。对齐和授权。
+主持人：对，而且它是软件，对吧？
 
-Speaker 1：你相信，即使经历了最近这几周的问题，NVIDIA 也能赢、能继续拉开距离吗？
+主持人：应收账款是什么？
 
-Speaker 2：绝对相信。真正了不起的是，NVIDIA 的创新速度其实在加快。从我们正在创造的技术就能看出来，每一代出来都比上一代更不可思议。而且这不会很快停下。
+主持人：我想聊一聊这个。
 
-Speaker 3：我们谈过"America 做对"，谈过对你和个人家庭做对，谈过国家安全、股东。能谈谈员工吗？
+主持人：不如你先讲讲做 iPhone App 的历程，这是你做出来的，或者说你把它从死亡里拉回来的。
 
-Speaker 2：你知道，那种爱和支持的涌动，那么多表达支持的私人信件。他们希望公司伟大。我想跟他们分享的是，其实这家公司比我们以为的还要伟大。我们在世界上的位置、在地缘政治里的位置、在政治里的位置、在美国社会里的位置……
+Sahil：对。
 
-Speaker 2：和美国人民的关系。我们那么努力建起来的公司，他们那么努力建起来的公司，是了不起的。我非常感激他们欢迎我回来，给我机会去做我们一生的工作，把这家公司带向我们现在的这个愿景：超越一家技术公司，成为一家关键基础设施公司。我很期待把学到的东西回馈给他们，把从外面看 NVIDIA 的样子告诉他们，告诉他们自己建的公司有多么了不起，以及我回来是多大的荣幸。
+主持人：我特别想知道，为什么这件事你三个月就能做完？
 
-Speaker 2：我想比以往更努力工作，我会比以往更好。我为他们骄傲，我感激他们的支持。我得说，我等不及看一年后的 NVIDIA 是什么样子。
+主持人：按我的理解，以前在 IRS 做软件，在 AI 之前，在这个团队出现之前，
 
-Speaker 1：谢谢你，Jensen。欢迎回来。
+主持人：那大概得花 10 年。
 
-Speaker 3：谢谢。欢迎回来，Jensen。很高兴你回来了。谢谢。
+主持人：那你是怎么三个月做完的？
 
-Speaker 4：在 Twitter 上找我们：no priors pod。订阅我们的 YouTube 频道，看看我们的脸。在 Apple Podcasts、Spotify 或你收听的地方关注节目，这样每周都能收到新一期。去 no-priors.com 订阅邮件、找每期的 transcript。
+主持人：环境里到底变了什么？
+
+Sahil：过去几年确实变了很多。
+
+Sahil：显然有 DOGE 之类的东西，让很多这类系统的技术交付被放到了更重要的位置上，也让"我们给第三方承包商多少钱去做这些东西"被放到了更重要的位置上。
+
+Sahil：我觉得这是过去二三十年发生的基本问题之一。
+
+Sahil：我其实跟 DHH 聊过这个，因为他是挪威人，挪威的政府软件还不错，但软件工程师不太行。
+
+Sahil：我得说，美国的软件工程师更好。
+
+Sahil：他就不理解，为什么会这样？
+
+Sahil：你会觉得你有好的软件工程师，为什么政府软件就那么烂？
+
+Sahil：这就像同一枚硬币的两面，但本质上是私营市场对软件工程师太好了，政府里就根本没建立起这个能力。
+
+Sahil：说白了，如果日本没法给软件工程师开出 10 万美元一年的工资，
+
+Sahil：那软件就会挺好，因为你反正拿一样的钱，就会去做影响最大的事。
+
+Sahil：但在美国这种资本主义社会里，社会流动性很强，你不会去做你热爱的事，你会去做能让孩子上大学的事。
+
+Sahil：所以我觉得这基本上把人才抽干了。
+
+Sahil：它带走了一大批人。
+
+Sahil：如果你是律师，你还是会去很多政府机构工作。
+
+Sahil：但软件这块，我觉得真的看到了一次转变，就是软件人才选择不去政府工作。
+
+Sahil：甚至包括比如你小时候会被告知，你不能抽大麻然后去给政府工作。
+
+Sahil：这排除了多少软件工程师？
+
+Sahil：顺便说一句，这不是真的，你可以抽大麻然后在政府工作。
+
+Sahil：所以别被这个挡住。
+
+Sahil：不过你得来办公室。
+
+主持人：但为什么……
+
+Sahil：是啊，我也经常问自己，我觉得我有一个独特的优势，因为我曾在 DOGE 的 VA 那边短期工作过两个月，作为幕僚长特别顾问，我对一个 42 万人的组织有过一个很好的视角。
+
+Sahil：所以我能看到，为什么这件事没在发生？
+
+Sahil：为什么……你知道的。
+
+Sahil：显然你可以有很多想法，但如果你不去真正交付它们，那有什么意义？
+
+Sahil：我真的觉得他们是想做成的，他们只是依赖太多第三方供应商承包商。
+
+主持人：拿 IRS 移动 App 来说，它合过大概 3000 个 pull request。
+
+主持人：如果你说我们一行代码都不能自己写，那要花多久？
+
+主持人：传统上，这得花多久？
+
+主持人：我猜 IRS 的 online accounts，比如支付，我们上线网站支付的时候，我记得花了六年，七年。
+
+主持人：那如果我们要现在做这个功能，你觉得能多快做完？
+
+主持人：有 AI，也有这个团队在让人能交付。
+
+Sahil：我真的相信，当然这个具体点上我不代表 IRS 说话，但我真的相信……
+
+Sahil：一年之内几乎什么都做得到。
+
+Sahil：因为一年是很长的时间，配上这些人才、这些人和这样的影响，ROI 几乎算不出来。
+
+Sahil：这类事情的回收期实在太明显了，自动化其中一些东西、让事情对人们更容易，明显是划算的。
+
+Sahil：所以……我也说不太清楚为什么，反正最后就是那样。
+
+Sahil：有点像芝诺悖论，就是"运动是不可能的"那种说法，有时候感觉就是这样，你真的去看一件事的时候，它会让人觉得……
+
+主持人：对，那个悖论。
+
+Sahil：基本上，假设有一个东西在慢慢动，旁边有个东西动得很快。
+
+Sahil：每次那个慢的东西要靠近了，它虽然更慢，也会往前挪一点。
+
+Sahil：所以实际上不可能追得上。
+
+Sahil：你怎么可能追上一样总能往前动的东西？
+
+Sahil：总之，你把量子尺度的运动无限细分，结论就是不可能。
+
+Sahil：这说不通，你是在一定时间里移动的。
+
+Sahil：想这个会把脑子弄坏。
+
+Sahil：很多事情感觉就是这样。
+
+Sahil：运动是不可能的。
+
+Sahil：事情太多了。
+
+Sahil：但它是可能的。
+
+Sahil：我不知道怎么做到的。
+
+Sahil：就是先做，然后开会讨论。
+
+Sahil：我们怎么处理 6 万亿美元？
+
+Sahil：我觉得没人能告诉你。
+
+Sahil：一个人脑子里装不下这些知识。
+
+Sahil：但系统是林肯时期、我们的创始人那时候启动的，然后一路长起来。
+
+Sahil：而且它没在路上崩掉，所以它是能工作的。
+
+Sahil：就像"线粒体是细胞的能量工厂"那种感觉，这东西它就是能工作，挺复杂，但它能工作。
+
+Sahil：而且我觉得这类事情还有很多。
+
+Sahil：比如你想象一下，如果交付一个东西要一年半，而我们每年都有报税季。
+
+Sahil：那它就永远交付不了。
+
+Sahil：所以那件事就从"运动是不可能的"。
+
+Sahil：但如果你从一年半交付压到九个月交付，突然之间它就从"交付不了"变成"能交付"。
+
+主持人：IRS 内部的文化是不是这样：如果赶不上这个报税季，那干脆就不值得做，那样你其实什么都做不出来；而现在你三个月就上线了一个移动 App。
+
+Sahil：对。
+
+Sahil：它在慢慢改变，但我说我们能做这件事时很多人确实会困惑，因为他们总是说：我不明白，怎么可能？
+
+Sahil：我们怎么可能做到？
+
+Sahil：在政府里，你被招来做一份工作。
+
+Sahil：理论上你永远是满负荷的，然后有人离职，你并没有随时招人的余地。
+
+Sahil：那我们怎么能做得比现在更多？
+
+Sahil：我们只能招国会让我们做的那部分人。
+
+Sahil：所以我们不会超编。
+
+Sahil：然后你进来说，我们现在能做所有这些事。
+
+Sahil：但怎么可能？
+
+Sahil：我们没招新人。
+
+Sahil：我们其实刚走了 2.5 万人，然后加了一个人。
+
+Sahil：就是你。
+
+Sahil：你知道，做移动 App 一个人就够了。
+
+Sahil：你们已经干完了所有硬活。
+
+Sahil：你们建了 IMF，建了各个接口，建了连到 ID.me 和现在 login.gov 的认证层，login.gov 是 29 号上线的。
+
+主持人：对，那个了不起。
+
+主持人：你就是在给 IRS 做一层包装。
+
+Sahil：我以前是 ChatGPT 的 wrapper，现在是 IMF 的 wrapper。我是个 wrapper，我是设计师。
+
+Sahil：设计师是什么？就是把复杂的系统包起来，让它好用。
+
+Sahil：所以，对，我觉得我们就是……而且你确实得做很多解释。
+
+Sahil：因为我不能只说"我能在报税季前交付一个移动 App"，他们会问一堆问题。
+
+主持人：有道理。
+
+Sahil：你用什么语言写？所有这些问题，如果你是跟供应商合作，你甚至可能答不上来。
+
+Sahil：所以连说清楚都挺难的。
+
+Sahil：比如我说，好，我想我们现在有个 App 叫 IRS2Go，带个 2，
+
+Sahil：在 App Store 里，我们本来打算下线它，因为想让大家用移动网页版。
+
+Sahil：但如果我们用 Expo 重写，基于 React Native，同一套代码就能同时支撑网页和移动 App，这样就没有额外的开发成本。
+
+主持人：IRS 内部谁会想到这个主意？
+
+主持人：然后你还得把它做出来。
+
+主持人：就像 design engineer 那样。
+
+主持人：通常这些角色不在同一个岗位上。
+
+主持人：你现在是不是正在招这样的人？
+
+Sahil：对。
+
+主持人：好。
+
+Sahil：这类事情就是，你得看到整个系统，然后说，好，运动是不可能的。
+
+Sahil：这个组织拿着它现有的东西，决定不做这件事。
+
+Sahil：那怎么……
+
+Sahil：我能不能换个框架，或者换个角度看，然后说：哦，不对，其实同一个组织、做同样的决策、用同样的输入，其实是不同的输出，对吧？
+
+主持人：对，不同的输出。
+
+Sahil：答案永远得是 AI。
+
+Sahil：必须是这样，因为这是过去一年里唯一不同的变量。
+
+Sahil：所以答案永远是：我是锤子，石头是石头。
+
+Sahil：对任何事我都是"对，我们能做"。
+
+Sahil：就我和 Claude。
+
+主持人：Sahil 跟我说，每次他跟团队说"做完了"，他们都问："你什么意思，做完了？我们昨天才聊过。"
+
+主持人：对，我们聊过。
+
+主持人：我们现在正在聊这个。
+
+主持人：对。
+
+主持人：好，我最后一个问题。
+
+主持人：别把话说完。
+
+主持人：你的反馈我已经实现了。
+
+主持人：我知道你要说什么。
+
+主持人：已经实现了。可惜……
+
+主持人：这一定很……对那些完全没在用这项技术的人来说，这是颠覆认知的，更别说没做过产品的人了。
+
+Sahil：是啊，IRS 里关于时间线的笑话很多，他们会问……
+
+Sahil：你觉得什么时候能做完？
+
+Sahil：昨天。
+
+Sahil：2013 年 15 号也许？
+
+Sahil：而不是你平常会想的十月或者十一月。
+
+主持人：你知道做这个 App 烧了多少 token 吗？
+
+Sahil：知道，最近两个版本大概 50 亿 token。
+
+主持人：好，在开放问答之前我最后一个问题：IRS 在招人。
+
+主持人：他们会做什么？
+
+主持人：这是你的邀请，来跟你一起做。
+
+Sahil：对。
+
+主持人：比如，你日常生活里会喜欢跟 IRS 打交道吗？
+
+主持人：就像……是不是零痛苦、零时间、超级……
+
+主持人：会不会简单到你宁愿用它而不是 TikTok。
+
+Sahil：那如果……
+
+主持人：那是目标。
+
+Sahil：那是目标。
+
+Sahil：对，就是这样。
+
+Sahil：很简单，任何处理税务要花时间、花钱或者精力的事，都是问题。
+
+Sahil：只要它不是零，就有活可干。
+
+主持人：你觉得现在文化上机会在怎么变？比如说我想去给政府工作，但我大概会拿得比大厂少。
+
+主持人：到底是什么在内心推动你去做公共服务？
+
+Sahil：对，我刚才讲了第一部分，就是影响，这种影响很难找到。
+
+Sahil：但你能找到。
+
+Sahil：很多地方都有，比如医疗公司，或者 OpenAI、Anthropic。
+
+Sahil：他们确实在影响很多人。
+
+Sahil：但他们都是资本主义式的，我得说我也是资本主义的粉丝。
+
+Sahil：它在把资源分配到很多很多问题上做得挺好。
+
+Sahil：但它在某些问题上就是不擅长，比如让报税软件不痛不痒。
+
+Sahil：它就是做不好。
+
+Sahil：它做得还行。
+
+Sahil：我其实觉得我和大家的关系这些，我没法多讲，因为我在 IRS 工作过，其实不算糟。
+
+Sahil：说实话我觉得普通美国人不会特别痛苦。
+
+Sahil：但一旦糟糕起来，那是真的糟糕。
+
+Sahil：而资本主义不碰这块，所以你没法……
+
+Sahil：你没法给一个人开 70 万美元年薪让他去 IRS 干活，哪怕他一年能创造 7000 万美元价值。
+
+Sahil：你就是做不到。
+
+Sahil：这不是新加坡。
+
+Sahil：如果国会想让它变成那样，他们可以投票。
+
+主持人：那得改立法，对吧？
+
+Sahil：但说到底，就是智识上的挑战。
+
+Sahil：我不知道你们怎么看，但 AI 让软件工程对我来说超级无聊。
+
+Sahil：好像从来不需要花什么力气，我觉得。
+
+Sahil：没有什么是难的，你知道吧。
+
+Sahil：什么都不难。
+
+Sahil：那为什么还要做？
+
+Sahil：我以前做是因为好玩。
+
+Sahil：好玩一部分来自挑战。
+
+Sahil：你爬一座山是为了挑战。
+
+Sahil：你不会坐电梯到乞力马扎罗山顶。
+
+Sahil：要是真修了，我觉得没人会坐。
+
+Sahil：可能有些人会，但大多数不会。
+
+Sahil：那它就不算一个峰顶，不算你退休之后去做的那种巅峰了。
+
+Sahil：这是我的乞力马扎罗。
+
+Sahil：这就是那种，最难的软件……
+
+Sahil：我想把脑子指向这个东西，看看我能不能搞明白，能不能把整个系统装进脑子里。
+
+Sahil：IRS 在复杂度上是顶尖的。
+
+主持人：听起来，如果你有做公共服务的冲动，现在这真是个不错的职业选择。
+
+Sahil：对。
+
+Sahil：我觉得不这么做的理由太多了。
+
+Sahil：显然也有要这么做的理由。
+
+Sahil：我觉得。
+
+Sahil：但另一方面，不这么做的理由也有很多。
+
+Sahil：比如，处理所有那些文书，比如你得申请，你得填一份安全审查表。
+
+Sahil：这得花你三个小时。
+
+Sahil：现在你可以让 Claude 填。
+
+Sahil：所以，对。
+
+主持人：哦，我不想搞 USA jobs.gov 那一套。
+
+Sahil：那就别搞。
+
+主持人：我们正在招 AI 工程师，对吧？
+
+主持人：就像用 AI 来申请。
+
+主持人：好，我们开放一些问题。
+
+主持人：来吧。
+
+主持人：我想试探一下边界条件。
+
+主持人：我记得 Acorns 的一位前创始人正在做一个新公司，叫 Treasury。
+
+主持人：它的前提是通过让你完全看清这些钱去了哪里，来改变你与税的关系。
+
+主持人：你觉得这种东西将来会成为你与 IRS 不同关系的一部分吗？
+
+Sahil：我觉得这更多是政策问题，不是流程问题，那得由白宫或者国会决定 App 里该放什么。
+
+Sahil：他们想的话可以放进去。
+
+Sahil：但我个人觉得，任何人都可以拿自己的 transcript，你账户里就有，然后直接问 ChatGPT：我 2024 年的税是这些，钱去哪儿了？
+
+Sahil：我们要做的只是替你做了这件事，放进 App 里，我们可能也想做。
+
+Sahil：我不觉得这一定是个坏主意。
+
+Sahil：主要问题是我们就得付 token 的钱，那会很多。
+
+Sahil：有 1 亿人在用这个东西，对吧？
+
+Sahil：所以 token 量很大。
+
+Sahil：我觉得更可能的，还是我个人对软件的一般做法：它就是个 App，对吧？
+
+Sahil：那就分享 transcript 给 ChatGPT，然后让它做。
+
+主持人：也许你给一些示例 prompt 之类的，对吧？
+
+Sahil：对。
+
+Sahil：所以我觉得有办法做，而且我觉得在 IRS 工作真正有意思的挑战之一，就是你必须服务所有人。
+
+Sahil：你不能有政治立场。
+
+Sahil：你不能年龄歧视。
+
+Sahil：你不能对盲人不友好。
+
+Sahil：这个 App 必须对盲人可用。
+
+Sahil：必须对每个人都可用。
+
+Sahil：而且它还会开源，希望其他想做这种无障碍软件的人能有个现成例子，因为这些事本来就不容易做，不过 Claude 帮了很多忙。
+
+Sahil：但你得这么想……
+
+Sahil：我可以提出一个想法说，天哪，我很在意这件事，但 IRS 的 App 里该有什么？
+
+Sahil：那是个很难的问题。
+
+Sahil：那不由我决定。
+
+Sahil：但我确实觉得，基本上就是公民教育，这个想法不坏。
+
+Sahil：政府传统上甚至没怎么和个人直接打交道。
+
+Sahil：大多数时候它就是个看不见的东西。
+
+Sahil：我觉得这是正在发生的一种新文化变化，社交媒体，它还算挺新的。
+
+Sahil：国会现在经常这么干，因为要赢选举就得这么干。
+
+Sahil：但政府这边，我觉得我们还在学怎么做。
+
+Sahil：我们现在的 Twitter 账号是 IRS news。
+
+Sahil：应该改成 IRS。
+
+Sahil：希望我们很快会改。
+
+Sahil：但我觉得这肯定是有可能的。
+
+Sahil：好玩的地方在于，你的想法被否掉，然后那些真正交付给所有人、真正通过了关卡的想法，你会特别自豪。
+
+主持人：太疯狂了。
+
+主持人：好，你从 1.5 个人的团队变成了在一个 7.5 万人组织里的 5000 人。
+
+主持人：我们外面常听到的，比如《Recoding America》这类书，讲到政府内部的文化是"别出事"，确保自己不会因为冒险而丢掉工作。
+
+主持人：所以我们经常听到政府文化里有一种"奔向平庸"的竞赛。
+
+主持人：我很好奇你怎么做到……第一，你怎么看现在的文化，管理是什么样的？
+
+主持人：官僚程度有多高，你怎么能有能动性，以及其他人如果走这条路，怎么在这么大的系统里保持高能动性？
+
+Sahil：说实话，我真的不觉得……
+
+Sahil：感觉就像在创业公司工作。
+
+Sahil：感觉像在做我自己的公司。
+
+Sahil：我就是想，我们要给纳税人、给客户交付什么？
+
+Sahil：怎么把我们在交付的东西做得更好？
+
+Sahil：然后怎么去做？
+
+Sahil：所谓官僚体系里确实有很多很难的部分。
+
+Sahil：但说实话让我吃惊的是，我自己也几乎被训练成了人们说的政府那种样子。
+
+Sahil：你会变得愤世嫉俗，说"他们不可能让我改 Twitter 账号"。
+
+Sahil：然后他们真让你改了。
+
+主持人：我听你讲 IRS 团队有多想做成一件事，我也很惊讶。
+
+主持人：我也有同样的感觉，而且我觉得那真的变了。
+
+Sahil：对。
+
+Sahil：比如跟我同一天进来的员工，我都不认识。
+
+Sahil：就是你进入一个系统，你不熟悉它，你试着去适应一点，然后就得应付战争迷雾之类的。
+
+Sahil：我觉得难的是学习。
+
+Sahil：复杂度太高了。
+
+Sahil：比如，我得拿九个人的审批。
+
+Sahil：这不难。
+
+Sahil：给九个人发邮件不难。
+
+Sahil：难的是背下你要发邮件的那九个人的顺序。
+
+Sahil：但对我来说，那不算官僚体系。
+
+Sahil：那就是你的工作本来就难。
+
+Sahil：你知道，我们得更好地把这些记下来、写下来，让下一个来的人能用。
+
+Sahil：不过，AI 让这些变得无限容易，对吧？
+
+Sahil：我通过 Claude 可以访问 JIRA。
+
+主持人：这能让应付官僚体系容易多少？
+
+Sahil：对。
+
+Sahil：如果我有 5 万个 Jira ticket，比如，嘿，为什么 2023 年 7 月网站挂了？
+
+Sahil：我不知道，我 2025 年才入职，但我是能给你答案的那个人，因为我是那个手最快去掏枪的人。
+
+Sahil：想想这有多疯狂，有人可以说：嘿，我觉得我们应该建这个，这是原型。
+
+Sahil：原型是基于我们能访问的所有代码、我们能访问的所有 Jira ticket，大概十年那么多。
+
+Sahil：测一下。
+
+Sahil：告诉我能不能上生产。
+
+Sahil：我能？好吧。
+
+Sahil：我能申请服务器的预算吗？
+
+Sahil：但这是很震撼的。
+
+Sahil：我觉得有很多"习得性无助"。
+
+Sahil：不，我们做不到。
+
+Sahil：嗯，"我们"现在包括我了，所以我们应该重新看看这个说法。
+
+Sahil：但这挺难的，你得学会怎么进行那种对话，让它变成协作，而不是对抗。
+
+Sahil：显然我还被贴上了 DOGE 的标签。
+
+Sahil：所以我很多同事很怕我。
+
+Sahil：一旦他们了解我，尤其是面对面之后，我觉得那种感觉会变，但……
+
+Sahil：反正，是个挑战，挺有意思的挑战。
+
+主持人：这个故事太不可思议了。
+
+主持人：这是个很鼓舞人的案例，因为它处在"难"和"高影响"这个象限的上边缘。
+
+主持人：它让人觉得自己还得在一家中端的、员工持股的医疗科技公司走一遍同样的流程，有点可笑。
+
+主持人：一样的破事。
+
+主持人：为什么不直接这么干？而且他们那套遗留代码才 15 年，不像林肯时期那么老。
+
+主持人：对，我们有很好的借口。
+
+主持人：你们有什么借口？
+
+主持人：当我把这个故事套到他们的经历上，我想能对他们说：他们在 IRS 都做到了，你也能。
+
+主持人：有什么……三个简单技巧？
+
+主持人：你写书的话，章节会是什么，讲怎么在你的组织里把这件事做成？
+
+Sahil：有一本很好的书叫《Blockers》，Michael Lewis 写的，一个月前出的，纽约时报畅销书。
+
+Sahil：里面其实写到了我在 IRS 的事。
+
+Sahil：所以如果你想读 IRS 那件事到底怎么发生的，可以看一位很好的作者写的。
+
+Sahil：也许我会由 Cindy Sweeney 来演之类的。
+
+Sahil：希望如此。
+
+Sahil：不过要说三个简单技巧。
+
+Sahil：第一是假设他们想要的和你想的一样。
+
+Sahil：你不能假设这些人在挡你、在阻碍你，或者不想要对纳税人最好的结果。
+
+Sahil：他们想要对纳税人最好的结果。
+
+Sahil：他们比你想得更早想要，因为他们比你先在那儿。
+
+Sahil：所以我觉得这一点很重要，就是承认这一点。
+
+Sahil：而且我得说出来，让他们知道我就是这么想的。
+
+Sahil：我说的时候他们可能都不信。
+
+Sahil：但那就是我相信的。
+
+Sahil：第二，去做东西。
+
+Sahil：别去提想法。
+
+Sahil：把活都干完，这样他们批准的时候，你就能直接上线。
+
+Sahil：比如我跟 CEO 见关于这个 App 的面，最后那个 go/no-go 会。
+
+Sahil：说一句"他做了"不费什么力气。
+
+Sahil：就说"直接上吧，做完了"。
+
+Sahil：把它上线要花多少功夫？
+
+Sahil：已经做完了。
+
+Sahil：活已经干完了。
+
+Sahil：我只需要按一个按钮。
+
+Sahil：我甚至都不用按按钮。
+
+Sahil：有个 kill switch，会议结束时会自动触发。
+
+Sahil：所以如果你说别发布，我们就不发布。
+
+Sahil：他们说：你在开玩笑吧？
+
+Sahil：我说：不是玩笑。
+
+Sahil：这不难……
+
+Sahil：不是，你花的思考比构建多，想的是怎么定位它、怎么组织它。
+
+Sahil：构建很容易。
+
+Sahil：构建很容易。
+
+Sahil：你们谁都可以说，IRS 的 App 该长什么样？
+
+Sahil：去用新的 GPT 图像功能，然后迭代到你觉得好看为止。
+
+Sahil：然后把它喂给 Opus 5.5，然后……
+
+Sahil：嗯，你拿它也没法做什么，因为你没法跟 IMF 对话。
+
+Sahil：只有我能。
+
+Sahil：所以得我们来做。
+
+Sahil：不过理论上，那就是难的部分，对吧？
+
+Sahil：就是把点连起来。
+
+主持人：好，时间到了。
+
+主持人：非常感谢。
+
+Sahil：谢谢大家。
+
+主持人：谢谢大家。
 
 ---
 
