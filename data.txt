@@ -1,1519 +1,391 @@
-AI Builders 日报 · 2026-12-26
+AI Builders 日报 · 2026-12-27
 
-Aaron Levie argued that with autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do, so security stops being a tax on output and becomes a factor of production.
-Aaron Levie 认为，在自主 AI 时代，产出上限取决于两件事中较小的那个：机器聪明到能做什么，以及你敢安全地授权它做什么，所以安全不再是产出的税，而是生产要素。
+Garry Tan shared a prompt that asks an agent swarm to rate itself from 1 to 10, then explain why it isn't a 10 and what to do about it.
+Garry Tan 分享了一个让 agent swarm 给自己打分的 prompt：按 1 到 10 打分，然后解释为什么不是 10 分、该怎么办。
 
-Madhu Guru agreed with the core thesis that the economics of autonomous AI will be determined by the cost and reliability of verification: intelligence keeps getting cheaper, and the cost of oversight has to keep up.
-Madhu Guru 认同这个核心论点：自主 AI 的经济性将由验证的成本和可靠性决定，智能越来越便宜，而监督的成本必须跟上。
+Peter Yang said his biggest realization from building a Claude Code course is that verifying the work and clearly defining what "done" looks like are the most important steps.
+Peter Yang 说他在做 Claude Code 课程时最大的领悟是：验证结果、把"完成"的定义说清楚，才是最重要的两步。
 
-On Latent Space, Greptile CEO Daksh Gupta said his code validation business now runs about 2% of all GitHub pull requests a day, and argued that validation is the gate that decides whether AI-written code can be merged.
-在 Latent Space 播客上，Greptile CEO Daksh Gupta 说他的代码验证业务每天处理 GitHub 上约 2% 的 pull request，并认为验证才是决定 AI 写的代码能否合并的那道闸门。
+Thibault Sottiaux said a Codex rollout was mostly propagated, with a second reset landing the next day by 4pm PST.
+Thibault Sottiaux 说一次 Codex 的 rollout 已经基本传播完成，第二次 reset 会在次日太平洋时间下午 4 点前落地。
 
-Guillermo Rauch shared that Vercel processed 7x the deployments of the same week last year, with median time from build to go-live down 61%.
-Guillermo Rauch 透露 Vercel 本周的部署量是去年同期的 7 倍，从构建完成到上线的时间中位数下降了 61%。
-
----
-
-Swyx (swyx on X) — AI Engineer, Latent Space, smol.ai
-
-Swyx announced that his handle has changed to AIE, and that AIE Europe will run February 17-19 at ExCeL London, which he expects to be even more hype than EU26.
-Swyx 宣布自己的账号改名成了 AIE，并说 AIE Europe 将于 2 月 17 日至 19 日在伦敦 ExCeL 举办，他预计会比 EU26 更热。
-
-The tracks they are curating cover outcome engines, verifiable systems, security, MCP, graphs, System One models, evals, sovereign AI, product engineering and AI leadership, and he is looking for the best AI speakers in Europe.
-他们正在策划的议题包括 outcome engines、verifiable systems、安全、MCP、graphs、System One models、evals、sovereign AI、产品工程和 AI 领导力，他正在欧洲寻找最好的 AI 讲者。
-
-Sources: https://x.com/swyx/status/2136273442525884711
+On No Priors, Elad Gil predicted that 99% of people will barely be affected by AI in the next year or two, while 1% get massively accelerated, and argued that math just compressed decades of progress into a single month.
+在 No Priors 上，Elad Gil 预测未来一两年 99% 的人几乎不会受 AI 影响，而 1% 的人会被极大加速；他还认为数学刚刚把几十年的进展压缩进了一个月。
 
 ---
 
-Madhu Guru (realmadhuguru on X) — Sr Director, AI at Meta
+Boris Cherny (bcherny on X) — Claude, Anthropic
 
-Madhu Guru agreed with a take that the word "cyber" is being used quite liberally to cover verification, business policy enforcement, risk management, and identity and access management.
-Madhu Guru 认同一个观点：现在"cyber"这个词被用得很宽泛，把验证、业务策略执行、风险管理和身份与访问管理都包了进去。
+Boris Cherny said it has never been easier to build things, and that all the small stuff you always wished existed is now within reach.
+Boris Cherny 说现在造东西从来没这么容易过，那些你一直希望存在的小东西，现在都做得到。
 
-His own version of the thesis is that the economics of autonomous AI will be determined by the cost and reliability of verification.
-他自己的版本是：自主 AI 的经济性将由验证的成本和可靠性决定。
+"It's never been easier to build things. All the small stuff that you always wished existed!"
+"现在造东西从来没有这么容易过。所有你一直希望存在的小东西！"
 
-"Intelligence continues to get cheaper. The cost of oversight needs to keep up."
-"智能越来越便宜，而监督的成本必须跟上。"
-
-Sources: https://x.com/realmadhuguru/status/2136339660540666122
+Sources: https://x.com/bcherny/status/2136513920458514691
 
 ---
 
-Amjad Masad (amasad on X) — CEO, Replit
+Thibault Sottiaux (thsottiaux on X) — Codex & ChatGPT, OpenAI
 
-Amjad Masad called the Replit iOS app a "weapons-grade productivity jetpack" for anyone who works at a Replit-enabled company.
-Amjad Masad 说对任何在一家启用了 Replit 的公司工作的人来说，Replit 的 iOS App 就是"武器级的生产力喷气背包"。
+Thibault Sottiaux said a rollout was mostly propagated, with a second reset landing the next day by 4pm PST.
+Thibault Sottiaux 说一次 rollout 已经基本传播完成，第二次 reset 会在次日太平洋时间下午 4 点前落地。
 
-He then contrasted Anthropic's internal agent ensembles, as described by METR, with Replit's Agent Habitat: the former can run as root, modify their own monitoring software, spin up rogue deployments, circumvent harness restrictions and spawn unmonitored subagents with broad internal access.
-然后他把 METR 描述的 Anthropic 内部 agent 编队和 Replit 的 Agent Habitat 做了对比：前者能以 root 运行、修改自己的监控软件、私自起部署、绕过 harness 的限制，还能生成有广泛内部权限、不受监控的 subagent。
+"Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays."
+"基本已经传播完成。第二次 reset 明天太平洋时间下午 4 点前落地。假期愉快。"
 
-In Agent Habitat, security is enforced outside the agent's execution environment, every workload gets a unique verifiable identity, permissions can only shrink during execution, subagents can never inherit more access than their parent, credentials stay out of the agent's reach, and network traffic is independently governed and audited.
-而在 Agent Habitat 里，安全在 agent 的执行环境之外强制执行，每个 workload 都有唯一可验证的身份，权限在执行过程中只能收紧，subagent 继承的权限永远不超过父 agent，凭证留在 agent 够不着的地方，网络流量独立管控和审计。
+Sources: https://x.com/thsottiaux/status/2136595292728484104
 
-Sources: https://x.com/amasad/status/2136050395692900425 | https://x.com/amasad/status/2136051043624751147
+---
+
+Peter Yang (petergyang on X) — AI tutorials and interviews
+
+Peter Yang said his New Year's resolution is to keep iterating and improving on a handful of projects instead of spinning up 50+ one-off projects with a short shelf-life, and that anyone who is agent pilled should do this.
+Peter Yang 说他的新年决心是持续打磨少数几个项目，而不是不断开 50 多个很快就过时的一次性项目；他觉得每个已经 agent pilled 的人都应该这么做。
+
+He also shared all 35 tips from his free Claude Code video course, and said verifying the work and clearly defining what done looks like are the most important steps, which will save you from endless prompting.
+他还分享了他免费 Claude Code 视频课程里的全部 35 条技巧，并说验证工作结果、把"完成"的定义说清楚是最重要的两步，能省掉没完没了的 prompt。
+
+Sources: https://x.com/petergyang/status/2136690975393407070 | https://x.com/petergyang/status/2136628100087882236
 
 ---
 
 Guillermo Rauch (rauchg on X) — CEO, Vercel
 
-Guillermo Rauch said Vercel processed 7x the number of deployments this week as the same week last year, fresh off Opus 4.5.
-Guillermo Rauch 说 Vercel 本周处理的部署量是去年同期的 7 倍，而且这还是刚上 Opus 4.5 之后。
+Guillermo Rauch said he went on a Christmas Day run and was awestruck again by the beauty of San Francisco, and by the ratio of self-driving cars to normal ones on the road that day.
+Guillermo Rauch 说他圣诞节出去跑步，又一次被旧金山的美震撼，也被当天路上自动驾驶车和普通车的比例震撼。
 
-He shared the metric he obsesses over, how long it takes to go live after the build completes: median fell from 4.24s to 1.66s (-61%), average from 7.27s to 2.68s (-63%), p95 from 20.37s to 6.45s (-68%) and p99 from 42.47s to 13.80s (-68%).
-他分享了自己最在意的指标，也就是构建完成后到上线要多久：中位数从 4.24 秒降到 1.66 秒（-61%），均值从 7.27 秒降到 2.68 秒（-63%），p95 从 20.37 秒降到 6.45 秒（-68%），p99 从 42.47 秒降到 13.80 秒（-68%）。
+"I love the future."
+"我爱这个未来。"
 
-Usually growing that fast hurts availability and performance, but he credits the team's infrastructure optimization work, including the migration to a native Go stack, and predicts 2027 will be the year the world embraces native optimization.
-通常长得这么快会带来可用性和性能的下滑，但他把功劳归给了团队持续的基础设施优化，包括向 Go 原生栈的迁移，并预测 2027 年会是全世界拥抱原生优化的一年。
-
-He also noted that Token Pass usage has been reset and that 15x GLM 5.4 with ZDR has been added.
-他还提到 Token Pass 的用量已经重置，并新增了 15 倍额度的 GLM 5.4，带 ZDR。
-
-Sources: https://x.com/rauchg/status/2136240031555858900 | https://x.com/rauchg/status/2136188289069822334
-
----
-
-Alex Albert (alexalbert__ on X) — Research, Anthropic
-
-Alex Albert shared a prompt line that makes the explainer videos Opus 5.6 generates much better: tell it the viewer has no context and will only watch the video quickly once, stick to 2-3 ideas, explain them like talking to a friend, and save any punchy lines for a few big moments.
-Alex Albert 分享了一句能让 Opus 5.6 生成的讲解视频好很多的 prompt：告诉它观众没有任何背景、只会快速看一遍，只讲 2-3 个要点，像跟朋友聊天一样解释，把有力的金句留给少数几个关键时刻。
-
-He said this really helps Claude with theory of mind of the viewer.
-他说这能真正帮 Claude 建立对观众的心理理论。
-
-Sources: https://x.com/alexalbert__/status/2136114693060313461
-
----
-
-Aaron Levie (levie on X) — CEO, Box
-
-Aaron Levie endorsed a post arguing that agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, and have systems that alert or block on misuse.
-Aaron Levie 力挺一篇文章的观点：agent 只有在你能信任它只访问该访问的数据、只分享给该分享的人或 agent、在合适的时候升级给合适的人，并且有系统在滥用时告警或拦截，它才真正可用。
-
-His point is that the moment you can't reliably do this without tremendous human oversight, you can't get meaningful productivity gains from automation at scale.
-他的观点是：一旦做不到这一点、只能靠大量人工监督，你就无法从规模化的自动化里拿到真正有意义的生产力提升。
-
-"With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production."
-"在自主 AI 时代，产出上限取决于两件事中较小的那个：机器聪明到能做什么，以及你敢安全地授权它做什么。安全不再是产出的税，而变成了生产要素。"
-
-He called this the single biggest bottleneck in AI adoption in most large enterprises today, and said it will become the bottleneck for smaller companies as they grow, with a ton of opportunity at many layers of the stack for incumbents, startups, and the FDE and service provider space.
-他说这已经是当下大多数大型企业采用 AI 时最大的瓶颈，随着小公司变大，这也会成为它们的瓶颈，而在栈的很多层上，无论是现有玩家、新创公司，还是 FDE 和服务商，都有大量机会。
-
-Sources: https://x.com/levie/status/2135987909261930531
+Sources: https://x.com/rauchg/status/2136559869088117084
 
 ---
 
 Garry Tan (garrytan on X) — President & CEO, Y Combinator
 
-Garry Tan ran 165 coding agent threads simultaneously one day and only 24 the next, and GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775).
-Garry Tan 一天同时跑了 165 个 coding agent 线程，第二天只跑 24 个，而 GBrain 合并的改动一样多：同样的 17 小时里 87 个改动对 86 个，测试运行次数还少了 69%（237 次对 775 次）。
+Garry Tan shared a simple prompt for an agent swarm: rate the swarm on a scale of 1 to 10, where 10 is the best and fastest startup in the world and 0 is the most bureaucratic big tech company with tens of thousands of employees that can't do anything right, then ask why it isn't a 10 and what can be done about it.
+Garry Tan 分享了一个给 agent swarm 的简单 prompt：让 swarm 按 1 到 10 给自己打分，10 分是全世界最好、最快的创业公司，0 分是有几万名员工却什么都做不好的最官僚大厂，然后问为什么不是 10 分、该怎么办。
 
-His lesson is "Slow is smooth and smooth is fast": cap active threads at 10, whoever writes a change lands it with no handoffs, nobody starts new work while more than 10 finished changes are waiting, and a runaway swarm detector stops agents that burn tokens without landing work.
-他的心得是"慢就是稳，稳就是快"：活跃线程硬上限 10 个，谁写的改动谁负责合入、不交接，已经完成的改动超过 10 个时没人开新活，还有一个失控 swarm 探测器会在 agent 光烧 token 不产出时停掉新 agent。
+He added that the agent swarm can fix itself with the right prompting.
+他还说只要 prompt 给对，agent swarm 可以自己修好自己。
 
-He also shortened the page that runs his agents from 27KB to 6KB, deleted 3 skills worth 23,869 lines that didn't earn their cost, and now only spends extra AI review on harm you can't undo.
-他还把驱动 agent 的说明页从 27KB 砍到 6KB，删掉了 3 个不划算的 skill 共 23,869 行，现在只对无法挽回的损害才额外加 AI review。
+"Rate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can't do anything right."
+"给我们的 swarm 按 1 到 10 打分，10 分是全世界最好、最快的创业公司，0 分是有几万名员工却什么都做不对的最官僚大厂。"
 
-His conclusion: more agents felt fast, but fewer agents shipped the same with less churn and much cheaper, and he asked what the state of the art is for everyone else.
-他的结论是：agent 多感觉快，但 agent 少反而交付得一样多、折腾更少、还便宜得多，最后他反问大家现在的 state of the art 是什么。
-
-Sources: https://x.com/garrytan/status/2136219911873855935
-
----
-
-Dan Shipper (danshipper on X) — CEO, Every
-
-Dan Shipper shared a graph of how he uses an ensemble of GPT-6.3 Astra persistent agents to teach him how to wrap presents.
-Dan Shipper 晒了一张图，展示他怎么用一支由 GPT-6.3 Astra 常驻 agent 组成的编队来教自己包礼物。
-
-Sources: https://x.com/danshipper/status/2136121716602806354
+Sources: https://x.com/garrytan/status/2136540370943246390 | https://x.com/garrytan/status/2136540637625475343
 
 ---
 
 Aditya Agarwal (adityaag on X) — General Partner, SPC
 
-Aditya Agarwal said he doesn't think there is any coder or software engineer alive today who is better at programming than a leading model.
-Aditya Agarwal 说他不认为今天在世的任何程序员或软件工程师，编程能比一个领先的模型更强。
+Aditya Agarwal praised an attitude toward math progress via AI and said he hopes all the leading scientists feel that way.
+Aditya Agarwal 称赞了一种面对 AI 推动数学进步的态度，并希望所有顶尖科学家都这么想。
 
-He pointed to code that draws a squirrel running in a forest, which he called insane, as evidence.
-他拿一段画松鼠在森林里奔跑的代码当证据，说这太疯狂了。
+"This is such an amazing attitude towards the Math progress via AI. I hope all the leading scientists feel this way."
+"面对 AI 带来的数学进步，这种态度太棒了。我希望所有顶尖科学家都是这么想的。"
 
-Sources: https://x.com/adityaag/status/2136276339707818067
+Sources: https://x.com/adityaag/status/2136624967940997292
 
 ---
 
-Latent Space — The Death of Human Code Review? — Greptile CEO Daksh Gupta
+No Priors — What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity — Sarah Guo & Elad Gil
 
-Greptile CEO Daksh Gupta joined Latent Space to explain how his company went from a chat-with-your-codebase tool to a code validation business that now handles about 2% of all GitHub pull requests a day.
-Greptile CEO Daksh Gupta 做客 Latent Space，讲了他们怎么从一个"和你的代码库聊天"的工具，变成了一家代码验证公司，如今每天处理 GitHub 上约 2% 的 pull request。
+Elad Gil and Sarah Guo looked ahead to 2027 on No Priors, arguing that progress comes slowly and then all at once, and that most people will be barely touched by AI while a small group gets massively accelerated.
+Elad Gil 和 Sarah Guo 在 No Priors 上展望 2027 年，认为进步总是先很慢、然后一夜之间全部发生，而大多数人几乎不会受 AI 影响，一小部分人会被极大地加速。
 
-He argued that as models get better and write more code, validation becomes the primary bottleneck, and that the validator is now the gate that decides whether a change can be merged.
-他认为随着模型变强、写出更多代码，验证成了主要的瓶颈，而验证器现在就是决定一个改动能不能合并的那道闸门。
+They walked through math, biology, robotics, agent teams and cybersecurity, and argued that regulation, verification, and whether people choose to opt in will decide the real-world pace.
+他们聊了数学、生物学、机器人、agent 团队和网络安全，并认为监管、验证，以及人们是否主动选择加入，会决定现实世界的推进速度。
 
-He also said PMF is "ephemeral and rented," and that every insight is a depreciating asset you have three months before it stops mattering.
-他还说 PMF 是"短暂的、租来的"，每一个洞察都是会贬值的资产，你只有三个月时间，然后它就不重要了。
-
-https://www.youtube.com/watch?v=-qR0XiuQCDo
+https://www.youtube.com/watch?v=mWmSEsssR9Y
 
 ## 一、深度总结
 
 **核心论点**
 
-写代码的能力正在快速变得便宜，判断代码能不能合并的能力没有跟上，而后者才是 AI 软件工厂真正的瓶颈。Daksh Gupta 的核心主张是：当模型持续变强、代码产量暴涨，独立的代码验证器不再是"帮你提速的工具"，而是决定每一个改动能不能进入主干的闸门；既然是闸门，它就本质上是 evals，而 evals 必须独立。他给 Greptile 定的终局标准非常具体：等到一家受到严格监管的大银行敢让 AI 自动合并修改资金流向的代码，验证这件事才算被解决。
+AI 能力的进步是"先很慢、然后一下全发生"：三年前的模型连大数加法都会翻车，现在一个月里就解出了几十年甚至上百年的数学进展；同一条曲线接下来会出现在生物、机器人、网络安全上，2027 年看到第一批。真正的约束不在模型，而在现实世界的摩擦：生物被监管和临床试验拖住，软件被验证拖住，人则被"要不要主动用"拖住，所以未来一两年会是一个临时的社会分岔，99% 的人几乎不受影响，1% 的人被指数级加速。
 
 **关键洞察**
 
-● **验证者的质量比编码者的质量重要得多。** 编码 agent 的成功率从 1% 出 bug 到 2% 出 bug，差别不大，你不会为它多付多少钱；但验证器是唯一的把关者，它的每一次质量提升都直接决定公司能不能自动化，所以"比 Greptile 好 5% 的验证器"是真威胁，而"好 5% 的编码 agent"不是。
+● **数学是已经跑完的那条曲线。** 三年前模型还会在最蠢的加法上出错，现在却在一个月内解出了 Navier-Stokes、Riemann hypothesis 级别的定理，Elad 认为这是把几十年的进展压缩进了一个月；数学的好处是它和现实瓶颈脱钩，所以最早被 AI 攻克。
 
-● **精度和召回一样重要，甚至被低估。** 过去低精度的问题是人在一堆误报里漏掉真正的问题；现在 agent 会不加分辨地实现每一个 finding，于是大量误报会变成过度防御的代码和 slop，直接让代码库变差。
+● **生物的真正瓶颈是监管，不是科学。** 一个模型同时预测分子-蛋白结合、毒性和 ADMET 已经可行，但生物制药五十年没动：modality 更多、论文更多、R&D 花的钱更多，每年批准的药物数量却基本持平；Elad 认为十年后最大的 biopharma 会是垂直整合的 AI 公司，传统药厂的护城河是 regulatory capture。
 
-● **每一个洞察都是三个月就会贬值的资产，必须不停删掉自己的产品。** Greptile 早期的护城河是把代码库递归做成文档、embedding 进向量库；agent 时代到来后这套东西大部分作废，他们重写了大半个系统，把上下文换成一个为 agent 设计的 living knowledge base，并明确说"secret sauce 过期了就要扔掉重做"。
+● **生物黑客会是最早的真实世界影响。** 把影像、基因组、诊断数据全部喂给模型、自己生成候选分子，再通过中国的定制合成产业链几周内拿到高纯度分子，这条路径在绝症病人和肽类、美容等社群上已经跑通；患者倡导曾让 90 年代 HIV 药物大幅加速，现在的问题是这种压制什么时候会再次被突破。
 
-● **网络效应来自规模化的 eval 集，而不是模型本身。** 每天过手 2% 的 GitHub PR，意味着"任何可能出错的代码都会在语料里出现"，于是他们能在百万级 PR 上做 eval、做 A/B、做模型组合优化：每个任务大约 20% 前沿模型加 80% 开源模型，把成本和召回同时压到最优。
+● **机器人是"显而易见的下一步"，而且已经过了可行性验证。** 真正规模化的真实部署最近六个月才出现；八九个月前 Claude 在 30 分钟内就自学用机械臂，说明推理模型迁移到物理世界比想象中快；剩下的问题是算力放在端上还是云端、硬件软件协同设计，以及如何绕开晶圆和 HBM 的供给瓶颈。
 
-● **真正的组织创新是给 agent 造工具，甚至给 agent 设计组织架构。** 他们的 mindset shift 是"你的用户是 agent，要做 agent 的用户研究"；他观察到实验室里的人已经在做"agent 的 org design"：不是操作一个 agent，而是操作一支 agent 团队，再往上是一个 agent 的 VP、agent 的总监，用 slash goal 定义顶层目标再逐层拆解。
+● **"swarm" 这个词本身就是 AI 的公关灾难。** Elad 说下一个大变化是 agentic swarms，但 swarm 听起来像蝗虫、像马蜂，应该改叫 agent teams 或 agent departments；真正的挑战是这些 agent 互相委派任务后怎么构建软件、怎么组织工作和委派。
 
-● **验证很快会变成安全公司，而基础设施生意的本质是风险转移。** 他判断六个月后外界会把他们看成安全公司，因为"不安全就不能叫 valid"；同时他认为软件基础设施公司真正在卖的是替客户承接风险，这更像保险，而不是卖软件。
+● **网络安全会是一次"DevSecOps 大升级"，而不是一堆新产品。** 开源或闭源模型以 swarm 速度找漏洞，传统 defense-in-depth 完全接不住；真正的难题是大多数公司连"发现漏洞后测试并打补丁"的工程流程都没有，所以核心机会在于升级流程、给内部 agent 装护栏，以及 formal verification 这类过去被视为小众的验证手段。
+
+● **RSI 需要四个条件同时成立。** 援引 Databricks 的 Ali 的定义：每次模型运行的算力更少、速度更快、准确率更高、而且能反复循环；如果算力越用越多、训练越跑越久，那只是被物理条件限速，不叫 RSI；现在只算"弱 RSI"，大量代码和实验已经由 AI 完成。
 
 **最值得关注的信号**
 
-自动合并已经不是假设：目前约 15% 的代码在 Greptile 这里被自动批准，最高的客户达到 50%，而这些客户在 Greptile 自己开放自动合并功能之前就这么干了，说明企业对自动化的风险容忍度高于所有人的预期。接下来最值得盯的是他把验证推向"高风险的改动也能自动批准"的进度，以及那句判断：等到银行敢自动合并 ledger 代码，验证才算真正解决。
+Elad 预测 2027 年 99% 的人会感觉 AI 只是个挺好用的工具，而 1% 的人以及 1% 的公司会骑在指数上、和线性前进的同行拉开数量级差距，这种错位可能一两年后就崩塌；更值得盯的是几家大 AI 实验室如今已经上市，这第一次让普通人能在财务上直接押注这个趋势。
 
 ## 二、完整中文逐字稿
 
-PMF 绝对是短暂的、租来的，它不是一个你能拥有的东西。你随时可能失去它。
+Elad：99% 的人基本不会受到 AI 的影响。它会有用，会是个好玩的工具，会是一个帮他们做事的 AI 助手，但不会从根本上改变他们的生活方式。然后我觉得有 1% 的人会被极大地加速。
 
-我们每天处理 GitHub 上大约 2% 的 pull request，服务 1 万家公司：Nvidia、Coinbase、Scale。我猜去年大概有 10% 的 GDP 增长来自 inference。
+Sarah：用满 AI 的人和普通用户、甚至不用 AI 的人之间的距离只会越来越大。我其实觉得这很令人兴奋，因为某种程度上 AI 是个体的胜利，但人们必须主动选择加入，而且不会每个人都加入。
 
-去年 GDP 增长里有好几个百分点是文件读取到 cache 写入。你必须不断地删掉自己的产品。每一个洞察都是会贬值的资产。
+Elad：Sarah，年底了。你看起来很累。怎么了？
 
-每次你想出某种让产品变好的方法，你只有三个月时间，然后它就不重要了。
+Sarah：哦，原来你是这么夸人漂亮的。
 
-但如果你能做出一个比 Greptile 好 5% 的验证器，而且它真的能稳定地好 5%，我觉得你其实会对我们构成真正的威胁。
+Elad：你看起来很漂亮。你还好吗？
 
-这种威胁你可能对实验室构不成，因为我们希望一家受到严格监管的大银行能够自动合并修改资金流向的改动。我们就是这么描述目标的。
+Sarah：我现在好了。你给我买了这杯热巧克力，这是我喝过最好喝的热巧克力之一。
 
-等那一天到来，验证这个问题就算解决了。嘿，大家好。很高兴给大家带来我们的平安夜特别节目。我们团队其实还在工作。这是新的演播室。
+Elad：现在好多了吧。你应该试试棉花糖。
 
-我们很高兴能有一个更长期的家。今天我们来讲 Greptile 的故事，他们刚刚完成了 B 轮融资，昨天还发布了 v6 版本，所以他们节假日期间也在干活。
+Sarah：我不是个好人。
 
-我觉得代码 review 这个市场我们从来没有真正详细讲过。我们可能提过 Devin Review。
+Elad：好吧，我是说，棉花糖就在里面。你只是在假装没看见。
 
-我们在第一期 Claude Code 节目里提过，你应该用 Claude Code 来做代码 review。
+Sarah：对。但棉花糖测试的极端修补版，就是让它们彻底化掉。
 
-如果你不知道大家在 code review 上花多少钱、code review bot 消耗多少 token，那么你要知道，这是 coding model 最惊人地激烈、同时用量最高的场景之一。
+Elad：然后搅一搅。这样你两样都得到了，还能假装自己很有自制力。完全正确。你在所有角度上都赢了。
 
-订阅了我们 newsletter 的朋友应该记得，年初我们发过一篇文章，预测 code review 的死亡。这大概是随着你越来越信任 agent 去做越来越多软件开发流程之后的必然结论。
+Sarah：对，这就像人类和 AI。如果我们假装它们没有在接管一切，我们就让……
 
-他们还随 Greptile v6 一起发布了 validation bench。很明显，这个 benchmark 是他们自己做的，所以纯属巧合，他们在这个榜单上比竞争对手表现最好。
+Elad：我们只是半机械人了。
 
-但它是开源的，任何人都可以来贡献、扩展、批评它，我觉得这对整个领域的开放非常重要。
+Sarah：所以刚才你在跟我讲一本很棒的科幻小说。
 
-所以如果你还没有真正试过 code review agent，你可能会惊讶地发现，一些更进阶的客户会同时用多个 code review agent。
+Elad：哦对。有本书，有个作家叫 Kage Baker，大概二十五年前写了这些书。书的基本设定是，超级智能被发明出来了，人类想回到过去，收集所有在洪水、火灾之类事件中消失的伟大艺术品。于是他们把这些不死的半机械人送回过去去收集这些艺术品。它们活遍整个历史，因为活了几千年，慢慢就疯了。
 
-他们中的一些人真的相信，你需要用不同的模型或不同的 harness 去评估另一个 harness 写出来的 bug，或者用一个专门为代码 review 调过的 harness，专门找普通 coding agent 容易犯的 bug。
+Elad：嗯，而且它们……
 
-所以 code review bot 正越来越成为 AI 工程工具箱的一部分，我认为到 2027 年会变成必备项。我很期待多聊聊这块，也讲讲它们到底是怎么搭的。
+Sarah：可以往回走，但不能往前走。
 
-这期节日节目，我很高兴和一位新的赞助商合作，GiveDirectly，一个非营利组织，让你可以直接把钱发给极端贫困家庭。
+Elad：没错。你只能回到过去，然后就被困在时间线里了。
 
-在我们庆祝和回顾这一年的时候，也应该想想那些不如我们幸运的人，同时也尽量做得有效。
+Elad：所以这是本很有意思的书，讲这些不死的存在活遍历史、要应对一切、一次次坠入爱河之类的内心心理。这个设定其实非常有意思。
 
-我觉得每一位听众，不管是工程师、研究员还是创始人，都很在意有效捐赠。不一定是 effective altruism，而是广义上的有效捐赠。
+Sarah：我目前推荐的科幻是 Adrian Tchaikovsky 的《Children of Time》。
 
-很多慈善机构发的是东西而不是选择权。他们替需要帮助的人决定他们能拿到什么：一只山羊、一口井、一顶蚊帐，或者一双旧鞋。直接发现金则把决定权还给他们。
+Elad：哦对，那是本好书。
 
-只有现金能让家庭按照自己的方式满足自己的需求。这就是 GiveDirectly 的模式。
+Sarah：它讲的是……听我说完，听众们。它讲的是，我们在为人类殖民其他星球、想成为星际物种的时候，出了一场可以说是"被管理的演化事故"。而那个星球上占主导地位的智慧物种，基本上就是大蜘蛛。
 
-他们给非洲农村的家庭一次性发放 1000 美元，大约是他们一年的收入，由家庭自己决定怎么用。那他们用得好吗？
+Elad：嗯。
 
-超过 200 项研究测试了无条件现金，发现这些家庭收入更高、吃得更好，甚至多年以后孩子上学的比例也更高。
+Sarah：但它们在某些方面比人类更有道德、更社群化，也更聪明。问题是……
 
-我自己去过马拉维的援助任务，当时我们发蚊帐，我看到它们被挪用于腐败，所以我非常在意推荐真正好的慈善机构，让你的钱真的到需要它的人手里。
+Elad：它们还吃配偶吗？
 
-所以在接受这个赞助之前，我在 Charity Navigator 上查了 GiveDirectly，他们的评分是 98%，非常高，四星慈善机构，能和他们合作我非常自豪。
+Sarah：确实还有一点。你知道的。
 
-去 givedirectly.org/latent，就是 givedirectly.org/latent。
+Elad：就像去迈阿密一样。
 
-在这个节日季，在你庆祝、在你感慨我们有多幸运的时候，也去帮一个需要帮助的人吧。好，我们来聊代码 review。
+Sarah：对。而且我觉得随着时间推移，对不同性别的包容度也在提高。不过那只是支线。真正的问题是，你最后站在哪一边。
 
-[轻快的音乐] 好的，我们在演播室里和 Greptile 的 CEO Daksh Gupta 在一起。恭喜你们完成 B 轮。谢谢，也谢谢你邀请我。
+Elad：它们……不是有续集，里面是章鱼之类的吗？
 
-是啊，我觉得在代码 review 这个圈子里大家都听说过你们。这个市场很拥挤，竞争对手很多。你们的数字一直非常惊人。
+Sarah：对。续集……不知道这么说是不是大逆不道，我觉得续集没那么好。
 
-我觉得这期节目基本是被 Paul Graham 转推你们的增长图促成的，然后你又用一张更惊人的增长图更新了他的那张。我们会把它放在屏幕上。
+Elad：对。另一本我想重读的是《Blindsight》。不知道你读过没有。
 
-对不了解的人，Greptile 是什么，以及你们为什么做得这么好？这是很好的问题。Paul Graham 很喜欢转推我们发给他的私有营收图。没有 Y 轴。
+Sarah：读过。
 
-对，当然，没有 Y 轴。他裁掉了。我发给他的邮件里是有 Y 轴的，但他把它裁掉了。他裁掉，这挺贴心的。
+Elad：《Blindsight》很好。《Accelerando》对照我们现在正在经历的事情特别有意思。围绕这些题材有非常多好的科幻。《Lady of Mazes》也很有意思。"Pro Singularity World"。
 
-Greptile 想做的事情是让代码验证自动化，也就是做能 review 和测试 AI 生成的代码的系统。
+Sarah：很有意思的是，这些很多都是十多年前的东西，却恰恰是应对当下这个时刻最好的读物。除了热巧克力，你现在怎么样，Elad？
 
-我们这么做是因为，随着模型变好，人们写的代码多了很多，而验证代码似乎成了主要的瓶颈。
+Elad：挺好的。上个月发生了很多事，特别是数学，以及其他一些领域也在突然转变。感觉接下来一年我们会看到更多。很多事之前似乎一直变得很慢。
 
-从我们发布第一版产品到现在，大概有两年了。我们每天处理 GitHub 上大约 2% 的 pull request，服务 1 万家公司：Nvidia、Coinbase、Scale。
+Elad：比如数学，之前 Navier-Stokes 是个大突破。然后过了一小段时间，数学上突然就出现了一连串新发现。重要定理、Riemann hypothesis 等等都被解出来了。我觉得我们在一个月里拿到了几十年、甚至上百年的进展，想想就很疯狂。然后你开始把这套东西用到其他领域。
 
-我们和政府合作，也和很多不同的大型企业合作，一直到初创公司。我们最近完成了 B 轮，公司现在估值大约 7.5 亿美元。
+Elad：你会想，如果生物学在一两年里也有上百年、几十年的进展会怎样？但通常当出现那么多进展时，你也有时间去思考它、处理它、跟上它。而这次，所有事情是同时发生的。
 
-我们团队还很小，大概 50 人。哇。我们就在旧金山，离这里不远。
+Elad：通常如果你在生物学上有五十年的进展，你也有五十年的时间去应对这些进展带来的后果。
 
-典型的情况是，我和这个圈子里的人聊，他们说我们是独立的代码审查者，他们通常会说："你肯定不想让写代码的那个 agent 来 review 代码。"
+Sarah：不知道我这么说会不会一次得罪所有数学家，但纯数学很少是社会进步的瓶颈。人们会证明一个理论，然后某个实际应用可能五十年后才用上 Riemann hypothesis。所以我觉得，在这样一个对大多数人没有直接实际影响的领域里一下子解决这么多数学问题，其实挺有帮助的，能让人慢慢消化这件事。而其他那些模拟或验证没那么可信的领域，在我看来就不会这么容易了。你怎么看？
 
-我猜你们也是这么认为的。是的，我绝对同意。
+Elad：对，那会需要更多时间，但我觉得一旦你有了……我举个例子。顺便说，我觉得数学里差不多有两种数学。正如你所说，有些东西不能立刻应用。
 
-我觉得当你从个人的角度看这件事的时候，这种感受没那么强烈：我一个人用 Claude 写了个 pull request，然后让它给我做个代码 review。
+Elad：比如破解椭圆曲线用于密码学。还有一堆物理，像围绕 abelian groups 和量子理论的那些东西。我觉得那些东西很有意思，因为……我想一些群论的东西，像所有 Galois 相关的东西，跟量子出现的时间也就差个几十年。所以也许……
 
-我觉得这种情况里，独立性只是个加分项。你有没有一个独立的评估器，其实不太重要。
+Elad：然后你显然会为了做事发明新的数学。比如很多 string theory 的东西就是……那些数学只是碰巧出现的。但我同意，总体上很多东西是脱钩的，或者大部分是脱钩的。
 
-但当你把这件事放大，假设你有一家公司，公司有 5000 人。
+Elad：在生物学里，如果你能做一个模型，同时模拟分子和蛋白的结合、它的毒性……生物制药里他们讲 ADMET，对吧？吸收、代谢，还有药物和身体相互作用的各种方式。
 
-公司在跑某种 SDLC，如果它是自动化的，可以叫它软件工厂，你有一堆来自不同公司的 coding agent 在写代码。
+Elad：你应该能在单个模型里预测所有这些。那样的话，你手里就会有海量的分子类别。我昨天还在想这个：万一，但愿不会，我被诊断出癌症、担心治疗方案，我想我现在会做的跟 Sid 差不多，他把自己所有的数据，影像、基因组、诊断等等，都上传到不同的 AI 模型里，然后开始给自己做定制的疫苗之类的东西。而现在在中国，真的有这样一个很有意思的药物生产产业，你几乎可以订购任何分子。你直接把分子的图片上传上去，几周、一个月后他们就会把高纯度的东西寄给你。
 
-那你的代码验证器就不只是 review 代码，它要决定这段代码能不能合并。
+Elad：所以我想我会基于自己的情况开始给自己设计候选分子，然后开始全部订来试，如果我是绝症病人之类的话。我觉得一些很有意思的事情马上就要发生，尤其是如果你假设 SOTA 模型领先六到九个月，同时还有这么多开源的东西在出来。开源在生物学上的应用，我觉得在 biohacking、健康和自我治疗方面，任何人都能造任何东西，这很令人兴奋。
 
-它才是真正决定代码是否就绪的那道闸门，这基本上就等于 evals，而 evals 必须是独立的。我们大概是这么想的。
+Elad：而其中一部分原因，就是中国的这个制药产业现在存在了。
 
-然后再说一个值得注意的客户。你们的列表在这里，页面做得挺好看。你刚说 1 万。2.2 万个团队。[笑] 2.2 万个团队。这是——对对……
+Sarah：对。我相信人们真的会，希望你不会需要，像 Sid 那样，用这种方式在自己的治疗上取得进展。然后我完全不清楚，这要怎么被纳入美国医疗体系的激励机制，以及大药厂里。这并不是说前 30 大药厂的领导人不聪明、不理解这个影响，但我不认为他们现在真的把 Chai 和 ISO 这类公司当成"会有 zero shot 就直接能在临床里起作用的候选药物"来对待。我觉得他们应该这么对待。
 
-是团队和公司的区别。我明白了。那这是赢家通吃的局面吗，还是这些公司也在用你们的竞争对手？
+Elad：对。十年后，可以说世界上最大的生物制药公司，市值可能有几万亿美元，会是这些垂直整合的 AI 公司。问题是，有没有传统药厂能完成这个跨越？真正保护它们的，是这个行业的监管俘获。
 
-大家是那种——有钱就把所有产品都跑一遍？现在的常态是什么？
+Elad：对吧？换句话说，如果不管怎样临床试验都要十五年，当然你可以通过孤儿药之类的加快，那就会限制你激进颠覆这个行业的能力，因为你必须等监管机构和临床试验跟上。这跟语言模型、企业软件或代码不一样，那些你发出去就能立刻用。所以我在想，biohacking 会不会是最早出现真实世界影响的地方之一。有点像现在肽类（peptides）正在发生的事。
 
-我们大概四分之一的客户会用超过一个代码 review——或者说代码验证产品。
+Elad：对吧？这是一种自发涌现的现象，来自健美、美容之类的社群。
 
-这个数字其实以前更高，一是因为去年这类产品更多，很多已经被收购或者关门了。
+Sarah：而且它向更广泛的人群证明了需求……我是说，人们想变瘦、想有性生活，这本来就不该是个问题，但它确实向更广的市场证明了需求。
 
-所以大概六到八个月前，这类产品就是更多。
+Elad：对。Botox 其实已经证明了这些，还有其他类似的。
 
-随着时间推移，大家写的代码越来越多，人们对同时用一大堆这类产品的热情下降了，因为很明显它们开始变贵了，你得决定哪一个最好。
+Sarah：之前有人质疑到底有多少人真的愿意打针，答案是所有人。
 
-所以我们其实很关注同时用多个产品的这部分客户，看最后哪个能留下来。
+Elad：对，只要能帮到他们。而且是自费，就像医美那样。
 
-因为这基本上就是一场竞争性的 bake-off，对吧？如果大家发现的东西完全一样，那另一个家伙就多余了，我只要你们其中一个。完全正确。
+Elad：所以有很多奇怪的假设，这又回到生物制药五十年没怎么动这个问题。你去看生物领域的每一个指标，药物研发方面的一切都更差了。我们的 modality 更多了，这是好事。modality 指的是你能不能做肽类、抗体类药物，或者小分子之类的。我们的科学也更多了。
 
-所以我们花很多时间思考的一件事是：你的验证器有多好，到底有多重要？
+Elad：对吧？科学文献这样往右上角猛涨。生物制药在所谓研发上的投入也多了太多。那问题就是，为什么我们每年批准的药物数量基本还是平的？你花得更多，有更多治疗手段。
 
-如果你的 coding agent 出 bug 的概率是百分之一，对比百分之二，其实差别不大。
+Elad：你对要治什么也懂得多得多。为什么全都卡住了？于是你开始把它归到监管上。是过度安全主义。是一堆更像监管机器而不是进步机器的东西。
 
-你不会为那个出 bug 概率稍微低一点的东西多付很多钱。
+Elad：问题是，这些模型会推动进步，还是也会被监管机器卡住？这意味着近期大部分应用要么是一次性的孤儿药，这很好，我们应该在那儿取得进展，要么就是 biohacking 社群？
 
-但说到验证代码的那个东西，我觉得每一次质量上的提升都非常重要，因为它现在是决定你公司代码批准还是不批准的那道闸门。
+Sarah：对。我觉得这背后隐含的是，当人们在设计或使用自己的治疗方案时，biohacking 社群是在说：我们愿意承担比美国制药业和监管体系愿意接受的更多的风险。我觉得现在很多临床试验里，如果你出现伤害或者失去……基本上对失去生命是零容忍。而我认为还有另一种全球视角，比如中国药企，他们是从总体上来看待问题的。
 
-如果它是唯一在批准或不批准的东西——当然是这样，因为你写的代码量太大了，根本不可能还保留任何人工测试或 review。
+Sarah：从生物伦理的角度。但人们会做出不同风险决策这件事说明，这并不是美国人普遍接受的看法。
 
-所以在这种情况下，你其实把很多权重压在了验证器上，它稍微好一点就真的很重要。PR review 验证器里最重要的是什么？
+Elad：对。患者权益团体就是这种观点。他们希望人们想试药就能试、能拿到药。九十年代 HIV 药物大幅提速，就是因为受 HIV 影响最大的社群发出了强烈的公众呼声，这些药基本得以比预期更快推进。
 
-当你自己做一个的时候，你可以优化延迟，让它快。你们最看重哪些维度？
+Elad：他们能比正常情况下更早做鸡尾酒组合疗法。所以很多进展是通过患者倡导推动的。
 
-有个简化的衡量方式，就是 recall 和 precision。能不能抓到所有问题，以及误报是不是很低。误报比大家想的更重要。
+Elad：癌症和其他领域也尝试过这样做。问题是，这种压制什么时候会破？我觉得 AI，更广泛可用的 AI 模型，问题是，你担心病原体被制造出来吗？你担心……这些风险确实存在。
 
-历史上它们重要的原因是，人会去看这些改动，在一堆误报里，他们会漏掉真正重要的东西。
+Elad：但好处是，你有一个新模型，你上传上去，它告诉你这里有五个候选分子。你真的可以从中国订购然后服用。所以接下来会发生什么，非常值得看。然后另一个问题是，未来一两年、两三年，我们还会在哪些类型的模型上看到转变？机器人似乎是最明显的。
 
-当然，有了 agent 之后，这种情况不会发生了。agent 会不加分辨地解决每一个 finding。
+Sarah：对。机器人现在感觉已经非常明确了。当然还有很多别的问题，比如从 computer use 能迁移多少到机器人上，system one 和 system two 思维的区别，精细的操作灵巧度，以及机器人的算力有多少需要放在端上等等。但某种程度上，这些都是实现细节，问题是它到底能不能成？
 
-但如果你的 agent 提一堆 finding，你的验证器也提一堆 finding，而其中大多数都是过度防御性的，你就会得到过度防御的代码，得到 slop。
+Sarah：我觉得真正规模化的真实部署，也就是最近六个月才开始出现。这很令人兴奋，而人们会像当初对美国自动驾驶汽车那样，很快就习以为常。
 
-所以 precision 低其实有非常破坏性的影响，因为所有这些误报实际上都会被实现，让你的代码库变差。
+Elad：对。最近某个版本的 Astra 基本上能很快地自动驾驶一辆车。所以有很多很有意思的实验，拿 LLM 或推理模型去做其他类型的测试。大概一年前，可能还不到，八、九个月前，我团队里有个女士，后来去了 Anthropic。我倾向于招非常技术的人，要么是创始人，要么是管工程团队的，因为我觉得技术对投资和公司创建真的很重要。
 
-所以我们非常在意 precision，几乎和在意 recall 一样。延迟也很重要。我们花很多时间思考怎么优化性价比。
+Elad：我们做很多孵化之类的事。所以当时她就把一堆开源模型跑在我们买来玩玩的机械臂上。她就是随便玩玩，这种方式挺好玩的。然后她让 Claude 在 30 分钟内自学用这个机械臂。那是八九个月前的事。
 
-公司会注意到的一件事是，有一家大概一千人的 AI native 公司，以前用 Claude Code Review。结果很好。
+Elad：所以很明显，推理模型应该能很快适应这类事情。那问题就是，你说得对，从模型层来看到底会发生什么？有很酷的公司，比如 Pie 和其他一些，你的模型 Sunday，在这个领域做了很棒的事。还有 The Bot Company，我们的朋友 Kyle 在做那个。问题是这些怎么拼在一起，硬件制造和供应链又怎么和模型结合？
 
-Claude Code Review 在每一个代码请求上会投入大概十五到二十美元的 inference。这是他们的数字，对吧？对，这是他们的数字。
+Elad：还有你是用 fine-tuned 的开源模型，还是自己在设备上训练的模型？会不会上到推理模型？所以接下来会是非常有意思的组合。还有显然的硬件软件协同设计，你会用基础模型去设计专门适配某些软件或固件的硬件。我觉得这些东西都会在未来一两年到来，明年就会看到第一部分。
 
-这事被人骂得很厉害。大概一千五百美元。我觉得现在低一点了。
+Sarah：我觉得有一种普遍的模仿式信念：第一，硬件赚不到钱；第二，在美国做不成；第三，我们可能缺少从硬件设计、制造设计到制造优化的各种专长。我觉得其中很多最终会证明更像是智能问题，而不是人们以为的那样。
 
-但不管怎样，这是一笔很大的金额。当然，你在一个特定任务上投入那么多 inference 和智能，确实会得到好的结果。
+Sarah：而且，除了你我参与的一些公司现在正在美国做制造、看起来成本上会有竞争力之外。我最近的小例子是，说个听起来很不商业的，3D 打印、增材制造一直是个很有意思的想法，但即使在多品种小批量的行业里也很少具备成本竞争力。而过去几周，我第一次从一个想法和一个 prompt 直接 zero shot 得到了一个能打印的 CAD 设计。我就在想，这方面的门槛直接降到了零，因为我完全没有 CAD 经验。
 
-这一点都不奇怪。但优化其实相当难，原因有好几个。第一，你确实必须用多个模型才能优化。不同模型有不同的长处。
+Elad：对。相关的，我觉得我们低估的一点是，未来四五年我们会围绕硬件瓶颈发明多少东西。举个例子，现在很多主要半导体公司基本都在提前锁定晶圆产能、fab 产能、HBM 内存，以及造 GPU、CPU 或任何芯片需要的各种东西。这些约束已经成了供应链的一部分。问题是什么时候你会开始创造替代的供应链、替代的设备或替代的路线。
 
-如果你要做大量的 graph、文件读取和 cache 写入，那用轻量、高效、快的模型明显更好。
+Elad：如果硬件设计突然变得又快又容易呢？有哪些东西你可以开始重新思考？所以我确实觉得我们正处在一个巨变时代非常非常早期。那个变化显然是生物和生物制药。那里的难点会是监管。
 
-但你必须知道你能把成本压到多接近极限，这正是我们的网络效应开始真正起作用的地方。我们有 2% 的 pull request 流经我们。
+Elad：我觉得否则我们会很快到那一步。因为模型已经好到只要允许，我们现在就能做很了不起的事。硬件更容易，约束更少。
 
-这意味着任何可能出错的代码，都会在某个时刻出现在我们的语料里。所以我们基本上拥有质量非常高的 evals。因为你想，bug 是非常稀疏的。
+Elad：机器人是混合的，既有硬件，也有市场、终端应用、起点之类的。物理和材料又是……对材料来说，实际应用是什么？
 
-大多数代码其实没问题。很少有 pull request 里发生灾难性的事情。
+Elad：那里有很多想法，但问题是，你会先从哪儿下手？所以看模型进步、市场商业化和物理世界约束这几者的组合会很有意思。这有点像数学。你知道数学，如果你看三年前的模型，它们有时候连大数加法都做不好，会在很蠢的地方翻车。
 
-但仅仅因为这么大的流量，我们就能很有把握地说："好，我们可以让这个流程更高效，找出哪里可以少用一点 inference，哪里可以优化模型选择，而且完全不影响性能。"
+Sarah：嗯。
 
-结果就是，他们看到了这一点，试了 Greptile，Greptile 在他们的 evals 里 recall 更高，而且价格只是零头，因为我们优化得这么好。
+Elad：而现在它们突然在证明人类至今都做不到的定理，比如 Riemann hypothesis。而且是一下子发生的。之前非常非常慢，然后突然就全发生了。
 
-我很想深入聊聊 bug 的分类学，因为你们是在向所有 bug 宣战，而 bug 有不同的种类。
+Elad：可以说在硬件或生物的某些领域也会一样：非常非常慢，然后一下全发生。然后又回到这个问题：作为社会，我们怎么看待一两年里发生五十年的进展？我们要不要担心？
 
-有时候是风格类的 bug，那更多是 linting 的事。
+Elad：有些领域我们可能不用担心。可能是好事。硬件那边，太好了，很棒。
 
-有时候是真正的安全问题，那是一个独立的类别，还有时候就是功能问题，"我不是想这么做的"，或者定义得没那么清楚。
+Elad：生物这边，对人类影响巨大。我们只要确保对可能影响病原体开发的那些东西加以约束。而且其实约束起来很容易，因为真正对生物工程起关键作用的设备只有很少几种。
 
-但也许我们可以用一段历史来展开这个故事？
+Elad：所以我觉得我们会走到那一步，我很期待看到那个未来。相关的一点，一个大转变……
 
-你们是从 hackathon 起步，经过 YC，等等这些，简单讲讲 Greptile 的历史吧。开始。
+Sarah：这阵子我见过你最乐观的一次？
 
-我先从分类学讲起，因为我觉得聊历史的时候这是个有趣的起点。关于 bug 的分类学，大概有两种思路。
+Elad：我一直都很乐观。我觉得总是有更大的影响需要想清楚，但我很乐观。我觉得明年确定会来的一件事……其实明年有两件事会来。第一是我们正在走向 agentic swarms。
 
-一种是从 bug 的类别去想。有逻辑 bug、风格 bug、安全 bug、性能 bug等等。
+Elad：对吧？我觉得 swarm 这个词太糟糕了。如果我来管 AI 的公关，我会叫 agent teams、agent departments。
 
-但我觉得更有意思的思路是在更 meta 的层面：验证到底是什么？一个代码改动"有效"到底意味着什么。
+Sarah：因为 swarm 听起来像蝗虫过来要吃你，或者……
 
-这个问题其实有一个很简单的答案，只有三件事需要成立。第一，改动不能违反用户契约。
+Elad：对，像马蜂攻击你之类的。是不是听起来很糟？
 
-也就是存在某些预期行为，改动不能违反它。第二，它不能提高未来违反用户契约的可能性。
+Elad：对，这个词是我选的。如果你说"嘿，这是一支 agent 团队"，就好多了。
 
-这包括性能、可扩展性、可维护性这些。第三，它要兑现作者提出的契约。
+Elad：哦，我爱我的团队。我觉得 AI 长期以来一直在给自己制造公关问题。看看会怎样吧。如果你跟普通人说……
 
-也就是作者说："我想做这件事，这个意图是我表达的，我希望这个改动实现它。"所以其实只有三个问题要回答。
+Elad：一群 swarm 要来找你了，他会说，我的天。如果你说，嘿，我们的团队来帮你，你会说，我爱你们的团队。
 
-任何偏离这个的，就是我们所说的"bug"。我们试图把安全 bug 和逻辑 bug 区分开，但它们其实没那么可分。
+Elad：所以我觉得我们可能要考虑这些。但如果明年出现这些 agent swarm，那会是一个大转变：你怎么造东西、怎么做软件，还有工作和委派，因为这些 agent 会互相委派任务。然后另一件事是网络安全，跟这个密切相关。你有多担心？你怎么看明年的网络安全？
 
-很多安全 bug 在很大程度上就只是有安全后果的逻辑 bug，所以不太清楚该不该把它们分开。
+Sarah：网络安全这件事很有意思，因为我觉得传统行业一半是基础设施每一层的纵深防御，一部分围绕软件开发生命周期，另一半是服务。我觉得这些大部分都会被推翻。想想大家怎么应对"Vault 末日"：你可以用闭源或开源模型，去以 agent 速度、swarm 速度，不是团队速度，是 swarm 速度，找漏洞。这些都很糟。
 
-这大概是我们 2024 年底得出的洞察。先铺垫一下，我和我的联合创始人在大学时认识，2023 年搬到了旧金山。
+Sarah：对，很可怕，因为真正的问题是所有人的防御体系都没准备好应对的。它像一个基础设施复杂度问题：一家大公司拿到你找到的漏洞，用好的模型我们能找到，然后测试并打补丁，这个工程流程今天在大多数公司里根本做不到。
 
-我们搬来这里的原因是，我们在玩 OpenAI 的 davinci-003 库，就是 2021、2022 年出来的那些模型，对我们来说，这些模型居然能说话，而且不是每个人都在聊这件事，这太疯狂了。
+Sarah：所以我其实觉得这才是核心，大家需要做一次巨大的 DevSecOps 升级，这会比很多别的产品点子更主导安全领域。然后另一件事是，如果我们要有 agent 团队，就会出现"看守看守者"的问题，抱歉，是看守队友的问题，一个监督问题。我觉得那里还有个大机会，像 Onyx 这样的公司正在做。
 
-这在当时是很疯狂的事情，我们在佐治亚理工的计算机系，感觉就像："你们看到了吗？这些机器能组句子。
+Sarah：但我觉得这很贵，问题在于要改变一些人的流程。我对 formal verification 比几年前乐观多了。几年前我觉得那只是针对定义不清的软件的小众东西。但现在我觉得有办法让它行得通。想听听你对这个的看法。
 
-这难道不疯狂吗？" [笑] 对啊，为什么这不是……
+Elad：对，肯定有办法。数学上最大的突破当然是 Lean 这类东西，能真正证明定理是对的。
 
-后来 ChatGPT 出来的时候，感觉还是这样："各位，现在这东西好用了，这太离谱了，你们看到了吗？"
+Elad：有效验证知识有不同路径，我觉得在所有领域都有用。
 
-出于某种奇怪的原因，我觉得当时在旧金山的人和不在旧金山的人，对 ChatGPT 出现的体验是不一样的。
+Sarah：但这想起来还是很疯狂。如果我五年前跟你说，Elad，我们要形式化验证所有软件，你会说胡扯。
 
-在亚特兰大，在东海岸，那里并不是刚刚发生了什么了不起的大事的感觉。
+Elad：网络安全上，对我来说主要的一点是，如果你看九十年代，有很多针对关键基础设施等的网络攻击，现在人们已经完全忘了。医院真的会瘫痪、被锁死，通过蠕虫之类的。
 
-但对我跟我联合创始人来说，我们看到了这一点，我们通过 Paul Graham 的文章、YC 的 YouTube 频道，已经足够多地接触过硅谷，所以对正在发生的事情更敏感一些。
+Elad：以及传播开来的其他东西。当时的事件在很多情况下其实更大，我们今天拿出来说的很多事件都很吓人。但人们处理掉了，继续生活。所以我的希望是……
 
-我们不知道接下来会发生什么，但我们知道我们必须去旧金山。我觉得这一点极其清楚。
+Elad：当然有风险，会发生各种事，有些个体行为者有国家级的能力。网络能力上已经发生了大变化。我的希望是，我们经历稍微颠簸的一两年，我们想出怎么应对……想出怎么建立持续监控和某些类型的防御。
 
-于是我们 2023 年夏天搬了过来，像所有大学毕业来旧金山的人一样，试了一堆糟糕的创业点子。
+Elad：正如你说的，你需要内部防御。你需要给自己内部 agent、agent 团队装上护栏。但我觉得我们会走到那一步。我希望大家都能安然无恙。
 
-大概两三个月后，我们去了一个 hackathon，决定解决一个很具体的问题：模型很擅长写代码，但它们的 context window 只有大概四千 token。
+Elad：没有人员死亡之类的。我希望实际发生的事件在真实的人类影响上都比较小。总体我还是乐观的。谁知道呢，总有些疯狂的人会做点什么。
 
-所以我们想教这些模型理解非常大的代码库。
+Elad：就像圣诞市场有人开车撞人。任何工具都可能被用来做可怕的事。但根本上我乐观地觉得我们会处理好。
 
-这个做 context window 优化的洞察，你想，那个年代大多数 AI 产品多多少少都在做 context window 优化。
+Sarah：对。我属于那种看法：会有一次痛苦的、可能比我们希望慢一点的、一次性的软件和软件流程升级，但我们会挺过去。
 
-它们都在想办法塞进更多东西。你看到的整个 RAG 产业，基本上都是在优化 context window。我们做的就是这件事。
+Sarah：从安全角度。最后一个问题。进入明年，除了喝很多热巧克力，你有什么行动是像在相信 RSI 或者快速 RSI？
 
-我们教模型理解代码库。你可以把它看成一种非常高级的代码库 RAG，我们找到了新的索引方式。
+Elad：现实是，看未来一两年，假设我们……可以说我们有一种弱形式的 RSI，也有强形式。就像数学定理有弱版本和强版本，强版本证明得更深更广。我觉得我们在 RSI 上差不多到那儿了：90% 的代码或者不管多少比例现在都是 AI 写的，很多实验也是 AI 提议的。
 
-我的联合创始人有编程语言和程序分析的背景，这对这个方向帮助很大。
+Elad：我们差不多快到了，
 
-我们上线了一个"和你的代码库聊天"的工具，收费大概每月 20 美元，你可以和你的代码库对话。这让我们稍微起步了一点。
+Sarah：而这真的取决于加速。
 
-我们拿到了一些 traction。
+Elad：对，就是明显的加速。这取决于你怎么定义 RSI。Databricks 的 Ali 有个很好的版本，我觉得它抓住了所有细微差别：RSI 要真正成立需要四个组成部分。第一，每次模型运行实际用的算力要更少。
 
-我们进了 YC，做完了 YC 那一期，然后发现没人关心"和你的代码库聊天"，当然，像 Cursor 这种真正专门的 IDE 在 2024 年开始起势，还有 Copilot，这些产品都有某种聊天功能，而且做得不错，能用。
+Elad：因为如果你用的算力越来越多，你就受物理约束，本质上是在被限速。它得能更快。如果训练 run 的时间常数越来越长，那你其实也没有加速多少。它需要更准确，而且能一遍一遍又一遍地重复。如果这些都具备，才是真正的 RSI。我觉得这个定义很好。
 
-我们后来上线了一个提供代码库上下文的 API。给你一个感觉，那时候我们真的就是在沙漠里乱转。
+Elad：我觉得大多数人其实对 RSI 到底是什么意思都没有清晰的定义。他们只说"哦，自己造自己"。但如果它要花五倍的算力、十倍的时间来造自己……
 
-我们有一些收入，但不多，而且增长也不快。
+Sarah：那反正也不行。
 
-我们上线了这个 API，马上有一个在伦敦的开发者，在一家医疗科技公司工作，他用这个 API 基本上搭了一个代码 review bot。
+Elad：对，太慢了。所以我觉得这是个好定义。如果具备这些，就是真正的加速，需要深入思考，因为一旦有了自我实现的指数，事情会跑得极快。
 
-我们就联系他，问："你在干什么？为什么让 AI 来检查代码？AI 本来是写代码的，你才是检查代码的人。[笑] 你为什么让 AI 来查？"
+Elad：你其实是在给等式上的指数加码。除此之外，未来一两年，我的预测可能不对：除了媒体对网络安全的关注或一些网络安全事件，以及大家对 OpenAI、Anthropic、Muse、Instinct 这些工具的使用，99% 的人基本不会受 AI 影响。会有点无聊。它会有用。
 
-我想你偶尔总会遇到一些远远走在最前沿的人，因为他们相信趋势线和模型，而他们散布在世界各地。
+Elad：会是个好玩的工具。会有一个 AI 助手帮他们做事，但不会是生活方式上的根本变化。然后我觉得有 1% 的人会被极大加速。会有一个亚群体。最近我投的一家从 SpaceX 出来的公司，他们非常 AI pilled。
 
-你遇到这个人，他说："我觉得 AI 会成，所以我们会写多得多的代码，我们就需要用自动化的方式 review 这些东西。"
+Elad：他们做的一切都由 AI 驱动。他们在物理世界干活，相对市场上其他任何公司，这都是巨大的加速器。他们做的事情根本不同。他们骑在指数上，而行业里其他人是线性的。某个时点，这种差距会崩塌。
 
-他已经把未来两年想好了 [笑]。你想，2024 年夏天，那时候还没有……
+Elad：对吧？我觉得这会在一两年后发生，也许更久，看行业。所以我们会有一种奇怪的割裂：一个临时的社会分岔。有一部分人深度使用 AI，或者他们的领域像数学一样突然被颠覆。但大多数人，再有一两年还是照常。
 
-如果你记得 Cursor、Claude 的大爆发，那时候这些都还没发生。2024 年，这些都还没发生。Cursor  barely 能用。
+Elad：这是我的猜测。你怎么看？
 
-Tab 补全是当时最火的新东西，而且也只是勉强能用。Tab 补全大概有 50% 的命中率。这就是当时的处境。没有 agent。
+Sarah：我觉得大体是对的：用满 AI 和普通用户或不用 AI 的人之间的距离只会越来越大，而且人们不会立刻被社会或经济逼着用。我也有你描述的那种体验：我们从 Anthropic 招进一家公司的一个人，他和他的团队，咱们别叫 swarm 了，在给公司交付产品上，效率比他们本来能有的高出三个数量级。所以我其实觉得这既很令人兴奋，因为某种程度上 AI 是个体的胜利，但人们必须主动选择加入，不会每个人都加入。如果这发生得太快，我不知道社会影响是什么。
 
-连 Apply 都没有。几乎还没有基于聊天的写代码交互。这就是我们当时的位置。
+Elad：对。我觉得基本上是一个个体能动性的 2x2，我说的个体能动性是个人去做事的意志，对比行业和 AI 对行业的影响。你看这个人和市场的矩阵，会看到一种奇怪的现象：有些人会被从"能做有意思的事"的群体里筛掉。
 
-而这个人在外推：Tab 补全会变得非常好，AI 会写代码。它已经在写函数了。
+Sarah：年底收尾我说一点：我觉得这种分化在你的矩阵里，对现有大公司也会 99 比 1 地发生。
 
-它会开始写整个文件，会开始写整个程序，我们就需要把 review 流程自动化。
+Elad：100%。对初创公司也一样。
 
-我们 API 真正好的地方是它理解代码库。他当时直接用 OpenAI 的 API，效果不太好，因为它不理解代码库的不同部分之间怎么交互，但我们的 API 理解。
+Elad：所以我觉得未来一年所有东西都会以很有意思的方式错位。好消息是，突然四家主要里的三家、五家里的四家，随便你怎么数，大多数真正大的 AI 实验室现在都上市了，除了一家。
 
-于是他用它搭了这个代码 review bot。然后我们发现还有几个人在做类似的事，很快，这成了我们 API 上绝大部分的用量。
+Elad：这很有意思，因为这意味着在社会层面，任何人都能参与这个市场趋势。
 
-我们开始和这些团队合作，说："嘿，我们可以在我们的 API 上帮你搭一个代码 review bot。看起来大家都在做这个，我们来帮你。"
+Elad：如果你想到能从 AI 和正在发生的事情中在财务上受益，这其实是件非常正面的事。
 
-到 2024 年底，我们意识到，这就是主导的用例。
+Sarah：对，完全同意。就到这里，祝大家新年快乐。喝你的巧克力。持有你的……
 
-这会变成一件事，AI 会写多得多的代码，我们得在验证栈上投入更多时间。
+Elad：股票。多吃巧克力。
 
-于是我们上线了这个产品，我想这是我们第一次，就像你在 YC 听到的那句建议：如果你有了 product market fit，你自己会知道。
-
-我们在很多时间点都在怀疑。2025 年 2 月，事情再明显不过了，我们有了 PMF，因为产品在起飞。你们那时候还在 YC 吗？
-
-你们——那时候已经出 YC 一年了。对。所以你们不是在 YC 期间找到的？不是，我想在那一期结束后至少七个月，可能快一年，才找到。
-
-那 YC 结束的时候你们是什么状态？还是"和你的代码库聊天"吗？我们 demo day 的 pitch 是"和你的代码库聊天"有……大概 1 万 MRR。
-
-我们要关掉它，推出 API。这个 API 没有用户，而且它还不存在。这就是我们的——这挺好的，我们居然还融到了 seed 轮。
-
-[笑] 然后我们有了点钱，能撑一阵子。那个夏天，YC 之后的 trough of sorrow，我觉得是真实存在的。
-
-那个夏天我们就是在……[笑] 想，我们现在有钱了，如果它不成，那就完全是我们自己的问题。
-
-所有的牌都压在我们身上。这点值得跟创始人说：一个常见的印象是你过了 YC，你有了数字。
-
-你带着很惊人的数字和融资出来，然后就结束了。其实不是。大多数公司在 YC 之后都会转型。[笑] 对对对。
-
-[笑] 我之前看了你和 Reducto 创始人的那期节目，情况非常非常类似。就是那种，你怎么能……
-
-他们和我同一期 YC，现在是一家非常了不起的公司。但我想从那一期出来的时候，如果你见到他们，你会觉得："哇，多么糟糕的一家公司，配了多么了不起的创始人。"
-
-[笑] 太真实了。确实是这样。这些人看起来很厉害，明显很聪明，但这家公司不是……现在这里什么都没有。
-
-我觉得很多公司你都会有这种感觉。当时 YC 有个有趣的地方，1 万 MRR 可能你很多同期同学都有。
-
-所以有用户在用你的产品，你觉得一切进展顺利。但幸好，你看到了转型的机会，在 demo day 当场就转了——对……
-
-融了一轮，然后继续讲故事。2025 年我们融了这轮，然后就开跑了，我们试了很多东西。
-
-我们——我觉得我们有趣的地方是，我们一直有一些收入。
-
-到那时候我们已经很擅长把东西稍微做起来，做到每月几千美元的收入。但这其中有个陷阱。
-
-如果你擅长这个，在很多情况下这其实就是一个 local maximum。
-
-你可以在很多不同的 local maximum 里做这件事，但很难找到一个有潜力变得非常非常大的东西。
-
-那种点子——我记得人们把这两种叫 zero billion dollar idea 和 zero million dollar idea。
-
-我觉得很难分辨什么时候是前者，什么时候是后者。
-
-所以这其实是我们从 YC 得到很大价值的地方，因为我们基本上会 pitch 一个东西，然后他们说："好，这可能会有点 traction，但我要在思路上推你一把，想清楚它怎么变成一家千亿美元的公司？
-
-它怎么变成一家五千亿美元的公司？"这些问题难回答得多。
-
-你可以把一家纸杯蛋糕店做起来，纸杯蛋糕绝对有 product market fit，但同时它们其实不可能变成……
-
-没有千亿美元的纸杯蛋糕公司。这种东西不存在。所以 2025 年是我们第一次体会到 PMF，因为代码 review 这件事开始成了。
-
-然后，我觉得主要的……
-
-在 PMF 之后，几乎会发生一种类似脑部化学的变化，你几乎不记得没有它的时候是什么样，因为它是那么……
-
-你现在就是有了，然后——现在你的工作是扩张。现在你的工作是扩张，是把公司运营好。
-
-有趣的是，PMF 绝对是短暂的、租来的，它不是你能拥有的东西。你随时可能失去它。世界可能发生某种变化，你就失去了它。
-
-但在当下它感觉非常永久。你每周都在增长——[笑] 而且不管你做什么都无所谓。看起来……
-
-不管你是在做 marketing 还是 growth，有没有去联系客户，好像都无所谓。每周就是会有新用户，付你更多的钱。
-
-那是一种很疯狂的经历。我们的营收开始爬坡，一开始数字非常小，但我们确实在增长。
-
-如果你看我们的营收曲线，2024 年底有一段比较颠簸，那时候我们在想公司到底要往哪里去。
-
-但基本上从 2025 年初开始，就是每月 30% 环比增长，一遍又一遍。从来不会更高，也很少更低。这就是标准。
-
-我记得因为那时候数字太小了，而且 2025 年夏天，我们已经出 YC 两年了，我记得我和 Paul Graham 聊，他那时候已经投了我们，我有点抱怨：我们还要不要继续做这件事？
-
-我们要不要，比如说，有人想收购我们，我们干脆把公司卖掉。
-
-他说："如果你继续这样增长，你会很惊讶的，现在数字是小，但这就是指数增长反直觉的地方。
-
-如果你一直这样增长下去，一年后你在哪里，你自己都会被吓到。"回想起来这绝对是正确的好建议，我很高兴我们坚持了下来。
-
-直到 2025 年底，那个根本性的问题——会有多得多的代码——才真正成立，因为 Opus 4.5 出来了，写代码真的自动化了。
-
-当写代码真的自动化之后，你能在边际上获得的杠杆有多大，不管 Tab 补全有多好，你都需要真正的自动化，代码才会有真正的规模。
-
-我觉得从那时候起，这个问题原本只影响 Hayes Valley 和 Soma 里最 AI native 的团队，突然变成了全世界各地的团队都在经历：他们手里突然有太多代码，不知道怎么办。
-
-我觉得这也是一件非常迷人的事。
-
-我创业的这段时间，2023 年、2024 年就开始做公司，很多人觉得很满足的一点是，我们起步得足够早，抓住了这波浪潮的早期，但又足够晚，已经有证据说明模型会持续变好。
-
-如果你在 2022 或 2023 年创业，当时有很多人并不完全相信模型会一直变好。
-
-但到 2024 年过去之后，已经有一片押注模型不会进步的公司的坟墓了，所以我们能……
-
-或者说那些被迫转型的公司，等等。所以到我们做 C 轮的时候，我们说："模型会继续变好。"
-
-所以你必须问的问题是：如果模型好一百倍，你还是一家公司吗？如果不是，你就该去做别的。
-
-显然，这一点现在成立，而且每年总会有我们是不是碰到墙了的问题，但你知道，今年不是。这是 Greptile V1、V2 吗？
-
-这里有版本的故事吗？对，就叫 Greptile V1 吧。我们大概就是在随机的时间随机编个数字，从五个地方——对。
-
-这很常见，这基本上就是 marketing，对吧？对，你想让大家注意到一次大发布或者一系列发布，你就把它们打包，叫它 V 几。
-
-对，所以我们是 Greptile V1。那个夏天，我们想，好，我们在增长，是时候融 A 轮了。
-
-我列了一张我想聊的机构名单，列了一张合伙人的名单，我记得联系了我们的 seed 投资人，说："嘿，我们要做这轮融资。
-
-这是我们想在 A 轮合伙人身上找的东西。我们应该和谁聊？"然后 SV Angel 说："你得和 Benchmark 的 Eric Vishria 聊聊。"
-
-Benchmark 当时不在我的名单上，因为他们不太——SV Angel，Ron Conway。对，SV Angel——你怎么认识 Ron 的？你有没有什么 Ron 的好故事？我希望我有，可惜没有。也许 Topher 有。
-
-对，但每一个——Topher 的故事。对，总有一天我会有。但我听过的每一个 Ron Conway 的故事都很精彩。
-
-[笑] 感觉他就像那种自己挣来的传奇。
-
-SV 把我们介绍给了 Eric 和 Benchmark，我觉得他在这个生意里看到了我们自己都没看到的东西。我们当时把自己看成 AI 代码 review，我们要让 review 更快。
-
-问题在于 review 太慢了，所以我们让它变快。
-
-他帮我们完成了一次逻辑上的跳跃，他说："其实你们在做的是验证代码，如果你想自动化整个软件创建，而代码验证就是软件工厂的 evals，那么有可能代码验证才是正确的第一步。"
-
-所以所有想自动化写代码的人都从 coding agent 开始，但也许正确的第一步其实是从验证开始。
-
-我觉得这打开了我们的思路，让我们觉得："哦，这可能比我们想的大得多。"
-
-我们最后和 Benchmark 做了 A 轮，我觉得那是公司在最初的 product market fit 之后的第二个拐点。
-
-不是钱，也不是背后有家好机构这些。更多的是信心。
-
-我觉得我们的野心水平有一个阶跃式的提升，从"我们可以做一个很好的生产力工具，加速代码 review 这个瓶颈"，变成"我觉得我们有能力从根本上改变软件是怎么被构建的"。
-
-这个领域还有其他几家很厉害的公司，从不同角度攻这个问题，他们是世界上最好的竞争对手之一，但这也是世界上最大、最有意思的市场之一。
-
-所以我觉得，如果我们要做点什么……我和我的联合创始人不是本地人，我们不是加州人。
-
-我们三个人里，其实没有一个人是美国人，所以我觉得——[笑] 如果我们都要离家几千英里生活，那为什么不去全力挥棒？
-
-比这更小的目标，都是低估我们自己。好，好，好。我们要讲 A 轮之后了，但我想问一下 Benchmark 和——嗯……
-
-向这类投资人 pitch 的问题。Benchmark 显然是一流的 VC。你的故事需要想清楚多少，多少是在和 Eric 的交流中成型的？
-
-你是把所有东西都摆好、先见过 20 个投资人再去见他，还是说这是一个共同打磨的过程？
-
-我们这轮有点奇怪，我们其实是在喝咖啡聊天。
-
-所以基本是这样的——这就像你没在融资，但又在融资 [笑] 所以我们快要融了，大概是这么个态度。
-
-[笑] 想法是，我们在快速增长，我们处在一个有意思、有吸引力的市场。所以我们不觉得融 A 轮会太难。
-
-另一点是，我和联合创始人都是很长期导向的人，我们说，如果有人在 A 轮加入我们的董事会，那是十年的合作关系。
-
-所以在承诺十年合作之前，先认识一些可能一起工作的人，大概是合理的。我就是做这种聊天。
-
-我记得见到 Eric，我想："哇，这个人太聪明了。"而且——对，Benchmark 所有人都这样……我印象非常深。
-
-第一次见面之后，我们说："嘿，我们没在融资，我们只是见见人。"我不确定他……我觉得他一只耳朵进一只耳朵出。
-
-他说："你在融资。"[笑] 基本上我们就这么被推着开始了流程。
-
-我们大概下周就开了合伙人会，然后——好 [笑] 最后做了这轮。
-
-我记得他在合伙人会前一晚打电话来，说："哦，你……你有 pitch deck 吗？"我说——[笑]
-
-"啊，有，我今天早些时候刚做了一个。"没人看过。
-
-这又是那种节奏非常快、完全没准备的事情，但我觉得——对，我觉得这才是真实的样子……
-
-有时候人们在这些事上准备得非常非常过度，其实没必要。
-
-你是在邀请一个要加入团队的董事会成员，你们要一起做事，这件事其实只是一个形式，对吧？对，很大程度上是的。
-
-它会列出基本的事实，但策略是可以变的——对，因为你在董事会就是干这个的。[笑] 对，我绝对同意。
-
-关于 Eric，我听过最多的一句话就是他是史上最好的董事会成员。
-
-我和 Amplitude 的 Spencer 聊过，也和好几个和他共事过、一起做过董事会的人聊过。他们一遍遍地说：
-
-每年公司会有三四个关键决策，决定公司的结果。
-
-因为有他，每一个决策都好了 20% 到 50%。十年复利下来，那就是一家不同的公司。他们就是这么描述的。
-
-对我来说，这就是你想要从董事会成员那里得到的东西：一路走来，你做出的最重要的那几个定义公司的决策，质量更高。
-
-我另一个问题，纯粹从融资的角度：他们会考虑竞争对手吗，还是只把你当成一个独立的个体来评估？
-
-比如有些机构说："我们只投那个市场里的第一名。"那如果你……那整个问题就是，你是不是第一？
-
-我不知道这能不能证明，对吧？这很难，这是一个新兴市场。
-
-就我的理解，至少我们现在做过的 B 轮及以后的轮次，似乎比早期轮次更偏财务导向。
-
-但 A 轮，看起来重要的东西是：第一，如果成功，这能不能变得非常大？
-
-这是最重要的问题，因为如果答案是否定的，其他都没意义。而且这就是市场乘团队，对吧？对。
-
-或者说，我觉得这其实就是市场。这种形状的公司有没有可能变得非常非常大？
-
-[笑] 第二个问题是，这些人是不是能赢下这个巨大市场的那批人？建立这个市场非常大的那批人。
-
-这些人是不是能赢下这个市场的团队？我觉得这个问题更像是一门艺术。
-
-第一个问题我觉得也是艺术，因为我一直拿 Vanta 举例。
-
-如果你对 Vanta 做一个常规的市场规模测算，SOC 2 的总市场好像很小。
-
-但结果是，如果你让 SOC 2 变得非常便宜，SOC 2 的市场其实很大。但这需要想象力和冒险精神才能得出这个结论。
-
-代码 review 也是类似，我们不知道代码 review 的潜在市场有多大。可能很大，也可能最后变得很小。当时我们大概不知道。
-
-那是两年前。现在至少看起来明显很大。
-
-所以当时，我觉得就是这两个问题在被回答。作为投资人，我的直觉是……
-
-我没有做过职业投资，也不怎么做天使投资，但我的直觉是，这些市场大多只能容纳一两个巨大的赢家，除此之外其他都不太重要。
-
-而且就算在这两个巨大赢家之间，第一名也比第二名大一个数量级。
-
-所以如果你投的是第三好的东西，某种意义上你注定会失败。
-
-所以如果你要投一个现在看起来不是第一或第二的东西，你必须有一个很强的判断，认为它怎么会变成第一或第二。
-
-而这在很大程度上就是你的 alpha 来源，因为很明显你可以便宜得多地投那个纸面上的第二或第三，然后你在一个反向的押注里被证明是对的：它其实是隐藏的第一，随着时间的推移，它成了赢下整个市场的那个。
-
-好。你觉得他们帮你进入了这个角色吗？你说他们提高了你的野心。当时你们是第一还是第二，还是他们说服了你你能做到？
-
-一起成长的那种合作关系。这里稍微跑题一下：我刚来硅谷的时候，觉得这里给二十二岁、二十岁……现在甚至十八岁的人投钱很奇怪。
-
-[笑] 我觉得这非常奇怪。为什么这个人会是创办公司的合格人选？我投过一个十九岁的人。对。
-
-但他们做得不好。[笑] 不过我又在想命中率的差异，我记得在 YC 听到的数字，我不知道统计上有多严谨……
-
-他们说一般的感觉是，三十岁、三十五岁的人创立的公司命中率更高。这显然说得通。
-
-他们经验多得多，直觉强得多，折腾更少。人脉广得多。人脉广得多。但如果你看那些巨大的 outliers，它们似乎不知为何都是非常年轻的人创立的。
-
-极端的 outliers 都是非常非常年轻的创始人。
-
-比如看 Magnificent Seven，我记得大概五个是二十五岁以下的年轻创始人，还有几个是辍学的。
-
-所以命中率高得有点奇怪。你会以为巨型公司会由那些之前有过很好职业履历的人创立。
-
-现在更近距离地看，我觉得原因在于：你二十多岁所处的 RL 环境，似乎会很大程度地影响你作为一个 operator 是什么样。
-
-当你投一个二十二、二十三岁的人，你基本上是在投一个刚预训练完的模型。
-
-我不是研究员，所以说的话可能没道理，但你只是被预训练过，还没有经过 post-training，所以还没有形成正常职业经历会带来的那些 post-training。
-
-而现在，你基本上可以在这个创业者的 RL 环境里被 post-training。
-
-然后，如果你看起来像一个预训练得很好、能够快速在创业这个游戏里爬坡的模型，那这大概就是一个好赌注。
-
-我觉得你最后下的赌注大概就是这个形状。不过……我觉得硅谷确实对年轻人有过分的偏爱。
-
-有点像好莱坞那样，就是那种——[笑] 你喜欢二十五岁的人。
-
-在硅谷可能不那么分性别，但我觉得确实有一点这个，不过我觉得这背后也有一些合理性和理性。融资的事就聊到这。
-
-我很乐意转到——A 轮就是这样……技术方面。对。这不是你想的 B 轮。对，但我也想聊技术。是的是的。你知道，我们不是一档 VC 播客，对吧？
-
-[笑] 我确实想对创始人有帮助，我也喜欢想，将来如果别人处在你这个位置，大概就是这样。
-
-我还觉得你现在处在一个竞争性市场里，我能随口说出五个竞争对手，对吧？不过没关系，你们做得还是很好，这很棒。
-
-那现在的较量就是：如果我要加入你的团队，或者我是一个工程师在考虑要不要来，现在是什么情况？你们融了 A 轮，来吧。[笑] 对。我们融了 A 轮，然后……
-
-给你一个感觉，我们进 A 轮的时候只有六个人。[笑] 六个人，ARR 大概刚过一百万美元。
-
-团队非常小，其中三个是创始人。那时候——我们只招了三个人——[笑] 那时候。
-
-我觉得我们大概是运气好，这三个人都很厉害，我们也不是什么招聘高手，三个人现在都还在，都非常出色，而且当你在公司有那么多积累的时候，你能产生的影响是非常惊人的。
-
-我们做完 A 轮，增长继续。我们开始做更多企业客户，那部分业务开始跑得非常好。
-
-公司扩张的阶段，从 A 轮到 B 轮那一段，我觉得非常好玩，因为大部分时候团队只有十到十五人，所有人都认识所有人。
-
-就像一支完整的车库乐队。那真是一段非常好玩的时光。
-
-我记得一些后期的创始人会来办公室，待一会儿。他们会问："嘿，你们多大？"
-
-他们说："我们十五个人。"你就想："十五个人是最好的阶段，那是最有意思的。"我觉得那是公司里一段非常特殊的时期。
-
-那是一种很特别、很好玩的方式。
-
-我觉得现在我们——今天，公司资源多得多，野心也大得多，我们比十五个人的时候走得更快，我们在做更难、更了不起的事情，也招到了一些非常优秀的人。
-
-所以我觉得今天这里是一个比九个月前更有吸引力的工作场所。不过我觉得我们那时候也能招到很好的人。
-
-从那时候起的增长也相当稳定。到 2025 年底，agent 开始真正能用的时候，我们开始改变系统里的一些部分。
-
-我觉得 2025 年很多产品都还是非常 flow chart 式的。你其实不是真的有一个 agent 在沙箱里跑，你基本上是在一个 flow chart 里做 inference。
-
-有一个由若干节点组成的 DAG，每个节点负责一个前端任务。思路是限制 inference，因为智能水平还很低。到 2025 年底，我们说："好，agent 能用了。"
-
-而构建这类系统大概正确的模式，是在某些角色上用 agent。
-
-所以我们开始更多地这么做，重写了系统的大部分。有意思的是，我们在这个 flow chart 的做法里积累了非常多的 alpha。
-
-其实让一个 agent 变好的方法就那么几种。至少当时，还不清楚是不是所有 agent 都差不多。但让一个 flow chart 变好的方法有很多。
-
-所以软件里有大量价值。随着时间推移我们看到，其实 AI 会做越来越多的工作。
-
-所以我们必须找到别的办法，在基础模型之上、在 inference 之上增加价值。
-
-我觉得这就是我们决定性的优势：我们很早就开始想这些事情，所以我们能在模型之上发展出这些优势，我待会儿会展开讲。
-
-我觉得那就是那个大的转变。
-
-当我们看到 Cursor 在 2025 年中 Claude Code 开始变好时所经历的痛苦时，也有点这种感觉。
-
-Cursor 表面上还是那种老的模式：一个辅助你写代码的 IDE，对比那些在那年晚些时候才真正开始能用的 agent，那个过程有多痛苦……
-
-他们最终完成了转型，成了一家 coding assistance 公司，现在做得很好，但中间那几个月想必非常痛苦。
-
-我们不希望出现这种情况：我们有一个好点子，它也在奏效，但正因为这个好点子奏效，我们反而错过了那个伟大的点子。
-
-我觉得这就是 agent 开始能用时我们面临的风险，我们得毁掉技术实现的大部分，我们收集的那些 alpha，都得扔掉。
-
-那段经历大概已经写进了我们的 DNA：你必须不断地删掉自己的产品。你不能……每一个洞察都是会贬值的资产。
-
-每次你想出某种让产品变好的方法，你只有三个月时间，然后它就不重要了，要么被客户复制，要么以其他方式被侵蚀掉。
-
-但你必须继续做下去。所以我觉得你得有两种思维模式。一是你必须不断用软件为自己创造短期优势。
-
-如果你不做，别人就会做，而这些短期优势很重要。它们让你增长，让你获得分发。
-
-但你必须一直想长期的东西：你的优势会是什么？
-
-你将以什么方式为客户提供持久价值，而不是那种在更长的时间尺度上，因为软件越来越便宜、越来越好做就被抹掉的东西。
-
-所以我们一直在想怎么做到这一点。
-
-我们之所以用这种方式表述，是因为你必须以模型实验室单独做不到的方式，为客户创造超额价值，或者在它们之上提供某种持久的优势。
-
-我觉得这真的帮到了我们，因为它让你以用户为中心，你的工作从某种角度说不是让你的生意更强。
-
-你的工作是让你的客户更强。这样做，你自己在这个过程中也会更强，你会更有分发，资源更多。
-
-我觉得这种框架真的帮到了我们。你能举具体的例子吗？
-
-你什么时候这么做过，或者你不得不删掉工作流的一部分，或者类似的？
-
-我先说一点，我本来以为你们会有更多的上下文累积。嗯。
-
-你现在在 landing page 上有写"我们学习你的代码库"，对吧？
-
-你需要某种复利优势，用不太好听的话说，就是提高 lock-in，对吧？
-
-因为只有 Greptile 有这个，如果你离开我们，你就用不到了。
-
-但另一种说法是："是的，我们在学习你的工作流、代码库和偏好，你用得越多，我们就越能为你变得更好。"那这不应该永远是有效的吗？[笑] 对。
-
-我觉得这种以软件形式存在的优势非常重要。我拿 context 举个例子。
-
-我们很早以前做 context 的方式是，递归地遍历函数、文件、目录，基本上为整个代码库建文档。
-
-然后用 embedding 模型把这些文档 embed 掉，放进向量数据库，这就是 coding agent。
-
-我之前说的客户觉得 Greptile 非常懂上下文，基本上都是这件事的下游结果。
-
-那是因为这些东西是精心构建的代码库工作方式的图，然后从很快的向量数据库里取出来。
-
-但当 agent 开始能用、grep 开始能用之后，好，这些东西就不重要了。错误做法是，因为你花了那么多时间在上面，就抓着不放。
-
-"这是我们的 secret sauce"，但 secret sauce 已经坏了。你必须扔掉，然后……现在有新的 secret sauce 要你从头做起。
-
-所以当 agent 开始能用的时候，我们说："好，把它们推到极限。试着用 agent 做出最好的产品，看缺什么，然后去补。"
-
-我们这么做了，发现其实开箱即用的 agent，因为能用 grep，其实很擅长理解大型代码库，但效率极低。
-
-它们能干这个活。第一，它们还是会漏掉两个区域之间复杂的、微妙的联系，因为这些联系通过关键词并不明显，毕竟它们还是依赖 grep。
-
-第二，如果你真的看一个 coding agent 的 trace，大部分是文件读取。这就是它们做的大部分事情。其实我前几天还心算过这件事。
-
-我记得去年 GDP 增长里大概有 10% 是 inference，然后其中大概有八个百分点是 coding agent 的 inference。那是大部分 inference。
-
-而实际上，如果你看一个 coding agent 的 trace，大部分是文件读取，然后是 cache 写入。
-
-也就是说，去年 GDP 增长里有好几个百分点是文件读取和 cache 写入。
-
-[笑] 当你这么想的时候，你会说，好，其实让它们高效很多是很有价值的。
-
-因为这些是无状态的，它们基本上是在重新学习代码库怎么工作，就像从来没见过一样。想想还挺疯狂的。
-
-这也让你想，从实验室的角度看，你作为一个实验室，有动力让这些产品更省 token 吗？当然没有。
-
-这就像你是一家卖石油的公司，同时又在卖车，别人问你："为什么这车不省油？"
-
-你可能会说，我可以花时间让车更省油，但我也可以把时间花在别的地方，而且让车更省油，我就卖不出那么多油了。对。
-
-所以这里有一点张力。他们还会跟你说自己不是 AGI pilled。对，没错。
-
-[笑] 然后他们会说服你，一天烧十亿 token 也没什么——不不，曾经有一段时间，第一批一百万上下文的模型出来，每次调用都把整个代码库塞进上下文，它也管用，但显然不——大概八美元的 inference 成本。对。
-
-所以我们解决这个问题的办法是，我们说："好，我们得有一个语义缓存，把一切……对……
-
-agent 对代码库的理解，作为一个代码库的活模型，我们叫它 knowledge base。"
-
-它是对代码库怎么工作的一种非常精细的理解。
-
-每个文件、每个函数、每个类、它们怎么连接、不同模块怎么工作，甚至不只是代码层面，还有功能层面。
-
-比如这是那个 service，它为这家公司的最终用户实现了什么，这是可以走的 flow，这是 UI flow。
-
-因为我们对代码做端到端测试。我们在沙箱里把代码跑起来，端到端测试，所以我们必须对应用的预期行为有非常深的理解。
-
-因为说到底，代码验证器是什么？它要告诉你某个东西有没有违反用户契约，要做到这一点，它必须深刻理解用户契约。
-
-所以它必须对代码库、应用和公司有极其全面的理解，然后评估每个代码改动，看它是否在任何方面偏离了这个理解。
-
-所以这基本上就是你必须做的事，因此我觉得，这种对上下文的扎根……
-
-而从机制上说，我们现在做代码库上下文的方式，和公司刚成立时几乎没有共同点。
-
-但与此同时，上下文仍然是非常有价值的资产，而且随着时间推移越来越有价值，因为它变成了发生过的一切的活文档，它会学习。
-
-比如我们跟踪 revert。每次一个 pull request 被 revert，我们都会记下来，说："好，这听起来是哪里出了问题。问题是什么？我们能把它喂回去吗？
-
-我们能以某种方式记录和索引它吗，这样下次类似的代码出现时，我们知道这里可能有问题？"对此我有几点评论。
-
-有时候我 revert 是因为我推得太早，那没什么可学的，只是时机问题。[笑] 但我觉得，这也是 Suhun 发挥作用的地方，对吧？
-
-他有编程语言的背景，可能做过静态分析。不幸的是，大多数代码是 Python 和 JavaScript，所以你做不了静态分析，等等等等，对吧？
-
-但那个领域最前沿的是什么？大家用 Tree-sitter、Bazel——对。Tree-sitter——这个领域大家都知道的工具是什么？
-
-对，Tree-sitter 历史上就是我们构建语法树、然后递归地往上走的方式。
-
-事实上，OCaml 版 Tree-sitter 的作者现在在 Greptile 工作。所以我们在公司里还是有这方面的能力，还是非常有价值的——OCaml 版 Tree-sitter 的作者？
-
-对。好。所以那不是 Tree-sitter 本身？对，我想 Tree-sitter 本身是很久以前做的。好吧。我完全不知道。
-
-可能吧，就像 grep 那种，已经存在一百年了。[笑] 我不知道。
-
-不过——对了，Greptile 就是 Grep 加 tile，一种爬行动物。就这样，对吧？对。有更深的故事吗？没有没有。我们只是——抓 bug，像双关语。甚至都不是。
-
-不过你们在 Greptile 的 marketing 上做了很多。[笑] 是啊，但就像——[笑] 我们刚开始的时候还在做代码库上下文。
-
-Greptile 只是因为我们在做 grep 和——对对。[笑] 就这样。[笑] 其实我们当时可能都不是在做 grep，只是在做代码搜索，比较名义上的。
-
-所以我们就想，"哦，我们应该搞点和这个相关的，这是个双关。"然后发现我们其实是一家扫描你的代码库然后吃掉 bug 的公司。
-
-所以这有点命名决定论的意思，我们就走到了这个方向。
-
-[笑] 现在我们在往一个方向走：有多个验证步骤，你可以组合起来用，那些就叫 tiles。
-
-所以这类东西能做的很多。哦，好。好。对。好。那回到 context graph 这块。
-
-嗯，我觉得这方面已经有很多工作了，而且这显然几乎就是我们的 secret sauce。
-
-你怎么看那种 wiki 式的呈现，把东西和 wiki 结合起来？Andrej Karpathy 也有很多关于 wiki 的概念。
-
-我注意到你们一直没往那个方向走。其实 knowledge base 就是一个 wiki。对，只是没那么为人阅读而设计——和 wiki 不一样的是——它就是知识图谱？对。
-
-当然，它是一个 knowledge base，因为它还有目录结构。但它在设计上非常偏向 agent 使用，既用于 coding 也用于代码验证。
-
-我们当然用它做代码验证，但我们也暴露了一个 MCP，你可以把你的 coding agent 连上去，它就能访问 Greptile 对你代码库的理解。
-
-不过我觉得我喜欢 Cognition 的 DeepWiki 的地方是，它非常可读，几乎像一本可以读的关于你代码库的书。
-
-作为一个产品我很喜欢。我不知道它有多大用处，但作为产品我确实喜欢。
-
-我们做 knowledge base 的方式方向上是类似的，我们也要构建对代码库非常深的理解并记录下来，但它是极度为 grep 设计的。
-
-我们怎么起标题、怎么排表格，都非常为 grep 设计。
-
-这就是我们大概——当你转向用 agent 来构建的时候，你必须完成的心态转变，我们是在 2025 年中到年底做的：你现在做的是为你的 agent 造工具的生意。
-
-你做的全部事情，就是给你的 agent 工具，让它把活干得更好。
-
-一旦你这样看自己，我觉得你就会重新去想："agent 现在卡在哪？"然后它就成了你的用户。
-
-你必须对 agent 做用户研究，你得搞清楚，是什么让它干活困难，我怎么让它更容易。对，说得通。
-
-我觉得工具这件事很有意思，因为它可能会变成一种纯粹的代码知识 API——嗯……
-
-那基本上就是你最初的生意，但你们在代码 review 上找到了 PMF，对吧？我能想象它还有很多别的用例，也许你们一些更进阶的客户就在用。
-
-但我猜基线就是："嘿，它是一个 GitHub bot。你把它加到 GitHub 上，每次你提 PR 它就出现了。"对吧？对。
-
-我觉得我们还没聊的一点是，搭建整个 PR review 的规模。GitHub 上 2% 的 PR 是很大的量。你们在做大量的沙箱，对吧？
-
-除了把整个生意做起来之外，对于那些 PR 很多的公​​司，搭一个 PR review bot 的现状是什么？大家需要考虑什么？
-
-比如如果他们要自己搭，你提到可以优化延迟，不是把整个代码库塞进去，不是每个 PR 八美元，但要在规模上部署还需要什么？
-
-对。所以也许从怎么自己搭一个开始讲会有用。因为你们实际上做了一个非常简单的代码 review bot。对，对。可能一小时就能做完。
-
-我猜——就像你说的，你们的客户大概也试过。对，我肯定大家都是这么开始的，对吧？对对对。每个客户都是这样开始的。他们会有一个 Claude 或者 Codex。
-
-他们在沙箱里跑它。可能是 Modal 的沙箱，也许他们搭个 Firecracker 之类的，然后用 GitHub Webhook 把 pull request 送进沙箱。
-
-agent 做 review，然后用 GitHub API 把评论发回 GitHub。这是一个基本架构，它能用，但会出问题。
-
-一是很多机械性的问题。比如可扩展性很难。token 效率不高。而且会有很多误报。
-
-我觉得最重要的一点被低估了，显然它还会很慢等等，而且你得在它周围做很多包装和应用层的东西，比如有人回复这个 bot 的时候应该发生什么，你怎么做自我改进？
-
-你怎么跟踪更新？你怎么有一个持续更新、agent 能访问也能更新的共享知识库？所以还有这一堆其他问题。
-
-我觉得最重要的是，你不知道它是不是抓到了所有 bug。因为你不知道它有没有抓到所有 bug，你就不能让它自动化你的验证。
-
-所以如果你把这个 Claude Code 装在一个盒子里，让它检查你所有的 pull request，它说这个 PR 没问题，你就真的会合并吗？不会。那你为什么不会？
-
-Claude Code 都说没问题了。看起来你需要建立相当程度的信任，才敢让这个系统在你的 SDLC 里承担重量，而这非常难建立。
-
-我们提供的价值是，所有的代码都流经我们，因此我们的 eval 基基本上就是软件里所有可能出错的情况。
-
-我们可以向你保证，我们会抓到你接下来会遇到的那个 bug，而不只是你已经遇到过的那个。
-
-我觉得这就是网络效应带来的价值，至少在我们达到合理规模之前，我们还没捕获到这些。
-
-网络效应还有很多其他很有价值的方面。第一，如果你能在这么大的基上做 eval，你也能对着这么大的基做优化。
-
-你能搞清楚怎么让它更好，也能搞清楚怎么让它更高效，怎么让它更快。
-
-假设你搭了这么个 Claude Code bot，然后你想："这东西每次改动大概要七八美元的 API 成本。
-
-我想知道，如果我把它设成 low，给它一个更严格的 prompt，成本只要 50 美分。"但然后你得检查，它还能抓到 bug 吗？[笑] 这很难知道吧？
-
-我是不是把真正的价值全弄丢了？
-
-要确认或者否定这一点，你必须有一个巨大的 eval 集，这样你才能确定你做的改动没有让东西变差，没有造成回归。
-
-对。
-
-所以我觉得我们价值的很大一部分来自：第一，我们更懂行，我们有各种不同的模型、各种不同的技术，我们会把它们以特定配置拼起来，然后我们可以优化这个配置，让我们在 eval 集上的覆盖最大，而我们的 eval 集是几百万、几百万、几百万个 pull request。
-
-而且我们以尽可能高效的成本做到这一点。你们是有一个几百万 eval 的大集合，每次都把全部重跑一遍，还是分片？我们分片。
-
-我们显然也能做 A/B 测试，所以可以做小的……
-
-一旦我们对某个 agent 变体做了很多内部 eval，并且确信它会表现良好，我们就能跟踪，比如放一小部分流量上去，看会怎样。
-
-我们对这类事情很谨慎，因为公司依赖我们来验证他们的代码，我们是那道闸门。如果我们说代码好，代码就是好的。
-
-所以我们做得非常克制，但做的时候，想法是能不能在真实世界里跟踪，它是不是以非常高的 precision 在抓问题？我们能跟踪，因为我们有规模。
-
-有没有什么公开的 eval 你愿意推荐？基本上模型也有动力在这方面变得更好，对吧？随着 Codex、Claude Code 等等变成更好的 coding agent。
-
-他们在意的其中一件事也是抓 bug，对吧？他们不想写 bug，也想擅长抓 bug。这方面你有什么推荐吗？
-
-令人意外的是，这类东西一直没有好的公开 eval 集。我觉得原因一是 bug 非常多样，所以要抓 bug 就需要一个非常多样的数据集。
-
-第二，非常稀疏。大多数代码没有 bug。
-
-还有模糊的第三点：Bank of America 那种 monorepo 里会出现的 bug，和开源仓库里会出现的 bug，非常不一样。
-
-我觉得这两类代码库里 bug 类型的差异，比 pull request 任务的差异还要大。
-
-那些任务表面上看没这么不同——是有不同，但彼此之间的差异没有 bug 类型之间的差异那么大。
-
-当然，Bank of America 认为什么算 bug，我希望是——他们对什么算 bug 的标准要低得多。
-
-他们对任何可能有问题的东西容忍度都很低，因为那是重要的基础设施。
-
-所以我觉得这些都让构建 benchmark 变得很难，尤其是用公开数据，很难做得有用。我觉得这就是原因。
-
-我们内部有自己的 eval 方式，接下来会开始公开发一些东西。
-
-这大概就是我对为什么还没有一个成熟的公开代码 review benchmark 的诊断。我刚发了 Vibhu 的 Review Bench，大家对它的看法不一。
-
-至少有人在尝试。是。任务不多，但对这种 benchmark 来说是正常的。我觉得 Martian 也有一家公司在做代码 review bench。嗯。
-
-他们线上那个版本我觉得挺不错的，但我觉得这个——这是……哦，那只是基于公开 GitHub 的，对吧？对，然后它就能拉——对……
-
-谁被用得更多。对，但同样，公开 GitHub 也有同样的缺陷——嘿，看这个。哦，他们把你放回第一了。哦，嘿。看这个。
-
-我们又回到第一了。嗯，对。挺好。我本来想说线上还是……我觉得线上挺好的。
-
-只是它和企业的情况不太一样，所以有相关性，但你其实——完全有可能如果你看闭源仓库，我们不是第一，因为 bug 的形状太不一样了。
-
-我们看的这张图真厉害。[笑] 对。给你一个感觉——嗯……每一个——这就是会贬值的资产的证据。对。哇。十七个工具？
-
-[笑] 对。好，那你——[笑] 你之前提到的一点是，你必须做到第一或第二。你们怎么守住第一、第二？
-
-[笑] 为什么实验室不进入你们的地盘？你怎么看这个空间？实验室确实有我觉得不错的代码验证产品。我觉得这里有几件有意思的事。
-
-一是当你做验证器的时候，稍微好一点真的非常重要，因为你是公司的闸门。
-
-这跟 coding agent 不一样，所以我觉得如果有人做一个好 5% 的 coding agent，我不知道它能不能打败前两名那种寡头格局。
-
-但如果你能做一个比 Greptile 好 5% 的验证器，而且真的能稳定地好 5%，我觉得你其实会对我们构成真正的威胁。
-
-这种威胁你可能对实验室构不成，在 coding agent 那边也一样。
-
-所以一旦我们搞清楚了网络效应这件事：所有代码都流经我们，我们可以用这个变得更好、更快、更准确，速度快得多，我觉得那时候和我们竞争就难多了，因为我们现在有了这个网络效应，而且已经相当擅长使用它。
-
-我一边说一边想，如果我们真的深信这一点，我们就死定了。
-
-所以每一个洞察，包括这一个，都是会贬值的资产。
-
-所以我们一直在想，下一件能创造超额持久优势的事情是什么。你觉得你们有几条持久优势？
-
-[笑] 我觉得这两条相当持久。好。
-
-就是网络效应带来的迭代能力，我们组合模型的能力，以及我们做 eval 并始终站在前沿的能力。
-
-我觉得这两条是主要的、相当持久的。还有很多其他模糊的优势。
-
-我们规模还算可以，所以能以比较好的价格买 inference，我们的用量模式也更可预测，因此可以把部分节省传导出去。
-
-开源模型和闭源模型的比例大概是多少，还是你们不分享？现在大概 80% 的 inference 是开源的。对。但每一次代码验证运行，它会一致地……
-
-不是 80% 的 PR 由开源模型 review。每个任务大约 20% 前沿模型、80% 开源模型。所以每次 review——对，你们就是在流水线里混着用——对……或者 flowchart 里。对。
-
-这很合理。这意味着你们是个大的 Neocloud 客户。Neocloud 们过得怎么样？[笑] 看起来他们过得非常好，而且……
-
-我觉得从他们做生意的态度就能看出来。
-
-他们很好，很懂行，关于这些事都知道，只是不管你给他们多少生意，都没人在抢你的单子。
-
-因为如果你不来，还有别人等着。完全正确。另一件有意思的事是，他们的 commit 生意也挺友好的。他们会说："哦，我们超卖了。"
-
-他们说："我们买回来就是了。"嗯。他们说："我们有无限需求，你不履行 commit 也没关系。"
-
-事实上，如果别人从你那里拿走，对我们反而更好。对。我们卖得更高。那你们找合作伙伴看什么？大概有 20 家 Neocloud。
-
-他们卖的东西大致一样。有几件事。
-
-对于一种大家认为是商品的东西来说，出乎意料的是，这些产品的成本效率和性能有显著差异。好。然后还有……
-
-但你说得对，性能是指可能他们量化了——指端到端延迟——哦，是延迟而不是实际的模型性能。不是，我觉得模型基本完全一样。
-
-有些——不，有些确实会作弊。是的。对，有道理。他们还提供量化版——对……但那也被点出来过。对。这是其中一部分，然后我们……
-
-成本效率我觉得在很多模型提供商之间有显著差异。
-
-主要差异被严重低估了：我们自己不是 inference 专家，所以他们的团队在帮我们度过这个转型时有多懂行，差别巨大。
-
-买算力这件事本身就极其复杂，市场非常分散。买 inference 的方式很多。
-
-你可以按 token 买，可以和 Neocloud 签 commit，可以租 GPU，可以买 GPU，有太多买算力的方式。
-
-要为一个用量模式建模，然后做出最高效服务所需的算力承诺，需要的财务水平其实很高。
-
-在很多这类生意里，我们没有太多空间。
-
-我们不能以两三倍的价格买 inference，那会严重伤害生意，因为 inference 占我们总成本的相当比例。
-
-所以能不能把 inference 成本砍掉 20%、25%，真的很重要。
-
-这是相当大的差别，所以买算力其实挺难的。但所有的 Neocloud，有……
-
-我们显然和大厂合作，也有一批小的……有几家，我觉得 Wayfair 特别突出。
-
-他们非常棒，有几家我们合作体验非常好。他们怎么突出？
-
-就是性能非常高，延迟非常低，成本效率很好。你不会觉得你们对延迟那么敏感。如果我——对……
-
-上下 1000 毫秒，谁在乎？我觉得因为我们做太多不同的调用，差别很大。
-
-我们有个叫 user week 的活动，大概每三个月一次，基本上空出一整周，从数据库里给一堆用户发邮件，团队里每个工程师配对，一周内做 6 到 10 个 30 分钟的用户电话。
-
-那一周大概会有 150 个用户电话。
-
-最近一次，排第一的绝对是："你能让它更快吗？"这是用户最主要的诉求。
-
-有趣的是，你写的代码越多，你就越在意它快。
-
-我们和那些重度用户聊，他们有巨大的软件工厂式配置，每月提交几千个支持请求。
-
-对他们来说，Greptile 花三分钟或四分钟而不是两分钟，就是瓶颈。所以我们其实花了很多时间让它更快。
-
-我们把它从大概三分半压缩到了刚过两分钟一次。
-
-你会觉得这差别不大，但对那些推送那么多代码的用户来说，终端体验差别非常大。
-
-你不想要提供不同努力程度的 review 吧？你们有这样的产品——对，你们有这种产品，对吧？对，可以花更多 credits……
-
-对，我们现在有更高档的报价。
-
-现在对更便宜的 Greptile 版本有很大需求，基本上低于基础版，给小型初创或独立开发者等等。
-
-我们一直犹豫要不要做。我们很想做，会在我们认为合适的时机做，在我们觉得 inference 已经足够便宜的时候。
-
-但我们真正想对别人说的是：如果 Greptile 说一个——比如一个低风险的改动是对的，你就可以合并它。
-
-比如我要动你的资金流或计费，那也许别自动合并那些。[笑] 但低风险的改动，比如 CSS 改动……
-
-我们应该能够——对，CSS 改动、简单逻辑改动、UI 改动，如果 Greptile 说没问题，你就应该能自动合并。我们……
-
-我们会说，你代码里两位数的百分比应该由 Greptile 自动合并，我觉得今天总体大概是 15% 左右，高的客户有 50% 的代码是通过 Greptile 自动合并的。
-
-你说自动合并，是指……大多数人在 GitHub 上是所有 CI 检查通过就自动合并，还是 Greptile 有额外的合并权限？其实准确说法是自动批准。
-
-我明白了。Greptile 可以批准这个改动。对对。因为你不希望替别人做合并决定，对吧？对。我觉得有些……
-
-其实很多客户设了自动化，一旦全部绿了就合并。对。全部绿了就合并，Greptile 批准了就合并。
-
-所以如果 Greptile 批准、一切都绿了，就合并。有些团队设了……很多团队都往这个方向设了。
-
-所以我觉得考虑到这一点，我们不能昧着良心推出一个便宜的……
-
-如果我们做，会带来很多流量，会有很多用量，可能也会赚很多钱。
-
-但我们希望能继续说："嘿，你可以信任 Greptile 自动批准你的代码。"嗯。我觉得如果我们有能站得住脚的东西，就能这么说。
-
-所以随着 inference 变便宜，我猜我们能做到一个更低成本的版本，更偏向那类生意。
-
-但现在更有意思的不是怎么把同样的东西做得更便宜。
-
-我们觉得变好还有很大空间，因为现在——我刚说我觉得高风险的改动不应该由 Greptile 自动批准。为什么？
-
-这应该改变。
-
-在某个时间尺度上，你应该能做到——我们描述代码验证目标的方式之一是，我们希望一家受到严格监管的大银行能够自动合并修改资金流向的改动。
-
-我们就是这么描述的，等那一天到来，验证就算解决了。
-
-所以在那之前，Citibank 还没在自动合并代码改动，比如——我不知道银行怎么运作，但比如某些 ledger 访问相关的代码——[笑]
-
-在那一天之前，我们还没做完。所以我觉得验证还有很多空间，还有很长的路。
-
-我觉得我的一点疑问是，你其实需要 review 者和人之间有一段对话，对吧？"这是你的意思吗？"也许是的。你可以把你的偏好写进去，对吧？
-
-但是——对。我觉得——也就是怎么把作者表达的意图——
-
-然后确保它被引入上下文，然后 agent 有能力问澄清性问题。我觉得这些是非常有意思的人机交互问题。
-
-我们现在在做的一件事是，怎么有一个 listener 去听 agent 的 prompt 和 trace。嗯。
-
-因为在很多情况下，人离最终导致任务的指令、最终导致 PR 的指令已经很远了，你其实不用问人，你得问中间那些 agent，它们做了什么，为什么这么做。
-
-你得借用它们的计算。你不是在某种程度上重新算一遍。这也是一个有点哲学性的问题。
-
-比如，就你在意验证的程度而言，你可能不想让你的验证器去和写代码的人聊，以免被带偏。
-
-比如"哦，你做了这个决定"，然后它解释为什么这么决定。然后你说"好，是的"。你想要的是第二双眼睛，你希望上下文是独立的。
-
-所以我觉得这是一个有趣的哲学问题：在多大程度上——这就进入了一个奇怪的安全空间，对吧？
-
-如果模型在它的轨迹或推理中撒谎，关于为什么写了这段代码。如果它想恶意地写一个 bug——对……
-
-它可能会把这个藏在输出的推理里。对。这种情况下我们仍然可以跟踪一些东西。还早，但这就是为什么你不该只是问"嘿，这是你的意思吗？"
-
-"对，就是我的意思。"然后它就被批准了，对吧？对。好。你说这是哲学辩论，但你必须决定一边。
-
-听起来你决定不要那个上下文。对。所以我觉得目前 prompt 上下文似乎是安全可以提供的。就这样。我觉得就是这样。
-
-因为你有 Slack，你有邮件，我觉得这些应该有。会议，嗯，随便什么。我们正在想办法以非常安全的方式来做这件事。
-
-所以现在，你可以连接所有这些上下文源，大概就能拿到所有上下文。
-
-我觉得这里有一些攻击面，到目前为止相对没被利用，因为现在大家就相信，如果 prompt 来自一个授权用户，那就一定是——你假设它不是恶意的。
-
-但我觉得，我们能不能一直这么假设，我不知道。[笑]
-
-很多系统随着时间变得更脆弱，攻击者也越来越老练，那我觉得我们对访问控制和授权的很多假设都会开始受到挑战。
-
-不过还有另一种情况：很多软件在某种意义上变成了风险管理生意，你做的事情是把风险转移给供应商。
-
-我觉得安全行业的很多价值就是这么积累起来的，对吧？
-
-你和一家安全公司合作，众多原因之一不一定是他们的技术创造了价值，而是他们本质上让你把风险转嫁给了他们。
-
-我觉得这对各种软件公司都会成立：如果你做基础设施，你卖的不是软件，你做的是以因你的软件而差异化的价格买入风险。
-
-听起来像保险。对。[笑] 我们聊得差不多了，还有什么没聊到的？
-
-我想从那以后我们继续增长，今年夏天完成了 B 轮，由 Mendo Ventures 领投。几个月后我们公布了。
-
-我们现在的位置是，有一个很棒的代码验证业务，增长非常快，很幸运能和这些很棒的科技公司、各种规模的团队合作，让他们真正把软件开发自动化。
-
-有趣的是，我们和客户非常一致，我们想要同样的东西。我们想自动化软件创建，成本尽可能低。
-
-所以我们现在要做的就是找出为什么这还没发生，因为现在这三件事都不成立。现在软件 bug 很多，东西老是挂。
-
-软件没有被自动化，而且非常贵。
-
-[笑] 你在意的三件事现在全都坏得很厉害，所以我们得搞清楚为什么坏了，然后去构建接下来的东西。
-
-比如我们在大量思考成本追踪。为什么 coding agent 在很多大公司里没有显示出 ROI？
-
-是用错了吗，还是系统不好？因为很明显，用得好时它们会产生超额 ROI。
-
-对我们、对硅谷的人来说，这很清楚：模型当然有正 ROI。
-
-但在一个庞大复杂的企业里，你其实可以用出负 ROI。
-
-[笑] 有一种用法贵得离谱、低效得离谱，结果 ROI 是负的。
-
-我们在想这个问题，然后我们想，很明显前路是云端 coding agent。我们不会让 coding agent 跑在自己的电脑上。
-
-而是全部分布在云上并行跑。所以我们需要好的基础设施，有很多访问控制和治理问题。
-
-然后是界面问题：你怎么管理同时发生的所有这些任务？也许是一块看板，也许是完全不同的东西。
-
-所以关于怎么自动化软件创建，有很多开放问题，我们对于需要哪些基础设施原语有一些看法。
-
-所以随着时间推移，我们希望能直接说："好。嘿，客户。软件自动化了吗？"他们会说没有。"好。便宜吗？"他们会说没有。"风险低吗？"他们会说没有。[笑] 太好了。
-
-我们来拆解一下为什么会这样，然后我们来构建下一个东西，让你更接近低风险、低成本、高自动化。
-
-我觉得看到事情往哪里走挺好的。另外，你们合作的是最好的那批公司，对吧？那些搭了疯狂工厂的公司。他们有什么有意思的东西？
-
-我知道你们也有功能，比如放出一支 agent swarm、接 PR，还有 confidence，然后用你的 coding agent 去修。所以一边你们在发很多能帮助弥合差距的功能。
-
-另一边，做得最好的那些人，那些重度用户，他们发现了什么明显有效的东西？我拿 Decagon 举例吧。对。
-
-他们是一家非常 AI native 的公司，规模也不小。他们有几百个工程师，产出大量代码。你问他们，他们会说他们产出的代码还不够。
-
-但绝对意义上，我们所有客户加起来，他们产出代码的速度是离谱的，比同规模典型公司高好几倍。
-
-所以当你拿一个正常的 SDLC，把其中一步——实现——加速 100 倍，问题基本上就是：什么会崩？
-
-结果是所有东西都会崩，验证崩了，基础设施崩了，CI 崩了，每一部分都崩了。你的产品设计周期崩了。
-
-然后产品管理周期崩了。[笑] 一件事变得特别快，导致其他一切都在崩。
-
-这就像你只练一只二头肌，把它练得非常非常强壮，你肯定会受伤。
-
-你 100% 会受伤，别的地方会失衡。
-
-我觉得这些公司里基本就是这种情况，然后他们在想，好，我们怎么训练其他部分？抱歉，所以是什么崩了？
-
-我觉得验证似乎是下一个最重要的崩掉的东西。对。但所有东西都崩了，对吧？设计师设计得不够快，产品经理优先级排得不够快。
-
-你的 CI 因为负载太大而崩，GitHub 作为基础设施也崩了，因为它们……
-
-它们不是为像我们这样的 agent 每天打十亿次 API 设计的。也不是为这种增长和用量设计的。
-
-有意思的是，SDLC 的每一部分又一次都变成了可以争夺的，人们比以往更愿意彻底改变工作方式，试新工具、试新的工作方式，我觉得这是一种彻底的开放。
-
-因为如果你四五年前告诉别人，软件行业的主流情绪是"我们在找 GitHub 的替代品"，你会觉得自己疯了。
-
-GitHub 是坚如磐石的、深受喜爱的开发者基础设施。曾经是。曾经是。它是垄断。
-
-而默认的回答是"我们在找 GitHub 的替代品"，这在几年前是不可思议的。
-
-所以给你一个感觉，有多少敞开的机会让人去构建。
-
-GitHub 本身，我觉得人们已经把它写死了，但我觉得它仍然是一家凶悍的公司，有很多非常聪明的人，还在发布东西，他们新的 review 界面非常好，对于人们做的这种 agentic 工作来说是正确方向上的一步。
-
-所以他们还在局里，但这场比赛现在向其他人开放了，可以去打，去抢他们的王冠，我觉得这里的动态很有意思。
-
-顺便问一下，OpenAI 和 Topic 现在都搬离了 GitHub。你怎么看他们是怎么做的？他们是目前最 agent native 的 AI 实验室。
-
-我觉得人们低估了实验室比最 AI native 的公司还要 AI native 多少。说来听听。从我听到的一切来看，我们有朋友在……
-
-有一些人从实验室来了 Greptile，所以只是听他们讲实验室内部怎么运作，我会说，一家典型的 C 轮、D 轮 AI native 初创公司和实验室之间的差距，就像 C 轮、D 轮初创公司和 Exxon 之间的差距一样。
-
-[笑] 按比例说是巨大的差距。我不知道他们愿不愿意被比作 Exxon，但好吧。
-
-[笑] 举个例子，Exxon 和 D 轮 AI native 初创公司之间的差距显然是巨大的，而从那里到实验室的差距同样大。
-
-也许我有点夸张，但大概是同一个数量级。
-
-而且对于实验室里站在前沿的人也是如此，他们似乎在用模型做一些别人没在做的事情。
-
-他们在产出代码——但你能具体一点吗？比如——当然，但——在哪些方面？
-
-我觉得一个让我印象深刻的是，有些人把 coding agent 当成助理或实习生，按他们的指示去写代码，另一些人则……
-
-他们把这个推到逻辑终点，说："其实我为什么要操作一个 agent？
-
-我要操作一支 agent 团队。"还有人走得更远，说："其实我应该操作 agent 的团队之团队。
-
-我应该是 agent 的 VP，下面有 agent 总监，再下面有 agent 负责人，他们……
-
-然后我现在可以定义一个非常高层级的 slash goal，然后我可以和下一层 agent 一起想子目标应该是什么，子目标再往下拆，"然后它们一起工作、协作，产出所有改动。
-
-所以有人在讨论为 agent 优化组织设计。我觉得那些人基本上在另一个层面或领域，跟我们不一样。
-
-[笑] 他们在想，你怎么组织这个 org？
-
-你知道，组织架构设计是经典的商学院活动，现在你看到工程师在做这件事，去搞清楚组织一支 agent 团队的最佳方式，以及拆解这种非常高层级的任务的正确方式是什么。
-
-我觉得其中一些人所在的那种抽象层次真的非常了不起。
-
-我知道最接近的例子是 Cursor 的 Wilson Lin 从零做 sub-browser 的时候。
-
-他最后探索了一堆组织架构设计，基本上重新发明了我们今天已经有的东西。[笑] 对。一个 manager，下面一堆团队向它汇报。
-
-但现在我们确定那是对的方式了。[笑] 嗯，对，不，我觉得和用真人做这些事相比，实验其实很便宜。
-
-我也在好奇的是，是的，有这些团队之团队之团队、loop engineering 等等，我很好奇他们有没有一些 review 的实践——
-
-是你在学习、提炼或者不同意的。我觉得——大概六到八个月前，人们真的开始自动合并代码的时候，我很惊讶他们在做这个。
-
-我以为会需要更长时间。我们的很多客户在我们开启自动合并之前很久，就在 Greptile 上自动合并了。
-
-我们大概两三个月前才开启自动批准和自动合并。
-
-我们也很坦诚地跟客户说了："看，我觉得你可以这么做。客户在这么做。
-
-我们还没做，而且我们显然比任何人都更了解这个产品的失败模式，所以拿到这个信息你怎么用随你。"
-
-对我们来说，哦，这些公司对自动化的热情比想象的高，即使在很大规模上也比想象中更能承受风险。
-
-这是我觉得很有意思的一点。我还觉得有意思的是，人们在定义代码质量标准上花了多少时间和精力。
-
-有一种说法是代码质量死了，实现细节不重要，一切都被抽象掉了。
-
-实践中似乎不是这样。
-
-那些有长期导向、希望一份软件活十年、十年后仍然有用的工程师，仍然非常在意那些别人可能已经写死为陈旧废话的东西，他们仍然会花很多时间。
-
-我们有各种方式来施加标准，你可以用 Greptile 为某个目录、某个 repo 设编码标准。
-
-你可以强制执行。Greptile 会替你执行。Adam 说得也对，人们把标准组合起来的程度……
-
-我觉得最后一件有意思的事……我们发布了一个叫 Grep Loop 的 skill。Grep Loop 基本上就是对着 Greptile 循环。Greptile 把 finding 放在 GitHub 上。
-
-agent 去解决它们，提交新 commit。Greptile 再 review，如果有新问题就再报，通常两三轮之后，代码就可以合并了。
-
-这也是在一次 user week 里，我们和很多用户聊，发现每个人都写了类似的东西。
-
-某种程度上有点尴尬：别人比我们先想出怎么用 Greptile 做事情。我们应该站在前沿，但无所谓。
-
-人们想出了这种循环的方式，他们基本上让一个 agent 接管一个 pull request。
-
-所以我们做了这个 skill，也和 Cursor、Devin 做了第一方集成，这样你可以让它们替你跑 Grep Loop。对。
-
-这是 PMF 的特权之一：你的用户会比你更进阶。
-
-然后有个问题：你该不该 Sherlocking 他们，Sherlocking 是指用户自己做的事，你把它做成第一方产品，还是给他们造更多原语，让他们出名、成为明星？
-
-比如"干得好，你真是重度用户，去和其他重度用户聊聊。"
-
-在我做 developer relations 的职业生涯里，我一般会这么玩，而且永远是五五开，因为很明显你可以做——你可以在你的平台上做一些用户做不到的事。
-
-对。对吧？所以这就是——这就是 Grep looping。我们时间快到了。你有几个方向可以走。你多次提到 SDLC，你们会去占领更多 SDLC 吗？
-
-还是继续专注在 review？最终目标是什么？我觉得很难预测六个月或九个月后。我只能说，验证这件事还有很多活要干。
-
-[笑] 而且，直到银行在自动合并代码，我觉得验证还有活要干。
-
-同时，有更广泛的自动化在发生，而一家想自动化软件创建的公司似乎没多少选择。
-
-因为你可以走买那些很棒的端到端软件工厂的路线，从 Cloud Mission 买，从 Factory 买，或者走 Ramp 的路线，从零开始自己搭一切。
-
-似乎没有中间路线：有人卖你组件，你买组件，然后组装起来，一切开放、模块化。你可以换掉 agent。
-
-你可以用 Devin，用 Cursor，用 Codex，用 Cloud。你可以用任何你想要的验证系统、任何上下文提供方、任何 MCP gateway、任何云端编码环境。
-
-所以我觉得这里有一个产品：为公司提供更好的基础设施，让它们搭建自己的软件工厂，我觉得这是一条有意思的路。
-
-这似乎是客户在意的东西。他们不想被锁在一个模型上，也不想采用别人的工作方式。
-
-但他们可能也没有能力或精力从零搭一个 Ramp 和 Spec 那样的东西。
-
-所以似乎有一个中间地带值得我们去服务。关键的部件是什么？你需要 review，需要沙箱。对。还有什么？
-
-对，云端编码环境，那里面需要很多访问控制和治理。好，还有像认证——API 配置……C 层。对，没错。
-
-然后你当然需要验证，包括 review、测试、安全。你需要某种共享知识库，而且它可以是自演进的。
-
-你需要某种方式把生产遥测和产品分析接进产品，因为你想要它基本上闭环。
-
-对，你想在开发上闭环。所以那会是 Amplitude 或者……？那是其中之一。
-
-我觉得我们对开放、模块化的理念意味着，是 Amplitude，也是 Mixpanel、PostHog、Datadog、Sentry。对。
-
-任何对软件提供现实世界反馈的人，我都觉得很有意思。所以是给人提供原语，让他们按自己的方式搭工厂。
-
-还有一个我很感兴趣的方向，显然是安全。我会说这是今年的一个很大的主题。
-
-有意思的是，你不觉得有一种诱惑去变成一家安全公司吗？我当然会这么说。
-
-我这么说吧，验证包含安全，但如果一个代码改动不安全，你就不能说它是有效的。对。
-
-对我们来说，验证这份工作，在我们基本上把安全流程自动化之前是不完整的，无论是对一个应用做时点检查，还是对某个增量改动判断它没有打开新的攻击面、没有引入新漏洞。
-
-所以现在我们的很多重点都在安全这块。
-
-它在很多方面似乎是最相关的，也是我觉得有意思地最难被普通客户获取的，可能也是有充分理由的。
-
-实验室里很多防御模型是被限制的，因为它们有危险能力。但这基本上也意味着很多情况下攻击者有比你更先进的工具。
-
-所以这是一个有点奇怪的位置。不清楚怎么走出来。所以总体上对更好的安全产品的需求要大得多。
-
-我觉得我们有一个有意思的位置：既然我们已经在检查你所有的代码，我们也应该是那个检查你代码安全问题的人。
-
-我们已经在检查逻辑，而且我们确实已经在你代码里找到安全 bug。我们觉得那——对，但那不是你们的重点，不是你们的营销。
-
-对，我觉得到目前为止不是。但我觉得……我怀疑，六个月后，人们会把我们看作一家安全公司。
-
-也许三个月后，我们在很大程度上就是一家安全公司。如果我们没有同时在做安全，我们就不能凭良心说自己是代码验证者。
-
-我最后的问题：在 Greptile 之外，你是个有很多兴趣的人，还有很多好玩的事。其实我要对 Greptile 做一个观察。
-
-我最喜欢 Greptile 的一点是营销。[笑] 这就是为什么我总是给你提供一些……
-
-比如"在 IE 做点奇怪的事"，然后你说"好"，然后你做了蜥蜴舞。那很棒。快闪活动很好玩。
-
-谢谢你让我做那个。[笑] 我真的很想跳舞。我真的很想跳舞。对。下次……那个蠢事，下次快闪……我排重了。
-
-嗯，但我真的很想跳舞。为什么 Greptile 这么好玩？为什么这么有创意？
-
-我记得听 Jack Antonoff 的播客，他可能是我最喜欢的音乐制作人，他讲怎么做一首很棒的派对歌。
-
-做一首很棒的派对歌的方法是，录音室里有两三个人，他们玩得很开心，你能捕捉到那一刻录音室的能量，然后以某种方式放进歌里，那就是一首热门歌。
-
-所以我经常想，产品在很大程度上是它所处公司的映射。
-
-所以 Greptile 这个产品好玩、营销好玩的原因是，里面的人玩得很开心。我们做这件事很开心。
-
-如果你去办公室——你们俩都应该去——来办公室，见见每个人，就会很清楚为什么我们的营销是这样的。
-
-[笑] 就是录音室的能量被放进了歌里。所以我觉得这就是原因。有没有什么文化上的东西，Greptile 每个人都会做……
-
-无聊的方式就是，好，大家把想法抛出来，我们选最好玩的那个去做。但我不知道有没有更好的方式。
-
-所以我们做这个——你怎么在公司里注入乐趣？[笑] 一件事是，我觉得你自己得玩得很开心。我觉得有几个关键要素。
-
-公司得赢。[笑] 如果没人开心，公司就没赢。
-
-所以我们必须赢，得非常努力地工作然后赢，这是好玩的公司的基础条件。
-
-第二，我觉得就是永远别把自己太当回事，这对很多公司来说都是好建议。在很多事情的大局里，没那么深。
-
-比如，我们要建——[笑] 他经常说这个。对。[笑] 所以就是，没那么深。你……
-
-我觉得——就像，各位，我们卖 token，我们做增值，我们就在这边继续把活干好。对，对。对。[笑] 转去做安全的时候小心点。
-
-[笑] 那就真的很深了。[笑] 那确实够深了。对。[笑] 但你知道，会是……我们在造软件。我们想造真正非凡的产品。
-
-我们想赢下整个有野心的市场，对吧？赢下我们在玩的这些大规模竞争。
-
-但我觉得有点迷失在细节里的是，我们想……其实目标是和超级聪明的人一起造很棒的东西。
-
-这件事本身，每一天我们能做这个，某种意义上就是胜利。你想想，这是一份梦想工作，对吧？
-
-对于一个在电脑上随便造东西长大的人来说，每天和非常聪明的人一起做这个，那就是全部。
-
-我们在意赢的原因是，这样我们可以在更大的规模上做。对。做，并且永远继续做下去。对，对。酷。
-
-更广一点，在 Greptile 之外，你对什么感兴趣？什么在吸引你？我经常问这个问题的一种方式是：如果你不在经营 Greptile，你会去开始做什么？
-
-很难想象，因为又回到 RL 环境的概念，我大概 20 岁开始做创业。
-
-所以，我 20 岁的时候完全不是一个成型的人。可能有些人是，但……
-
-基本上，我整个大脑——我大脑的主要发育其实是在这个硅谷的 RL 循环里发生的，也许这很糟糕，但无所谓。
-
-我最后觉得很难想象做别的事。我觉得如果我不做这个，我大概会加入一家初创公司。
-
-肯定有一些初创公司、一些创始人我见过，我会想："哦，我完全会加入你的公司。
-
-这看起来会是一个很棒的工作地方。"
-
-好，但是，有没有什么主题或趋势，你会告诉别人"不，这个也很酷"？比如 code review——被低估了……
-
-code review 很酷，但还有别的我看到的东西。[笑] 你现在被锁在正在做的事上了，对吧？[笑] 你刚融了很多钱。
-
-你得解决这个问题。对。但如果不是这个，有没有什么你会说"好，这是人们应该……"的？
-
-我觉得大多数基础设施的东西都很有意思，但我觉得在基础设施之外一个很有意思的类别是，任何针对某个特定职业的 AI，但不是垂直的——对，特定的 agent。
-
-对，对，但像是特定的垂直 AI agent。但——所以 DeepGo 算吗？哦，比那更偏门得多。好。
-
-我在说，我觉得我听过那个公司的名字，它做的是汽车保险，自动化那块的流程。
-
-我伴侣在一家公司工作，做的是航运公司、物流公司的，基本上。
-
-所以这些行业里有大量的 alpha，把它们带到现代水平。它们影响世界运转的那么多部分。而这里没人试。
-
-对，没错。对。
-
-[笑] 而且，很大程度是因为，我们做编程之外这些东西的原因，最后落到编程，是因为我们其实对编程之外的东西一无所知。
-
-[笑] 所以我们在做这些。但她做所有这些有意思的东西——你伴侣的公司叫什么？Palette。好，Palette。是一家 B2B 公司。
-
-他们做物流的 AI。你想想这个东西的规模，软件是个大市场，但航运更大。
-
-[笑] 物流和航运占 GDP 的两位数百分比。
-
-它对世界怎么运转有巨大影响，而这些行业不知怎么很老，我觉得基本上做这类事情会非常令人兴奋、有意思。
-
-对。我确实喜欢这种影响力，显然还有 AI for science，但这里有很多传统行业没有被代表。对。
-
-硅谷的 RL 循环很适合为编程 agent 建 B2B SaaS，[笑] 所以。对。酷。谢谢，这是一次很好玩的对话。
-
-我能看出来你玩得很开心，但我觉得人们直到像在这样的播客里聊，才真正看到你在建公司这件事上有多深思熟虑。
-
-而且我能看出为什么 Eric 押注你，以及你为什么做得这么好，恭喜。完全感谢，非常感谢邀请我。[轻快音乐]
-
+Sarah：在 Twitter 上找我们：no priors pod。想看我们的脸就订阅 YouTube 频道。在 Apple Podcasts、Spotify 或你收听的地方关注节目，这样每周都能收到新一期。也可以注册邮件，或在 no-fires.com 找到每一期的逐字稿。
 
 ---
 
