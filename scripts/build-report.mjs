@@ -392,7 +392,12 @@ function parsePodcastBlock(rawBlock, contentLines, author) {
     const head = text.split(/一、\s*深度总结/)[0].trim();
     const hl = head.split(/\n/).map((l) => l.trim()).filter(Boolean);
     const pick = hl.find(
-      (l) => l.length > 4 && !/^[🎙️🐦]/.test(l) && !/^PODCASTS?$/i.test(l) && !/^🎙️/.test(l),
+      (l) =>
+        l.length > 4 &&
+        !hasCjk(l) &&
+        !/^[🎙️🐦]/.test(l) &&
+        !/^PODCASTS?$/i.test(l) &&
+        !/^🎙️/.test(l),
     );
     if (pick) title = pick;
     else if (hl.length) title = hl[hl.length - 1];
@@ -704,7 +709,12 @@ function parseItems(text) {
 
     if (isPodcast) {
       // For podcasts, keep all non-url lines as contentLines.
-      const rawHead = (tweetLines[0] || "").trim();
+      // Header prose lines (often Chinese digests) must not become the episode title:
+      // pick the first latin-only line as the heading when one exists.
+      const rawHead =
+        (tweetLines.find((l) => l.trim() && !hasCjk(l) && l.trim().length > 8) ||
+          tweetLines[0] ||
+          "").trim();
       const cleanHead = rawHead
         .replace(/^\s*(?:🎙️\s*)?PODCASTS?\s*[：:]\s*/i, "")
         .trim();
@@ -719,7 +729,9 @@ function parseItems(text) {
           if (dm) showName = dm[1].trim();
         }
       }
-      const podLines = tweetLines.slice();
+      let podLines = tweetLines.slice();
+      const headIdx = podLines.findIndex((l) => l.trim() === rawHead);
+      if (headIdx > 0) podLines = podLines.slice(headIdx);
       if (podLines.length) podLines[0] = headLine;
       const pod = parsePodcastBlock(raw, podLines, headLine || author);
       items.push({
